@@ -1,0 +1,1965 @@
+{
+ "id": "2026-W48",
+ "rev": [
+  {
+   "en": "AP local polls by the SEC (Art. 243K / 243ZA, not ECI): panchayats 26 Nov, 29 Nov (≈75% turnout), 2 Dec; 23 ULBs voted 26 Nov, results 30 Nov; Deputy Mayor stays indirect, one per body.",
+   "te": "ఏపీ స్థానిక ఎన్నికలు SEC నిర్వహణ (ఆర్టి. 243K / 243ZA, ECI కాదు): పంచాయతీలు నవం 26, 29 (≈75% పోలింగ్), డిసెం 2; 23 పట్టణ సంస్థలు నవం 26, ఫలితాలు నవం 30; డిప్యూటీ మేయర్ పరోక్షమే, ఒక్కరే."
+  },
+  {
+   "en": "AP investment: 24th SIPB (CM chairs) — 17 projects, ₹88,625 cr, 54,419 jobs; Cabinet — Kia Plant-2 Penukonda, titanium complex Srikakulam, float glass Achyutapuram, MSME Right to Business Bill.",
+   "te": "ఏపీ పెట్టుబడులు: 24వ SIPB (సీఎం అధ్యక్షత) — 17 ప్రాజెక్టులు, ₹88,625 కోట్లు, 54,419 ఉద్యోగాలు; కేబినెట్ — పెనుకొండలో కియా ప్లాంట్-2, శ్రీకాకుళంలో టైటానియం, అచ్యుతాపురంలో ఫ్లోట్ గ్లాస్, ఎంఎస్‌ఎంఈ రైట్ టు బిజినెస్ బిల్లు."
+  },
+  {
+   "en": "Delimitation bill (Cabinet, 27 Nov): +50% Lok Sabha seats in every State, shares frozen till 2051 — AP 25 → 38; to start the 106th Amendment women's quota before 2029.",
+   "te": "డీలిమిటేషన్ బిల్లు (కేబినెట్, నవం 27): ప్రతి రాష్ట్రంలో లోక్‌సభ సీట్లు +50%, వాటా 2051 వరకు స్థిరం — ఏపీ 25 → 38; 2029 ముందే 106వ సవరణ మహిళా రిజర్వేషన్ అమలు లక్ష్యం."
+  },
+  {
+   "en": "Polity: 'Paschim Banga' — only Parliament renames (Art. 3–4); SC notice on 'strategic resignations' (Tenth Schedule); mercy-delay case (Art. 72/161); Constitution in all 22 Eighth Schedule languages.",
+   "te": "పాలిటీ: 'పశ్చిమ్ బంగా' — పేరు మార్చేది పార్లమెంటే (ఆర్టి. 3–4); 'వ్యూహాత్మక రాజీనామాల'పై సుప్రీం నోటీసు (పదో షెడ్యూల్); క్షమాభిక్ష ఆలస్యం కేసు (ఆర్టి. 72/161); 22 భాషల్లో రాజ్యాంగం."
+  },
+  {
+   "en": "Economy: daily CRR floor 99% → 90% (CRR rate still 3%); forex $737.78 bn; new bases GDP/IIP 2022-23, CPI 2024=100; record foodgrains 378.5 MT; 6 brownfield urea plants (none in AP).",
+   "te": "ఆర్థికం: రోజువారీ CRR కనీసం 99% → 90% (CRR రేటు 3% యథాతథం); విదేశీ మారక నిల్వలు $737.78 బి.; కొత్త బేస్ GDP/IIP 2022-23, CPI 2024=100; రికార్డు ఆహారధాన్యాలు 378.5 మి.ట.; 6 బ్రౌన్‌ఫీల్డ్ యూరియా ప్లాంట్లు (ఏపీలో లేవు)."
+  },
+  {
+   "en": "World: Nepal PM's visit — 8 MoUs, ≈$1.62 bn; India chairs IORA (secretariat Mauritius) and hosts ITU PP-30 (2030); COP31 Antalya — no deal, COP32 Addis Ababa.",
+   "te": "ప్రపంచం: నేపాల్ ప్రధాని పర్యటన — 8 ఒప్పందాలు, ≈$1.62 బి.; IORAకు భారత్ అధ్యక్షత (సచివాలయం మారిషస్), ITU PP-30 (2030) ఆతిథ్యం; COP31 అంటాల్యా — ఒప్పందం లేదు, COP32 అడిస్ అబాబా."
+  },
+  {
+   "en": "S&T/health: Pakistan's Zeeshan Ali — first foreigner on China's Tiangong (not ISS); space economy $9 bn → $40–45 bn; India to miss 2026 measles–rubella goal (new: 2029/2032).",
+   "te": "సైన్స్/ఆరోగ్యం: పాకిస్థాన్ జీషాన్ అలీ — చైనా తియాంగాంగ్‌పై తొలి విదేశీయుడు (ISS కాదు); అంతరిక్ష ఆర్థిక వ్యవస్థ $9 బి. → $40–45 బి.; 2026 మీజిల్స్–రుబెల్లా లక్ష్యం అందదు (కొత్తది: 2029/2032)."
+  }
+ ],
+ "test": [
+  {
+   "topic": "ulbpolls",
+   "q": {
+    "en": "About the local body elections in Andhra Pradesh (Nov 2026), consider the following statements. Which of them is/are correct?",
+    "te": "ఆంధ్రప్రదేశ్ స్థానిక సంస్థల ఎన్నికల (నవం 2026) గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. Deputy Mayors / Vice-Chairpersons are elected indirectly, and now only one per body.",
+     "te": "I. డిప్యూటీ మేయర్/వైస్ చైర్‌పర్సన్‌లను పరోక్షంగా ఎన్నుకుంటారు; ఇప్పుడు ఒక్కో సంస్థకు ఒక్కరే."
+    },
+    {
+     "en": "II. The SEC conducts municipal polls under Article 243ZA.",
+     "te": "II. మున్సిపల్ ఎన్నికలను ఆర్టికల్ 243ZA కింద SEC నిర్వహిస్తుంది."
+    },
+    {
+     "en": "III. The ECI supervises panchayat polls under Article 324.",
+     "te": "III. పంచాయతీ ఎన్నికలను ఆర్టికల్ 324 కింద ECI పర్యవేక్షిస్తుంది."
+    },
+    {
+     "en": "IV. Phase-2 panchayat polling (29 Nov) was held in 27 districts.",
+     "te": "IV. రెండో దశ పంచాయతీ పోలింగ్ (నవం 29) 27 జిల్లాల్లో జరిగింది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). I: the Deputy Mayor/Vice-Chair is chosen by members (indirect) and the posts were cut from two to one. II: Art. 243ZA (74th Amendment) gives municipal polls to the SEC. IV: phase 2 covered 27 districts (all except Visakhapatnam). III is the trap: the ECI (Art. 324) runs Parliament, Assembly, President and VP polls — never local body polls; panchayats go to the SEC under Art. 243K.",
+    "te": "(b). I: డిప్యూటీ మేయర్/వైస్ చైర్‌ను సభ్యులే (పరోక్షంగా) ఎన్నుకుంటారు; పదవులు రెండు నుంచి ఒకటికి తగ్గాయి. II: ఆర్టి. 243ZA (74వ సవరణ) మున్సిపల్ ఎన్నికలను SECకి ఇచ్చింది. IV: రెండో దశ 27 జిల్లాల్లో (విశాఖ తప్ప). III ట్రాప్: ECI (ఆర్టి. 324) పార్లమెంట్, అసెంబ్లీ, రాష్ట్రపతి, ఉపరాష్ట్రపతి ఎన్నికలు మాత్రమే — స్థానిక సంస్థలు కాదు; పంచాయతీలు ఆర్టి. 243K కింద SECకే."
+   }
+  },
+  {
+   "topic": "defection",
+   "q": {
+    "en": "Match List-I (Constitutional Amendment) with List-II (what it did):",
+    "te": "జాబితా-I (రాజ్యాంగ సవరణ)ను జాబితా-II (అది చేసిన మార్పు)తో జతపరచండి:"
+   },
+   "st": [
+    {
+     "en": "List-I: A. 52nd (1985)\nB. 91st (2003)\nC. 106th (2023)\nD. 73rd (1992)",
+     "te": "జాబితా-I: A. 52వ (1985)\nB. 91వ (2003)\nC. 106వ (2023)\nD. 73వ (1992)"
+    },
+    {
+     "en": "List-II: 1. One-third seats for women in legislatures\n2. Tenth Schedule (anti-defection)\n3. Panchayati Raj — Part IX\n4. 'Split' exception deleted; ministry ≤15%",
+     "te": "జాబితా-II: 1. శాసనసభల్లో మహిళలకు మూడో వంతు సీట్లు\n2. పదో షెడ్యూల్ (ఫిరాయింపుల నిరోధం)\n3. పంచాయతీరాజ్ — భాగం IX\n4. 'చీలిక' మినహాయింపు తొలగింపు; మంత్రివర్గం ≤15%"
+    }
+   ],
+   "o": [
+    {
+     "en": "A-2, B-1, C-4, D-3",
+     "te": "A-2, B-1, C-4, D-3"
+    },
+    {
+     "en": "A-4, B-2, C-1, D-3",
+     "te": "A-4, B-2, C-1, D-3"
+    },
+    {
+     "en": "A-2, B-4, C-1, D-3",
+     "te": "A-2, B-4, C-1, D-3"
+    },
+    {
+     "en": "A-2, B-4, C-3, D-1",
+     "te": "A-2, B-4, C-3, D-1"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c) A-2, B-4, C-1, D-3. The 52nd Amendment (1985) added the Tenth Schedule; the 91st (2003) deleted the one-third 'split' exception and capped ministries at 15%; the 106th (2023) gave women one-third seats (to start after delimitation); the 73rd (1992) created Part IX (panchayats, SEC under Art. 243K). Trap (b): the 52nd and 91st are both anti-defection — the 52nd CREATED the law, the 91st TIGHTENED it.",
+    "te": "(c) A-2, B-4, C-1, D-3. 52వ సవరణ (1985) పదో షెడ్యూల్ చేర్చింది; 91వ (2003) మూడో వంతు 'చీలిక' మినహాయింపును తొలగించి మంత్రివర్గాన్ని 15%కు పరిమితం చేసింది; 106వ (2023) మహిళలకు మూడో వంతు సీట్లు (డీలిమిటేషన్ తర్వాత అమలు); 73వ (1992) భాగం IX (పంచాయతీలు, ఆర్టి. 243K కింద SEC). ట్రాప్ (b): 52వ, 91వ రెండూ ఫిరాయింపులవే — 52వది చట్టాన్ని తెచ్చింది, 91వది కఠినం చేసింది."
+   }
+  },
+  {
+   "topic": "apseats",
+   "q": {
+    "en": "Arrange the following Constitutional Amendments in chronological order:",
+    "te": "కింది రాజ్యాంగ సవరణలను కాల క్రమంలో అమర్చండి:"
+   },
+   "st": [
+    {
+     "en": "I. Seats frozen on the 1971 Census (42nd)",
+     "te": "I. 1971 జనాభా లెక్కల ఆధారంగా సీట్ల స్తంభన (42వ)"
+    },
+    {
+     "en": "II. Bodo, Dogri, Maithili, Santali added to the Eighth Schedule (92nd)",
+     "te": "II. ఎనిమిదో షెడ్యూల్‌లో బోడో, డోగ్రీ, మైథిలీ, సంతాలీ చేరిక (92వ)"
+    },
+    {
+     "en": "III. Konkani, Manipuri, Nepali added to the Eighth Schedule (71st)",
+     "te": "III. ఎనిమిదో షెడ్యూల్‌లో కొంకణి, మణిపురి, నేపాలీ చేరిక (71వ)"
+    },
+    {
+     "en": "IV. Seat freeze extended till after the first Census after 2026 (84th)",
+     "te": "IV. 2026 తర్వాత తొలి జనాభా లెక్కల వరకు సీట్ల స్తంభన పొడిగింపు (84వ)"
+    }
+   ],
+   "o": [
+    {
+     "en": "I – IV – III – II",
+     "te": "I – IV – III – II"
+    },
+    {
+     "en": "III – I – IV – II",
+     "te": "III – I – IV – II"
+    },
+    {
+     "en": "I – III – II – IV",
+     "te": "I – III – II – IV"
+    },
+    {
+     "en": "I – III – IV – II",
+     "te": "I – III – IV – II"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d) I (1976) → III (1992) → IV (2001) → II (2003). Trap (c): the 92nd (2003) came AFTER the 84th (2001). Memory for the Eighth Schedule: 14 + 1 (Sindhi, 1967) + 3 (1992) + 4 (2003) = 22. The 1971 freeze is why AP's Lok Sabha seats are still 25.",
+    "te": "(d) I (1976) → III (1992) → IV (2001) → II (2003). ట్రాప్ (c): 92వ (2003) సవరణ 84వ (2001) తర్వాతే వచ్చింది. ఎనిమిదో షెడ్యూల్ గుర్తు: 14 + 1 (సింధీ, 1967) + 3 (1992) + 4 (2003) = 22. 1971 స్తంభన వల్లే ఏపీ లోక్‌సభ సీట్లు ఇంకా 25."
+   }
+  },
+  {
+   "topic": "apseats",
+   "q": {
+    "en": "Assertion (A): Under the new delimitation proposal, Andhra Pradesh's Lok Sabha seats would rise from 25 to 38.\nReason (R): The proposal raises every State's Lok Sabha seats by a uniform 50%, freezing each State's share till 2051.",
+    "te": "నిశ్చితం (A): కొత్త డీలిమిటేషన్ ప్రతిపాదన ప్రకారం ఏపీ లోక్‌సభ సీట్లు 25 నుంచి 38కి పెరుగుతాయి.\nకారణం (R): ఈ ప్రతిపాదన ప్రతి రాష్ట్ర లోక్‌సభ సీట్లను ఒకేలా 50% పెంచి, ప్రతి రాష్ట్ర వాటాను 2051 వరకు స్థిరంగా ఉంచుతుంది."
+   },
+   "o": [
+    {
+     "en": "Both A and R are true, and R is the correct explanation of A",
+     "te": "A, R రెండూ నిజం; A కి R సరైన వివరణ"
+    },
+    {
+     "en": "Both A and R are true, but R is not the correct explanation of A",
+     "te": "A, R రెండూ నిజం; కానీ A కి R సరైన వివరణ కాదు"
+    },
+    {
+     "en": "A is true, but R is false",
+     "te": "A నిజం, R తప్పు"
+    },
+    {
+     "en": "A is false, but R is true",
+     "te": "A తప్పు, R నిజం"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). 25 × 1.5 = 37.5 → 38, so the uniform 50% rise directly explains AP's new number. Because every State rises by the same share, no State's share changes (frozen till 2051); the Lok Sabha would grow from 543 to about 815. Trap: thinking seats are re-divided by today's population — the freeze is meant to avoid that.",
+    "te": "(a). 25 × 1.5 = 37.5 → 38; ఒకేలా 50% పెంపే ఏపీ కొత్త సంఖ్యకు నేరుగా కారణం. అన్ని రాష్ట్రాలు ఒకే నిష్పత్తిలో పెరగడం వల్ల ఏ రాష్ట్ర వాటా మారదు (2051 వరకు స్థిరం); లోక్‌సభ 543 నుంచి సుమారు 815కి. ట్రాప్: నేటి జనాభా ప్రకారం సీట్లు పునఃపంపిణీ అనుకోవడం — దాన్ని నివారించేందుకే స్తంభన."
+   }
+  },
+  {
+   "topic": "womenquota",
+   "q": {
+    "en": "About the women's reservation–delimitation bills (Nov 2026), consider the following statements. Which of them is/are correct?",
+    "te": "మహిళా రిజర్వేషన్–డీలిమిటేషన్ బిల్లుల (నవం 2026) గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. The April 2026 (131st Amendment) Bill failed though more members voted for it than against.",
+     "te": "I. ఏప్రిల్ 2026 (131వ సవరణ) బిల్లుకు వ్యతిరేకం కంటే అనుకూల ఓట్లు ఎక్కువ వచ్చినా అది విఫలమైంది."
+    },
+    {
+     "en": "II. A constitutional amendment needs two-thirds of members present and voting plus a majority of total membership.",
+     "te": "II. రాజ్యాంగ సవరణకు హాజరై ఓటేసినవారిలో మూడింట రెండొంతులు + మొత్తం సభ్యుల్లో మెజారిటీ అవసరం."
+    },
+    {
+     "en": "III. The Monsoon Session was prorogued on 13 Aug, so a new session was summoned.",
+     "te": "III. వర్షాకాల సమావేశాలు ఆగ 13న ప్రొరోగ్ అయ్యాయి, కాబట్టి కొత్త సెషన్ పిలిచారు."
+    },
+    {
+     "en": "IV. The 106th Amendment's women's quota starts only after delimitation.",
+     "te": "IV. 106వ సవరణ మహిళా రిజర్వేషన్ డీలిమిటేషన్ తర్వాతే అమల్లోకి వస్తుంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "II and IV only",
+     "te": "II, IV మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). I: 298 for vs 230 against — a simple majority, but short of two-thirds, so it failed. II is the Art. 368 special majority. IV: the quota is tied to delimitation — hence the new bill. III is wrong: the session was adjourned sine die on 13 Aug but NOT prorogued; the special sitting (LS 30 Nov, RS 2 Dec) extends the same Monsoon Session.",
+    "te": "(d). I: 298 అనుకూలం vs 230 వ్యతిరేకం — సాధారణ మెజారిటీ ఉన్నా మూడింట రెండొంతులు రాలేదు, కాబట్టి విఫలం. II ఆర్టి. 368 ప్రత్యేక మెజారిటీ. IV: రిజర్వేషన్ డీలిమిటేషన్‌తో ముడిపడింది — అందుకే కొత్త బిల్లు. III తప్పు: ఆగ 13న నిరవధిక వాయిదా (sine die) పడింది కానీ ప్రొరోగ్ కాలేదు; ప్రత్యేక సమావేశం (లోక్‌సభ నవం 30, రాజ్యసభ డిసెం 2) అదే వర్షాకాల సెషన్ పొడిగింపు."
+   }
+  },
+  {
+   "topic": "mercy",
+   "q": {
+    "en": "Consider the following statements. Which of them is/are correct?",
+    "te": "కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. Only the President can pardon a death sentence; a Governor (Art. 161) can commute it but not pardon it.",
+     "te": "I. మరణశిక్షకు క్షమాభిక్ష రాష్ట్రపతి మాత్రమే ఇవ్వగలరు; గవర్నర్ (ఆర్టి. 161) శిక్ష మార్చగలరు కానీ క్షమించలేరు."
+    },
+    {
+     "en": "II. In Shatrughan Chauhan (2014), the SC held that long, unexplained delay in deciding a mercy petition can be a ground to commute.",
+     "te": "II. శత్రుఘ్న చౌహాన్ (2014) కేసులో — క్షమాభిక్ష పిటిషన్‌పై వివరణ లేని దీర్ఘ ఆలస్యం శిక్ష మార్పుకు కారణం కావచ్చని సుప్రీంకోర్టు చెప్పింది."
+    },
+    {
+     "en": "III. High Courts are 'courts of record' under Article 129.",
+     "te": "III. హైకోర్టులు ఆర్టికల్ 129 కింద 'కోర్ట్స్ ఆఫ్ రికార్డ్'."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). I and II are correct (Rajoana's plea, pending since 2012, rests on II). III is the article-swap trap: Art. 129 is for the Supreme Court; High Courts are courts of record under Art. 215 — that is why the AP High Court could bar recording of its hearings and punish contempt.",
+    "te": "(b). I, II సరైనవి (2012 నుంచి పెండింగ్‌లో ఉన్న రాజోవానా పిటిషన్ IIపైనే ఆధారపడింది). III ఆర్టికల్ మార్పు ట్రాప్: ఆర్టి. 129 సుప్రీంకోర్టుది; హైకోర్టులు ఆర్టి. 215 కింద కోర్ట్స్ ఆఫ్ రికార్డ్ — అందుకే ఏపీ హైకోర్టు విచారణల రికార్డింగ్‌ను నిషేధించి, ధిక్కారానికి శిక్షించగలదు."
+   }
+  },
+  {
+   "topic": "paschim",
+   "q": {
+    "en": "West Bengal wants to be renamed 'Paschim Banga'. Which one of the following is INCORRECT?",
+    "te": "పశ్చిమ బెంగాల్ 'పశ్చిమ్ బంగా'గా పేరు మార్చుకోవాలనుకుంటోంది. కింది వాటిలో తప్పు ఏది?"
+   },
+   "o": [
+    {
+     "en": "Only Parliament can change a State's name, under Article 3",
+     "te": "రాష్ట్రం పేరును ఆర్టికల్ 3 కింద పార్లమెంటు మాత్రమే మార్చగలదు"
+    },
+    {
+     "en": "The State Legislature's views on the Bill are binding on Parliament",
+     "te": "బిల్లుపై రాష్ట్ర శాసనసభ అభిప్రాయం పార్లమెంటుకు తప్పనిసరి (బైండింగ్)"
+    },
+    {
+     "en": "By Article 4, such a law is not an Article 368 amendment",
+     "te": "ఆర్టికల్ 4 ప్రకారం ఇలాంటి చట్టం ఆర్టికల్ 368 సవరణ కాదు"
+    },
+    {
+     "en": "Orissa became Odisha in 2011 and Pondicherry became Puducherry in 2006",
+     "te": "ఒరిస్సా 2011లో ఒడిశా, పాండిచ్చేరి 2006లో పుదుచ్చేరి అయ్యాయి"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b) is incorrect: the President refers the Bill to the State Legislature, but its views are NOT binding. (a), (c), (d) are correct — the Bill needs the President's prior recommendation and passes by simple majority. So the Assembly resolution of 9 Dec is only a request to the Centre.",
+    "te": "(b) తప్పు: రాష్ట్రపతి బిల్లును రాష్ట్ర శాసనసభకు పంపుతారు, కానీ దాని అభిప్రాయం బైండింగ్ కాదు. (a), (c), (d) సరైనవి — బిల్లుకు రాష్ట్రపతి ముందస్తు సిఫారసు కావాలి, సాధారణ మెజారిటీతో ఆమోదం. కాబట్టి డిసెం 9 అసెంబ్లీ తీర్మానం కేంద్రానికి కేవలం విజ్ఞప్తి."
+   }
+  },
+  {
+   "topic": "crr",
+   "q": {
+    "en": "About RBI news of this week, consider the following statements. Which of them is/are correct?",
+    "te": "ఈ వారం RBI వార్తల గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. On 27 Nov the RBI cut the CRR rate below 3% to ease liquidity.",
+     "te": "I. ద్రవ్యలభ్యత కోసం నవం 27న RBI CRR రేటును 3% కంటే తగ్గించింది."
+    },
+    {
+     "en": "II. Banks now need to hold at least 90% of their CRR requirement on any day; the fortnightly average must still be full.",
+     "te": "II. బ్యాంకులు ఇప్పుడు ఏ రోజైనా CRR అవసరంలో కనీసం 90% ఉంచాలి; పక్షం సగటు మాత్రం పూర్తిగా ఉండాలి."
+    },
+    {
+     "en": "III. Forex reserves rose to $737.78 billion by end-September 2026.",
+     "te": "III. సెప్టెంబర్ 2026 చివరికి విదేశీ మారక నిల్వలు $737.78 బిలియన్లకు పెరిగాయి."
+    },
+    {
+     "en": "IV. Gold's share in reserves rose because the RBI bought more gold.",
+     "te": "IV. RBI ఎక్కువ బంగారం కొనడంతో నిల్వల్లో బంగారం వాటా పెరిగింది."
+    }
+   ],
+   "o": [
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I and IV only",
+     "te": "I, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). I is wrong: the CRR rate stays 3% — only the daily floor fell from 99% to 90% (from the 1 Dec fortnight), freeing over ₹40,000 crore. IV is wrong: gold's share FELL from 16.70% to about 14.38% because gold prices fell about 9%. II and III are correct (reserves rose from $691.11 bn in March).",
+    "te": "(a). I తప్పు: CRR రేటు 3% యథాతథం — రోజువారీ కనీసం మాత్రమే 99% నుంచి 90%కి తగ్గింది (డిసెం 1 పక్షం నుంచి), ₹40,000 కోట్లకు పైగా విడుదల. IV తప్పు: బంగారం ధర సుమారు 9% తగ్గడంతో దాని వాటా 16.70% నుంచి సుమారు 14.38%కి తగ్గింది. II, III సరైనవి (మార్చిలో $691.11 బిలియన్ల నుంచి పెరిగాయి)."
+   }
+  },
+  {
+   "topic": "newseries",
+   "q": {
+    "en": "Consider the following pairs (official data series → new base):",
+    "te": "కింది జతలను పరిశీలించండి (అధికారిక గణాంక శ్రేణి → కొత్త బేస్):"
+   },
+   "st": [
+    {
+     "en": "1. CPI → 2024 = 100",
+     "te": "1. CPI → 2024 = 100"
+    },
+    {
+     "en": "2. IIP → 2011-12",
+     "te": "2. IIP → 2011-12"
+    },
+    {
+     "en": "3. GDP → 2022-23",
+     "te": "3. GDP → 2022-23"
+    },
+    {
+     "en": "4. RBI inflation target (headline CPI) → 4% ± 2%",
+     "te": "4. RBI ద్రవ్యోల్బణ లక్ష్యం (హెడ్‌లైన్ CPI) → 4% ± 2%"
+    }
+   ],
+   "o": [
+    {
+     "en": "Only one pair is correct",
+     "te": "ఒక జత మాత్రమే సరైనది"
+    },
+    {
+     "en": "Only two pairs are correct",
+     "te": "రెండు జతలు మాత్రమే సరైనవి"
+    },
+    {
+     "en": "Only three pairs are correct",
+     "te": "మూడు జతలు మాత్రమే సరైనవి"
+    },
+    {
+     "en": "All four pairs are correct",
+     "te": "నాలుగు జతలూ సరైనవి"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c) three. Pair 2 is wrong: 2011-12 was the OLD IIP base; the new base is 2022-23 (with new sectors such as gas supply and water/sewerage). CPI uses a calendar year (2024 = 100) while GDP and IIP use the financial year 2022-23 — the favourite trap. The RBI's target is 4% ± 2% on headline CPI.",
+    "te": "(c) మూడు. జత 2 తప్పు: 2011-12 పాత IIP బేస్; కొత్తది 2022-23 (గ్యాస్ సరఫరా, నీరు/మురుగు వంటి కొత్త రంగాలతో). CPI క్యాలెండర్ సంవత్సరం (2024 = 100), GDP, IIP ఆర్థిక సంవత్సరం 2022-23 — ఇదే ఇష్టమైన ట్రాప్. RBI లక్ష్యం హెడ్‌లైన్ CPIపై 4% ± 2%."
+   }
+  },
+  {
+   "topic": "urea",
+   "q": {
+    "en": "Consider the following statements about Central projects approved this week. Which of them is/are correct?",
+    "te": "ఈ వారం ఆమోదించిన కేంద్ర ప్రాజెక్టుల గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. The six urea plants under NIPU-2026 are brownfield projects.",
+     "te": "I. NIPU-2026 కింద ఆరు యూరియా ప్లాంట్లు బ్రౌన్‌ఫీల్డ్ ప్రాజెక్టులు."
+    },
+    {
+     "en": "II. The new airport at Doloo near Silchar is a greenfield airport.",
+     "te": "II. సిల్చార్ సమీపంలోని డోలూ కొత్త విమానాశ్రయం గ్రీన్‌ఫీల్డ్."
+    },
+    {
+     "en": "III. One of the six urea plants is in Andhra Pradesh.",
+     "te": "III. ఆరు యూరియా ప్లాంట్లలో ఒకటి ఆంధ్రప్రదేశ్‌లో ఉంది."
+    },
+    {
+     "en": "IV. India still imports about 20–25% of its urea need.",
+     "te": "IV. భారత్ ఇప్పటికీ యూరియా అవసరంలో సుమారు 20–25% దిగుమతి చేసుకుంటోంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). Brownfield = new unit at an existing site (the urea plants at existing fertiliser sites); greenfield = fresh land (Doloo). IV: need ≈400 lakh t, output 293.3 lakh t, so 20–25% is imported. III is wrong: the plants are in TN, Punjab, UP (two), West Bengal and Rajasthan — none in AP.",
+    "te": "(b). బ్రౌన్‌ఫీల్డ్ = ఇప్పటికే ఉన్న ప్రదేశంలో కొత్త యూనిట్ (ఉన్న ఎరువుల కర్మాగారాల వద్ద యూరియా ప్లాంట్లు); గ్రీన్‌ఫీల్డ్ = కొత్త భూమి (డోలూ). IV: అవసరం ≈400 లక్షల టన్నులు, ఉత్పత్తి 293.3 లక్షల టన్నులు — 20–25% దిగుమతి. III తప్పు: ప్లాంట్లు తమిళనాడు, పంజాబ్, యూపీ (రెండు), పశ్చిమ బెంగాల్, రాజస్థాన్‌లో — ఏపీలో ఒక్కటీ లేదు."
+   }
+  },
+  {
+   "topic": "kamarajar",
+   "q": {
+    "en": "About PPP decisions of this week, consider the following statements. Which of them is/are correct?",
+    "te": "ఈ వారం PPP నిర్ణయాల గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. Kamarajar Port's second container terminal will be built on DBFOT with a 40-year concession.",
+     "te": "I. కామరాజర్ పోర్ట్ రెండో కంటైనర్ టెర్మినల్ DBFOT పద్ధతిలో 40 ఏళ్ల రాయితీతో నిర్మిస్తారు."
+    },
+    {
+     "en": "II. The Rushikonda buildings will be sold to tourism firms.",
+     "te": "II. రుషికొండ భవనాలను పర్యాటక సంస్థలకు అమ్మేస్తారు."
+    },
+    {
+     "en": "III. Kamarajar is a minor port run by the Tamil Nadu government.",
+     "te": "III. కామరాజర్ తమిళనాడు ప్రభుత్వం నడిపే మైనర్ పోర్ట్."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). II is wrong: Rushikonda buildings go on an operation-and-maintenance (O&M) lease under PPP — the government keeps ownership. III is wrong: Kamarajar (Ennore) is a Major Port under the Union — India's first corporatised major port, owned by Chennai Port; minor ports (like AP's) are under States.",
+    "te": "(a). II తప్పు: రుషికొండ భవనాలు PPP కింద నిర్వహణ (O&M) లీజుకు — యాజమాన్యం ప్రభుత్వానిదే. III తప్పు: కామరాజర్ (ఎన్నూర్) కేంద్రం కింది మేజర్ పోర్ట్ — దేశంలో తొలి కార్పొరేటైజ్డ్ మేజర్ పోర్ట్, చెన్నై పోర్ట్ యాజమాన్యం; మైనర్ పోర్టులు (ఏపీవి లాంటివి) రాష్ట్రాల కింద."
+   }
+  },
+  {
+   "topic": "ciescheme",
+   "q": {
+    "en": "Which one of the following about schemes approved by the Union Cabinet on 25 Nov 2026 is INCORRECT?",
+    "te": "25 నవం 2026న కేంద్ర కేబినెట్ ఆమోదించిన పథకాల గురించి కింది వాటిలో తప్పు ఏది?"
+   },
+   "o": [
+    {
+     "en": "CIE scheme: incentive falls from 13% to 8% of incremental sales",
+     "te": "CIE పథకం: అదనపు అమ్మకాలపై ప్రోత్సాహకం 13% నుంచి 8%కి తగ్గుతుంది"
+    },
+    {
+     "en": "CIE scheme: up to ₹375 crore as VGF for a national testing facility",
+     "te": "CIE పథకం: జాతీయ టెస్టింగ్ కేంద్రానికి VGFగా ₹375 కోట్ల వరకు"
+    },
+    {
+     "en": "Postal Operations got a bigger outlay than Estates Management",
+     "te": "ఎస్టేట్స్ మేనేజ్‌మెంట్ కంటే పోస్టల్ ఆపరేషన్స్‌కు ఎక్కువ కేటాయింపు"
+    },
+    {
+     "en": "Both postal schemes are Central Sector Schemes, fully funded by the Centre",
+     "te": "రెండు పోస్టల్ పథకాలూ కేంద్ర రంగ పథకాలు — పూర్తి నిధులు కేంద్రానివే"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c) is incorrect: Estates Management (₹1,491 cr) is bigger than Postal Operations (₹1,141 cr). (a), (b), (d) are correct. The CIE scheme (₹11,000 cr, Heavy Industries) pays only on EXTRA sales, like PLI; a Centrally SPONSORED scheme, unlike a Central SECTOR scheme, is shared with States.",
+    "te": "(c) తప్పు: ఎస్టేట్స్ మేనేజ్‌మెంట్ (₹1,491 కోట్లు) పోస్టల్ ఆపరేషన్స్ (₹1,141 కోట్లు) కంటే పెద్దది. (a), (b), (d) సరైనవి. CIE పథకం (₹11,000 కోట్లు, భారీ పరిశ్రమల శాఖ) PLI లాగే అదనపు అమ్మకాలపైనే చెల్లిస్తుంది; కేంద్ర ప్రాయోజిత పథకంలో రాష్ట్రాలు వాటా పంచుకుంటాయి, కేంద్ర రంగ పథకంలో కాదు."
+   }
+  },
+  {
+   "topic": "foodgrain",
+   "q": {
+    "en": "About the crop estimates released on 26 Nov 2026, consider the following statements. Which of them is/are correct?",
+    "te": "26 నవం 2026న విడుదలైన పంట అంచనాల గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. Foodgrain output in 2025-26 was a record of about 378.5 million tonnes.",
+     "te": "I. 2025-26లో ఆహారధాన్యాల ఉత్పత్తి రికార్డు స్థాయిలో సుమారు 378.5 మిలియన్ టన్నులు."
+    },
+    {
+     "en": "II. Rice output was higher than wheat output.",
+     "te": "II. గోధుమ కంటే బియ్యం ఉత్పత్తి ఎక్కువ."
+    },
+    {
+     "en": "III. With record oilseeds, India no longer needs to import edible oils.",
+     "te": "III. రికార్డు నూనెగింజల వల్ల భారత్‌కు ఇక వంటనూనెల దిగుమతి అవసరం లేదు."
+    },
+    {
+     "en": "IV. The first advance estimate of kharif 2026-27 is above the 5-year kharif average.",
+     "te": "IV. ఖరీఫ్ 2026-27 తొలి ముందస్తు అంచనా 5 ఏళ్ల ఖరీఫ్ సగటు కంటే ఎక్కువ."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and IV only",
+     "te": "I, IV మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). I: 378.538 MT; II: rice 155.154 MT vs wheat 122.064 MT; IV: 167.143 MT, about 9.8 MT above the 5-year average despite El Niño and drought-like conditions (including in AP). III is wrong: oilseeds (43.255 MT) hit a record, but India still imports edible oils and pulses — hence the national missions.",
+    "te": "(d). I: 378.538 మి.ట.; II: బియ్యం 155.154 vs గోధుమ 122.064 మి.ట.; IV: 167.143 మి.ట., ఎల్ నినో, కరవు లాంటి పరిస్థితులు (ఏపీ సహా) ఉన్నా 5 ఏళ్ల సగటు కంటే సుమారు 9.8 మి.ట. ఎక్కువ. III తప్పు: నూనెగింజలు (43.255 మి.ట.) రికార్డు అయినా వంటనూనెలు, పప్పుధాన్యాలు ఇంకా దిగుమతి — అందుకే జాతీయ మిషన్లు."
+   }
+  },
+  {
+   "topic": "apcabinet",
+   "q": {
+    "en": "Match List-I (AP project cleared this week) with List-II (location):",
+    "te": "జాబితా-I (ఈ వారం ఆమోదించిన ఏపీ ప్రాజెక్ట్)ను జాబితా-II (ప్రదేశం)తో జతపరచండి:"
+   },
+   "st": [
+    {
+     "en": "List-I: A. Kia Plant-2\nB. Hyperscale data centre\nC. Integrated Titanium Complex\nD. Saint-Gobain float glass plant",
+     "te": "జాబితా-I: A. కియా ప్లాంట్-2\nB. హైపర్‌స్కేల్ డేటా సెంటర్\nC. ఇంటిగ్రేటెడ్ టైటానియం కాంప్లెక్స్\nD. సెయింట్-గోబెయిన్ ఫ్లోట్ గ్లాస్ ప్లాంట్"
+    },
+    {
+     "en": "List-II: 1. Achyutapuram\n2. Srikakulam\n3. Penukonda\n4. Makavarapalem (Anakapalli)",
+     "te": "జాబితా-II: 1. అచ్యుతాపురం\n2. శ్రీకాకుళం\n3. పెనుకొండ\n4. మాకవరపాలెం (అనకాపల్లి)"
+    }
+   ],
+   "o": [
+    {
+     "en": "A-3, B-1, C-2, D-4",
+     "te": "A-3, B-1, C-2, D-4"
+    },
+    {
+     "en": "A-4, B-3, C-2, D-1",
+     "te": "A-4, B-3, C-2, D-1"
+    },
+    {
+     "en": "A-3, B-4, C-1, D-2",
+     "te": "A-3, B-4, C-1, D-2"
+    },
+    {
+     "en": "A-3, B-4, C-2, D-1",
+     "te": "A-3, B-4, C-2, D-1"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). Kia Plant-2 — Penukonda (Sri Sathya Sai; its first plant is also there); data centre — Makavarapalem, Anakapalli (₹47,009 cr, the biggest SIPB plan); titanium complex — Srikakulam (Adani); float glass — Achyutapuram (Saint-Gobain). Trap (c): Achyutapuram and Srikakulam are both north-coast places — learn which project goes where.",
+    "te": "(d). కియా ప్లాంట్-2 — పెనుకొండ (శ్రీ సత్యసాయి; మొదటి ప్లాంట్ కూడా అక్కడే); డేటా సెంటర్ — మాకవరపాలెం, అనకాపల్లి (₹47,009 కోట్లు, SIPBలో అతిపెద్దది); టైటానియం కాంప్లెక్స్ — శ్రీకాకుళం (అదానీ); ఫ్లోట్ గ్లాస్ — అచ్యుతాపురం (సెయింట్-గోబెయిన్). ట్రాప్ (c): అచ్యుతాపురం, శ్రీకాకుళం రెండూ ఉత్తర తీర ప్రాంతాలు — ఏ ప్రాజెక్ట్ ఎక్కడో గుర్తుంచుకోండి."
+   }
+  },
+  {
+   "topic": "sipb",
+   "q": {
+    "en": "About AP's State Investment Promotion Board (SIPB), consider the following statements. Which of them is/are correct?",
+    "te": "ఏపీ రాష్ట్ర పెట్టుబడుల ప్రోత్సాహక బోర్డు (SIPB) గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. The SIPB is chaired by the Chief Minister.",
+     "te": "I. SIPBకి ముఖ్యమంత్రి అధ్యక్షత వహిస్తారు."
+    },
+    {
+     "en": "II. Its 24th meeting approved 17 proposals worth about ₹88,625 crore.",
+     "te": "II. దాని 24వ సమావేశం సుమారు ₹88,625 కోట్ల విలువైన 17 ప్రతిపాదనలను ఆమోదించింది."
+    },
+    {
+     "en": "III. Kia's ₹19,000-crore expansion is at a new location, away from its first plant.",
+     "te": "III. కియా ₹19,000 కోట్ల విస్తరణ మొదటి ప్లాంట్‌కు దూరంగా కొత్త ప్రదేశంలో."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "II only",
+     "te": "II మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c). I and II are correct (54,419 jobs expected; 431 projects worth ≈₹15.37 lakh crore in 24 meetings). III is wrong: Kia's first Indian plant is at Penukonda and Plant-2 is also at Penukonda — an expansion, not a new place. Also don't confuse the State SIPB with the Centre's DPIIT.",
+    "te": "(c). I, II సరైనవి (54,419 ఉద్యోగాలు; 24 సమావేశాల్లో ≈₹15.37 లక్షల కోట్ల 431 ప్రాజెక్టులు). III తప్పు: కియా మొదటి ప్లాంట్ పెనుకొండలో, ప్లాంట్-2 కూడా పెనుకొండలోనే — విస్తరణ, కొత్త ప్రదేశం కాదు. రాష్ట్ర SIPBని కేంద్ర DPIITతో కలపవద్దు."
+   }
+  },
+  {
+   "topic": "gandikota",
+   "q": {
+    "en": "About the Penna (Pennar) river in this week's AP news, consider the following statements. Which of them is/are correct?",
+    "te": "ఈ వారం ఏపీ వార్తల్లోని పెన్నా నది గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. The Gandikota gorge is cut by the Penna through the Erramala hills.",
+     "te": "I. గండికోట లోయను పెన్నా నది ఎర్రమల కొండల గుండా తొలిచింది."
+    },
+    {
+     "en": "II. The Penna rises in the Nandi Hills (Karnataka) and enters the Bay of Bengal in Nellore district.",
+     "te": "II. పెన్నా నంది కొండల్లో (కర్ణాటక) పుట్టి, నెల్లూరు జిల్లాలో బంగాళాఖాతంలో కలుస్తుంది."
+    },
+    {
+     "en": "III. The illegal sand mining at Proddatur was in the Krishna riverbed.",
+     "te": "III. ప్రొద్దుటూరులో అక్రమ ఇసుక తవ్వకం కృష్ణా నది గర్భంలో జరిగింది."
+    },
+    {
+     "en": "IV. Sand is a minor mineral; States frame its rules under the MMDR Act, 1957.",
+     "te": "IV. ఇసుక చిన్న ఖనిజం; MMDR చట్టం, 1957 కింద రాష్ట్రాలు దాని నియమాలు రూపొందిస్తాయి."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, III and IV only",
+     "te": "I, III, IV మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). III is wrong: the pipeline damage at Somulavaripalli (Proddatur, YSR Kadapa) was in the PENNA riverbed — the same river that forms Gandikota, now set to be NIMAS's South India adventure centre. I, II, IV are correct. Trap: Gandikota is on the Penna, not the Krishna or Tungabhadra.",
+    "te": "(d). III తప్పు: సోములవారిపల్లి (ప్రొద్దుటూరు, వైఎస్ఆర్ కడప)లో పైప్‌లైన్ దెబ్బతిన్నది పెన్నా నది గర్భంలోనే — గండికోటను తొలిచిన అదే నది; అది ఇప్పుడు NIMAS దక్షిణ భారత సాహస కేంద్రం కానుంది. I, II, IV సరైనవి. ట్రాప్: గండికోట పెన్నాపై ఉంది, కృష్ణా లేదా తుంగభద్రపై కాదు."
+   }
+  },
+  {
+   "topic": "ttdins",
+   "q": {
+    "en": "About AP tourism and heritage news of this week, consider the following statements. Which of them is/are correct?",
+    "te": "ఈ వారం ఏపీ పర్యాటకం, వారసత్వ వార్తల గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. TTD–LIC 'Srivari Yatra Suraksha' gives ₹10 lakh for accidental and ₹2 lakh for natural death.",
+     "te": "I. TTD–LIC 'శ్రీవారి యాత్ర సురక్ష' ప్రమాద మరణానికి ₹10 లక్షలు, సహజ మరణానికి ₹2 లక్షలు ఇస్తుంది."
+    },
+    {
+     "en": "II. NIMAS, which signed an MoU with ASA Gandikota, works under the Ministry of Tourism.",
+     "te": "II. ASA గండికోటతో ఒప్పందం చేసుకున్న NIMAS పర్యాటక శాఖ కింద పనిచేస్తుంది."
+    },
+    {
+     "en": "III. A Centre for Buddhist Studies named after Acharya Nagarjuna was proposed at Acharya Nagarjuna University.",
+     "te": "III. ఆచార్య నాగార్జున పేరుతో బౌద్ధ అధ్యయన కేంద్రాన్ని ఆచార్య నాగార్జున విశ్వవిద్యాలయంలో ప్రతిపాదించారు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). II is wrong: NIMAS (National Institute of Mountaineering and Adventure Sports) is under the Ministry of DEFENCE. I is correct — examiners swap ₹2 lakh/₹10 lakh. III was among Lokesh's proposals to the Thai Ambassador (Buddhist circuit, Thai Cultural Centre in Amaravati). Acharya Nagarjuna founded the Madhyamika school.",
+    "te": "(a). II తప్పు: NIMAS (నేషనల్ ఇన్‌స్టిట్యూట్ ఆఫ్ మౌంటెనీరింగ్ అండ్ అడ్వెంచర్ స్పోర్ట్స్) రక్షణ శాఖ కింద ఉంది. I సరైనది — ₹2 లక్షలు/₹10 లక్షలు తారుమారు చేసి అడుగుతారు. III థాయ్ రాయబారికి లోకేశ్ ఇచ్చిన ప్రతిపాదనల్లో ఒకటి (బౌద్ధ సర్క్యూట్, అమరావతిలో థాయ్ సాంస్కృతిక కేంద్రం). ఆచార్య నాగార్జున మాధ్యమిక శాఖ స్థాపకుడు."
+   }
+  },
+  {
+   "topic": "iora",
+   "q": {
+    "en": "Match List-I (body / grouping) with List-II (place or fact):",
+    "te": "జాబితా-I (సంస్థ / కూటమి)ను జాబితా-II (ప్రదేశం లేదా విశేషం)తో జతపరచండి:"
+   },
+   "st": [
+    {
+     "en": "List-I: A. IORA\nB. Colombo Security Conclave\nC. ASEAN\nD. ITU",
+     "te": "జాబితా-I: A. IORA\nB. కొలంబో సెక్యూరిటీ కాంక్లేవ్\nC. ఆసియాన్\nD. ITU"
+    },
+    {
+     "en": "List-II: 1. Secretariat in Jakarta\n2. Headquarters in Geneva\n3. Secretariat in Ebene, Mauritius\n4. 2026–27 roadmap adopted in the Maldives",
+     "te": "జాబితా-II: 1. సచివాలయం జకార్తా\n2. ప్రధాన కార్యాలయం జెనీవా\n3. సచివాలయం ఎబెనె, మారిషస్\n4. 2026–27 రోడ్‌మ్యాప్ మాల్దీవుల్లో ఆమోదం"
+    }
+   ],
+   "o": [
+    {
+     "en": "A-4, B-3, C-1, D-2",
+     "te": "A-4, B-3, C-1, D-2"
+    },
+    {
+     "en": "A-3, B-4, C-1, D-2",
+     "te": "A-3, B-4, C-1, D-2"
+    },
+    {
+     "en": "A-3, B-4, C-2, D-1",
+     "te": "A-3, B-4, C-2, D-1"
+    },
+    {
+     "en": "A-1, B-4, C-3, D-2",
+     "te": "A-1, B-4, C-3, D-2"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). IORA (1997) — Ebene, Mauritius, though India chairs it for 2025–27 and hosted the 25th Council in New Delhi; CSC — 8th NSA meeting in the Maldives adopted the 2026–27 roadmap; ASEAN (1967) — Jakarta; ITU (1865, oldest UN agency) — Geneva. Trap (a): hosting/chairing a meeting does not move a secretariat.",
+    "te": "(b). IORA (1997) — ఎబెనె, మారిషస్; 2025–27కు అధ్యక్షత భారత్‌దే, 25వ మండలి న్యూఢిల్లీలో; CSC — మాల్దీవుల్లో 8వ NSA సమావేశం 2026–27 రోడ్‌మ్యాప్ ఆమోదించింది; ఆసియాన్ (1967) — జకార్తా; ITU (1865, అతి పురాతన UN సంస్థ) — జెనీవా. ట్రాప్ (a): సమావేశానికి ఆతిథ్యం/అధ్యక్షత వల్ల సచివాలయం మారదు."
+   }
+  },
+  {
+   "topic": "nepalmou",
+   "q": {
+    "en": "About India–Nepal ties in the news this week, consider the following statements. Which of them is/are correct?",
+    "te": "ఈ వారం వార్తల్లోని భారత్–నేపాల్ సంబంధాల గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. Exercise SURYAKIRAN XX is being held in Uttarakhand, India.",
+     "te": "I. సూర్యకిరణ్ XX విన్యాసం భారత్‌లోని ఉత్తరాఖండ్‌లో జరుగుతోంది."
+    },
+    {
+     "en": "II. Phase II of the Motihari–Amlekhgunj pipeline is among the projects; Motihari is in Bihar.",
+     "te": "II. మోతిహారీ–అమ్లేఖ్‌గంజ్ పైప్‌లైన్ రెండో దశ ప్రాజెక్టుల్లో ఉంది; మోతిహారీ బిహార్‌లో ఉంది."
+    },
+    {
+     "en": "III. The Lower Arun hydro project has a capacity of 669 MW.",
+     "te": "III. లోయర్ అరుణ్ జలవిద్యుత్ ప్రాజెక్ట్ సామర్థ్యం 669 MW."
+    },
+    {
+     "en": "IV. Nepal borders five Indian States, including Sikkim.",
+     "te": "IV. నేపాల్ సిక్కిం సహా ఐదు భారత రాష్ట్రాలతో సరిహద్దు పంచుకుంటుంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c). I is wrong: SURYAKIRAN XX (25 Nov–8 Dec) is at the Nepal Army Battle School, Saljhandi, Nepal — it alternates between the two countries. II, III, IV are correct (Nepal borders Uttarakhand, UP, Bihar, West Bengal, Sikkim). Motihari–Amlekhgunj was South Asia's first cross-border petroleum pipeline.",
+    "te": "(c). I తప్పు: సూర్యకిరణ్ XX (నవం 25–డిసెం 8) నేపాల్‌లోని సల్‌ఝండీ నేపాల్ ఆర్మీ బ్యాటిల్ స్కూల్‌లో — ఇది రెండు దేశాల్లో మారి మారి జరుగుతుంది. II, III, IV సరైనవి (నేపాల్ సరిహద్దు: ఉత్తరాఖండ్, యూపీ, బిహార్, పశ్చిమ బెంగాల్, సిక్కిం). మోతిహారీ–అమ్లేఖ్‌గంజ్ దక్షిణాసియాలో తొలి సరిహద్దు పెట్రోలియం పైప్‌లైన్."
+   }
+  },
+  {
+   "topic": "cop31",
+   "q": {
+    "en": "Which one of the following about COP31 (Nov 2026) is INCORRECT?",
+    "te": "COP31 (నవం 2026) గురించి కింది వాటిలో తప్పు ఏది?"
+   },
+   "o": [
+    {
+     "en": "It was hosted by Türkiye at Antalya, with Murat Kurum as President",
+     "te": "దీనికి అంటాల్యాలో తుర్కియే ఆతిథ్యం ఇచ్చింది; అధ్యక్షుడు మురాత్ కురుమ్"
+    },
+    {
+     "en": "Australia's Chris Bowen was co-president of the negotiations",
+     "te": "చర్చలకు ఆస్ట్రేలియాకు చెందిన క్రిస్ బోవెన్ సహ అధ్యక్షుడు"
+    },
+    {
+     "en": "The next conference, COP32, will be held in Addis Ababa, Ethiopia",
+     "te": "తదుపరి COP32 ఇథియోపియాలోని అడిస్ అబాబాలో జరుగుతుంది"
+    },
+    {
+     "en": "It adopted the first pledge to 'transition away from fossil fuels'",
+     "te": "'శిలాజ ఇంధనాల నుంచి దూరంగా మారాలి' అనే తొలి ప్రతిజ్ఞను ఇది ఆమోదించింది"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d) is incorrect: the 'transition away from fossil fuels' pledge came at COP28, Dubai (2023). COP31 ended on 22 Nov WITHOUT adopting its main 'cover decision', because fossil-fuel language had no consensus. (a), (b), (c) are correct. COP = Conference of Parties to the UNFCCC (1992).",
+    "te": "(d) తప్పు: 'శిలాజ ఇంధనాల నుంచి దూరంగా' ప్రతిజ్ఞ COP28, దుబాయ్ (2023)లో వచ్చింది. శిలాజ ఇంధనాల భాషపై ఏకాభిప్రాయం లేక COP31 నవం 22న ప్రధాన 'కవర్ డెసిషన్' ఆమోదించకుండానే ముగిసింది. (a), (b), (c) సరైనవి. COP = UNFCCC (1992) భాగస్వాముల సదస్సు."
+   }
+  },
+  {
+   "topic": "shenzhou",
+   "q": {
+    "en": "About space news of this week, consider the following statements. Which of them is/are correct?",
+    "te": "ఈ వారం అంతరిక్ష వార్తల గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. Pakistan's Muhammad Zeeshan Ali is the first foreign national to board China's Tiangong station.",
+     "te": "I. చైనా తియాంగాంగ్ స్టేషన్‌లోకి వెళ్లిన తొలి విదేశీయుడు పాకిస్థాన్‌కు చెందిన ముహమ్మద్ జీషాన్ అలీ."
+    },
+    {
+     "en": "II. Tiangong is a module of the International Space Station.",
+     "te": "II. తియాంగాంగ్ అంతర్జాతీయ అంతరిక్ష కేంద్రం (ISS)లో ఒక మాడ్యూల్."
+    },
+    {
+     "en": "III. IN-SPACe authorises private space activity; NSIL is ISRO's commercial arm.",
+     "te": "III. IN-SPACe ప్రైవేట్ అంతరిక్ష కార్యకలాపాలకు అనుమతి ఇస్తుంది; NSIL ఇస్రో వాణిజ్య విభాగం."
+    },
+    {
+     "en": "IV. India's space economy, about $9 billion now, is expected to reach $40–45 billion within a decade.",
+     "te": "IV. ఇప్పుడు సుమారు $9 బిలియన్ల భారత అంతరిక్ష ఆర్థిక వ్యవస్థ దశాబ్దంలోపు $40–45 బిలియన్లకు చేరుతుందని అంచనా."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I, III and IV only",
+     "te": "I, III, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). II is wrong: Tiangong (Tianhe core + Wentian + Mengtian) is China's own station, not part of the ISS (USA, Russia, Europe, Japan, Canada). I: Shenzhou-24 (Jiuquan, Long March 2F) under a CMSA–SUPARCO deal. III and IV are correct; ISpA, which held the conclave, is an industry body, not a government agency.",
+    "te": "(b). II తప్పు: తియాంగాంగ్ (తియాన్హే కోర్ + వెన్‌తియాన్ + మెంగ్‌తియాన్) చైనా సొంత స్టేషన్, ISS (అమెరికా, రష్యా, యూరప్, జపాన్, కెనడా)లో భాగం కాదు. I: CMSA–SUPARCO ఒప్పందం కింద షెన్‌ఝౌ-24 (జియుక్వాన్, లాంగ్ మార్చ్ 2F). III, IV సరైనవి; సదస్సు నిర్వహించిన ISpA పరిశ్రమల సంఘం, ప్రభుత్వ సంస్థ కాదు."
+   }
+  },
+  {
+   "topic": "measles",
+   "q": {
+    "en": "About measles and rubella, consider the following statements. Which of them is/are correct?",
+    "te": "మీజిల్స్, రుబెల్లా గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. India's new targets: interrupt local spread by 2029 and verify elimination by 2032.",
+     "te": "I. భారత కొత్త లక్ష్యాలు: 2029 నాటికి స్థానిక వ్యాప్తి ఆపడం, 2032 నాటికి నిర్మూలన ధ్రువీకరణ."
+    },
+    {
+     "en": "II. Elimination needs three straight years without local transmission.",
+     "te": "II. నిర్మూలనకు వరుసగా మూడేళ్లు స్థానిక వ్యాప్తి లేకుండా ఉండాలి."
+    },
+    {
+     "en": "III. Rubella in pregnancy can cause Congenital Rubella Syndrome.",
+     "te": "III. గర్భధారణలో రుబెల్లా సోకితే కంజెనిటల్ రుబెల్లా సిండ్రోమ్ రావచ్చు."
+    },
+    {
+     "en": "IV. Measles is a bacterial disease, so antibiotics are the main control tool.",
+     "te": "IV. మీజిల్స్ బ్యాక్టీరియా వ్యాధి, కాబట్టి యాంటీబయాటిక్సే ప్రధాన నియంత్రణ సాధనం."
+    }
+   ],
+   "o": [
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). IV is wrong: measles and rubella are VIRAL diseases, controlled by the free MR vaccine under the Universal Immunisation Programme. I, II, III are correct. Note the concept: India has 98%/95% coverage and cases fell from 65,150 (2023) to 17,995 (2025), yet high coverage ≠ elimination.",
+    "te": "(a). IV తప్పు: మీజిల్స్, రుబెల్లా వైరస్ వ్యాధులు; సార్వత్రిక టీకా కార్యక్రమం (UIP) కింద ఉచిత MR టీకాతో నియంత్రణ. I, II, III సరైనవి. భావన: 98%/95% టీకా కవరేజ్, కేసులు 65,150 (2023) నుంచి 17,995 (2025)కి తగ్గినా — అధిక కవరేజ్ ≠ నిర్మూలన."
+   }
+  },
+  {
+   "topic": "navya",
+   "q": {
+    "en": "Match List-I (initiative) with List-II (ministry):",
+    "te": "జాబితా-I (కార్యక్రమం)ను జాబితా-II (మంత్రిత్వ శాఖ)తో జతపరచండి:"
+   },
+   "st": [
+    {
+     "en": "List-I: A. NAVYA 2.0\nB. SAMAVESH portal\nC. NCS ONE portal\nD. Udyam registration",
+     "te": "జాబితా-I: A. NAVYA 2.0\nB. SAMAVESH పోర్టల్\nC. NCS ONE పోర్టల్\nD. ఉద్యమ్ రిజిస్ట్రేషన్"
+    },
+    {
+     "en": "List-II: 1. Labour & Employment\n2. MSME\n3. Social Justice & Empowerment\n4. Women & Child Development + Skill Development",
+     "te": "జాబితా-II: 1. కార్మిక & ఉపాధి\n2. ఎంఎస్‌ఎంఈ\n3. సామాజిక న్యాయం & సాధికారత\n4. మహిళా శిశు అభివృద్ధి + నైపుణ్యాభివృద్ధి"
+    }
+   ],
+   "o": [
+    {
+     "en": "A-4, B-3, C-1, D-2",
+     "te": "A-4, B-3, C-1, D-2"
+    },
+    {
+     "en": "A-4, B-1, C-3, D-2",
+     "te": "A-4, B-1, C-3, D-2"
+    },
+    {
+     "en": "A-3, B-4, C-1, D-2",
+     "te": "A-3, B-4, C-1, D-2"
+    },
+    {
+     "en": "A-4, B-3, C-2, D-1",
+     "te": "A-4, B-3, C-2, D-1"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). NAVYA 2.0 — MWCD + MSDE (girls 16–25, 100 districts); SAMAVESH — Social Justice (20+ portals in one, 'Samajik Sahayak' chatbot); NCS ONE — Labour Ministry (with the Occupational Shortage Index and e-Shram module); Udyam — MSME Ministry (crossed 10 crore registrations). Trap: NAVYA is not under the Ministry of Education.",
+    "te": "(a). NAVYA 2.0 — MWCD + MSDE (16–25 ఏళ్ల బాలికలు, 100 జిల్లాలు); SAMAVESH — సామాజిక న్యాయ శాఖ (20+ పోర్టళ్లు ఒకే చోట, 'సామాజిక్ సహాయక్' చాట్‌బాట్); NCS ONE — కార్మిక శాఖ (ఆక్యుపేషనల్ షార్టేజ్ ఇండెక్స్, ఇ-శ్రమ్ మాడ్యూల్‌తో); ఉద్యమ్ — ఎంఎస్‌ఎంఈ శాఖ (10 కోట్ల రిజిస్ట్రేషన్లు దాటింది). ట్రాప్: NAVYA విద్యాశాఖ కింద కాదు."
+   }
+  },
+  {
+   "topic": "hazarika",
+   "q": {
+    "en": "Arrange the following in chronological order:",
+    "te": "కింది వాటిని కాల క్రమంలో అమర్చండి:"
+   },
+   "st": [
+    {
+     "en": "I. Birth of G.V. Mavalankar",
+     "te": "I. జి.వి. మావలంకర్ జననం"
+    },
+    {
+     "en": "II. Birth of Dr Verghese Kurien",
+     "te": "II. డా. వర్గీస్ కురియన్ జననం"
+    },
+    {
+     "en": "III. Birth of Dr Bhupen Hazarika",
+     "te": "III. డా. భూపేన్ హజారికా జననం"
+    },
+    {
+     "en": "IV. Adoption of the Constitution of India",
+     "te": "IV. భారత రాజ్యాంగం ఆమోదం"
+    }
+   ],
+   "o": [
+    {
+     "en": "I – III – II – IV",
+     "te": "I – III – II – IV"
+    },
+    {
+     "en": "II – I – III – IV",
+     "te": "II – I – III – IV"
+    },
+    {
+     "en": "I – II – IV – III",
+     "te": "I – II – IV – III"
+    },
+    {
+     "en": "I – II – III – IV",
+     "te": "I – II – III – IV"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). Mavalankar 27 Nov 1888 → Kurien 26 Nov 1921 → Hazarika 8 Sep 1926 → Constitution adopted 26 Nov 1949. Trap (a): Kurien (1921) is five years older than Hazarika (1926). Link: 26 Nov is both Constitution Day and National Milk Day (Kurien's birthday).",
+    "te": "(d). మావలంకర్ 27 నవం 1888 → కురియన్ 26 నవం 1921 → హజారికా 8 సెప్టెం 1926 → రాజ్యాంగం ఆమోదం 26 నవం 1949. ట్రాప్ (a): కురియన్ (1921) హజారికా (1926) కంటే ఐదేళ్లు పెద్ద. లింక్: నవం 26 రాజ్యాంగ దినోత్సవం, జాతీయ పాల దినోత్సవం (కురియన్ జయంతి) రెండూ."
+   }
+  },
+  {
+   "topic": "hockey",
+   "q": {
+    "en": "About sports and awards of this week, consider the following statements. Which of them is/are correct?",
+    "te": "ఈ వారం క్రీడలు, అవార్డుల గురించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో ఏది/ఏవి సరైనవి?"
+   },
+   "st": [
+    {
+     "en": "I. India won a record 4th Women's Asian Champions Trophy, beating China in Bhopal.",
+     "te": "I. భోపాల్‌లో చైనాను ఓడించి భారత్ రికార్డు స్థాయిలో 4వ మహిళల ఆసియా ఛాంపియన్స్ ట్రోఫీ గెలిచింది."
+    },
+    {
+     "en": "II. Ethan Vaz became the youngest-ever World Junior (Under-20) chess champion.",
+     "te": "II. ఈథన్ వాజ్ అతి పిన్న వయసు వరల్డ్ జూనియర్ (అండర్-20) చెస్ ఛాంపియన్ అయ్యాడు."
+    },
+    {
+     "en": "III. IFFI's Golden Peacock went to 'Aquí'; Rishab Shetty won a Silver Peacock for Best Actor.",
+     "te": "III. IFFI గోల్డెన్ పీకాక్ 'అకీ'కి; ఉత్తమ నటుడిగా రిషబ్ శెట్టికి సిల్వర్ పీకాక్."
+    },
+    {
+     "en": "IV. Anupama Ramachandran won the IBSF World Women's Snooker title for the first time.",
+     "te": "IV. అనుపమ రామచంద్రన్ తొలిసారి IBSF ప్రపంచ మహిళల స్నూకర్ టైటిల్ గెలిచింది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c). IV is wrong: Anupama retained the title at Indore — her first was in Doha, 2025, so this is back-to-back. I (3–1 vs China; India now ahead of South Korea's three), II (15 years 2 months, Caracas) and III are correct. Trap: Golden Peacock = Best Film; individual awards are Silver Peacocks.",
+    "te": "(c). IV తప్పు: అనుపమ ఇండోర్‌లో టైటిల్ నిలబెట్టుకుంది — మొదటిది దోహా 2025లో, ఇది వరుసగా రెండోది. I (చైనాపై 3–1; దక్షిణ కొరియా మూడు టైటిళ్లను దాటింది), II (15 ఏళ్ల 2 నెలలు, కరాకస్), III సరైనవి. ట్రాప్: గోల్డెన్ పీకాక్ = ఉత్తమ చిత్రం; వ్యక్తిగత అవార్డులు సిల్వర్ పీకాక్‌లు."
+   }
+  }
+ ],
+ "from": "2026-11-23",
+ "to": "2026-11-29",
+ "label": {
+  "en": "23 Nov – 29 Nov 2026",
+  "te": "23 నవంబర్ – 29 నవంబర్ 2026"
+ },
+ "days": [
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-28",
+  "2026-11-29"
+ ],
+ "groups": [
+  {
+   "cat": "ap",
+   "items": [
+    {
+     "d": "2026-11-23",
+     "id": "apulb",
+     "t": {
+      "en": "AP: first council meetings in 13 corporations and 87 municipalities; Deputy Mayors and Vice-Chairpersons elected indirectly",
+      "te": "ఏపీ: 13 కార్పొరేషన్లు, 87 మున్సిపాలిటీల్లో తొలి కౌన్సిల్ సమావేశాలు; డిప్యూటీ మేయర్లు, వైస్ చైర్‌పర్సన్ల పరోక్ష ఎన్నిక"
+     },
+     "x": {
+      "en": "Static link: the Constitution (Part IXA) leaves the method of electing the Mayor/Chairperson to the State law — so states differ. Trap: in AP now the Mayor is direct, but the Deputy Mayor is still indirect.",
+      "te": "స్టాటిక్ లింక్: మేయర్/చైర్‌పర్సన్‌ను ఎలా ఎన్నుకోవాలో రాజ్యాంగం (భాగం IXA) రాష్ట్ర చట్టానికే వదిలింది — అందుకే రాష్ట్రాల్లో తేడాలు. ట్రాప్: ఏపీలో ఇప్పుడు మేయర్ ప్రత్యక్ష ఎన్నిక, కానీ డిప్యూటీ మేయర్ ఇంకా పరోక్ష ఎన్నికే."
+     }
+    },
+    {
+     "d": "2026-11-23",
+     "id": "appanch",
+     "t": {
+      "en": "AP panchayat polls, phase 1: 758 sarpanches unopposed; voting for 3,191 sarpanch posts on 26 November",
+      "te": "ఏపీ పంచాయతీ ఎన్నికలు, తొలి దశ: 758 మంది సర్పంచులు ఏకగ్రీవం; 3,191 సర్పంచ్ పదవులకు 26 నవంబర్‌న పోలింగ్"
+     },
+     "x": {
+      "en": "Static link: panchayat elections are run by the State Election Commission (Art 243K, 73rd Amendment), NOT by the Election Commission of India (Art 324). Panchayats = Part IX; Municipalities = Part IXA.",
+      "te": "స్టాటిక్ లింక్: పంచాయతీ ఎన్నికలను రాష్ట్ర ఎన్నికల సంఘం (ఆర్టికల్ 243K, 73వ సవరణ) నిర్వహిస్తుంది — భారత ఎన్నికల సంఘం (ఆర్టికల్ 324) కాదు. పంచాయతీలు = భాగం IX; మున్సిపాలిటీలు = భాగం IXA."
+     }
+    },
+    {
+     "d": "2026-11-24",
+     "id": "aseanmar",
+     "t": {
+      "en": "ASEAN–India Maritime Conclave 2026 in Visakhapatnam: AP pitches its ports, shipbuilding and green-energy plans",
+      "te": "విశాఖపట్నంలో ఆసియాన్–భారత్ మారిటైమ్ సదస్సు 2026: ఓడరేవులు, నౌకా నిర్మాణం, హరిత ఇంధన ప్రణాళికలను వివరించిన ఏపీ"
+     },
+     "x": {
+      "en": "Static link: ASEAN was formed in 1967 (Bangkok Declaration), Secretariat in Jakarta; India's 'Act East' policy (2014). Visakhapatnam = HQ of the Eastern Naval Command. Trap: know the north-to-south order of the ports — Mulapeta (Srikakulam) → Kakinada → Machilipatnam → Ramayapatnam → Dugarajapatnam.",
+      "te": "స్టాటిక్ లింక్: ఆసియాన్ 1967లో (బ్యాంకాక్ డిక్లరేషన్) ఏర్పడింది, సెక్రటేరియట్ జకార్తాలో; భారత 'యాక్ట్ ఈస్ట్' విధానం (2014). విశాఖపట్నం = తూర్పు నౌకాదళ కమాండ్ ప్రధాన కేంద్రం. ట్రాప్: ఉత్తరం నుంచి దక్షిణానికి ఓడరేవుల క్రమం గుర్తుంచుకోండి — మూలపేట (శ్రీకాకుళం) → కాకినాడ → మచిలీపట్నం → రామాయపట్నం → దుగరాజపట్నం."
+     }
+    },
+    {
+     "d": "2026-11-24",
+     "id": "vizagfh",
+     "t": {
+      "en": "Indo-French (AFD) mission studies Visakhapatnam Fishing Harbour for an 'eco-fishing port' makeover",
+      "te": "విశాఖ ఫిషింగ్ హార్బర్‌ను 'ఎకో-ఫిషింగ్ పోర్టు'గా మార్చే అవకాశాలపై ఇండో-ఫ్రెంచ్ (AFD) బృందం అధ్యయనం"
+     },
+     "x": {
+      "en": "Static link: CMFRI (Central Marine Fisheries Research Institute) and MPEDA (Marine Products Export Development Authority) are both in Kochi; Fishery Survey of India (FSI) HQ is Mumbai. Trap: do not write that a French-funded project was 'sanctioned' — only a study mission.",
+      "te": "స్టాటిక్ లింక్: CMFRI (కేంద్ర సముద్ర మత్స్య పరిశోధన సంస్థ), MPEDA (సముద్ర ఉత్పత్తుల ఎగుమతి అభివృద్ధి సంస్థ) రెండూ కొచ్చిలో; ఫిషరీ సర్వే ఆఫ్ ఇండియా (FSI) ప్రధాన కార్యాలయం ముంబై. ట్రాప్: ఫ్రెంచ్ నిధుల ప్రాజెక్టు 'మంజూరైంది' అని రాయకండి — ఇది అధ్యయన బృందం మాత్రమే."
+     }
+    },
+    {
+     "d": "2026-11-24",
+     "id": "ttdins",
+     "t": {
+      "en": "TTD and LIC launch 'Srivari Yatra Suraksha' life cover for Tirumala pilgrims; first ₹2 lakh payouts to 7 families",
+      "te": "తిరుమల భక్తులకు టీటీడీ–ఎల్ఐసీ 'శ్రీవారి యాత్ర సురక్ష' బీమా; 7 కుటుంబాలకు తొలి ₹2 లక్షల చెల్లింపులు"
+     },
+     "x": {
+      "en": "Static link: LIC was set up in 1956 (LIC Act) by nationalising life insurers; HQ Mumbai. Trap: ₹2 lakh is for NATURAL death and ₹10 lakh for ACCIDENTAL death — examiners swap them.",
+      "te": "స్టాటిక్ లింక్: జీవిత బీమా సంస్థల జాతీయీకరణతో 1956లో (LIC చట్టం) ఎల్ఐసీ ఏర్పడింది; ప్రధాన కార్యాలయం ముంబై. ట్రాప్: ₹2 లక్షలు సహజ మరణానికి, ₹10 లక్షలు ప్రమాద మరణానికి — పరీక్షలో వీటిని తారుమారు చేస్తారు."
+     }
+    },
+    {
+     "d": "2026-11-24",
+     "id": "thaibud",
+     "t": {
+      "en": "Buddhist tourism circuit to link Andhra Pradesh with Thailand: Lokesh's proposals to the Thai Ambassador",
+      "te": "ఏపీ–థాయ్‌లాండ్ మధ్య బౌద్ధ పర్యాటక సర్క్యూట్: థాయ్ రాయబారికి లోకేశ్ ప్రతిపాదనలు"
+     },
+     "x": {
+      "en": "Static link: Acharya Nagarjuna — founder of the Madhyamika (Shunyavada) school of Mahayana Buddhism, linked with Nagarjunakonda (Palnadu) and the Amaravati stupa of the Satavahana period. Trap: Bodh Gaya (enlightenment) is in Bihar; Sarnath (first sermon) is in UP.",
+      "te": "స్టాటిక్ లింక్: ఆచార్య నాగార్జునుడు — మహాయాన బౌద్ధంలో మాధ్యమిక (శూన్యవాద) శాఖ స్థాపకుడు; నాగార్జునకొండ (పల్నాడు), శాతవాహనుల కాలపు అమరావతి స్తూపంతో సంబంధం. ట్రాప్: బోధ్‌గయ (జ్ఞానోదయం) బిహార్‌లో; సారనాథ్ (తొలి ప్రబోధం) ఉత్తరప్రదేశ్‌లో."
+     }
+    },
+    {
+     "d": "2026-11-25",
+     "id": "sipb",
+     "t": {
+      "en": "AP's 24th SIPB clears 17 projects worth ₹88,625 crore with 54,419 jobs; Kia expands with ₹19,000 crore",
+      "te": "ఏపీ 24వ SIPB: ₹88,625 కోట్ల విలువైన 17 ప్రాజెక్టులకు ఆమోదం, 54,419 ఉద్యోగాలు; కియా ₹19,000 కోట్లతో విస్తరణ"
+     },
+     "x": {
+      "en": "Static link: Kia's first Indian plant is at Penukonda (old Anantapur, now Sri Sathya Sai district). Trap: SIPB is chaired by the Chief Minister, not the Industries Minister; don't mix SIPB (State) with the Centre's DPIIT.",
+      "te": "స్టాటిక్ లింక్: కియా తొలి భారత ప్లాంట్ పెనుకొండలో (పాత అనంతపురం, ఇప్పుడు శ్రీ సత్యసాయి జిల్లా). ట్రాప్: SIPBకి అధ్యక్షుడు ముఖ్యమంత్రి, పరిశ్రమల మంత్రి కాదు; రాష్ట్ర SIPBని కేంద్ర DPIITతో కలపకండి."
+     }
+    },
+    {
+     "d": "2026-11-25",
+     "id": "ulbpolls",
+     "t": {
+      "en": "AP: polling in 23 urban local bodies and phase-1 gram panchayats on 26 Nov; Cabinet meeting moved to 27 Nov",
+      "te": "ఏపీ: నవంబర్ 26న 23 పట్టణ స్థానిక సంస్థలు, మొదటి దశ గ్రామ పంచాయతీలకు పోలింగ్; మంత్రివర్గ సమావేశం 27కి వాయిదా"
+     },
+     "x": {
+      "en": "Static link: the SEC conducts panchayat polls under Article 243K and municipal polls under Article 243ZA (73rd & 74th Amendments, 1992). Trap: the Election Commission of India does NOT conduct local body polls.",
+      "te": "స్టాటిక్ లింక్: పంచాయతీ ఎన్నికలను ఆర్టికల్ 243K, మున్సిపల్ ఎన్నికలను ఆర్టికల్ 243ZA కింద SEC నిర్వహిస్తుంది (73, 74 సవరణలు, 1992). ట్రాప్: స్థానిక సంస్థల ఎన్నికలను భారత ఎన్నికల సంఘం (ECI) నిర్వహించదు."
+     }
+    },
+    {
+     "d": "2026-11-25",
+     "id": "pennar",
+     "t": {
+      "en": "Illegal sand mining in the Pennar at Proddatur damages a drinking-water pipeline; CM orders strict action",
+      "te": "ప్రొద్దుటూరు వద్ద పెన్నాలో అక్రమ ఇసుక తవ్వకాలు — తాగునీటి పైప్‌లైన్ ధ్వంసం; కఠిన చర్యలకు సీఎం ఆదేశం"
+     },
+     "x": {
+      "en": "Static link: the Penna rises in the Nandi Hills (Chikkaballapur, Karnataka), flows through Rayalaseema and enters the Bay of Bengal in Nellore district. Sand is a 'minor mineral' — States make the rules for it under the MMDR Act, 1957.",
+      "te": "స్టాటిక్ లింక్: పెన్నా నది నంది కొండల్లో (చిక్కబళ్లాపూర్, కర్ణాటక) పుట్టి, రాయలసీమ గుండా ప్రవహించి నెల్లూరు జిల్లాలో బంగాళాఖాతంలో కలుస్తుంది. ఇసుక 'మైనర్ ఖనిజం' — MMDR చట్టం, 1957 కింద దాని నియమాలు రాష్ట్రాలే చేస్తాయి."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "appolls",
+     "t": {
+      "en": "AP votes in phase-1 gram panchayat polls and 23 urban local bodies on 26 Nov",
+      "te": "ఏపీలో నవంబర్ 26న తొలి విడత గ్రామ పంచాయతీ, 23 పట్టణ స్థానిక సంస్థల పోలింగ్"
+     },
+     "x": {
+      "en": "Static link: Art. 243K (SEC for panchayats) and Art. 243ZA (SEC for municipalities) — added by the 73rd and 74th Amendments (1992). Trap: ECI (Art. 324) does NOT conduct local body polls.",
+      "te": "స్టాటిక్ లింక్: ఆర్టికల్ 243K (పంచాయతీలకు SEC), 243ZA (మున్సిపాలిటీలకు SEC) — 73, 74వ సవరణలు (1992). ట్రాప్: ECI (ఆర్టికల్ 324) స్థానిక సంస్థల ఎన్నికలు నిర్వహించదు."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "aphc",
+     "t": {
+      "en": "AP High Court bars recording, screenshots and live streaming of hearings without its permission",
+      "te": "అనుమతి లేకుండా విచారణల రికార్డింగ్, స్క్రీన్‌షాట్లు, లైవ్ స్ట్రీమింగ్‌పై ఏపీ హైకోర్టు నిషేధం"
+     },
+     "x": {
+      "en": "Static link: High Courts are 'courts of record' under Art. 215 (Supreme Court: Art. 129) and can punish contempt. AP High Court started at Amaravati on 1 Jan 2019. Trap: this is not a ban on reporting.",
+      "te": "స్టాటిక్ లింక్: ఆర్టికల్ 215 ప్రకారం హైకోర్టులు 'కోర్ట్ ఆఫ్ రికార్డ్' (సుప్రీంకోర్టు: ఆర్టికల్ 129), కోర్టు ధిక్కారాన్ని శిక్షించగలవు. ఏపీ హైకోర్టు అమరావతిలో 1 జనవరి 2019న ప్రారంభమైంది. ట్రాప్: ఇది వార్తా నివేదికలపై నిషేధం కాదు."
+     }
+    },
+    {
+     "d": "2026-11-27",
+     "id": "apcabinet",
+     "t": {
+      "en": "AP Cabinet clears Kia Plant-2 at Penukonda, MSME Right to Business Bill and Amaravati works",
+      "te": "పెనుకొండలో కియా ప్లాంట్-2, ఎంఎస్ఎంఈ రైట్ టు బిజినెస్ బిల్లు, అమరావతి పనులకు ఏపీ కేబినెట్ ఆమోదం"
+     },
+     "x": {
+      "en": "Match the project with its place (Kia–Penukonda, titanium–Srikakulam, float glass–Achyutapuram). Trap: Kia's FIRST AP plant is also at Penukonda — Plant-2 is an expansion, not a new location.",
+      "te": "ప్రాజెక్టు–ప్రదేశం జతపరచడం (కియా–పెనుకొండ, టైటానియం–శ్రీకాకుళం, ఫ్లోట్ గ్లాస్–అచ్యుతాపురం). ట్రాప్: కియా తొలి ఏపీ ప్లాంట్ కూడా పెనుకొండలోనే — ప్లాంట్-2 విస్తరణ, కొత్త ప్రదేశం కాదు."
+     }
+    },
+    {
+     "d": "2026-11-27",
+     "id": "rushikonda",
+     "t": {
+      "en": "Rushikonda buildings in Visakhapatnam to be used for tourism under PPP",
+      "te": "విశాఖ రుషికొండ భవనాలు పీపీపీ పద్ధతిలో పర్యాటకానికి"
+     },
+     "x": {
+      "en": "Concept link: PPP models (BOT, O&M, lease) and CRZ rules under the Environment (Protection) Act, 1986. Trap: in an O&M lease the government keeps ownership — the asset is not sold.",
+      "te": "భావన లింక్: పీపీపీ నమూనాలు (BOT, O&M, లీజు), పర్యావరణ (పరిరక్షణ) చట్టం 1986 కింద CRZ నిబంధనలు. ట్రాప్: O&M లీజులో యాజమాన్యం ప్రభుత్వానిదే — ఆస్తిని అమ్మరు."
+     }
+    },
+    {
+     "d": "2026-11-27",
+     "id": "polavaram",
+     "t": {
+      "en": "Polavaram: PPA CEO checks quality of the earth-cum-rock-fill (ECRF) dam",
+      "te": "పోలవరం: ఎర్త్-కమ్-రాక్-ఫిల్ (ECRF) డ్యామ్ నాణ్యతను పరిశీలించిన PPA సీఈవో"
+     },
+     "x": {
+      "en": "Static link: Polavaram (Indira Sagar) on the Godavari was declared a national project under Section 90 of the AP Reorganisation Act, 2014. Trap: the PPA supervises — the State builds the project.",
+      "te": "స్టాటిక్ లింక్: గోదావరిపై పోలవరం (ఇందిరా సాగర్) ఏపీ పునర్వ్యవస్థీకరణ చట్టం 2014 సెక్షన్ 90 కింద జాతీయ ప్రాజెక్టు. ట్రాప్: PPA పర్యవేక్షిస్తుంది — నిర్మాణం రాష్ట్రమే చేస్తుంది."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "appolls2",
+     "t": {
+      "en": "AP gram panchayat polls: phase 2 on 29 Nov — 1,171 sarpanches already unopposed",
+      "te": "ఏపీ పంచాయతీ ఎన్నికలు: నవంబర్ 29న రెండో దశ — 1,171 సర్పంచ్‌లు ఏకగ్రీవం"
+     },
+     "x": {
+      "en": "Static link: panchayat elections are run by the State Election Commission (Art. 243K, 73rd Amendment 1992), NOT by the Election Commission of India. Trap: the Upa-Sarpanch is chosen by the elected ward members, not directly by voters.",
+      "te": "స్టాటిక్ లింక్: పంచాయతీ ఎన్నికలు రాష్ట్ర ఎన్నికల సంఘం నిర్వహిస్తుంది (ఆర్టికల్ 243K, 73వ సవరణ 1992) — భారత ఎన్నికల సంఘం కాదు. ట్రాప్: ఉప సర్పంచ్‌ను ఓటర్లు నేరుగా కాదు, ఎన్నికైన వార్డు సభ్యులు ఎన్నుకుంటారు."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "appower",
+     "t": {
+      "en": "AP seeks ₹4,851 crore from the Centre for a cyclone-proof power network",
+      "te": "తుపానులను తట్టుకునే విద్యుత్ వ్యవస్థకు కేంద్రం నుంచి ₹4,851 కోట్లు కోరిన ఏపీ"
+     },
+     "x": {
+      "en": "Link to disaster management: AP's 974-km coastline (second-longest in India after Gujarat) makes it cyclone-prone; 'resilient infrastructure' = build back better. Trap: the ₹4,851 crore is only a PROPOSAL — not yet sanctioned.",
+      "te": "విపత్తు నిర్వహణ లింక్: ఏపీ 974 కి.మీ. తీరరేఖ (గుజరాత్ తర్వాత దేశంలో రెండో పొడవైనది) వల్ల తుపానుల ముప్పు ఎక్కువ. ట్రాప్: ₹4,851 కోట్లు ఇంకా ప్రతిపాదన మాత్రమే — మంజూరు కాలేదు."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "gandikota",
+     "t": {
+      "en": "Gandikota to become South India's adventure sports hub — MoU with NIMAS",
+      "te": "దక్షిణ భారత సాహస క్రీడల కేంద్రంగా గండికోట — NIMASతో ఒప్పందం"
+     },
+     "x": {
+      "en": "AP geography link: Gandikota — the 'Grand Canyon of India' — is a gorge cut by the Penna (Pennar) river through the Erramala hills in YSR Kadapa district. Trap: it is on the Penna, not the Krishna or Tungabhadra.",
+      "te": "ఏపీ భౌగోళిక లింక్: 'గ్రాండ్ కాన్యన్ ఆఫ్ ఇండియా' గండికోట — వైఎస్ఆర్ కడప జిల్లాలో ఎర్రమల కొండల గుండా పెన్నా నది చేసిన లోయ. ట్రాప్: ఇది పెన్నాపై ఉంది — కృష్ణ లేదా తుంగభద్రపై కాదు."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "appolls3",
+     "t": {
+      "en": "AP panchayat polls phase 2: about 75% turnout in 3,880 gram panchayats",
+      "te": "ఏపీ పంచాయతీ ఎన్నికల రెండో దశ: 3,880 గ్రామ పంచాయతీల్లో సుమారు 75% పోలింగ్"
+     },
+     "x": {
+      "en": "Static link: panchayat polls are conducted by the State Election Commission under Article 243K (73rd Amendment, 1992), not by the ECI. Trap: 'unanimous' (ekagreevam) panchayats are counted as elected — they do not go to poll.",
+      "te": "స్టాటిక్ లింక్: పంచాయతీ ఎన్నికలను ఆర్టికల్ 243K (73వ సవరణ, 1992) కింద రాష్ట్ర ఎన్నికల సంఘం నిర్వహిస్తుంది, ECI కాదు. ట్రాప్: ఏకగ్రీవ పంచాయతీలకు పోలింగ్ ఉండదు — అవి ఇప్పటికే ఎన్నికైనట్లే."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "dgpconf",
+     "t": {
+      "en": "Tirupati to host the 61st All-India DGPs–IGPs Conference at IISER (4–6 Dec)",
+      "te": "తిరుపతిలో 61వ అఖిల భారత DGPలు–IGPల సదస్సు — IISER వేదిక (డిసెంబర్ 4–6)"
+     },
+     "x": {
+      "en": "Static link: 'Police' and 'Public order' are State List subjects (Seventh Schedule, List II) — so a national conference helps States and the Centre coordinate. AP link: IISER Tirupati is in Tirupati district.",
+      "te": "స్టాటిక్ లింక్: 'పోలీసు', 'పబ్లిక్ ఆర్డర్' రాష్ట్ర జాబితా (ఏడో షెడ్యూల్, జాబితా II) అంశాలు — అందుకే కేంద్ర–రాష్ట్రాల సమన్వయానికి ఈ జాతీయ సదస్సు. ఏపీ లింక్: IISER తిరుపతి తిరుపతి జిల్లాలో ఉంది."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "polity",
+   "items": [
+    {
+     "d": "2026-11-24",
+     "id": "paschim",
+     "t": {
+      "en": "West Bengal Cabinet approves renaming the State 'Paschim Banga'; resolution in the Assembly on 9 December",
+      "te": "రాష్ట్రం పేరును 'పశ్చిమ బంగా'గా మార్చేందుకు పశ్చిమ బెంగాల్ కేబినెట్ ఆమోదం; డిసెంబర్ 9న అసెంబ్లీలో తీర్మానం"
+     },
+     "x": {
+      "en": "Static link: under Art 3 the Bill needs the President's prior recommendation; the President refers it to the State Legislature, whose views are NOT binding; Parliament passes it by simple majority and, by Art 4, it is not an Art 368 amendment. Trap: the State cannot rename itself.",
+      "te": "స్టాటిక్ లింక్: ఆర్టికల్ 3 కింద బిల్లుకు రాష్ట్రపతి ముందస్తు సిఫార్సు అవసరం; రాష్ట్రపతి దాన్ని రాష్ట్ర శాసనసభ అభిప్రాయానికి పంపుతారు — ఆ అభిప్రాయం పాటించాల్సిన అవసరం లేదు; పార్లమెంటు సాధారణ మెజారిటీతో ఆమోదిస్తుంది; ఆర్టికల్ 4 ప్రకారం ఇది ఆర్టికల్ 368 సవరణ కాదు. ట్రాప్: రాష్ట్రం తనంతట తానే పేరు మార్చుకోలేదు."
+     }
+    },
+    {
+     "d": "2026-11-24",
+     "id": "defection",
+     "t": {
+      "en": "Supreme Court seeks responses on a PIL to reform the anti-defection law and stop 'strategic resignations'",
+      "te": "ఫిరాయింపు నిరోధక చట్టం సంస్కరణ, 'వ్యూహాత్మక రాజీనామాల' నిరోధంపై పిల్ — స్పందన కోరిన సుప్రీంకోర్టు"
+     },
+     "x": {
+      "en": "Static link: the Speaker/Chairman decides disqualification under the Tenth Schedule (52nd Amendment, 1985); the 'merger' exception needs two-thirds of the legislature party. Trap: the 'split' (one-third) exception was deleted by the 91st Amendment (2003), not by a court.",
+      "te": "స్టాటిక్ లింక్: పదో షెడ్యూల్ (52వ సవరణ, 1985) కింద అనర్హతపై స్పీకర్/చైర్మన్ నిర్ణయిస్తారు; 'విలీనం' మినహాయింపుకు శాసనసభా పక్షంలో మూడింట రెండొంతులు కావాలి. ట్రాప్: 'చీలిక' (మూడింట ఒకటో వంతు) మినహాయింపును తొలగించింది 91వ సవరణ (2003) — కోర్టు కాదు."
+     }
+    },
+    {
+     "d": "2026-11-25",
+     "id": "mercy",
+     "t": {
+      "en": "Supreme Court reserves verdict on commuting a death sentence because a mercy petition has been pending since 2012",
+      "te": "2012 నుంచి క్షమాభిక్ష పిటిషన్ పెండింగ్ — మరణశిక్ష తగ్గింపు పిటిషన్‌పై తీర్పు రిజర్వ్ చేసిన సుప్రీంకోర్టు"
+     },
+     "x": {
+      "en": "Trap: only the President (Art 72) can PARDON a death sentence; the Governor (Art 161) can commute or remit it but cannot pardon it. The President acts on the advice of the Union Council of Ministers.",
+      "te": "ట్రాప్: మరణశిక్షను క్షమించే (pardon) అధికారం రాష్ట్రపతికే (ఆర్టి. 72); గవర్నర్ (ఆర్టి. 161) తగ్గించగలరు/మార్చగలరు కానీ క్షమించలేరు. రాష్ట్రపతి కేంద్ర మంత్రిమండలి సలహా మేరకే వ్యవహరిస్తారు."
+     }
+    },
+    {
+     "d": "2026-11-27",
+     "id": "womenquota",
+     "t": {
+      "en": "Union Cabinet clears fresh women's reservation–delimitation bill; Parliament to sit from 30 Nov",
+      "te": "మహిళా రిజర్వేషన్–డీలిమిటేషన్ కొత్త బిల్లుకు కేంద్ర కేబినెట్ ఆమోదం; నవంబర్ 30 నుంచి పార్లమెంట్ ప్రత్యేక సమావేశం"
+     },
+     "x": {
+      "en": "Static link: Art. 81 (Lok Sabha size), Art. 82 (readjustment after census), Art. 368 (special majority: two-thirds of members present and voting + majority of total membership). Trap: adjourned sine die ≠ prorogued.",
+      "te": "స్టాటిక్ లింక్: ఆర్టికల్ 81 (లోక్‌సభ పరిమాణం), 82 (జనగణన తర్వాత పునర్విభజన), 368 (ప్రత్యేక మెజారిటీ: హాజరై ఓటేసినవారిలో 2/3 + మొత్తం సభ్యుల్లో మెజారిటీ). ట్రాప్: నిరవధిక వాయిదా ≠ ప్రొరోగ్."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "const22",
+     "t": {
+      "en": "Constitution of India released in all 22 Eighth Schedule languages for the first time",
+      "te": "తొలిసారిగా ఎనిమిదో షెడ్యూల్‌లోని 22 భాషల్లోనూ భారత రాజ్యాంగం విడుదల"
+     },
+     "x": {
+      "en": "Memory: 14 + 1 + 3 + 4 = 22. Constitution Day is observed since 2015 (adoption on 26 Nov 1949). Trap: English is NOT in the Eighth Schedule; official language provisions are Articles 343–351 (Part XVII).",
+      "te": "మెమరీ: 14 + 1 + 3 + 4 = 22. 2015 నుంచి రాజ్యాంగ దినోత్సవం (1949 నవం 26న ఆమోదం). ట్రాప్: ఇంగ్లీష్ ఎనిమిదో షెడ్యూల్‌లో లేదు; అధికార భాషా నిబంధనలు ఆర్టికల్స్ 343–351 (భాగం XVII)."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "apseats",
+     "t": {
+      "en": "Delimitation proposal: AP's Lok Sabha seats would rise from 25 to 38, says CM Naidu",
+      "te": "డీలిమిటేషన్ ప్రతిపాదన: ఏపీ లోక్‌సభ స్థానాలు 25 నుంచి 38కి — సీఎం నాయుడు"
+     },
+     "x": {
+      "en": "Static link: Art. 81 (composition of Lok Sabha) and Art. 82 (readjustment after each Census). The 42nd Amendment (1976) froze seats on the 1971 Census; the 84th Amendment (2001) extended the freeze till after the first Census after 2026. Trap: the 106th Amendment's women's quota starts only after delimitation.",
+      "te": "స్టాటిక్ లింక్: ఆర్టికల్ 81 (లోక్‌సభ కూర్పు), ఆర్టికల్ 82 (ప్రతి జనగణన తర్వాత పునర్విభజన). 42వ సవరణ (1976) 1971 జనగణన ఆధారంగా స్థానాలను స్తంభింపజేసింది; 84వ సవరణ (2001) దీనిని 2026 తర్వాతి మొదటి జనగణన వరకు పొడిగించింది. ట్రాప్: 106వ సవరణ మహిళా కోటా డీలిమిటేషన్ తర్వాతే అమల్లోకి వస్తుంది."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "economy",
+   "items": [
+    {
+     "d": "2026-11-23",
+     "id": "newseries",
+     "t": {
+      "en": "MoSPI–RBI data users conference in Mumbai explains the new GDP, CPI and IIP series",
+      "te": "కొత్త GDP, CPI, IIP సిరీస్‌లపై ముంబైలో MoSPI–RBI డేటా యూజర్ల సదస్సు"
+     },
+     "x": {
+      "en": "Trap: CPI's new base is a calendar year (2024=100), but GDP and IIP use the financial year 2022-23. Link: RBI's inflation target is set on CPI (headline) — 4% ±2%.",
+      "te": "ట్రాప్: CPI కొత్త బేస్ క్యాలెండర్ ఏడాది (2024=100), కానీ GDP, IIP ఆర్థిక సంవత్సరం 2022-23. లింక్: RBI ద్రవ్యోల్బణ లక్ష్యం CPI (హెడ్‌లైన్) ఆధారంగా — 4% ±2%."
+     }
+    },
+    {
+     "d": "2026-11-25",
+     "id": "ciescheme",
+     "t": {
+      "en": "Cabinet approves ₹11,000 crore scheme to build construction and infrastructure equipment in India",
+      "te": "దేశంలో నిర్మాణ, మౌలిక యంత్రాల తయారీకి ₹11,000 కోట్ల పథకానికి కేంద్ర మంత్రివర్గం ఆమోదం"
+     },
+     "x": {
+      "en": "Concept: 'sales-linked' incentive is paid only on EXTRA sales over a base year — same idea as the PLI schemes. Trap: the incentive rate FALLS (13% → 8%), it does not rise; and the testing grant is VGF, not a loan.",
+      "te": "కాన్సెప్ట్: 'అమ్మకాల ఆధారిత' ప్రోత్సాహకం బేస్ ఏడాది కంటే ఎక్కువగా అమ్మిన భాగంపై మాత్రమే — PLI పథకాల లాంటి ఆలోచన. ట్రాప్: ప్రోత్సాహక రేటు తగ్గుతుంది (13% → 8%), పెరగదు; పరీక్షా కేంద్ర గ్రాంటు VGF, రుణం కాదు."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "urea",
+     "t": {
+      "en": "Six brownfield urea plants worth about ₹54,000 crore approved under NIPU-2026",
+      "te": "NIPU-2026 కింద సుమారు ₹54,000 కోట్లతో ఆరు బ్రౌన్‌ఫీల్డ్ యూరియా ప్లాంట్లకు ఆమోదం"
+     },
+     "x": {
+      "en": "Concept: 'brownfield' = new unit at an existing site; 'greenfield' = on fresh land. Trap: Uttar Pradesh gets two plants; none of the six is in Andhra Pradesh.",
+      "te": "కాన్సెప్ట్: 'బ్రౌన్‌ఫీల్డ్' = ఇప్పటికే ఉన్న ప్రాంగణంలో కొత్త యూనిట్; 'గ్రీన్‌ఫీల్డ్' = కొత్త భూమిలో. ట్రాప్: ఉత్తరప్రదేశ్‌కు రెండు ప్లాంట్లు; ఆరింటిలో ఏదీ ఏపీలో లేదు."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "kamarajar",
+     "t": {
+      "en": "Cabinet clears ₹4,288 crore second container terminal at Kamarajar Port (Ennore) on PPP mode",
+      "te": "కామరాజర్ పోర్ట్ (ఎన్నూర్)లో ₹4,288 కోట్లతో రెండో కంటైనర్ టెర్మినల్‌కు కేబినెట్ ఆమోదం (PPP)"
+     },
+     "x": {
+      "en": "Static link: Kamarajar (Ennore) is India's first corporatised major port and is owned by Chennai Port. It lies near Pulicat Lake on the AP–TN border. Trap: Major Ports are under the Union; minor ports (like AP's) are under states.",
+      "te": "స్టాటిక్ లింక్: కామరాజర్ (ఎన్నూర్) దేశంలో తొలి కార్పొరేట్ మేజర్ పోర్ట్, చెన్నై పోర్ట్ యాజమాన్యంలో ఉంది. ఏపీ–తమిళనాడు సరిహద్దులోని పులికాట్ సరస్సు సమీపంలో ఉంది. ట్రాప్: మేజర్ పోర్టులు కేంద్రం పరిధిలో; మైనర్ పోర్టులు (ఏపీవి వంటివి) రాష్ట్రాల పరిధిలో."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "silchar",
+     "t": {
+      "en": "Cabinet approves ₹2,014 crore greenfield airport at Doloo near Silchar, Assam",
+      "te": "అస్సాంలోని సిల్చార్ సమీపంలో డోలూ వద్ద ₹2,014 కోట్లతో గ్రీన్‌ఫీల్డ్ విమానాశ్రయానికి కేబినెట్ ఆమోదం"
+     },
+     "x": {
+      "en": "Static link: Barak river valley of south Assam; Silchar is its main town. Trap: 'greenfield' = new site (Doloo), unlike the 'brownfield' urea plants in today's news.",
+      "te": "స్టాటిక్ లింక్: దక్షిణ అస్సాంలోని బరాక్ నదీ లోయ; దాని ప్రధాన పట్టణం సిల్చార్. ట్రాప్: 'గ్రీన్‌ఫీల్డ్' = కొత్త ప్రదేశం (డోలూ), నేటి వార్తలోని 'బ్రౌన్‌ఫీల్డ్' యూరియా ప్లాంట్లకు భిన్నం."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "forex",
+     "t": {
+      "en": "RBI forex reserves report: reserves rise to $737.78 billion by end-September 2026",
+      "te": "RBI విదేశీ మారక నిల్వల నివేదిక: సెప్టెంబర్ 2026 చివరికి నిల్వలు $737.78 బిలియన్లు"
+     },
+     "x": {
+      "en": "Static: Forex reserves have 4 parts — FCA, Gold, SDRs and Reserve Tranche Position in the IMF. RBI manages them under the RBI Act, 1934. Trap: SDR is an IMF reserve asset, not a currency.",
+      "te": "స్టాటిక్: విదేశీ మారక నిల్వల్లో 4 భాగాలు — FCA, బంగారం, SDRలు, IMFలో రిజర్వ్ ట్రాంచ్ పొజిషన్. RBI చట్టం 1934 కింద RBI నిర్వహిస్తుంది. ట్రాప్: SDR అనేది IMF రిజర్వ్ ఆస్తి, కరెన్సీ కాదు."
+     }
+    },
+    {
+     "d": "2026-11-27",
+     "id": "foodgrain",
+     "t": {
+      "en": "Record foodgrain output of 378.5 million tonnes in 2025-26; kharif 2026-27 first estimate 167.1 MT",
+      "te": "2025-26లో రికార్డు స్థాయిలో 378.5 మిలియన్ టన్నుల ఆహారధాన్యాలు; ఖరీఫ్ 2026-27 తొలి అంచనా 167.1 మి.ట."
+     },
+     "x": {
+      "en": "Concept: estimates are issued by the Agriculture Ministry (DES) in stages — 1st/2nd/3rd advance estimates, then final. Trap: India still imports pulses and edible oils — hence the National Pulses and Oilseeds Missions.",
+      "te": "భావన: వ్యవసాయ శాఖ (DES) దశలవారీగా అంచనాలు ఇస్తుంది — 1, 2, 3వ ముందస్తు అంచనాలు, తర్వాత తుది. ట్రాప్: పప్పులు, వంటనూనెలు ఇంకా దిగుమతి — అందుకే జాతీయ పప్పుధాన్యాలు, నూనెగింజల మిషన్లు."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "crr",
+     "t": {
+      "en": "RBI eases daily CRR rule: banks need keep only 90% of CRR on any day (was 99%)",
+      "te": "రోజువారీ CRR నిబంధన సడలింపు: ఏ రోజైనా 90% ఉంచితే చాలు (గతంలో 99%)"
+     },
+     "x": {
+      "en": "Trap: this is NOT a CRR cut — the 3% rate is the same; only the daily flexibility changed. CRR earns no interest and is kept with the RBI; SLR is kept by banks themselves in cash, gold or G-secs.",
+      "te": "ట్రాప్: ఇది CRR తగ్గింపు కాదు — 3% రేటు అదే; రోజువారీ వెసులుబాటు మాత్రమే మారింది. CRRపై వడ్డీ రాదు, ఆర్‌బీఐ వద్ద ఉంటుంది; SLR బ్యాంకులే నగదు, బంగారం, ప్రభుత్వ సెక్యూరిటీలుగా ఉంచుకుంటాయి."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "sivok",
+     "t": {
+      "en": "Sivok–Rangpo rail line: longest tunnel (T-10, 5.3 km) breaks through; all 14 tunnels dug",
+      "te": "సివోక్–రంగ్పో రైలు మార్గం: పొడవైన సొరంగం (T-10, 5.3 కి.మీ.) పూర్తి; 14 సొరంగాల తవ్వకం పూర్తి"
+     },
+     "x": {
+      "en": "Map link: the line follows the Teesta valley from Sivok (near Siliguri, West Bengal) to Rangpo (Sikkim). Trap: Pakyong district is in Sikkim; Darjeeling and Kalimpong are in West Bengal.",
+      "te": "మ్యాప్ లింక్: ఈ మార్గం సివోక్ (సిలిగురి దగ్గర, ప.బెంగాల్) నుంచి రంగ్పో (సిక్కిం) వరకు తీస్తా లోయ వెంట వెళ్తుంది. ట్రాప్: పాక్యోంగ్ సిక్కింలో; డార్జిలింగ్, కాలింపాంగ్ పశ్చిమ బెంగాల్‌లో."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "schemes",
+   "items": [
+    {
+     "d": "2026-11-23",
+     "id": "ncsone",
+     "t": {
+      "en": "Labour Ministry launches NCS ONE job portal, Occupational Shortage Index and e-Shram livelihood module",
+      "te": "NCS ONE ఉద్యోగ పోర్టల్, ఆక్యుపేషనల్ షార్టేజ్ ఇండెక్స్, ఈ-శ్రమ్ జీవనోపాధి మాడ్యూల్ ప్రారంభించిన కార్మిక శాఖ"
+     },
+     "x": {
+      "en": "Link: e-Shram is the national database of unorganised workers (Labour Ministry). The four Labour Codes: Wages; Industrial Relations; Social Security; Occupational Safety, Health & Working Conditions. Trap: 'five protections', not three.",
+      "te": "లింక్: ఈ-శ్రమ్ అసంఘటిత కార్మికుల జాతీయ డేటాబేస్ (కార్మిక శాఖ). నాలుగు లేబర్ కోడ్‌లు: వేతనాలు; పారిశ్రామిక సంబంధాలు; సామాజిక భద్రత; వృత్తి భద్రత, ఆరోగ్యం & పని పరిస్థితులు. ట్రాప్: 'ఐదు రక్షణలు', మూడు కాదు."
+     }
+    },
+    {
+     "d": "2026-11-24",
+     "id": "samavesh",
+     "t": {
+      "en": "Social Justice Ministry to launch SAMAVESH single-window portal and new e-Anudaan grant portal on 25 November",
+      "te": "నవంబర్ 25న 'సమావేశ్' ఏకీకృత పోర్టల్, కొత్త ఇ-అనుదాన్ గ్రాంట్ పోర్టల్ ప్రారంభించనున్న సామాజిక న్యాయ శాఖ"
+     },
+     "x": {
+      "en": "Static link: SMILE = livelihood support for transgender persons and people in begging; AVYAY = Atal Vayo Abhyuday Yojana for senior citizens; SHRESHTA = residential schooling for SC students; NAPDDR = drug demand reduction. Trap: e-Anudaan is for grants to NGOs/institutions, not direct cash to beneficiaries.",
+      "te": "స్టాటిక్ లింక్: SMILE = ట్రాన్స్‌జెండర్లు, భిక్షాటన చేసేవారికి జీవనోపాధి; AVYAY = వృద్ధుల కోసం అటల్ వయో అభ్యుదయ యోజన; SHRESHTA = ఎస్సీ విద్యార్థులకు రెసిడెన్షియల్ విద్య; NAPDDR = మాదకద్రవ్యాల డిమాండ్ తగ్గింపు. ట్రాప్: ఇ-అనుదాన్ ఎన్జీవోలు/సంస్థలకు గ్రాంట్ల కోసం — లబ్ధిదారులకు నేరుగా నగదు కాదు."
+     }
+    },
+    {
+     "d": "2026-11-25",
+     "id": "postal",
+     "t": {
+      "en": "Cabinet continues two India Post schemes for 2026-31: Postal Operations (₹1,141 cr) and Estates Management (₹1,491 cr)",
+      "te": "2026-31కి రెండు తపాలా పథకాల కొనసాగింపు: పోస్టల్ ఆపరేషన్స్ (₹1,141 కోట్లు), ఎస్టేట్స్ మేనేజ్‌మెంట్ (₹1,491 కోట్లు)"
+     },
+     "x": {
+      "en": "Concept: a Central SECTOR scheme is fully funded and run by the Centre; a Centrally SPONSORED scheme is shared with States. Trap: the bigger outlay is Estates Management (₹1,491 cr), not Postal Operations. Department of Posts is under the Ministry of Communications.",
+      "te": "కాన్సెప్ట్: కేంద్ర రంగ (Central Sector) పథకాన్ని పూర్తిగా కేంద్రమే నిధులిచ్చి అమలు చేస్తుంది; కేంద్ర ప్రాయోజిత (Centrally Sponsored) పథకంలో రాష్ట్రాలు వాటా పంచుకుంటాయి. ట్రాప్: ఎక్కువ వ్యయం ఎస్టేట్స్ మేనేజ్‌మెంట్‌ది (₹1,491 కోట్లు). తపాలా శాఖ కమ్యూనికేషన్స్ మంత్రిత్వ శాఖ కింద ఉంది."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "udyam",
+     "t": {
+      "en": "MSME registrations on Udyam portals cross 10 crore",
+      "te": "ఉద్యమ్ పోర్టళ్లలో MSME రిజిస్ట్రేషన్లు 10 కోట్లు దాటాయి"
+     },
+     "x": {
+      "en": "Order of MSME registration systems: EM-II (2006) → Udyog Aadhaar Memorandum (2015) → Udyam (2020) → Udyam Assist (2023). Trap: MSMED Act is of 2006.",
+      "te": "MSME రిజిస్ట్రేషన్ వ్యవస్థల క్రమం: EM-II (2006) → ఉద్యోగ్ ఆధార్ మెమొరాండం (2015) → ఉద్యమ్ (2020) → ఉద్యమ్ అసిస్ట్ (2023). ట్రాప్: MSMED చట్టం 2006 నాటిది."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "navya",
+     "t": {
+      "en": "NAVYA 2.0 launched: skill training for girls now in 100 districts, age group 16–25",
+      "te": "నవ్య 2.0 ప్రారంభం: బాలికలకు నైపుణ్య శిక్షణ ఇప్పుడు 100 జిల్లాల్లో, వయసు 16–25"
+     },
+     "x": {
+      "en": "Examiner can ask: which two ministries run NAVYA (MWCD + MSDE — not the Ministry of Education), the new age group (16–25) and coverage (100 districts, 24 States/UTs).",
+      "te": "అడగదగినవి: నవ్యను నడిపే రెండు శాఖలు (MWCD + MSDE — విద్యా శాఖ కాదు), కొత్త వయో వర్గం (16–25), విస్తరణ (100 జిల్లాలు, 24 రాష్ట్రాలు/UTలు)."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "reports",
+   "items": [
+    {
+     "d": "2026-11-25",
+     "id": "asiapower",
+     "t": {
+      "en": "Asia Power Index 2026: India stays 3rd with its best-ever score of 40.5 and remains a 'major power'",
+      "te": "ఆసియా పవర్ ఇండెక్స్ 2026: 40.5 అత్యుత్తమ స్కోరుతో భారత్ 3వ స్థానంలో, 'మేజర్ పవర్'గా కొనసాగింపు"
+     },
+     "x": {
+      "en": "Trap: Japan (38.6) narrowly missed 'major power'; India is 3rd, not 2nd. Remember the publisher — Lowy Institute is Australian (not Japanese or American).",
+      "te": "ట్రాప్: జపాన్ (38.6) స్వల్ప తేడాతో 'మేజర్ పవర్' కాలేకపోయింది; భారత్ 3వ స్థానం, 2వది కాదు. ప్రచురణ సంస్థ లోవీ ఇన్‌స్టిట్యూట్ — ఆస్ట్రేలియాది (జపాన్/అమెరికాది కాదు)."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "ir",
+   "items": [
+    {
+     "d": "2026-11-23",
+     "id": "nepalmou",
+     "t": {
+      "en": "India–Nepal: 8 MoUs, six projects and an economic package of about $1.62 billion as PM Balendra Shah meets PM Modi",
+      "te": "భారత్–నేపాల్: 8 ఒప్పందాలు, ఆరు ప్రాజెక్టులు, సుమారు $1.62 బిలియన్ల ఆర్థిక ప్యాకేజీ — ప్రధాని మోదీతో నేపాల్ ప్రధాని బాలేంద్ర షా భేటీ"
+     },
+     "x": {
+      "en": "Static link: Motihari–Amlekhgunj was South Asia's first cross-border petroleum pipeline; Nepal borders 5 Indian states (Uttarakhand, UP, Bihar, West Bengal, Sikkim). Trap: Dharchula (India, Uttarakhand) vs Darchula (Nepal).",
+      "te": "స్టాటిక్ లింక్: మోతిహారి–అమ్లేఖ్‌గంజ్ దక్షిణాసియాలో తొలి సరిహద్దు దాటే పెట్రోలియం పైప్‌లైన్; నేపాల్‌తో 5 భారత రాష్ట్రాలకు సరిహద్దు (ఉత్తరాఖండ్, యూపీ, బిహార్, పశ్చిమ బెంగాల్, సిక్కిం). ట్రాప్: ధార్చులా (భారత్, ఉత్తరాఖండ్) vs దార్చులా (నేపాల్)."
+     }
+    },
+    {
+     "d": "2026-11-24",
+     "id": "merz",
+     "t": {
+      "en": "PM Modi and German Chancellor Merz review the Strategic Partnership in a phone call, in the 75th year of India–Germany ties",
+      "te": "భారత్–జర్మనీ సంబంధాల 75వ సంవత్సరంలో ఫోన్‌లో వ్యూహాత్మక భాగస్వామ్యాన్ని సమీక్షించిన ప్రధాని మోదీ, జర్మన్ ఛాన్సలర్ మెర్జ్"
+     },
+     "x": {
+      "en": "Static link: Germany's capital is Berlin; India and Germany are G4 partners seeking permanent UNSC seats (with Brazil, Japan). Trap: the head of government in Germany is the Chancellor; the President is head of state.",
+      "te": "స్టాటిక్ లింక్: జర్మనీ రాజధాని బెర్లిన్; ఐరాస భద్రతా మండలి శాశ్వత సభ్యత్వం కోరే G4 కూటమిలో భారత్, జర్మనీ (బ్రెజిల్, జపాన్‌తో పాటు). ట్రాప్: జర్మనీలో ప్రభుత్వాధినేత ఛాన్సలర్; దేశాధినేత అధ్యక్షుడు."
+     }
+    },
+    {
+     "d": "2026-11-25",
+     "id": "euifta",
+     "t": {
+      "en": "India–EU free trade agreement to be signed in December, may come into force by mid-2027: EU Ambassador",
+      "te": "భారత్–ఈయూ స్వేచ్ఛా వాణిజ్య ఒప్పందంపై డిసెంబర్‌లో సంతకాలు, 2027 మధ్య నాటికి అమలు: ఈయూ రాయబారి"
+     },
+     "x": {
+      "en": "Static link: India–EU FTA talks (formally the Broad-based Trade and Investment Agreement) began in 2007, stalled in 2013 and were relaunched in 2022. The EU has 27 member countries. Trap: signing ≠ entry into force — the European Parliament must still approve.",
+      "te": "స్టాటిక్ లింక్: భారత్–ఈయూ FTA చర్చలు (అధికారికంగా BTIA) 2007లో మొదలై, 2013లో నిలిచి, 2022లో పునఃప్రారంభమయ్యాయి. ఈయూలో 27 సభ్య దేశాలు. ట్రాప్: సంతకం ≠ అమలు — యూరోపియన్ పార్లమెంట్ ఆమోదం ఇంకా అవసరం."
+     }
+    },
+    {
+     "d": "2026-11-27",
+     "id": "csc",
+     "t": {
+      "en": "Colombo Security Conclave adopts 2026–27 roadmap at 8th NSA meeting in the Maldives",
+      "te": "మాల్దీవుల్లో 8వ NSA స్థాయి సమావేశంలో కొలంబో సెక్యూరిటీ కాంక్లేవ్ 2026–27 రోడ్‌మ్యాప్"
+     },
+     "x": {
+      "en": "Static link: CSC is an Indian Ocean security grouping, separate from SAARC, BIMSTEC and IORA. Trap: Australia and Malaysia were only guests, not members.",
+      "te": "స్టాటిక్ లింక్: CSC హిందూ మహాసముద్ర భద్రతా కూటమి — సార్క్, బిమ్‌స్టెక్, IORAలకు భిన్నం. ట్రాప్: ఆస్ట్రేలియా, మలేషియా అతిథులు మాత్రమే, సభ్యులు కాదు."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "iora",
+     "t": {
+      "en": "India hosts the 25th IORA Council of Ministers in New Delhi",
+      "te": "న్యూఢిల్లీలో 25వ IORA మంత్రుల మండలి సమావేశానికి భారత్ ఆతిథ్యం"
+     },
+     "x": {
+      "en": "Memory: theme initials = I-O-R-A. Trap: IORA's secretariat is in Mauritius (not India), and MAHASAGAR (2025) is the upgraded form of SAGAR (2015).",
+      "te": "మెమరీ: థీమ్ మొదటి అక్షరాలు = I-O-R-A. ట్రాప్: IORA సచివాలయం మారిషస్‌లో (భారత్‌లో కాదు); MAHASAGAR (2025) అనేది SAGAR (2015)కు విస్తరిత రూపం."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "itu",
+     "t": {
+      "en": "India to host the ITU Plenipotentiary Conference (PP-30) in 2030",
+      "te": "2030లో ITU ప్లెనిపొటెన్షియరీ సదస్సు (PP-30)కు భారత్ ఆతిథ్యం"
+     },
+     "x": {
+      "en": "Static: ITU (founded 1865) is the UN specialised agency for ICT and the oldest UN agency; HQ Geneva. Trap: the conference just held was in Doha — India hosts the NEXT one (2030), not this one.",
+      "te": "స్టాటిక్: ITU (1865లో స్థాపన) సమాచార-కమ్యూనికేషన్ సాంకేతికతకు ఐరాస ప్రత్యేక సంస్థ, అత్యంత పురాతన ఐరాస సంస్థ; కేంద్రం జెనీవా. ట్రాప్: ఇప్పుడు జరిగింది దోహాలో — భారత్ ఆతిథ్యం తదుపరి (2030) సదస్సుకు."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "items": [
+    {
+     "d": "2026-11-24",
+     "id": "spaceeco",
+     "t": {
+      "en": "India's space economy to grow from about $9 billion to $40–45 billion: Jitendra Singh at the India International Space Conclave",
+      "te": "భారత అంతరిక్ష ఆర్థిక వ్యవస్థ సుమారు $9 బిలియన్ల నుంచి $40–45 బిలియన్లకు: ఇండియా ఇంటర్నేషనల్ స్పేస్ కాన్‌క్లేవ్‌లో జితేంద్ర సింగ్"
+     },
+     "x": {
+      "en": "Static link: IN-SPACe (2020) authorises and promotes private space activity; NSIL (2019) is the commercial arm of ISRO under the Department of Space; Indian Space Policy 2023. Trap: ISpA is an industry body, not a government agency.",
+      "te": "స్టాటిక్ లింక్: IN-SPACe (2020) ప్రైవేట్ అంతరిక్ష కార్యకలాపాలకు అనుమతి, ప్రోత్సాహం ఇస్తుంది; NSIL (2019) అంతరిక్ష విభాగం కింద ఇస్రో వాణిజ్య విభాగం; భారత అంతరిక్ష విధానం 2023. ట్రాప్: ISpA పరిశ్రమల సంఘం — ప్రభుత్వ సంస్థ కాదు."
+     }
+    },
+    {
+     "d": "2026-11-25",
+     "id": "shenzhou",
+     "t": {
+      "en": "China's Shenzhou-24 docks with Tiangong carrying Pakistan's first astronaut — the station's first foreign visitor",
+      "te": "పాకిస్తాన్ తొలి వ్యోమగామితో టియాంగాంగ్‌కు చేరిన చైనా షెన్‌జౌ-24 — ఆ స్టేషన్‌కు తొలి విదేశీయుడు"
+     },
+     "x": {
+      "en": "Trap: Tiangong is China's own station — not part of the ISS (USA, Russia, Europe, Japan, Canada). India–China–Pakistan space links are a frequent IR + S&T combination question.",
+      "te": "ట్రాప్: టియాంగాంగ్ చైనా సొంత స్టేషన్ — ISS (అమెరికా, రష్యా, యూరప్, జపాన్, కెనడా)లో భాగం కాదు. భారత్–చైనా–పాక్ అంతరిక్ష అంశాలు IR + సైన్స్ కలిపి అడిగే ప్రశ్నలు."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "env",
+   "items": [
+    {
+     "d": "2026-11-23",
+     "id": "cop31",
+     "t": {
+      "en": "COP31 climate talks in Antalya end without a deal; fossil-fuel language blocks the main decision",
+      "te": "అంటాల్యాలో COP31 వాతావరణ చర్చలు ఒప్పందం లేకుండానే ముగింపు; శిలాజ ఇంధనాల పదాలపై విభేదాలతో ప్రధాన నిర్ణయం ఆగిపోయింది"
+     },
+     "x": {
+      "en": "Static: COP = Conference of Parties to the UNFCCC (1992 Rio Earth Summit); decisions need consensus. Trap: the 'transition away from fossil fuels' pledge came at COP28 Dubai, not COP31.",
+      "te": "స్టాటిక్: COP = UNFCCC (1992 రియో ఎర్త్ సమ్మిట్) పార్టీల సదస్సు; నిర్ణయాలకు ఏకాభిప్రాయం అవసరం. ట్రాప్: 'శిలాజ ఇంధనాల నుంచి దూరం' హామీ COP28 దుబాయ్‌లో వచ్చింది, COP31లో కాదు."
+     }
+    },
+    {
+     "d": "2026-11-28",
+     "id": "aprain",
+     "t": {
+      "en": "Northeast winds bring rain to AP; a low-pressure system may form in the Bay of Bengal",
+      "te": "ఈశాన్య గాలులతో ఏపీలో వర్షాలు; బంగాళాఖాతంలో అల్పపీడనం ఏర్పడే అవకాశం"
+     },
+     "x": {
+      "en": "Static link: Oct–Dec is the northeast (retreating) monsoon — the main rain season for south coastal AP and Rayalaseema. IMD stages: low → depression → deep depression → cyclonic storm. Trap: Yanam lies inside AP's East Godavari region but belongs to the UT of Puducherry.",
+      "te": "స్టాటిక్ లింక్: అక్టోబర్–డిసెంబర్ ఈశాన్య (తిరోగమన) రుతుపవనాల కాలం — దక్షిణ కోస్తా, రాయలసీమకు ప్రధాన వర్షాకాలం. IMD దశలు: అల్పపీడనం → వాయుగుండం → తీవ్ర వాయుగుండం → తుపాను. ట్రాప్: యానాం ఏపీలోని తూర్పు గోదావరి ప్రాంతంలో ఉన్నా పుదుచ్చేరి కేంద్రపాలిత ప్రాంతానికి చెందింది."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "defence",
+   "items": [
+    {
+     "d": "2026-11-23",
+     "id": "ndrf",
+     "t": {
+      "en": "Amit Shah opens the earthquake-resistant campus of NDRF's 12th Battalion at Hollongi, Arunachal Pradesh",
+      "te": "అరుణాచల్ ప్రదేశ్ హోలోంగిలో NDRF 12వ బెటాలియన్ భూకంప-నిరోధక క్యాంపస్‌ను ప్రారంభించిన అమిత్ షా"
+     },
+     "x": {
+      "en": "Static: NDRF was formed under the DM Act, 2005 and works under the Home Ministry; NDMA is chaired by the Prime Minister, SDMA by the Chief Minister. Trap: NDRF is not under the Defence Ministry.",
+      "te": "స్టాటిక్: NDRF విపత్తు నిర్వహణ చట్టం 2005 కింద ఏర్పడింది, హోం శాఖ కింద పనిచేస్తుంది; NDMA అధ్యక్షుడు ప్రధానమంత్రి, SDMA అధ్యక్షుడు ముఖ్యమంత్రి. ట్రాప్: NDRF రక్షణ శాఖ కింద కాదు."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "suryakiran",
+     "t": {
+      "en": "India–Nepal Army exercise SURYAKIRAN XX begins at Saljhandi, Nepal (25 Nov–8 Dec)",
+      "te": "భారత్–నేపాల్ సైనిక విన్యాసం సూర్యకిరణ్ XX నేపాల్‌లోని సల్‌ఝండిలో ప్రారంభం (నవం 25–డిసెం 8)"
+     },
+     "x": {
+      "en": "Match-the-pair favourite: Suryakiran = India–Nepal; Hand-in-Hand = India–China; Mitra Shakti = India–Sri Lanka; Sampriti = India–Bangladesh. Trap: don't confuse with the IAF 'Surya Kiran' aerobatic team.",
+      "te": "జతపరిచే ప్రశ్నలకు: సూర్యకిరణ్ = భారత్–నేపాల్; హ్యాండ్-ఇన్-హ్యాండ్ = భారత్–చైనా; మిత్ర శక్తి = భారత్–శ్రీలంక; సంప్రీతి = భారత్–బంగ్లాదేశ్. ట్రాప్: IAF 'సూర్య కిరణ్' ఏరోబాటిక్ బృందంతో కలపకండి."
+     }
+    },
+    {
+     "d": "2026-11-27",
+     "id": "vindhyagiri",
+     "t": {
+      "en": "GRSE delivers Vindhyagiri, the 7th and last Project 17A stealth frigate, to the Navy",
+      "te": "చివరి (7వ) ప్రాజెక్ట్ 17A స్టెల్త్ ఫ్రిగేట్ 'వింధ్యగిరి'ని నౌకాదళానికి అప్పగించిన GRSE"
+     },
+     "x": {
+      "en": "Static link: P17A ships were built at two yards — Mazagon Dock (Mumbai) built four, GRSE (Kolkata) three. Trap: 'Vindhyagiri' here is a hill range in Karnataka, not the Vindhya Range of central India.",
+      "te": "స్టాటిక్ లింక్: P17A నౌకలు రెండు యార్డుల్లో — మజగాన్ డాక్ (ముంబై) 4, GRSE (కోల్‌కతా) 3. ట్రాప్: ఇక్కడ 'వింధ్యగిరి' కర్ణాటకలోని కొండ — మధ్య భారత వింధ్య పర్వతాలు కాదు."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "ina",
+     "t": {
+      "en": "President reviews Indian Naval Academy passing-out parade: 427 trainees, including 69 women",
+      "te": "భారత నౌకాదళ అకాడమీ పాసింగ్ అవుట్ పరేడ్‌ను సమీక్షించిన రాష్ట్రపతి: 69 మంది మహిళలతో సహా 427 మంది"
+     },
+     "x": {
+      "en": "Trap: the President's Gold Medal goes to the first in the INA course; the Best Foreign Cadet trophy (Bangladesh) is a separate award. Static: the Southern Naval Command (Kochi) oversees training.",
+      "te": "ట్రాప్: రాష్ట్రపతి స్వర్ణ పతకం INA కోర్సులో ప్రథముడికి; ఉత్తమ విదేశీ క్యాడెట్ ట్రోఫీ (బంగ్లాదేశ్) వేరే పురస్కారం. స్టాటిక్: శిక్షణను దక్షిణ నౌకాదళ కమాండ్ (కొచ్చి) పర్యవేక్షిస్తుంది."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "health",
+   "items": [
+    {
+     "d": "2026-11-28",
+     "id": "measles",
+     "t": {
+      "en": "WHO: India unlikely to meet the 2026 measles–rubella elimination target, despite big gains",
+      "te": "WHO: భారీ పురోగతి ఉన్నా 2026 మీజిల్స్–రుబెల్లా నిర్మూలన లక్ష్యాన్ని భారత్ అందుకోలేకపోవచ్చు"
+     },
+     "x": {
+      "en": "Static: measles and rubella are viral diseases; rubella in pregnancy causes Congenital Rubella Syndrome. The MR vaccine is given free under the Universal Immunisation Programme (UIP). Trap: high coverage ≠ elimination — elimination needs 3 years of zero local transmission.",
+      "te": "స్టాటిక్: మీజిల్స్, రుబెల్లా వైరస్ వ్యాధులు; గర్భిణికి రుబెల్లా వస్తే శిశువుకు కంజెనిటల్ రుబెల్లా సిండ్రోమ్. MR టీకా సార్వత్రిక వ్యాధినిరోధక కార్యక్రమం (UIP) కింద ఉచితం. ట్రాప్: ఎక్కువ కవరేజీ = నిర్మూలన కాదు — 3 ఏళ్లు స్థానిక వ్యాప్తి సున్నా ఉండాలి."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "awards",
+   "items": [
+    {
+     "d": "2026-11-27",
+     "id": "venice",
+     "t": {
+      "en": "India Pavilion wins the Visitors' Lion for Best National Participation at the 61st Venice Biennale",
+      "te": "61వ వెనిస్ బియెనాలేలో భారత పెవిలియన్‌కు 'విజిటర్స్ లయన్' (ఉత్తమ జాతీయ భాగస్వామ్యం)"
+     },
+     "x": {
+      "en": "Trap: the Visitors' Lion is chosen by public vote, unlike the jury's Golden Lion. Venice is in Italy; the Biennale is held every two years ('biennale').",
+      "te": "ట్రాప్: విజిటర్స్ లయన్‌ను ప్రజలు ఓటుతో ఎంచుకుంటారు — జ్యూరీ ఇచ్చే గోల్డెన్ లయన్ కాదు. వెనిస్ ఇటలీలో ఉంది; రెండేళ్లకోసారి జరుగుతుంది ('బియెనాలే')."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "iffi",
+     "t": {
+      "en": "57th IFFI Goa: Portuguese-French film 'Aquí' wins the Golden Peacock",
+      "te": "57వ IFFI గోవా: పోర్చుగీస్-ఫ్రెంచ్ చిత్రం 'అకీ'కి గోల్డెన్ పీకాక్"
+     },
+     "x": {
+      "en": "Static link: Goa has been the permanent venue of IFFI since 2004. Trap: Golden Peacock = Best Film (shared by director and producer); individual awards are Silver Peacocks.",
+      "te": "స్టాటిక్ లింక్: 2004 నుంచి IFFIకి గోవా శాశ్వత వేదిక. ట్రాప్: గోల్డెన్ పీకాక్ = ఉత్తమ చిత్రం (దర్శకుడు, నిర్మాత పంచుకుంటారు); వ్యక్తిగత పురస్కారాలు సిల్వర్ పీకాక్‌లు."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "sports",
+   "items": [
+    {
+     "d": "2026-11-23",
+     "id": "snooker",
+     "t": {
+      "en": "Anupama Ramachandran retains the IBSF World Women's Snooker title at Indore — back-to-back world crowns",
+      "te": "ఇండోర్‌లో IBSF ప్రపంచ మహిళల స్నూకర్ టైటిల్‌ను నిలబెట్టుకున్న అనుపమ రామచంద్రన్ — వరుసగా రెండో ప్రపంచ కిరీటం"
+     },
+     "x": {
+      "en": "Trap: men's world champion here is Iran's Ali Gharahgojlou — Pankaj Advani (India's most decorated cueist) took bronze. The event also marked the centenary of the Billiards and Snooker Federation of India.",
+      "te": "ట్రాప్: ఇక్కడ పురుషుల ప్రపంచ ఛాంపియన్ ఇరాన్‌కు చెందిన అలీ గరాగోజ్లూ — పంకజ్ అడ్వాణీకి కాంస్యం. బిలియర్డ్స్ అండ్ స్నూకర్ ఫెడరేషన్ ఆఫ్ ఇండియా శతాబ్ది సందర్భంగా ఈ పోటీలు జరిగాయి."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "hockey",
+     "t": {
+      "en": "India win a record 4th Women's Asian Champions Trophy, beat China 3–1 in Bhopal",
+      "te": "మహిళల ఆసియా ఛాంపియన్స్ ట్రోఫీ: చైనాపై 3–1తో గెలిచి రికార్డు స్థాయిలో 4వ టైటిల్ సాధించిన భారత్"
+     },
+     "x": {
+      "en": "Trap: this was not India's first win over China in the event — India also beat China 6–2 in the round-robin. Remember hosts: Ranchi 2023, Rajgir 2024, Bhopal 2026.",
+      "te": "ట్రాప్: ఈ టోర్నీలో చైనాపై భారత్‌కు ఇదే తొలి విజయం కాదు — లీగ్ దశలోనూ 6–2తో గెలిచింది. ఆతిథ్య నగరాలు గుర్తుంచుకోండి: రాంచీ 2023, రాజ్‌గిర్ 2024, భోపాల్ 2026."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "chess",
+     "t": {
+      "en": "Ethan Vaz and Savitha Shri win World Junior (U-20) chess titles — India's first double since 2008",
+      "te": "ప్రపంచ జూనియర్ (U-20) చెస్: ఈథన్ వాజ్, సవితా శ్రీ విజేతలు — 2008 తర్వాత భారత్‌కు తొలి 'డబుల్'"
+     },
+     "x": {
+      "en": "Examiner can ask the venue (Caracas, Venezuela), the record (youngest ever, 15 y 2 m) and the 2008 double. Trap: 'World Junior' means Under-20, not Under-18.",
+      "te": "అడగదగినవి: వేదిక (కారకాస్, వెనిజువెలా), రికార్డు (అతి పిన్న వయస్సు, 15 ఏళ్ల 2 నెలలు), 2008 డబుల్. ట్రాప్: 'వరల్డ్ జూనియర్' అంటే అండర్-20, అండర్-18 కాదు."
+     }
+    }
+   ]
+  },
+  {
+   "cat": "days",
+   "items": [
+    {
+     "d": "2026-11-24",
+     "id": "milkday",
+     "t": {
+      "en": "National Milk Day (26 Nov) to be held in Patna: Basic Animal Husbandry Statistics 2026 and a climate-resilient dairy roadmap to be released",
+      "te": "జాతీయ పాల దినోత్సవం (నవం 26) పట్నాలో: ప్రాథమిక పశుసంవర్ధక గణాంకాలు 2026, వాతావరణ-తట్టుకునే పాడి రోడ్‌మ్యాప్ విడుదల"
+     },
+     "x": {
+      "en": "Static link: Operation Flood began in 1970 under NDDB (set up 1965, Anand, Gujarat); India is the world's largest milk producer. Trap: World Milk Day is 1 June (FAO); National Milk Day is 26 Nov. Also 26 Nov = Constitution Day.",
+      "te": "స్టాటిక్ లింక్: ఎన్‌డీడీబీ (1965, ఆనంద్, గుజరాత్) ఆధ్వర్యంలో 1970లో ఆపరేషన్ ఫ్లడ్ మొదలైంది; ప్రపంచంలో అత్యధిక పాల ఉత్పత్తి దేశం భారత్. ట్రాప్: ప్రపంచ పాల దినోత్సవం జూన్ 1 (FAO); జాతీయ పాల దినోత్సవం నవంబర్ 26. నవంబర్ 26 = రాజ్యాంగ దినోత్సవం కూడా."
+     }
+    },
+    {
+     "d": "2026-11-26",
+     "id": "kts",
+     "t": {
+      "en": "Kashi Tamil Sangamam 5.0 from 28 Nov to 12 Dec, on the theme of Thirukkural",
+      "te": "కాశీ తమిళ సంగమం 5.0 — నవంబర్ 28 నుంచి డిసెంబర్ 12 వరకు, తిరుక్కురళ్ ఇతివృత్తంతో"
+     },
+     "x": {
+      "en": "Static link: Thirukkural was written by Thiruvalluvar — 1,330 couplets in three parts (virtue, wealth, love). Trap: Kashi = Varanasi, Uttar Pradesh.",
+      "te": "స్టాటిక్ లింక్: తిరుక్కురళ్ రచయిత తిరువళ్లువర్ — మూడు భాగాల్లో (ధర్మం, అర్థం, కామం) 1,330 ద్విపదలు. ట్రాప్: కాశీ = వారణాసి, ఉత్తరప్రదేశ్."
+     }
+    },
+    {
+     "d": "2026-11-27",
+     "id": "mavalankar",
+     "t": {
+      "en": "27 Nov: birth anniversary of G.V. Mavalankar, first Speaker of the Lok Sabha",
+      "te": "నవంబర్ 27: తొలి లోక్‌సభ స్పీకర్ జి.వి. మావలంకర్ జయంతి"
+     },
+     "x": {
+      "en": "Static link: the Speaker is elected under Art. 93. Trap: the first Deputy Speaker M.A. Ayyangar became the 2nd Speaker; Neelam Sanjiva Reddy of AP was the 4th Speaker.",
+      "te": "స్టాటిక్ లింక్: ఆర్టికల్ 93 ప్రకారం స్పీకర్ ఎన్నిక. ట్రాప్: తొలి డిప్యూటీ స్పీకర్ ఎం.ఎ. అయ్యంగార్ 2వ స్పీకర్ అయ్యారు; ఏపీకి చెందిన నీలం సంజీవ రెడ్డి 4వ స్పీకర్."
+     }
+    },
+    {
+     "d": "2026-11-29",
+     "id": "hazarika",
+     "t": {
+      "en": "Bhupen Hazarika centenary ends; first Dr Bhupen Hazarika National Award to Usha Mangeshkar",
+      "te": "భూపేన్ హజారికా శతజయంతి ముగింపు; తొలి డా. భూపేన్ హజారికా జాతీయ పురస్కారం ఉషా మంగేష్కర్‌కు"
+     },
+     "x": {
+      "en": "Trap: 'Bard of the Brahmaputra' is Bhupen Hazarika (Assam), not a Bengali poet. He received the Bharat Ratna posthumously in 2019 — the same year as Pranab Mukherjee and Nanaji Deshmukh.",
+      "te": "ట్రాప్: 'బ్రహ్మపుత్ర కవి' భూపేన్ హజారికా (అసోం), బెంగాలీ కవి కాదు. 2019లో మరణానంతరం భారతరత్న — అదే ఏడాది ప్రణబ్ ముఖర్జీ, నానాజీ దేశ్‌ముఖ్‌లకూ లభించింది."
+     }
+    }
+   ]
+  }
+ ]
+}
