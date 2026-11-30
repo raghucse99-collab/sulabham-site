@@ -1,0 +1,1952 @@
+{
+ "date": "2026-11-30",
+ "day": {
+  "en": "Monday, 30 November 2026",
+  "te": "సోమవారం, 30 నవంబర్ 2026"
+ },
+ "words": [
+  {
+   "w": "Coalition",
+   "en": "a government formed by two or more parties together",
+   "te": "రెండు లేదా అంతకంటే ఎక్కువ పార్టీలు కలిసి ఏర్పాటు చేసే ప్రభుత్వం (సంకీర్ణం)",
+   "ex": "In 1940 Churchill became Prime Minister of a wartime coalition government.",
+   "topic": "churchill"
+  },
+  {
+   "w": "Stockpile",
+   "en": "a large stored supply of something, especially weapons",
+   "te": "భారీగా నిల్వ చేసిన సరుకు, ముఖ్యంగా ఆయుధాల నిల్వ",
+   "ex": "The OPCW says all declared chemical weapons stockpiles have been verifiably destroyed.",
+   "topic": "cwvictims"
+  },
+  {
+   "w": "Impersonation",
+   "en": "pretending to be another person in order to cheat",
+   "te": "మోసం చేయడానికి మరొకరి వేషం వేయడం / మరొకరిలా నటించడం",
+   "ex": "Chakshu lets citizens report impersonation scams such as fake bank officers.",
+   "topic": "sanchar"
+  },
+  {
+   "w": "Competency",
+   "en": "the skill and knowledge needed to do a job well",
+   "te": "ఒక పనిని బాగా చేయడానికి అవసరమైన నైపుణ్యం, జ్ఞానం (సామర్థ్యం)",
+   "ex": "Mission Karmayogi maps each post's competencies through a FRAC.",
+   "topic": "karmayogi"
+  },
+  {
+   "w": "Chokepoint",
+   "en": "a narrow passage that controls the flow of trade or traffic",
+   "te": "వాణిజ్యం/రవాణా ప్రవాహాన్ని నియంత్రించే ఇరుకు మార్గం",
+   "ex": "The Strait of Hormuz is a chokepoint for Gulf oil and LPG headed to India.",
+   "topic": "weo"
+  }
+ ],
+ "items": [
+  {
+   "id": "churchill",
+   "kind": "day",
+   "color": "#1d4f91",
+   "icon": "calendar",
+   "cf": [
+    0,
+    2,
+    3,
+    4,
+    6
+   ],
+   "tag": {
+    "en": "Birth anniversary · 30 Nov 1874",
+    "te": "జయంతి · 30 నవంబర్ 1874"
+   },
+   "title": {
+    "en": "Winston Churchill — Britain's World War II Prime Minister",
+    "te": "విన్‌స్టన్ చర్చిల్ — రెండో ప్రపంచ యుద్ధ కాలపు బ్రిటన్ ప్రధాని"
+   },
+   "line": {
+    "en": "He led Britain through World War II, shaped Allied strategy and is the only British PM to win the Nobel Prize in Literature (1953).",
+    "te": "రెండో ప్రపంచ యుద్ధంలో బ్రిటన్‌ను నడిపించి, మిత్రరాజ్యాల వ్యూహాన్ని రూపొందించారు; 1953లో సాహిత్యంలో నోబెల్ బహుమతి పొందారు."
+   },
+   "easy": [
+    {
+     "en": "Churchill was born at Blenheim Palace in Oxfordshire, England. He first became a soldier — he joined the 4th Hussars in 1895 and served in India, Egypt and the Sudan (1896–1899). His newspaper reports from India and South Africa made him famous.",
+     "te": "చర్చిల్ ఇంగ్లాండ్‌లోని ఆక్స్‌ఫర్డ్‌షైర్‌లో బ్లెన్‌హైమ్ ప్యాలెస్‌లో జన్మించారు. మొదట సైనికుడిగా పనిచేశారు — 1895లో 4th హుస్సార్స్‌లో చేరి, భారత్, ఈజిప్ట్, సూడాన్‌లలో (1896–1899) సేవలందించారు. భారత్, దక్షిణాఫ్రికా నుంచి ఆయన పంపిన వార్తా కథనాలు ఆయనకు పేరు తెచ్చాయి."
+    },
+    {
+     "en": "In politics he changed parties twice: elected a Conservative MP (Oldham) in 1900, joined the Liberals in 1904, and returned to the Conservatives in 1924. As First Lord of the Admiralty (1911–15) he was blamed for the failed Dardanelles–Gallipoli campaign of 1915.",
+     "te": "రాజకీయాల్లో ఆయన రెండుసార్లు పార్టీ మారారు: 1900లో కన్జర్వేటివ్ ఎంపీ (ఓల్డ్‌హామ్)గా ఎన్నికయ్యారు, 1904లో లిబరల్ పార్టీలో చేరారు, 1924లో తిరిగి కన్జర్వేటివ్‌లలోకి వచ్చారు. ఫస్ట్ లార్డ్ ఆఫ్ ది అడ్మిరాల్టీ (1911–15)గా 1915 డార్డనెల్లెస్–గల్లిపోలి దాడి విఫలమైనందుకు ఆయనను బాధ్యుడిని చేశారు."
+    },
+    {
+     "en": "He became Prime Minister on 13 May 1940, replacing Neville Chamberlain, and led a coalition government through World War II. In July 1945 his party lost the election to Clement Attlee's Labour Party. He was PM again from 1951 to 1955, was knighted in 1953 and died on 24 January 1965.",
+     "te": "1940 మే 13న నెవిల్ చాంబర్లేన్ స్థానంలో ప్రధానమంత్రి అయ్యి, రెండో ప్రపంచ యుద్ధమంతా సంకీర్ణ ప్రభుత్వాన్ని నడిపారు. 1945 జూలైలో క్లెమెంట్ అట్లీ నేతృత్వంలోని లేబర్ పార్టీ చేతిలో ఓడిపోయారు. 1951–1955లో మళ్లీ ప్రధాని అయ్యారు; 1953లో 'సర్' బిరుదు (నైట్‌హుడ్) పొందారు; 1965 జనవరి 24న మరణించారు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Born",
+      "te": "జననం"
+     },
+     {
+      "en": "30 November 1874, Blenheim Palace (Woodstock, Oxfordshire)",
+      "te": "30 నవంబర్ 1874, బ్లెన్‌హైమ్ ప్యాలెస్ (వుడ్‌స్టాక్, ఆక్స్‌ఫర్డ్‌షైర్)"
+     }
+    ],
+    [
+     {
+      "en": "Army",
+      "te": "సైన్యం"
+     },
+     {
+      "en": "4th Hussars (1895); service in India, Egypt, Sudan 1896–99",
+      "te": "4th హుస్సార్స్ (1895); 1896–99లో భారత్, ఈజిప్ట్, సూడాన్‌లో సేవ"
+     }
+    ],
+    [
+     {
+      "en": "Party changes",
+      "te": "పార్టీ మార్పులు"
+     },
+     {
+      "en": "Conservative MP 1900 → Liberal 1904 → back to Conservative 1924",
+      "te": "కన్జర్వేటివ్ ఎంపీ 1900 → లిబరల్ 1904 → మళ్లీ కన్జర్వేటివ్ 1924"
+     }
+    ],
+    [
+     {
+      "en": "Prime Minister",
+      "te": "ప్రధానమంత్రి"
+     },
+     {
+      "en": "1940–45 (wartime coalition) and 1951–55",
+      "te": "1940–45 (యుద్ధకాల సంకీర్ణం), 1951–55"
+     }
+    ],
+    [
+     {
+      "en": "Nobel Prize",
+      "te": "నోబెల్ బహుమతి"
+     },
+     {
+      "en": "Literature, 1953 — for historical/biographical writing and 'brilliant oratory'",
+      "te": "సాహిత్యం, 1953 — చారిత్రక/జీవిత చరిత్ర రచనలు, 'అద్భుత వక్తృత్వం' కోసం"
+     }
+    ],
+    [
+     {
+      "en": "Main books",
+      "te": "ముఖ్య గ్రంథాలు"
+     },
+     {
+      "en": "The Second World War (6 vols, 1948–53); History of the English-Speaking Peoples (4 vols, 1956–58)",
+      "te": "ద సెకండ్ వరల్డ్ వార్ (6 సంపుటాలు, 1948–53); హిస్టరీ ఆఫ్ ది ఇంగ్లీష్-స్పీకింగ్ పీపుల్స్ (4 సంపుటాలు, 1956–58)"
+     }
+    ],
+    [
+     {
+      "en": "Died",
+      "te": "మరణం"
+     },
+     {
+      "en": "24 January 1965, London (aged 90)",
+      "te": "24 జనవరి 1965, లండన్ (90 ఏళ్లు)"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · World War II diplomacy",
+     "te": "లింక్ చెయిన్ · రెండో ప్రపంచ యుద్ధ దౌత్యం"
+    },
+    "l": [
+     {
+      "en": "Atlantic Charter — Churchill with US President Franklin D. Roosevelt; set out Allied war aims",
+      "te": "అట్లాంటిక్ చార్టర్ — చర్చిల్, అమెరికా అధ్యక్షుడు ఫ్రాంక్లిన్ డి. రూజ్‌వెల్ట్; మిత్రరాజ్యాల యుద్ధ లక్ష్యాలు"
+     },
+     {
+      "en": "Wartime conferences he attended: Casablanca, Cairo, Tehran (with Roosevelt and Stalin at Tehran)",
+      "te": "ఆయన పాల్గొన్న యుద్ధకాల సదస్సులు: కాసాబ్లాంకా, కైరో, టెహ్రాన్ (టెహ్రాన్‌లో రూజ్‌వెల్ట్, స్టాలిన్‌తో)"
+     },
+     {
+      "en": "After the war he warned the West about the expansion of the Soviet Union — the start of the Cold War mood",
+      "te": "యుద్ధం తర్వాత సోవియట్ యూనియన్ విస్తరణ గురించి పాశ్చాత్య దేశాలను హెచ్చరించారు — ప్రచ్ఛన్న యుద్ధ వాతావరణానికి ఆరంభం"
+     },
+     {
+      "en": "1945: Labour's Clement Attlee replaced him as PM — Attlee's government was in office when India became independent",
+      "te": "1945: లేబర్ నేత క్లెమెంట్ అట్లీ ఆయన స్థానంలో ప్రధాని — భారత్ స్వాతంత్ర్యం పొందినప్పుడు అధికారంలో ఉన్నది అట్లీ ప్రభుత్వమే"
+     }
+    ]
+   },
+   "trap": {
+    "en": "Churchill's Nobel was for LITERATURE (1953), not Peace. And in 1945 he lost to Attlee — so the British PM at Indian Independence (1947) was Attlee, not Churchill.",
+    "te": "చర్చిల్ నోబెల్ సాహిత్యానికి (1953), శాంతికి కాదు. 1945లో అట్లీ చేతిలో ఓడారు — కాబట్టి భారత స్వాతంత్ర్యం (1947) సమయంలో బ్రిటన్ ప్రధాని అట్లీ, చర్చిల్ కాదు."
+   },
+   "tip": {
+    "en": "'40-45 War, 51-55 Peace-time, 53 Pen': PM in war 1940–45, PM again 1951–55, Nobel for the pen (Literature) in 1953.",
+    "te": "'40-45 యుద్ధం, 51-55 శాంతికాలం, 53 కలం': యుద్ధకాల ప్రధాని 1940–45, మళ్లీ ప్రధాని 1951–55, 1953లో కలానికి (సాహిత్యం) నోబెల్."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to Winston Churchill, consider the following statements:",
+     "te": "విన్‌స్టన్ చర్చిల్‌కు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. He received the Nobel Peace Prize in 1953.",
+      "te": "I. 1953లో ఆయనకు నోబెల్ శాంతి బహుమతి లభించింది."
+     },
+     {
+      "en": "II. He was First Lord of the Admiralty during the Gallipoli campaign of 1915.",
+      "te": "II. 1915 గల్లిపోలి దాడి సమయంలో ఆయన ఫస్ట్ లార్డ్ ఆఫ్ ది అడ్మిరాల్టీగా ఉన్నారు."
+     },
+     {
+      "en": "III. His government lost the July 1945 election to Clement Attlee's Labour Party.",
+      "te": "III. 1945 జూలై ఎన్నికల్లో ఆయన ప్రభుత్వం క్లెమెంట్ అట్లీ లేబర్ పార్టీ చేతిలో ఓడింది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "II and III are correct. I is wrong: his 1953 Nobel was for Literature, not Peace.",
+     "te": "II, III సరైనవి. I తప్పు: 1953 నోబెల్ సాహిత్యానికి, శాంతికి కాదు."
+    }
+   },
+   "pics": [
+    {
+     "type": "timeline",
+     "h": {
+      "en": "His life in dates",
+      "te": "తేదీల్లో ఆయన జీవితం"
+     },
+     "items": [
+      {
+       "y": "1874",
+       "t": {
+        "en": "Born at Blenheim Palace (30 Nov)",
+        "te": "బ్లెన్‌హైమ్ ప్యాలెస్‌లో జననం (30 నవంబర్)"
+       }
+      },
+      {
+       "y": "1895",
+       "t": {
+        "en": "Joins 4th Hussars; later serves in India",
+        "te": "4th హుస్సార్స్‌లో చేరిక; తర్వాత భారత్‌లో సేవ"
+       }
+      },
+      {
+       "y": "1900",
+       "t": {
+        "en": "Conservative MP for Oldham",
+        "te": "ఓల్డ్‌హామ్ నుంచి కన్జర్వేటివ్ ఎంపీ"
+       }
+      },
+      {
+       "y": "1904",
+       "t": {
+        "en": "Joins the Liberal Party",
+        "te": "లిబరల్ పార్టీలో చేరిక"
+       }
+      },
+      {
+       "y": "1911",
+       "t": {
+        "en": "First Lord of the Admiralty",
+        "te": "ఫస్ట్ లార్డ్ ఆఫ్ ది అడ్మిరాల్టీ"
+       }
+      },
+      {
+       "y": "1915",
+       "t": {
+        "en": "Blamed for Gallipoli failure",
+        "te": "గల్లిపోలి వైఫల్యానికి బాధ్యత"
+       }
+      },
+      {
+       "y": "1940",
+       "t": {
+        "en": "Prime Minister (13 May) — wartime coalition",
+        "te": "ప్రధానమంత్రి (13 మే) — యుద్ధకాల సంకీర్ణం"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1945",
+       "t": {
+        "en": "Loses election to Attlee's Labour",
+        "te": "అట్లీ లేబర్ పార్టీ చేతిలో ఓటమి"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1951",
+       "t": {
+        "en": "Prime Minister again (till 1955)",
+        "te": "మళ్లీ ప్రధాని (1955 వరకు)"
+       }
+      },
+      {
+       "y": "1953",
+       "t": {
+        "en": "Knighted; Nobel Prize in Literature",
+        "te": "నైట్‌హుడ్; సాహిత్యంలో నోబెల్"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1965",
+       "t": {
+        "en": "Dies in London (24 Jan)",
+        "te": "లండన్‌లో మరణం (24 జనవరి)"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Bold = most-asked dates: 1940 (PM), 1945 (lost to Attlee), 1953 (Nobel, Literature).",
+      "te": "బోల్డ్ = ఎక్కువగా అడిగే తేదీలు: 1940 (ప్రధాని), 1945 (అట్లీ చేతిలో ఓటమి), 1953 (నోబెల్, సాహిత్యం)."
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "NobelPrize.org — Winston Churchill, Nobel Prize in Literature 1953: facts",
+     "u": "https://www.nobelprize.org/prizes/literature/1953/churchill/facts/"
+    },
+    {
+     "t": "HISTORY.com — Winston Churchill born, November 30, 1874",
+     "u": "https://www.history.com/this-day-in-history/november-30/winston-churchill-born"
+    },
+    {
+     "t": "Britannica — Winston Churchill summary",
+     "u": "https://www.britannica.com/summary/Winston-Churchill"
+    },
+    {
+     "t": "Blenheim Palace — Sir Winston Churchill timeline",
+     "u": "https://www.blenheimpalace.com/churchill/"
+    }
+   ]
+  },
+  {
+   "id": "cwvictims",
+   "kind": "day",
+   "color": "#7a3b8f",
+   "icon": "shield",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tag": {
+    "en": "International day · 30 November",
+    "te": "అంతర్జాతీయ దినం · 30 నవంబర్"
+   },
+   "title": {
+    "en": "Day of Remembrance for All Victims of Chemical Warfare",
+    "te": "రసాయన యుద్ధ బాధితులందరి స్మారక దినం"
+   },
+   "line": {
+    "en": "A day to honour victims of chemical weapons and to recommit to the Chemical Weapons Convention (CWC) — the treaty that bans a whole class of weapons.",
+    "te": "రసాయన ఆయుధాల బాధితులను స్మరించి, రసాయన ఆయుధాల ఒప్పందం (CWC) పట్ల నిబద్ధతను పునరుద్ఘాటించే రోజు — ఒక మొత్తం ఆయుధ వర్గాన్నే నిషేధించిన ఒప్పందం అది."
+   },
+   "easy": [
+    {
+     "en": "Chemical weapons use poisonous chemicals to kill or injure people. The Chemical Weapons Convention (CWC) bans making, storing and using them. It entered into force on 29 April 1997, and the Organisation for the Prohibition of Chemical Weapons (OPCW) checks that countries obey it.",
+     "te": "రసాయన ఆయుధాలు విష రసాయనాలతో మనుషులను చంపుతాయి లేదా గాయపరుస్తాయి. రసాయన ఆయుధాల ఒప్పందం (CWC) వాటి తయారీ, నిల్వ, వినియోగాన్ని నిషేధిస్తుంది. ఇది 1997 ఏప్రిల్ 29న అమల్లోకి వచ్చింది; దేశాలు దీన్ని పాటిస్తున్నాయో లేదో రసాయన ఆయుధ నిషేధ సంస్థ (OPCW) పరిశీలిస్తుంది."
+    },
+    {
+     "en": "The Day was set up on 11 November 2005, at the 10th session of the Conference of the States Parties (CSP) to the CWC, on a proposal of OPCW Director-General Rogelio Pfirter. At first it was observed on 29 April (the CWC's birthday). In 2015 the 20th CSP moved it to 30 November, and 29 April became 'OPCW Day'.",
+     "te": "ఈ దినాన్ని 2005 నవంబర్ 11న CWC సభ్యదేశాల సదస్సు (CSP) 10వ సమావేశంలో, OPCW డైరెక్టర్ జనరల్ రొహేలియో ఫిర్టర్ ప్రతిపాదనతో ఏర్పాటు చేశారు. మొదట దీన్ని ఏప్రిల్ 29న (CWC అమల్లోకి వచ్చిన రోజు) పాటించేవారు. 2015లో 20వ CSP దీన్ని నవంబర్ 30కి మార్చింది; ఏప్రిల్ 29 'OPCW దినం'గా మారింది."
+    },
+    {
+     "en": "Today 193 States have committed to the CWC, and about 98% of the world's people live under its protection. The OPCW says 100% of the chemical weapons stockpiles declared by possessor States have been verifiably destroyed. No special theme has been announced for 2026.",
+     "te": "ప్రస్తుతం 193 దేశాలు CWCకి కట్టుబడి ఉన్నాయి; ప్రపంచ జనాభాలో సుమారు 98% దీని రక్షణలో ఉన్నారు. ఆయుధాలు కలిగిన దేశాలు ప్రకటించిన రసాయన ఆయుధ నిల్వల్లో 100% ధ్రువీకరించిన రీతిలో ధ్వంసమయ్యాయని OPCW చెబుతోంది. 2026కు ప్రత్యేక థీమ్ ప్రకటించలేదు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Observed on",
+      "te": "పాటించే రోజు"
+     },
+     {
+      "en": "30 November (or first day of the CSP's regular session)",
+      "te": "30 నవంబర్ (లేదా CSP సాధారణ సమావేశం తొలి రోజు)"
+     }
+    ],
+    [
+     {
+      "en": "Established",
+      "te": "ఏర్పాటు"
+     },
+     {
+      "en": "11 Nov 2005, 10th Conference of the States Parties to the CWC",
+      "te": "11 నవంబర్ 2005, CWC సభ్యదేశాల 10వ సదస్సు"
+     }
+    ],
+    [
+     {
+      "en": "Date changed",
+      "te": "తేదీ మార్పు"
+     },
+     {
+      "en": "2015 (20th CSP): from 29 April to 30 November",
+      "te": "2015 (20వ CSP): ఏప్రిల్ 29 నుంచి నవంబర్ 30కి"
+     }
+    ],
+    [
+     {
+      "en": "29 April now",
+      "te": "ఇప్పుడు ఏప్రిల్ 29"
+     },
+     {
+      "en": "'OPCW Day' — CWC entered into force on 29 April 1997",
+      "te": "'OPCW దినం' — CWC 1997 ఏప్రిల్ 29న అమల్లోకి"
+     }
+    ],
+    [
+     {
+      "en": "States in CWC",
+      "te": "CWCలో దేశాలు"
+     },
+     {
+      "en": "193 · ~98% of world population covered",
+      "te": "193 · ప్రపంచ జనాభాలో ~98% రక్షణ"
+     }
+    ],
+    [
+     {
+      "en": "Stockpiles",
+      "te": "నిల్వలు"
+     },
+     {
+      "en": "100% of declared stockpiles verifiably destroyed (OPCW)",
+      "te": "ప్రకటించిన నిల్వల్లో 100% ధ్రువీకృతంగా ధ్వంసం (OPCW)"
+     }
+    ],
+    [
+     {
+      "en": "2026 theme",
+      "te": "2026 థీమ్"
+     },
+     {
+      "en": "No theme announced",
+      "te": "థీమ్ ప్రకటించలేదు"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Disarmament treaties (look-alikes)",
+     "te": "లింక్ చెయిన్ · నిరాయుధీకరణ ఒప్పందాలు (పోలికలు)"
+    },
+    "l": [
+     {
+      "en": "CWC → chemical weapons; watchdog = OPCW (it has its own verification body)",
+      "te": "CWC → రసాయన ఆయుధాలు; పర్యవేక్షణ = OPCW (సొంత తనిఖీ సంస్థ ఉంది)"
+     },
+     {
+      "en": "BWC → biological weapons — a different treaty; do not mix it with CWC",
+      "te": "BWC → జీవ ఆయుధాలు — వేరే ఒప్పందం; CWCతో కలపకండి"
+     },
+     {
+      "en": "Two dates, two names: 29 April = OPCW Day; 30 November = Day of Remembrance",
+      "te": "రెండు తేదీలు, రెండు పేర్లు: ఏప్రిల్ 29 = OPCW దినం; నవంబర్ 30 = స్మారక దినం"
+     }
+    ]
+   },
+   "trap": {
+    "en": "The Remembrance Day was NOT always 30 November — from 2005 to 2015 it was 29 April. Since 2015, 29 April is 'OPCW Day' (the CWC came into force on 29 April 1997, not 1993).",
+    "te": "స్మారక దినం ఎప్పుడూ నవంబర్ 30 కాదు — 2005 నుంచి 2015 వరకు ఏప్రిల్ 29. 2015 నుంచి ఏప్రిల్ 29 'OPCW దినం' (CWC అమల్లోకి వచ్చింది 1997 ఏప్రిల్ 29న, 1993లో కాదు)."
+   },
+   "tip": {
+    "en": "'97 born, 05 remembered, 15 moved': CWC in force 1997 → Day created 2005 → moved to 30 Nov in 2015.",
+    "te": "'97లో పుట్టుక, 05లో స్మరణ, 15లో మార్పు': CWC 1997 → దినం 2005 → 2015లో నవంబర్ 30కి."
+   },
+   "mcq": {
+    "q": {
+     "en": "Consider the following statements about the Day of Remembrance for All Victims of Chemical Warfare:",
+     "te": "రసాయన యుద్ధ బాధితులందరి స్మారక దినానికి సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. It was established in 2005 at a Conference of the States Parties to the Chemical Weapons Convention.",
+      "te": "I. రసాయన ఆయుధాల ఒప్పంద సభ్యదేశాల సదస్సులో 2005లో దీన్ని ఏర్పాటు చేశారు."
+     },
+     {
+      "en": "II. It has been observed on 30 November ever since it was established.",
+      "te": "II. ఏర్పాటైనప్పటి నుంచి దీన్ని నవంబర్ 30నే పాటిస్తున్నారు."
+     },
+     {
+      "en": "III. 29 April, the date the CWC entered into force, is now observed as 'OPCW Day'.",
+      "te": "III. CWC అమల్లోకి వచ్చిన ఏప్రిల్ 29ను ఇప్పుడు 'OPCW దినం'గా పాటిస్తున్నారు."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 2,
+    "why": {
+     "en": "I and III are correct. II is wrong: until 2015 the Day was on 29 April; the 20th CSP moved it to 30 November.",
+     "te": "I, III సరైనవి. II తప్పు: 2015 వరకు ఈ దినం ఏప్రిల్ 29న; 20వ CSP దాన్ని నవంబర్ 30కి మార్చింది."
+    }
+   },
+   "pics": [
+    {
+     "type": "timeline",
+     "h": {
+      "en": "From treaty to Remembrance Day",
+      "te": "ఒప్పందం నుంచి స్మారక దినం వరకు"
+     },
+     "items": [
+      {
+       "y": "1997",
+       "t": {
+        "en": "CWC enters into force (29 April)",
+        "te": "CWC అమల్లోకి (29 ఏప్రిల్)"
+       },
+       "hl": 1
+      },
+      {
+       "y": "2005",
+       "t": {
+        "en": "Day created at 10th CSP (11 Nov) — observed on 29 April",
+        "te": "10వ CSPలో దినం ఏర్పాటు (11 నవంబర్) — ఏప్రిల్ 29న పాటింపు"
+       },
+       "hl": 1
+      },
+      {
+       "y": "2015",
+       "t": {
+        "en": "20th CSP moves it to 30 Nov; 29 April = OPCW Day",
+        "te": "20వ CSP దాన్ని 30 నవంబర్‌కు మార్చింది; 29 ఏప్రిల్ = OPCW దినం"
+       },
+       "hl": 1
+      },
+      {
+       "y": "Now",
+       "t": {
+        "en": "193 States in CWC; 100% declared stockpiles destroyed",
+        "te": "CWCలో 193 దేశాలు; ప్రకటించిన నిల్వలు 100% ధ్వంసం"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Notice the date swap: 29 April was the Remembrance Day till 2015; now it is OPCW Day.",
+      "te": "తేదీ మార్పు గమనించండి: 2015 వరకు ఏప్రిల్ 29 స్మారక దినం; ఇప్పుడు అది OPCW దినం."
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "OPCW — Day of Remembrance for All Victims of Chemical Warfare",
+     "u": "https://www.opcw.org/remembrance"
+    },
+    {
+     "t": "Wikipedia — Day of Remembrance for All Victims of Chemical Warfare (citing CSP-10 and CSP-20 reports)",
+     "u": "https://en.wikipedia.org/wiki/Day_of_Remembrance_for_All_Victims_of_Chemical_Warfare"
+    }
+   ]
+  },
+  {
+   "id": "sanchar",
+   "kind": "article",
+   "color": "#1f6f6a",
+   "icon": "shield",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "src": {
+    "en": "Mann Ki Baat (140th episode) · 29 Nov 2026 · India TV / Oneindia",
+    "te": "మన్ కీ బాత్ (140వ ఎపిసోడ్) · 29 నవంబర్ 2026 · ఇండియా టీవీ / వన్ఇండియా"
+   },
+   "tag": {
+    "en": "Explained · GS-III Internal security — Cyber crime (Group 2, Group 1)",
+    "te": "వివరణ · GS-III అంతర్గత భద్రత — సైబర్ నేరాలు (గ్రూప్ 2, గ్రూప్ 1)"
+   },
+   "title": {
+    "en": "Mann Ki Baat: Sanchar Saathi vs cyber fraud — a Nellore citizen's reports cut ~17,000 connections",
+    "te": "మన్ కీ బాత్: సంచార్ సాథీతో సైబర్ మోసాలకు అడ్డుకట్ట — నెల్లూరు వాసి ఫిర్యాదులతో ~17,000 కనెక్షన్లు రద్దు"
+   },
+   "line": {
+    "en": "Citizens reporting suspicious calls on Sanchar Saathi have helped prevent losses of over ₹5,000 crore — an example of people's participation in cyber security.",
+    "te": "అనుమానాస్పద కాల్స్‌ను పౌరులు సంచార్ సాథీలో నివేదించడం వల్ల ₹5,000 కోట్లకు పైగా నష్టం నివారించగలిగారు — సైబర్ భద్రతలో ప్రజా భాగస్వామ్యానికి ఉదాహరణ."
+   },
+   "easy": [
+    {
+     "en": "What is it? Sanchar Saathi is a portal and app of the Department of Telecommunications (DoT). One of its tools, 'Chakshu', lets anyone report a suspicious call, SMS or WhatsApp message — fake customer care, impersonation, phishing links, investment frauds, fake job or lottery offers. DoT checks the number and can disconnect it.",
+     "te": "ఏమిటి? సంచార్ సాథీ టెలికమ్యూనికేషన్ల శాఖ (DoT) పోర్టల్, యాప్. దానిలోని 'చక్షు' సదుపాయం ద్వారా ఎవరైనా అనుమానాస్పద కాల్, SMS, వాట్సాప్ సందేశాన్ని నివేదించవచ్చు — నకిలీ కస్టమర్ కేర్, ఇతరుల వేషంలో మోసం, ఫిషింగ్ లింకులు, పెట్టుబడి మోసాలు, నకిలీ ఉద్యోగ/లాటరీ ఆఫర్లు. DoT ఆ నంబర్‌ను పరిశీలించి రద్దు చేయగలదు."
+    },
+    {
+     "en": "Why in news? In the 140th Mann Ki Baat (29 Nov), the PM said Sanchar Saathi now links more than 1,600 institutions — banks, payment apps, telecom companies and police — has helped prevent losses of over ₹5,000 crore, and works in 23 languages. He praised Vivek Alhuri of Nellore (AP), who reported 900+ fraud numbers, leading to nearly 17,000 connections being cut.",
+     "te": "వార్తల్లో ఎందుకు? 140వ మన్ కీ బాత్ (29 నవంబర్)లో ప్రధాని చెప్పిన వివరాలు: సంచార్ సాథీకి ఇప్పుడు 1,600కు పైగా సంస్థలు — బ్యాంకులు, పేమెంట్ యాప్‌లు, టెలికాం సంస్థలు, పోలీసులు — అనుసంధానమయ్యాయి; ₹5,000 కోట్లకు పైగా నష్టం నివారించింది; 23 భాషల్లో పనిచేస్తుంది. 900కు పైగా మోసపు నంబర్లను నివేదించి దాదాపు 17,000 కనెక్షన్ల రద్దుకు కారణమైన నెల్లూరు (AP) వాసి వివేక్ అల్హూరిని ప్రశంసించారు."
+    },
+    {
+     "en": "How the system splits work: Chakshu is for SUSPECTED fraud where no money has been lost yet. If money has actually been lost, the case goes to the Indian Cyber Crime Coordination Centre (I4C) under the Ministry of Home Affairs. Earlier (Feb 2026, Rajya Sabha) DoT reported 39.43 lakh connections disconnected and 2.27 lakh handsets blacklisted using citizen reports.",
+     "te": "పని విభజన ఎలా? డబ్బు ఇంకా పోని, అనుమానిత మోసాలకే చక్షు. నిజంగా డబ్బు పోయిన కేసులు కేంద్ర హోం శాఖ పరిధిలోని ఇండియన్ సైబర్ క్రైమ్ కోఆర్డినేషన్ సెంటర్ (I4C)కు వెళ్తాయి. గతంలో (ఫిబ్రవరి 2026, రాజ్యసభ) పౌరుల నివేదికల ఆధారంగా 39.43 లక్షల కనెక్షన్లు రద్దు, 2.27 లక్షల హ్యాండ్‌సెట్లు బ్లాక్‌లిస్ట్ చేసినట్లు DoT తెలిపింది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Run by",
+      "te": "నిర్వహణ"
+     },
+     {
+      "en": "Department of Telecommunications (DoT), Ministry of Communications",
+      "te": "టెలికమ్యూనికేషన్ల శాఖ (DoT), కమ్యూనికేషన్ల మంత్రిత్వ శాఖ"
+     }
+    ],
+    [
+     {
+      "en": "Chakshu",
+      "te": "చక్షు"
+     },
+     {
+      "en": "Report suspected fraud calls/SMS/WhatsApp — no money lost yet",
+      "te": "అనుమానిత మోసపు కాల్/SMS/వాట్సాప్ నివేదన — డబ్బు ఇంకా పోనప్పుడు"
+     }
+    ],
+    [
+     {
+      "en": "Money already lost",
+      "te": "డబ్బు పోయినప్పుడు"
+     },
+     {
+      "en": "Indian Cyber Crime Coordination Centre (I4C), Ministry of Home Affairs",
+      "te": "ఇండియన్ సైబర్ క్రైమ్ కోఆర్డినేషన్ సెంటర్ (I4C), హోం శాఖ"
+     }
+    ],
+    [
+     {
+      "en": "Mann Ki Baat (29 Nov)",
+      "te": "మన్ కీ బాత్ (29 నవంబర్)"
+     },
+     {
+      "en": "1,600+ institutions linked · ₹5,000 crore+ losses prevented · 23 languages",
+      "te": "1,600+ సంస్థల అనుసంధానం · ₹5,000 కోట్లకు పైగా నష్టం నివారణ · 23 భాషలు"
+     }
+    ],
+    [
+     {
+      "en": "AP example",
+      "te": "AP ఉదాహరణ"
+     },
+     {
+      "en": "Vivek Alhuri, Nellore: 900+ numbers reported → ~17,000 connections cut",
+      "te": "వివేక్ అల్హూరి, నెల్లూరు: 900+ నంబర్ల నివేదన → ~17,000 కనెక్షన్లు రద్దు"
+     }
+    ],
+    [
+     {
+      "en": "Feb 2026 (Rajya Sabha)",
+      "te": "ఫిబ్రవరి 2026 (రాజ్యసభ)"
+     },
+     {
+      "en": "39.43 lakh connections cut · 2.27 lakh handsets blacklisted · 1.31 lakh SMS templates blocked",
+      "te": "39.43 లక్షల కనెక్షన్లు రద్దు · 2.27 లక్షల హ్యాండ్‌సెట్లు బ్లాక్‌లిస్ట్ · 1.31 లక్షల SMS టెంప్లేట్లు బ్లాక్"
+     }
+    ],
+    [
+     {
+      "en": "Digital Intelligence Platform",
+      "te": "డిజిటల్ ఇంటెలిజెన్స్ ప్లాట్‌ఫామ్"
+     },
+     {
+      "en": "Shares fraud data with banks, police, telecom firms (1,200+ bodies in Feb 2026)",
+      "te": "బ్యాంకులు, పోలీసులు, టెలికాం సంస్థలతో మోసాల సమాచారం పంచుకుంటుంది (ఫిబ్రవరి 2026లో 1,200+ సంస్థలు)"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Cyber security (Polity + Security)",
+     "te": "లింక్ చెయిన్ · సైబర్ భద్రత (పాలిటీ + భద్రత)"
+    },
+    "l": [
+     {
+      "en": "'Police' and 'Public order' are State List subjects — so cyber crimes are investigated by State police; I4C (MHA) only coordinates",
+      "te": "'పోలీస్', 'ప్రజా శాంతిభద్రతలు' రాష్ట్ర జాబితా అంశాలు — కాబట్టి సైబర్ నేరాలను రాష్ట్ర పోలీసులే దర్యాప్తు చేస్తారు; I4C (హోం శాఖ) సమన్వయం మాత్రమే"
+     },
+     {
+      "en": "Telecom (posts, telegraphs, telephones) is a Union List subject — that is why DoT can disconnect numbers",
+      "te": "టెలికాం (పోస్టులు, టెలిగ్రాఫ్‌లు, టెలిఫోన్లు) కేంద్ర జాబితా అంశం — అందుకే DoT నంబర్లను రద్దు చేయగలదు"
+     },
+     {
+      "en": "Same Mann Ki Baat: Mission Karmayogi, Fit India 'Sundays on Cycle' (100 editions), Bihar Museum ranked 9th in the world",
+      "te": "ఇదే మన్ కీ బాత్‌లో: మిషన్ కర్మయోగి, ఫిట్ ఇండియా 'సండేస్ ఆన్ సైకిల్' (100 ఎడిషన్లు), బిహార్ మ్యూజియం ప్రపంచంలో 9వ స్థానం"
+     }
+    ]
+   },
+   "trap": {
+    "en": "Chakshu ≠ complaint after money is lost. Chakshu (DoT) = suspected fraud, no loss; money lost → I4C under the Home Ministry. Sanchar Saathi is a DoT (Communications) platform, not an MHA one.",
+    "te": "చక్షు ≠ డబ్బు పోయాక ఫిర్యాదు. చక్షు (DoT) = అనుమానిత మోసం, నష్టం లేదు; డబ్బు పోతే → హోం శాఖ కింద I4C. సంచార్ సాథీ DoT (కమ్యూనికేషన్లు) వేదిక, హోం శాఖది కాదు."
+   },
+   "tip": {
+    "en": "'Chakshu = eye before the loss': Chakshu means 'eye' — it watches BEFORE money goes; after the loss, call in I4C.",
+    "te": "'చక్షు = నష్టానికి ముందే కన్ను': చక్షు అంటే 'కన్ను' — డబ్బు పోకముందే గమనిస్తుంది; పోయాక I4C."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to Sanchar Saathi and Chakshu, consider the following statements:",
+     "te": "సంచార్ సాథీ, చక్షుకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. Sanchar Saathi is a platform of the Department of Telecommunications.",
+      "te": "I. సంచార్ సాథీ టెలికమ్యూనికేషన్ల శాఖ వేదిక."
+     },
+     {
+      "en": "II. Chakshu is meant for reporting suspected fraud communication where no money has been lost.",
+      "te": "II. డబ్బు పోని అనుమానిత మోసపు సమాచారాన్ని నివేదించడానికే చక్షు."
+     },
+     {
+      "en": "III. Cases with actual financial loss are handled by I4C under the Ministry of Electronics and IT.",
+      "te": "III. నిజమైన ఆర్థిక నష్టం జరిగిన కేసులను ఎలక్ట్రానిక్స్, ఐటీ మంత్రిత్వ శాఖ కింది I4C చూస్తుంది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 0,
+    "why": {
+     "en": "I and II are correct. III is wrong: I4C is under the Ministry of Home Affairs, not MeitY.",
+     "te": "I, II సరైనవి. III తప్పు: I4C హోం శాఖ పరిధిలో ఉంది, MeitY కాదు."
+    }
+   },
+   "pics": [
+    {
+     "type": "compare",
+     "h": {
+      "en": "Where to report? Two doors",
+      "te": "ఎక్కడ నివేదించాలి? రెండు దారులు"
+     },
+     "a": {
+      "h": {
+       "en": "Chakshu (Sanchar Saathi, DoT)",
+       "te": "చక్షు (సంచార్ సాథీ, DoT)"
+      },
+      "l": [
+       {
+        "en": "Suspicious call / SMS / WhatsApp",
+        "te": "అనుమానాస్పద కాల్ / SMS / వాట్సాప్"
+       },
+       {
+        "en": "No money lost yet",
+        "te": "డబ్బు ఇంకా పోలేదు"
+       },
+       {
+        "en": "Result: number cut, handset blacklisted",
+        "te": "ఫలితం: నంబర్ రద్దు, హ్యాండ్‌సెట్ బ్లాక్‌లిస్ట్"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "I4C (Ministry of Home Affairs)",
+       "te": "I4C (హోం శాఖ)"
+      },
+      "l": [
+       {
+        "en": "Money already lost",
+        "te": "డబ్బు ఇప్పటికే పోయింది"
+       },
+       {
+        "en": "Crime case — police action",
+        "te": "నేర కేసు — పోలీసు చర్య"
+       },
+       {
+        "en": "Coordinates State police",
+        "te": "రాష్ట్ర పోలీసులతో సమన్వయం"
+       }
+      ]
+     }
+    },
+    {
+     "type": "map",
+     "h": {
+      "en": "AP in Mann Ki Baat: Nellore",
+      "te": "మన్ కీ బాత్‌లో AP: నెల్లూరు"
+     },
+     "view": "ap",
+     "hl": [
+      "Andhra Pradesh"
+     ],
+     "hlc": "#1f6f6a",
+     "pts": [
+      {
+       "ll": [
+        14.44,
+        79.99
+       ],
+       "t": {
+        "en": "Nellore: 900+ numbers reported",
+        "te": "నెల్లూరు: 900+ నంబర్ల నివేదన"
+       }
+      }
+     ],
+     "cap": {
+      "en": "One alert citizen's reports led to nearly 17,000 fake connections being disconnected.",
+      "te": "ఒక అప్రమత్త పౌరుడి నివేదికలతో దాదాపు 17,000 నకిలీ కనెక్షన్లు రద్దయ్యాయి."
+     },
+     "src": "cards/2026-11-30/map-sanchar-1-{m}.svg"
+    }
+   ],
+   "mains": {
+    "en": "Cyber fraud is a crime that crosses State boundaries while 'police' is a State subject. Discuss how platforms like Sanchar Saathi and I4C combine citizen participation with Centre–State coordination, and suggest further measures. (Group 1 Mains, 15 marks)",
+    "te": "సైబర్ మోసం రాష్ట్ర సరిహద్దులు దాటే నేరం కాగా 'పోలీస్' రాష్ట్ర అంశం. సంచార్ సాథీ, I4C వంటి వేదికలు పౌర భాగస్వామ్యాన్ని, కేంద్ర–రాష్ట్ర సమన్వయాన్ని ఎలా కలుపుతున్నాయో చర్చించి, మరిన్ని చర్యలు సూచించండి. (గ్రూప్ 1 మెయిన్స్, 15 మార్కులు)"
+   },
+   "refs": [
+    {
+     "t": "India TV — Mann Ki Baat 140th episode: drug abuse, Sanchar Saathi, Fit India, 29 Nov 2026",
+     "u": "https://www.indiatvnews.com/news/india/mann-ki-baat-140th-episode-2026-11-29-1060654"
+    },
+    {
+     "t": "Oneindia — Mann Ki Baat 140th episode highlights, 29 Nov 2026",
+     "u": "https://www.oneindia.com/india/mann-ki-baat-140th-episode-pm-modi-talks-drug-abuse-cyber-fraud-fitness-bihar-museum-and-more-8273459.html"
+    },
+    {
+     "t": "ANI (NewKerala) — Chakshu facility helps citizens report fraud calls, 39 lakh numbers disconnected (Rajya Sabha reply, 5 Feb 2026)",
+     "u": "https://www.newkerala.com/news/a/chakshu-facility-sanchar-saathi-enables-citizens-report-suspected-288.htm"
+    },
+    {
+     "t": "Angel One — Chakshu under Sanchar Saathi: 39.43 lakh mobiles disconnected, 6 Feb 2026",
+     "u": "https://www.angelone.in/news/economy/chakshu-under-sanchar-saathi-reports-fraud-39-43-lakh-mobiles-disconnected-over-1-000-crore-loss-prevented"
+    }
+   ]
+  },
+  {
+   "id": "karmayogi",
+   "kind": "article",
+   "color": "#a86b00",
+   "icon": "law",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "src": {
+    "en": "Mann Ki Baat (140th episode) · 29 Nov 2026 · PIB (2 Sep 2020)",
+    "te": "మన్ కీ బాత్ (140వ ఎపిసోడ్) · 29 నవంబర్ 2026 · PIB (2 సెప్టెంబర్ 2020)"
+   },
+   "tag": {
+    "en": "Explained · GS-II Governance — Civil services reform (Group 2, Group 1)",
+    "te": "వివరణ · GS-II పాలన — సివిల్ సర్వీసుల సంస్కరణ (గ్రూప్ 2, గ్రూప్ 1)"
+   },
+   "title": {
+    "en": "Mission Karmayogi: 7,000+ courses in 17 languages on iGOT — 'Nagarik Devo Bhava'",
+    "te": "మిషన్ కర్మయోగి: iGOTలో 17 భాషల్లో 7,000+ కోర్సులు — 'నాగరిక్ దేవో భవ'"
+   },
+   "line": {
+    "en": "Training government staff from Anganwadi workers to police on one online platform — the shift from 'rules-based' to 'roles-based' civil service.",
+    "te": "అంగన్‌వాడీ కార్యకర్తల నుంచి పోలీసుల వరకు ప్రభుత్వ సిబ్బందికి ఒకే ఆన్‌లైన్ వేదికపై శిక్షణ — 'నియమాల ఆధారిత' నుంచి 'పాత్ర ఆధారిత' సివిల్ సర్వీస్ వైపు మార్పు."
+   },
+   "easy": [
+    {
+     "en": "What is it? Mission Karmayogi is the National Programme for Civil Services Capacity Building (NPCSCB), approved by the Union Cabinet on 2 September 2020. 'Capacity building' simply means helping officials learn the skills their job needs — so that citizens get better service.",
+     "te": "ఏమిటి? మిషన్ కర్మయోగి అంటే సివిల్ సర్వీసుల సామర్థ్య నిర్మాణ జాతీయ కార్యక్రమం (NPCSCB); కేంద్ర కేబినెట్ 2020 సెప్టెంబర్ 2న ఆమోదించింది. 'సామర్థ్య నిర్మాణం' అంటే అధికారులు తమ ఉద్యోగానికి అవసరమైన నైపుణ్యాలు నేర్చుకునేలా సహాయం చేయడం — తద్వారా పౌరులకు మెరుగైన సేవ."
+    },
+    {
+     "en": "How does it work? Learning happens on the iGOT-Karmayogi platform (Integrated Government Online Training). Each post is described by a FRAC — Framework of Roles, Activities and Competencies — so training matches the ROLE of the officer, not just the rules. A not-for-profit Section 8 company (SPV) owns and runs the platform.",
+     "te": "ఎలా పనిచేస్తుంది? iGOT-కర్మయోగి (ఇంటిగ్రేటెడ్ గవర్నమెంట్ ఆన్‌లైన్ ట్రైనింగ్) వేదికపై శిక్షణ జరుగుతుంది. ప్రతి పోస్టును FRAC — పాత్రలు, కార్యకలాపాలు, సామర్థ్యాల చట్రం — ద్వారా నిర్వచిస్తారు; కాబట్టి శిక్షణ నియమాలకే కాదు, అధికారి పాత్రకు తగినట్లు ఉంటుంది. లాభాపేక్ష లేని సెక్షన్ 8 కంపెనీ (SPV) ఈ వేదికను నిర్వహిస్తుంది."
+    },
+    {
+     "en": "Why in news? In Mann Ki Baat (29 Nov) the PM said iGOT Karmayogi now has more than 7,000 courses in 17 Indian languages and over 1.75 crore course completions. Anganwadi workers, teachers, police, health and sanitation workers are learning AI, new technology and even Indian Sign Language — with 'Nagarik Devo Bhava' (the citizen is like God) as the guiding idea.",
+     "te": "వార్తల్లో ఎందుకు? మన్ కీ బాత్ (29 నవంబర్)లో ప్రధాని చెప్పారు: iGOT కర్మయోగిలో ఇప్పుడు 17 భారతీయ భాషల్లో 7,000కు పైగా కోర్సులు ఉన్నాయి; 1.75 కోట్లకు పైగా కోర్సులు పూర్తయ్యాయి. అంగన్‌వాడీ కార్యకర్తలు, ఉపాధ్యాయులు, పోలీసులు, ఆరోగ్య, పారిశుద్ధ్య సిబ్బంది AI, కొత్త సాంకేతికతలు, భారతీయ సంజ్ఞా భాష కూడా నేర్చుకుంటున్నారు — 'నాగరిక్ దేవో భవ' (పౌరుడే దేవుడు) మార్గదర్శక సూత్రం."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Approved",
+      "te": "ఆమోదం"
+     },
+     {
+      "en": "Union Cabinet, 2 September 2020",
+      "te": "కేంద్ర కేబినెట్, 2 సెప్టెంబర్ 2020"
+     }
+    ],
+    [
+     {
+      "en": "Full name",
+      "te": "పూర్తి పేరు"
+     },
+     {
+      "en": "National Programme for Civil Services Capacity Building (NPCSCB)",
+      "te": "సివిల్ సర్వీసుల సామర్థ్య నిర్మాణ జాతీయ కార్యక్రమం (NPCSCB)"
+     }
+    ],
+    [
+     {
+      "en": "Platform",
+      "te": "వేదిక"
+     },
+     {
+      "en": "iGOT-Karmayogi — 7,000+ courses, 17 languages, 1.75 crore+ completions (Nov 2026)",
+      "te": "iGOT-కర్మయోగి — 7,000+ కోర్సులు, 17 భాషలు, 1.75 కోట్లకు పైగా పూర్తి (నవంబర్ 2026)"
+     }
+    ],
+    [
+     {
+      "en": "Core idea",
+      "te": "మూల సూత్రం"
+     },
+     {
+      "en": "From 'rules-based' to 'roles-based' HR; FRACs",
+      "te": "'నియమాల ఆధారిత' నుంచి 'పాత్ర ఆధారిత' మానవ వనరుల నిర్వహణ; FRACలు"
+     }
+    ],
+    [
+     {
+      "en": "Bodies",
+      "te": "సంస్థలు"
+     },
+     {
+      "en": "PM's Public HR Council · Capacity Building Commission · SPV (Section 8, Companies Act 2013) · Coordination Unit under Cabinet Secretary",
+      "te": "ప్రధాని ప్రజా HR కౌన్సిల్ · సామర్థ్య నిర్మాణ కమిషన్ · SPV (సెక్షన్ 8, కంపెనీల చట్టం 2013) · కేబినెట్ కార్యదర్శి నేతృత్వంలో సమన్వయ విభాగం"
+     }
+    ],
+    [
+     {
+      "en": "Initial outlay",
+      "te": "ప్రారంభ వ్యయం"
+     },
+     {
+      "en": "₹510.86 crore, 2020-21 to 2024-25, for about 46 lakh Central employees",
+      "te": "₹510.86 కోట్లు, 2020-21 నుంచి 2024-25, సుమారు 46 లక్షల కేంద్ర ఉద్యోగుల కోసం"
+     }
+    ],
+    [
+     {
+      "en": "Guiding motto",
+      "te": "మార్గదర్శక సూత్రం"
+     },
+     {
+      "en": "'Nagarik Devo Bhava'",
+      "te": "'నాగరిక్ దేవో భవ'"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Civil services (Polity)",
+     "te": "లింక్ చెయిన్ · సివిల్ సర్వీసులు (పాలిటీ)"
+    },
+    "l": [
+     {
+      "en": "Part XIV of the Constitution — Services under the Union and the States (Articles 308–323)",
+      "te": "రాజ్యాంగంలోని XIV భాగం — కేంద్ర, రాష్ట్రాల కింది సేవలు (అధికరణలు 308–323)"
+     },
+     {
+      "en": "Article 312 — All-India Services; Article 315 — Public Service Commissions (UPSC, APPSC)",
+      "te": "అధికరణ 312 — అఖిల భారత సర్వీసులు; అధికరణ 315 — పబ్లిక్ సర్వీస్ కమిషన్లు (UPSC, APPSC)"
+     },
+     {
+      "en": "Same Mann Ki Baat: Sanchar Saathi (cyber fraud), Nasha Mukt Yuva Abhiyan (drug-free youth)",
+      "te": "ఇదే మన్ కీ బాత్‌లో: సంచార్ సాథీ (సైబర్ మోసాలు), నషా ముక్త్ యువ అభియాన్ (మత్తు రహిత యువత)"
+     }
+    ]
+   },
+   "trap": {
+    "en": "Mission Karmayogi is a training/capacity programme — it is NOT a recruitment scheme (recruitment = UPSC/APPSC/SSC). Approved in 2020 (not 2014). The ₹510.86 crore was for 46 lakh CENTRAL employees; the platform itself is meant to serve over 2 crore officials.",
+    "te": "మిషన్ కర్మయోగి శిక్షణ/సామర్థ్య కార్యక్రమం — నియామక పథకం కాదు (నియామకం = UPSC/APPSC/SSC). ఆమోదం 2020లో (2014లో కాదు). ₹510.86 కోట్లు 46 లక్షల కేంద్ర ఉద్యోగుల కోసం; వేదిక మాత్రం 2 కోట్లకు పైగా అధికారులకు సేవ చేయాలనే లక్ష్యం."
+   },
+   "tip": {
+    "en": "'Role, not Rule': Karmayogi trains you for your ROLE (FRAC), the Commission plans it, iGOT delivers it.",
+    "te": "'నియమం కాదు, పాత్ర': కర్మయోగి మీ పాత్ర (FRAC)కు శిక్షణ ఇస్తుంది; కమిషన్ ప్రణాళిక వేస్తుంది; iGOT అందిస్తుంది."
+   },
+   "mcq": {
+    "q": {
+     "en": "Which of the following statements about Mission Karmayogi is/are correct?",
+     "te": "మిషన్ కర్మయోగికి సంబంధించి కింది వాటిలో సరైనవి ఏవి?"
+    },
+    "st": [
+     {
+      "en": "I. It was approved by the Union Cabinet in 2020 as the National Programme for Civil Services Capacity Building.",
+      "te": "I. సివిల్ సర్వీసుల సామర్థ్య నిర్మాణ జాతీయ కార్యక్రమంగా 2020లో కేంద్ర కేబినెట్ దీన్ని ఆమోదించింది."
+     },
+     {
+      "en": "II. It seeks a shift from 'roles-based' to 'rules-based' HR management.",
+      "te": "II. 'పాత్ర ఆధారిత' నుంచి 'నియమాల ఆధారిత' మానవ వనరుల నిర్వహణకు మారడం దీని లక్ష్యం."
+     },
+     {
+      "en": "III. The iGOT-Karmayogi platform is owned by a not-for-profit Section 8 company.",
+      "te": "III. iGOT-కర్మయోగి వేదికను లాభాపేక్ష లేని సెక్షన్ 8 కంపెనీ నిర్వహిస్తుంది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     }
+    ],
+    "a": 3,
+    "why": {
+     "en": "I and III are correct. II reverses the idea: the shift is FROM rules-based TO roles-based.",
+     "te": "I, III సరైనవి. II తలకిందులు: మార్పు నియమాల ఆధారిత నుంచి పాత్ర ఆధారిత వైపు."
+    }
+   },
+   "pics": [
+    {
+     "type": "mindmap",
+     "h": {
+      "en": "Mission Karmayogi at a glance",
+      "te": "ఒక్క చూపులో మిషన్ కర్మయోగి"
+     },
+     "c": {
+      "en": "Mission Karmayogi (2020)",
+      "te": "మిషన్ కర్మయోగి (2020)"
+     },
+     "br": [
+      {
+       "t": {
+        "en": "Who guides",
+        "te": "మార్గదర్శనం"
+       },
+       "l": [
+        {
+         "en": "PM's Public HR Council",
+         "te": "ప్రధాని ప్రజా HR కౌన్సిల్"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Who plans",
+        "te": "ప్రణాళిక"
+       },
+       "l": [
+        {
+         "en": "Capacity Building Commission",
+         "te": "సామర్థ్య నిర్మాణ కమిషన్"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Who runs the platform",
+        "te": "వేదిక నిర్వహణ"
+       },
+       "l": [
+        {
+         "en": "SPV — Section 8 company",
+         "te": "SPV — సెక్షన్ 8 కంపెనీ"
+        },
+        {
+         "en": "iGOT-Karmayogi",
+         "te": "iGOT-కర్మయోగి"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Who coordinates",
+        "te": "సమన్వయం"
+       },
+       "l": [
+        {
+         "en": "Unit under Cabinet Secretary",
+         "te": "కేబినెట్ కార్యదర్శి విభాగం"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Key tool",
+        "te": "ముఖ్య సాధనం"
+       },
+       "l": [
+        {
+         "en": "FRAC: roles, activities, competencies",
+         "te": "FRAC: పాత్రలు, కార్యకలాపాలు, సామర్థ్యాలు"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Now (Nov 2026)",
+        "te": "ఇప్పుడు (నవంబర్ 2026)"
+       },
+       "l": [
+        {
+         "en": "7,000+ courses",
+         "te": "7,000+ కోర్సులు"
+        },
+        {
+         "en": "17 languages",
+         "te": "17 భాషలు"
+        },
+        {
+         "en": "1.75 crore+ completions",
+         "te": "1.75 కోట్లు+ పూర్తి"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "mains": {
+    "en": "'Civil service reform is less about rules and more about roles.' Examine this statement in the context of Mission Karmayogi and suggest how State governments like Andhra Pradesh can use it for frontline staff. (Group 1 Mains, 15 marks)",
+    "te": "'సివిల్ సర్వీస్ సంస్కరణ నియమాల గురించి కంటే పాత్రల గురించి ఎక్కువ.' మిషన్ కర్మయోగి సందర్భంలో ఈ వ్యాఖ్యను పరిశీలించి, ఆంధ్రప్రదేశ్ వంటి రాష్ట్రాలు క్షేత్రస్థాయి సిబ్బంది కోసం దీన్ని ఎలా ఉపయోగించుకోవచ్చో సూచించండి. (గ్రూప్ 1 మెయిన్స్, 15 మార్కులు)"
+   },
+   "refs": [
+    {
+     "t": "PIB — Cabinet approves Mission Karmayogi (NPCSCB), 2 Sep 2020",
+     "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1650633"
+    },
+    {
+     "t": "India TV — Mann Ki Baat 140th episode, 29 Nov 2026",
+     "u": "https://www.indiatvnews.com/news/india/mann-ki-baat-140th-episode-2026-11-29-1060654"
+    },
+    {
+     "t": "Pragativadi — Key takeaways from PM Modi's 140th Mann Ki Baat, 29 Nov 2026",
+     "u": "https://pragativadi.com/from-fighting-addiction-to-global-chocolate-exports-key-takeaways-from-pm-modis-140th-mann-ki-baat/"
+    }
+   ]
+  },
+  {
+   "id": "weo",
+   "kind": "article",
+   "color": "#2c5d63",
+   "icon": "leaf",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "src": {
+    "en": "The Hindu · Opinion · 28 Nov 2026; ThePrint / Business Standard · 19–20 Nov 2026",
+    "te": "ద హిందూ · అభిప్రాయం · 28 నవంబర్ 2026; ద ప్రింట్ / బిజినెస్ స్టాండర్డ్ · 19–20 నవంబర్ 2026"
+   },
+   "tag": {
+    "en": "Explained · GS-III Economy — Energy security (Group 2, Group 1)",
+    "te": "వివరణ · GS-III ఆర్థిక వ్యవస్థ — ఇంధన భద్రత (గ్రూప్ 2, గ్రూప్ 1)"
+   },
+   "title": {
+    "en": "IEA World Energy Outlook 2026: India's energy demand to grow 3 times faster than the world",
+    "te": "IEA వరల్డ్ ఎనర్జీ ఔట్‌లుక్ 2026: ప్రపంచం కంటే 3 రెట్లు వేగంగా భారత ఇంధన డిమాండ్"
+   },
+   "line": {
+    "en": "India imports about 40% of its energy (90% of crude oil) — the Strait of Hormuz crisis shows why energy security is now an economic and strategic issue.",
+    "te": "భారత్ తన ఇంధనంలో సుమారు 40% (ముడి చమురులో 90%) దిగుమతి చేసుకుంటోంది — ఇంధన భద్రత ఇప్పుడు ఆర్థిక, వ్యూహాత్మక అంశమని హోర్ముజ్ జలసంధి సంక్షోభం చూపుతోంది."
+   },
+   "easy": [
+    {
+     "en": "What is it? The World Energy Outlook (WEO) is the yearly flagship report of the International Energy Agency (IEA). The IEA was founded in 1974 after the 1973–74 oil crisis and is hosted at the OECD in Paris. India is not a full member — it is in the IEA's 'Association' programme. WEO 2026 came out on 19 November.",
+     "te": "ఏమిటి? వరల్డ్ ఎనర్జీ ఔట్‌లుక్ (WEO) అంతర్జాతీయ ఇంధన సంస్థ (IEA) ప్రతి సంవత్సరం విడుదల చేసే ప్రధాన నివేదిక. 1973–74 చమురు సంక్షోభం తర్వాత 1974లో IEA ఏర్పడింది; పారిస్‌లోని OECD వద్ద ఉంది. భారత్ పూర్తి సభ్యదేశం కాదు — IEA 'అసోసియేషన్' కార్యక్రమంలో ఉంది. WEO 2026 నవంబర్ 19న విడుదలైంది."
+    },
+    {
+     "en": "What does it say about India? Under the Stated Policies Scenario (STEPS), India's energy demand grows 2.5% a year till 2035 — about three times the world rate — driven by 12,000+ new cars a day and about 200 million more air conditioners. Electricity generation rises from 2,114 TWh (2025) to 3,585 TWh (2035), and the share of non-fossil sources (renewables + nuclear) from about 28% to 51%.",
+     "te": "భారత్ గురించి ఏం చెప్పింది? ప్రస్తుత విధానాల దృశ్యం (STEPS) ప్రకారం 2035 వరకు భారత ఇంధన డిమాండ్ ఏటా 2.5% పెరుగుతుంది — ప్రపంచ రేటుకు సుమారు మూడు రెట్లు; కారణం రోజుకు 12,000కు పైగా కొత్త కార్లు, సుమారు 20 కోట్ల అదనపు ఏసీలు. విద్యుత్ ఉత్పత్తి 2,114 TWh (2025) నుంచి 3,585 TWh (2035)కు; శిలాజేతర వనరుల (పునరుత్పాదక + అణు) వాటా సుమారు 28% నుంచి 51%కు పెరుగుతుంది."
+    },
+    {
+     "en": "Why it matters: India imports about 40% of its energy — 90% of crude oil and 50% of natural gas — and domestic crude output may fall nearly 20% by 2035. About half of households' LPG cylinders depend on supplies through the Strait of Hormuz, and LPG imports fell over 50% in the first two months of the crisis. Good news: India reached 50% non-fossil installed power capacity in 2025, five years early.",
+     "te": "ఎందుకు ముఖ్యం: భారత్ తన ఇంధనంలో సుమారు 40% — ముడి చమురులో 90%, సహజ వాయువులో 50% — దిగుమతి చేసుకుంటోంది; 2035 నాటికి దేశీయ ముడి చమురు ఉత్పత్తి దాదాపు 20% తగ్గవచ్చు. ఇళ్లలోని LPG సిలిండర్లలో సగం హోర్ముజ్ జలసంధి గుండా వచ్చే సరఫరాలపై ఆధారపడతాయి; సంక్షోభం తొలి రెండు నెలల్లో LPG దిగుమతులు 50%కు పైగా పడిపోయాయి. శుభవార్త: 2025లోనే భారత్ 50% శిలాజేతర స్థాపిత విద్యుత్ సామర్థ్యాన్ని చేరుకుంది — ఐదేళ్లు ముందుగానే."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Report",
+      "te": "నివేదిక"
+     },
+     {
+      "en": "World Energy Outlook 2026 — International Energy Agency (IEA), released 19 Nov 2026",
+      "te": "వరల్డ్ ఎనర్జీ ఔట్‌లుక్ 2026 — అంతర్జాతీయ ఇంధన సంస్థ (IEA), 19 నవంబర్ 2026 విడుదల"
+     }
+    ],
+    [
+     {
+      "en": "India's demand",
+      "te": "భారత డిమాండ్"
+     },
+     {
+      "en": "+2.5% a year to 2035 (STEPS) — about 3× global rate",
+      "te": "2035 వరకు ఏటా +2.5% (STEPS) — ప్రపంచ రేటుకు సుమారు 3 రెట్లు"
+     }
+    ],
+    [
+     {
+      "en": "Import dependence",
+      "te": "దిగుమతులపై ఆధారం"
+     },
+     {
+      "en": "~40% of total energy · 90% of crude · 50% of gas",
+      "te": "మొత్తం ఇంధనంలో ~40% · ముడి చమురు 90% · గ్యాస్ 50%"
+     }
+    ],
+    [
+     {
+      "en": "Non-fossil electricity",
+      "te": "శిలాజేతర విద్యుత్"
+     },
+     {
+      "en": "~28% (2025) → 51% (2035) of generation",
+      "te": "ఉత్పత్తిలో ~28% (2025) → 51% (2035)"
+     }
+    ],
+    [
+     {
+      "en": "Refining",
+      "te": "శుద్ధి సామర్థ్యం"
+     },
+     {
+      "en": "~6 million barrels/day (2025) — 4th largest by capacity",
+      "te": "రోజుకు ~60 లక్షల బ్యారెళ్లు (2025) — సామర్థ్యంలో 4వ స్థానం"
+     }
+    ],
+    [
+     {
+      "en": "Domestic crude",
+      "te": "దేశీయ ముడి చమురు"
+     },
+     {
+      "en": "Output may fall nearly 20% by 2035",
+      "te": "2035 నాటికి ఉత్పత్తి దాదాపు 20% తగ్గవచ్చు"
+     }
+    ],
+    [
+     {
+      "en": "IEA",
+      "te": "IEA"
+     },
+     {
+      "en": "Founded 1974 (after 1973–74 oil crisis), hosted at OECD, Paris; India = Association country",
+      "te": "1974లో స్థాపన (1973–74 చమురు సంక్షోభం తర్వాత), పారిస్‌లోని OECD వద్ద; భారత్ = అసోసియేషన్ దేశం"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Energy security (Economy + Geography)",
+     "te": "లింక్ చెయిన్ · ఇంధన భద్రత (ఆర్థికం + భూగోళం)"
+    },
+    "l": [
+     {
+      "en": "Strait of Hormuz — links the Persian Gulf to the Gulf of Oman; a key chokepoint for Gulf oil and LNG",
+      "te": "హోర్ముజ్ జలసంధి — పర్షియన్ గల్ఫ్‌ను గల్ఫ్ ఆఫ్ ఒమన్‌తో కలుపుతుంది; గల్ఫ్ చమురు, LNGకి కీలక ఇరుకు మార్గం"
+     },
+     {
+      "en": "India met its target of 50% non-fossil installed capacity in 2025 — the target year was 2030",
+      "te": "50% శిలాజేతర స్థాపిత సామర్థ్య లక్ష్యాన్ని భారత్ 2025లోనే చేరుకుంది — లక్ష్య సంవత్సరం 2030"
+     },
+     {
+      "en": "Look-alike reports: WEO = IEA; Emissions Gap Report = UNEP; Assessment Reports = IPCC",
+      "te": "పోలిన నివేదికలు: WEO = IEA; ఎమిషన్స్ గ్యాప్ రిపోర్ట్ = UNEP; అసెస్‌మెంట్ రిపోర్ట్స్ = IPCC"
+     },
+     {
+      "en": "AP link: AP's coastline hosts major port and refinery hubs, so import routes and LPG supply chains matter locally too",
+      "te": "AP లింక్: AP తీరంలో ప్రధాన ఓడరేవులు, శుద్ధి కేంద్రాలు ఉన్నాయి — దిగుమతి మార్గాలు, LPG సరఫరా గొలుసులు స్థానికంగానూ ముఖ్యమే"
+     }
+    ]
+   },
+   "trap": {
+    "en": "The World Energy Outlook is by the IEA (Paris), not OPEC, IRENA or the World Bank. India is an IEA 'Association' country, not a full member. And 51% is the NON-fossil share of electricity GENERATION in 2035 (STEPS); the 50% already achieved in 2025 is installed CAPACITY.",
+    "te": "వరల్డ్ ఎనర్జీ ఔట్‌లుక్ IEA (పారిస్)ది — OPEC, IRENA, ప్రపంచ బ్యాంకుది కాదు. భారత్ IEA 'అసోసియేషన్' దేశం, పూర్తి సభ్యదేశం కాదు. 51% అంటే 2035లో విద్యుత్ 'ఉత్పత్తి'లో శిలాజేతర వాటా (STEPS); 2025లో సాధించిన 50% స్థాపిత 'సామర్థ్యం'."
+   },
+   "tip": {
+    "en": "'40-90-50': India imports 40% of energy, 90% of crude, 50% of gas.",
+    "te": "'40-90-50': భారత్ ఇంధనంలో 40%, ముడి చమురులో 90%, గ్యాస్‌లో 50% దిగుమతి."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to the World Energy Outlook 2026, consider the following statements:",
+     "te": "వరల్డ్ ఎనర్జీ ఔట్‌లుక్ 2026కు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. It is published by the International Energy Agency, which was founded after the 1973–74 oil crisis.",
+      "te": "I. దీన్ని 1973–74 చమురు సంక్షోభం తర్వాత ఏర్పడిన అంతర్జాతీయ ఇంధన సంస్థ ప్రచురిస్తుంది."
+     },
+     {
+      "en": "II. It projects India's energy demand to grow about three times faster than the global rate till 2035.",
+      "te": "II. 2035 వరకు భారత ఇంధన డిమాండ్ ప్రపంచ రేటుకు సుమారు మూడు రెట్లు వేగంగా పెరుగుతుందని అంచనా వేసింది."
+     },
+     {
+      "en": "III. India is a full member of the International Energy Agency.",
+      "te": "III. భారత్ అంతర్జాతీయ ఇంధన సంస్థలో పూర్తి సభ్యదేశం."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "I and II are correct. III is wrong: India is part of the IEA's Association programme, not a full member.",
+     "te": "I, II సరైనవి. III తప్పు: భారత్ IEA అసోసియేషన్ కార్యక్రమంలో ఉంది, పూర్తి సభ్యదేశం కాదు."
+    }
+   },
+   "pics": [
+    {
+     "type": "bars",
+     "h": {
+      "en": "Non-fossil share of India's electricity generation (STEPS)",
+      "te": "భారత విద్యుత్ ఉత్పత్తిలో శిలాజేతర వాటా (STEPS)"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "2025",
+        "te": "2025"
+       },
+       "v": 28,
+       "vl": "~28%"
+      },
+      {
+       "t": {
+        "en": "2035",
+        "te": "2035"
+       },
+       "v": 51,
+       "vl": "51%"
+      }
+     ],
+     "cap": {
+      "en": "Generation grows from 2,114 TWh to 3,585 TWh in the same period — so coal still matters, but its share falls.",
+      "te": "ఇదే కాలంలో ఉత్పత్తి 2,114 TWh నుంచి 3,585 TWhకు — బొగ్గు ముఖ్యమే, కానీ దాని వాటా తగ్గుతుంది."
+     }
+    },
+    {
+     "type": "map",
+     "h": {
+      "en": "Why Hormuz matters to India",
+      "te": "భారత్‌కు హోర్ముజ్ ఎందుకు ముఖ్యం"
+     },
+     "view": [
+      45,
+      5,
+      90,
+      35
+     ],
+     "ctry": [
+      "Iran",
+      "Oman"
+     ],
+     "pts": [
+      {
+       "ll": [
+        26.57,
+        56.25
+       ],
+       "t": {
+        "en": "Strait of Hormuz",
+        "te": "హోర్ముజ్ జలసంధి"
+       },
+       "a": "l"
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        27.0,
+        51.0
+       ],
+       "t": {
+        "en": "Persian Gulf",
+        "te": "పర్షియన్ గల్ఫ్"
+       }
+      },
+      {
+       "ll": [
+        15.0,
+        64.0
+       ],
+       "t": {
+        "en": "Arabian Sea",
+        "te": "అరేబియా సముద్రం"
+       }
+      }
+     ],
+     "lines": [
+      {
+       "ll": [
+        [
+         26.3,
+         56.6
+        ],
+        [
+         19.0,
+         72.8
+        ]
+       ],
+       "dash": 1,
+       "arrow": 1
+      }
+     ],
+     "cap": {
+      "en": "About half of Indian households' LPG cylinders depend on supplies passing through this strait (IEA).",
+      "te": "భారత ఇళ్లలోని LPG సిలిండర్లలో సుమారు సగం ఈ జలసంధి గుండా వచ్చే సరఫరాలపై ఆధారం (IEA)."
+     },
+     "src": "cards/2026-11-30/map-weo-1-{m}.svg"
+    }
+   ],
+   "mains": {
+    "en": "The World Energy Outlook 2026 shows India's energy demand rising fastest among major economies while import dependence remains high. Discuss the challenges this poses for India's energy security and suggest a strategy balancing growth, affordability and the clean-energy transition. (Group 1 Mains, 15 marks)",
+    "te": "ప్రధాన ఆర్థిక వ్యవస్థల్లో భారత ఇంధన డిమాండ్ అత్యంత వేగంగా పెరుగుతుండగా దిగుమతులపై ఆధారం ఎక్కువగానే ఉందని వరల్డ్ ఎనర్జీ ఔట్‌లుక్ 2026 చూపుతోంది. ఇది భారత ఇంధన భద్రతకు తెచ్చే సవాళ్లను చర్చించి, వృద్ధి, అందుబాటు ధర, స్వచ్ఛ ఇంధన పరివర్తనను సమతుల్యం చేసే వ్యూహాన్ని సూచించండి. (గ్రూప్ 1 మెయిన్స్, 15 మార్కులు)"
+   },
+   "refs": [
+    {
+     "t": "ThePrint — India's energy demand to grow three times faster than global average: IEA Energy Outlook 2026, 19 Nov 2026",
+     "u": "https://theprint.in/economy/indias-energy-demand-to-grow-three-times-faster-than-global-average-iea-energy-outlook-2026/3103396/"
+    },
+    {
+     "t": "Business Standard — India's energy demand to grow 3 times faster than global average: IEA, 20 Nov 2026",
+     "u": "https://www.business-standard.com/amp/india-news/india-s-energy-demand-to-grow-3-times-faster-than-global-average-iea-126112000495_1.html"
+    },
+    {
+     "t": "IEA — History of the IEA",
+     "u": "https://www.iea.org/about/history"
+    },
+    {
+     "t": "KPIAS — APPSC current affairs 28 Nov 2026 (The Hindu opinion on WEO 2026, cross-check)",
+     "u": "https://kpiasacademy.com/appsc-current-affairs-november-28th-2026/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "topic": "churchill",
+   "q": {
+    "en": "Consider the following statements about Winston Churchill's political career:",
+    "te": "విన్‌స్టన్ చర్చిల్ రాజకీయ జీవితానికి సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. He entered Parliament in 1900 as a Liberal and later joined the Conservatives in 1904.",
+     "te": "I. 1900లో లిబరల్‌గా పార్లమెంట్‌లో ప్రవేశించి, 1904లో కన్జర్వేటివ్‌లలో చేరారు."
+    },
+    {
+     "en": "II. He became Prime Minister in May 1940, replacing Neville Chamberlain.",
+     "te": "II. 1940 మేలో నెవిల్ చాంబర్లేన్ స్థానంలో ప్రధానమంత్రి అయ్యారు."
+    },
+    {
+     "en": "III. He served a second term as Prime Minister from 1951 to 1955.",
+     "te": "III. 1951 నుంచి 1955 వరకు రెండోసారి ప్రధానిగా పనిచేశారు."
+    },
+    {
+     "en": "IV. He was knighted in 1953, the same year he won the Nobel Prize.",
+     "te": "IV. నోబెల్ పొందిన 1953లోనే ఆయనకు నైట్‌హుడ్ లభించింది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "II, III and IV are correct. I reverses the parties: he was elected a Conservative in 1900 and joined the Liberals in 1904 (returning to the Conservatives in 1924).",
+    "te": "II, III, IV సరైనవి. I లో పార్టీలు తారుమారు: 1900లో కన్జర్వేటివ్‌గా ఎన్నికై, 1904లో లిబరల్‌లలో చేరారు (1924లో మళ్లీ కన్జర్వేటివ్‌లకు)."
+   }
+  },
+  {
+   "topic": "churchill",
+   "q": {
+    "en": "Match List-I (event) with List-II (year) and select the correct code:",
+    "te": "జాబితా-I (సంఘటన)ను జాబితా-II (సంవత్సరం)తో జతపరచి సరైన కోడ్ ఎంచుకోండి:"
+   },
+   "st": [
+    {
+     "en": "List-I: A. Churchill becomes First Lord of the Admiralty",
+     "te": "జాబితా-I: A. చర్చిల్ ఫస్ట్ లార్డ్ ఆఫ్ ది అడ్మిరాల్టీ"
+    },
+    {
+     "en": "B. Gallipoli campaign failure",
+     "te": "B. గల్లిపోలి దాడి వైఫల్యం"
+    },
+    {
+     "en": "C. Churchill's party loses to Attlee's Labour",
+     "te": "C. అట్లీ లేబర్ పార్టీ చేతిలో ఓటమి"
+    },
+    {
+     "en": "D. Nobel Prize in Literature",
+     "te": "D. సాహిత్యంలో నోబెల్"
+    },
+    {
+     "en": "List-II: 1. 1945",
+     "te": "జాబితా-II: 1. 1945"
+    },
+    {
+     "en": "2. 1911",
+     "te": "2. 1911"
+    },
+    {
+     "en": "3. 1953",
+     "te": "3. 1953"
+    },
+    {
+     "en": "4. 1915",
+     "te": "4. 1915"
+    }
+   ],
+   "o": [
+    {
+     "en": "A-2, B-4, C-1, D-3",
+     "te": "A-2, B-4, C-1, D-3"
+    },
+    {
+     "en": "A-4, B-2, C-1, D-3",
+     "te": "A-4, B-2, C-1, D-3"
+    },
+    {
+     "en": "A-2, B-4, C-3, D-1",
+     "te": "A-2, B-4, C-3, D-1"
+    },
+    {
+     "en": "A-2, B-1, C-4, D-3",
+     "te": "A-2, B-1, C-4, D-3"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "A-2 (Admiralty 1911), B-4 (Gallipoli 1915), C-1 (lost to Attlee 1945), D-3 (Nobel 1953). Trap: option b swaps 1911 and 1915.",
+    "te": "A-2 (అడ్మిరాల్టీ 1911), B-4 (గల్లిపోలి 1915), C-1 (అట్లీ చేతిలో ఓటమి 1945), D-3 (నోబెల్ 1953). ఉచ్చు: b ఆప్షన్‌లో 1911, 1915 తారుమారు."
+   }
+  },
+  {
+   "topic": "cwvictims",
+   "q": {
+    "en": "Which of the following statements is/are INCORRECT?",
+    "te": "కింది వాటిలో తప్పు వాక్యం/వాక్యాలు ఏవి?"
+   },
+   "st": [
+    {
+     "en": "I. The Chemical Weapons Convention entered into force on 29 April 1997.",
+     "te": "I. రసాయన ఆయుధాల ఒప్పందం 1997 ఏప్రిల్ 29న అమల్లోకి వచ్చింది."
+    },
+    {
+     "en": "II. The Day of Remembrance for All Victims of Chemical Warfare was proposed by OPCW Director-General Rogelio Pfirter.",
+     "te": "II. రసాయన యుద్ధ బాధితుల స్మారక దినాన్ని OPCW డైరెక్టర్ జనరల్ రొహేలియో ఫిర్టర్ ప్రతిపాదించారు."
+    },
+    {
+     "en": "III. Since 2015, 30 November is observed as 'OPCW Day'.",
+     "te": "III. 2015 నుంచి నవంబర్ 30ను 'OPCW దినం'గా పాటిస్తున్నారు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "II only",
+     "te": "II మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "III only",
+     "te": "III మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "Only III is incorrect: 30 November is the Day of Remembrance; 'OPCW Day' is 29 April, the date the CWC came into force.",
+    "te": "III మాత్రమే తప్పు: నవంబర్ 30 స్మారక దినం; 'OPCW దినం' ఏప్రిల్ 29 — CWC అమల్లోకి వచ్చిన రోజు."
+   }
+  },
+  {
+   "topic": "cwvictims",
+   "q": {
+    "en": "Consider the following statements about the Chemical Weapons Convention (CWC) and the OPCW:",
+    "te": "రసాయన ఆయుధాల ఒప్పందం (CWC), OPCWకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. 193 States have committed to the Convention.",
+     "te": "I. 193 దేశాలు ఈ ఒప్పందానికి కట్టుబడ్డాయి."
+    },
+    {
+     "en": "II. About 98% of the world's population lives under the protection of the Convention.",
+     "te": "II. ప్రపంచ జనాభాలో సుమారు 98% ఈ ఒప్పందం రక్షణలో ఉన్నారు."
+    },
+    {
+     "en": "III. The CWC deals with both chemical and biological weapons.",
+     "te": "III. CWC రసాయన, జీవ ఆయుధాలు రెండింటినీ కవర్ చేస్తుంది."
+    },
+    {
+     "en": "IV. The OPCW reports that all chemical weapons stockpiles declared by possessor States have been verifiably destroyed.",
+     "te": "IV. ఆయుధాలు కలిగిన దేశాలు ప్రకటించిన రసాయన ఆయుధ నిల్వలన్నీ ధ్రువీకృతంగా ధ్వంసమయ్యాయని OPCW చెబుతోంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "I, II and IV are correct. III is wrong: biological weapons come under a separate treaty, the BWC; the CWC is only for chemical weapons.",
+    "te": "I, II, IV సరైనవి. III తప్పు: జీవ ఆయుధాలు వేరే ఒప్పందం BWC కిందకు వస్తాయి; CWC రసాయన ఆయుధాలకే."
+   }
+  },
+  {
+   "topic": "sanchar",
+   "q": {
+    "en": "A person receives a call from someone pretending to be a bank officer asking for an OTP, but has NOT lost any money. Which of the following is the most appropriate action as per the system described in the news?",
+    "te": "బ్యాంకు అధికారినని చెప్పుకుంటూ ఒకరు OTP అడిగారు; కానీ డబ్బు ఏమీ పోలేదు. వార్తల్లో వివరించిన వ్యవస్థ ప్రకారం అత్యంత సరైన చర్య ఏది?"
+   },
+   "o": [
+    {
+     "en": "File a financial loss complaint with I4C under the Ministry of Home Affairs",
+     "te": "హోం శాఖ కింది I4Cలో ఆర్థిక నష్టం ఫిర్యాదు"
+    },
+    {
+     "en": "Report the number on Chakshu in the Sanchar Saathi portal/app",
+     "te": "సంచార్ సాథీ పోర్టల్/యాప్‌లోని చక్షులో నంబర్‌ను నివేదించడం"
+    },
+    {
+     "en": "Approach the Election Commission of India",
+     "te": "భారత ఎన్నికల సంఘాన్ని ఆశ్రయించడం"
+    },
+    {
+     "en": "Report it to the Reserve Bank's Ombudsman only",
+     "te": "రిజర్వ్ బ్యాంక్ అంబుడ్స్‌మన్‌కు మాత్రమే నివేదించడం"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Chakshu (DoT) is for suspected fraud where no money is lost; option a fits only when money has actually been lost. Options c and d are unrelated bodies.",
+    "te": "డబ్బు పోని అనుమానిత మోసాలకు చక్షు (DoT); a ఆప్షన్ డబ్బు నిజంగా పోయినప్పుడే సరిపోతుంది. c, d సంబంధం లేని సంస్థలు."
+   }
+  },
+  {
+   "topic": "sanchar",
+   "q": {
+    "en": "With reference to the 140th Mann Ki Baat (29 Nov 2026), consider the following statements about Sanchar Saathi:",
+    "te": "140వ మన్ కీ బాత్ (29 నవంబర్ 2026)కు సంబంధించి సంచార్ సాథీపై కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. More than 1,600 institutions including banks, payment apps, telecom companies and police are connected to it.",
+     "te": "I. బ్యాంకులు, పేమెంట్ యాప్‌లు, టెలికాం సంస్థలు, పోలీసులతో సహా 1,600కు పైగా సంస్థలు దీనికి అనుసంధానమయ్యాయి."
+    },
+    {
+     "en": "II. It has helped prevent potential losses of more than ₹5,000 crore.",
+     "te": "II. ₹5,000 కోట్లకు పైగా సంభావ్య నష్టాన్ని నివారించడంలో సహాయపడింది."
+    },
+    {
+     "en": "III. A citizen from Nellore reported over 900 suspected numbers, leading to nearly 17,000 connections being disconnected.",
+     "te": "III. నెల్లూరుకు చెందిన ఒక పౌరుడు 900కు పైగా అనుమానిత నంబర్లను నివేదించడంతో దాదాపు 17,000 కనెక్షన్లు రద్దయ్యాయి."
+    },
+    {
+     "en": "IV. The Sanchar Saathi app is available only in English and Hindi.",
+     "te": "IV. సంచార్ సాథీ యాప్ ఇంగ్లీష్, హిందీలో మాత్రమే అందుబాటులో ఉంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "I, II and III are correct. IV is wrong: the PM said the app works in 23 languages.",
+    "te": "I, II, III సరైనవి. IV తప్పు: యాప్ 23 భాషల్లో పనిచేస్తుందని ప్రధాని చెప్పారు."
+   }
+  },
+  {
+   "topic": "karmayogi",
+   "q": {
+    "en": "Consider the following statements about Mission Karmayogi:",
+    "te": "మిషన్ కర్మయోగికి సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. It is a recruitment scheme to fill vacancies in Central government departments.",
+     "te": "I. కేంద్ర ప్రభుత్వ శాఖల్లో ఖాళీల భర్తీకి ఉద్దేశించిన నియామక పథకం ఇది."
+    },
+    {
+     "en": "II. FRAC stands for Framework of Roles, Activities and Competencies.",
+     "te": "II. FRAC అంటే పాత్రలు, కార్యకలాపాలు, సామర్థ్యాల చట్రం."
+    },
+    {
+     "en": "III. A Capacity Building Commission is part of its institutional framework.",
+     "te": "III. దీని సంస్థాగత చట్రంలో సామర్థ్య నిర్మాణ కమిషన్ ఒక భాగం."
+    },
+    {
+     "en": "IV. A coordination unit headed by the Cabinet Secretary is part of the framework.",
+     "te": "IV. కేబినెట్ కార్యదర్శి నేతృత్వంలోని సమన్వయ విభాగం కూడా ఈ చట్రంలో భాగం."
+    }
+   ],
+   "o": [
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "II, III and IV are correct. I is wrong: Mission Karmayogi trains existing staff (capacity building); recruitment is done by bodies like UPSC, APPSC, SSC.",
+    "te": "II, III, IV సరైనవి. I తప్పు: మిషన్ కర్మయోగి ఉన్న సిబ్బందికి శిక్షణ (సామర్థ్య నిర్మాణం); నియామకాలు UPSC, APPSC, SSC వంటి సంస్థలు చేస్తాయి."
+   }
+  },
+  {
+   "topic": "karmayogi",
+   "q": {
+    "en": "With reference to the iGOT-Karmayogi platform as mentioned in Mann Ki Baat (29 Nov 2026), which of the following statements is/are correct?",
+    "te": "మన్ కీ బాత్ (29 నవంబర్ 2026)లో ప్రస్తావించిన iGOT-కర్మయోగి వేదికకు సంబంధించి కింది వాటిలో సరైనవి ఏవి?"
+   },
+   "st": [
+    {
+     "en": "I. It offers more than 7,000 courses in 17 Indian languages.",
+     "te": "I. 17 భారతీయ భాషల్లో 7,000కు పైగా కోర్సులు అందిస్తుంది."
+    },
+    {
+     "en": "II. Only IAS and IPS officers can use it.",
+     "te": "II. IAS, IPS అధికారులు మాత్రమే దీన్ని వాడగలరు."
+    },
+    {
+     "en": "III. Frontline workers are learning AI and Indian Sign Language on it.",
+     "te": "III. క్షేత్రస్థాయి సిబ్బంది దీనిపై AI, భారతీయ సంజ్ఞా భాష నేర్చుకుంటున్నారు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "I and III are correct. II is wrong: Anganwadi workers, teachers, police, health and sanitation workers are all learning on it.",
+    "te": "I, III సరైనవి. II తప్పు: అంగన్‌వాడీ కార్యకర్తలు, ఉపాధ్యాయులు, పోలీసులు, ఆరోగ్య, పారిశుద్ధ్య సిబ్బంది అందరూ దీనిపై నేర్చుకుంటున్నారు."
+   }
+  },
+  {
+   "topic": "weo",
+   "q": {
+    "en": "Consider the following statements about India's energy position as per the World Energy Outlook 2026:",
+    "te": "వరల్డ్ ఎనర్జీ ఔట్‌లుక్ 2026 ప్రకారం భారత ఇంధన స్థితికి సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. India imports about 90% of its crude oil and about 50% of its natural gas.",
+     "te": "I. భారత్ ముడి చమురులో సుమారు 90%, సహజ వాయువులో సుమారు 50% దిగుమతి చేసుకుంటోంది."
+    },
+    {
+     "en": "II. India's domestic crude oil production is projected to rise by about 20% by 2035.",
+     "te": "II. 2035 నాటికి భారత దేశీయ ముడి చమురు ఉత్పత్తి సుమారు 20% పెరుగుతుందని అంచనా."
+    },
+    {
+     "en": "III. The non-fossil share of India's electricity generation rises to 51% by 2035 under STEPS.",
+     "te": "III. STEPS ప్రకారం 2035 నాటికి భారత విద్యుత్ ఉత్పత్తిలో శిలాజేతర వాటా 51%కు పెరుగుతుంది."
+    },
+    {
+     "en": "IV. India reached 50% non-fossil installed power capacity in 2025.",
+     "te": "IV. 2025లో భారత్ 50% శిలాజేతర స్థాపిత విద్యుత్ సామర్థ్యాన్ని చేరుకుంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, III and IV only",
+     "te": "I, III, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "I, III and IV are correct. II is wrong: domestic crude production is projected to FALL by nearly 20% by 2035.",
+    "te": "I, III, IV సరైనవి. II తప్పు: 2035 నాటికి దేశీయ ముడి చమురు ఉత్పత్తి దాదాపు 20% తగ్గుతుందని అంచనా."
+   }
+  },
+  {
+   "topic": "weo",
+   "q": {
+    "en": "Read the Assertion (A) and Reason (R) and choose the correct answer:",
+    "te": "నిశ్చితాభిప్రాయం (A), కారణం (R) చదివి సరైన సమాధానం ఎంచుకోండి:"
+   },
+   "st": [
+    {
+     "en": "A: Disruption in the Strait of Hormuz directly threatens household cooking-gas supply in India.",
+     "te": "A: హోర్ముజ్ జలసంధిలో అంతరాయం భారత్‌లో గృహ వంట గ్యాస్ సరఫరాకు నేరుగా ముప్పు."
+    },
+    {
+     "en": "R: About half of Indian households' LPG cylinders depend on supplies passing through the Strait of Hormuz.",
+     "te": "R: భారత ఇళ్లలోని LPG సిలిండర్లలో సుమారు సగం హోర్ముజ్ జలసంధి గుండా వచ్చే సరఫరాలపై ఆధారపడతాయి."
+    }
+   ],
+   "o": [
+    {
+     "en": "Both A and R are true, but R is not the correct explanation of A",
+     "te": "A, R రెండూ నిజం, కానీ R, Aకి సరైన వివరణ కాదు"
+    },
+    {
+     "en": "A is true, but R is false",
+     "te": "A నిజం, R తప్పు"
+    },
+    {
+     "en": "Both A and R are true, and R is the correct explanation of A",
+     "te": "A, R రెండూ నిజం, R, Aకి సరైన వివరణ"
+    },
+    {
+     "en": "A is false, but R is true",
+     "te": "A తప్పు, R నిజం"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Both are true and R explains A: the IEA notes about half of households' LPG depends on Hormuz, and LPG imports fell over 50% in the first two months of the crisis.",
+    "te": "రెండూ నిజం, R Aని వివరిస్తుంది: ఇళ్లలోని LPGలో సుమారు సగం హోర్ముజ్‌పై ఆధారపడిందని, సంక్షోభం తొలి రెండు నెలల్లో LPG దిగుమతులు 50%కు పైగా పడిపోయాయని IEA పేర్కొంది."
+   }
+  }
+ ]
+}
