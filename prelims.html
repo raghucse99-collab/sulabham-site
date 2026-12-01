@@ -277,7 +277,7 @@ function V(id,n){return{k:"v",id:id,n:n}}function A(href,en,te){return{k:"a",hre
 var FD={
  g2s:[["Indian History","భారతదేశ చరిత్ర","30 Q","ok",[V("his",1),V("his",2),V("his",3),A("visuals.html","🖼️ 31 visual lessons","🖼️ 31 విజువల్ పాఠాలు")]],
   ["Geography","భూగోళశాస్త్రం","30 Q","ok",[V("geo",1),V("geo",2),V("geo",4),V("geo",5)]],
-  ["Indian Society","భారతీయ సమాజం","30 Q","part",[V("pol",3),V("pol",4),A("mock.html","📝 30 Society Qs in every Group 2 mock","📝 ప్రతి గ్రూప్ 2 మాక్‌లో 30 సమాజం ప్రశ్నలు"),A("syllabus.html?t=scr-soc","✓ Topic list in tracker","✓ ట్రాకర్‌లో అంశాల జాబితా")],"A full Indian Society volume is coming to this pack. Polity Volume 3 already covers the SC/ST, minority and Scheduled Area provisions, and Volume 4 the commissions for SCs, STs, BCs, women, minorities and children, and rights laws.","పూర్తి భారతీయ సమాజం సంపుటి ఈ ప్యాక్‌లో రానుంది. SC/ST, మైనారిటీ, షెడ్యూల్డ్ ప్రాంతాల నిబంధనలు ఇప్పటికే పాలిటీ సంపుటి 3లో, SC, ST, BC, మహిళా, మైనారిటీ, బాలల కమిషన్లు, హక్కుల చట్టాలు సంపుటి 4లో ఉన్నాయి."],
+  ["Indian Society","భారతీయ సమాజం","30 Q","part",[V("soc",1),V("pol",3),V("pol",4),A("mock.html","📝 30 Society Qs in every Group 2 mock","📝 ప్రతి గ్రూప్ 2 మాక్‌లో 30 సమాజం ప్రశ్నలు"),A("syllabus.html?t=scr-soc","✓ Topic list in tracker","✓ ట్రాకర్‌లో అంశాల జాబితా")],"Indian Society Volume 1 covers the whole Structure unit (family to women). Volume 2 (Social Issues and Welfare Mechanism) is coming; until then Polity Volume 3 covers the SC/ST, minority and Scheduled Area provisions, and Volume 4 the commissions and rights laws.","భారతీయ సమాజం సంపుటి 1 నిర్మాణం యూనిట్ మొత్తాన్ని (కుటుంబం నుంచి మహిళల వరకు) కవర్ చేస్తుంది. సంపుటి 2 (సామాజిక సమస్యలు, సంక్షేమ యంత్రాంగం) రానుంది; అప్పటివరకు SC/ST, మైనారిటీ, షెడ్యూల్డ్ ప్రాంతాల నిబంధనలు పాలిటీ సంపుటి 3లో, కమిషన్లు, హక్కుల చట్టాలు సంపుటి 4లో ఉన్నాయి."],
   ["Current Affairs","కరెంట్ అఫైర్స్","30 Q","ok",[A("ca.html","📚 Monthly CA pack (₹29)","📚 నెలవారీ CA ప్యాక్ (₹29)"),A("current.html","📰 Free daily CA + quiz","📰 ఉచిత రోజువారీ CA + క్విజ్"),A("today.html","🌅 Today in Sulabham","🌅 నేటి ప్రత్యేకం")],"Not part of this pack — current affairs come every day free, and month-wise for ₹29.","ఈ ప్యాక్‌లో భాగం కాదు — కరెంట్ అఫైర్స్ ప్రతిరోజూ ఉచితం, నెలవారీగా ₹29."],
   ["Mental Ability","మెంటల్ ఎబిలిటీ","30 Q","soon",[A("mock.html","📝 30 Mental Ability Qs in every Group 2 mock","📝 ప్రతి గ్రూప్ 2 మాక్‌లో 30 మెంటల్ ఎబిలిటీ ప్రశ్నలు")],"Mental Ability volume coming to this pack.","మెంటల్ ఎబిలిటీ సంపుటి ఈ ప్యాక్‌లో రానుంది."]],
  g2m:[["Paper I-A · Social & Cultural History of AP","పేపర్ I-A · ఏపీ సామాజిక, సాంస్కృతిక చరిత్ర","75 M","ok",[V("his",4),V("his",5)]],
@@ -396,13 +396,13 @@ function drawViewer(){
 /* ---------- routing ---------- */
 function chrome(){document.documentElement.lang=med;$("foot").textContent=t().foot;$("nlM").textContent=t().monthly;document.querySelectorAll(".seg button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-m")===med)})}
 function render(){chrome();if(!D)return;if(vview){clearInterval(tid);drawViewer()}else if(view){loadAns();drawTest();timer()}else{clearInterval(tid);drawCatalog()}}
-function route(){var m=location.hash.match(/test=([\w-]+)/),v=location.hash.match(/view=([\w-]+)/);view=m?m[1]:null;if(view&&!curTest())view=null;vview=v&&/^(g1|g2|cov-geo|cov-his|cov-pol)$/.test(v[1])?v[1]:null;render();window.scrollTo(0,0)}
+function route(){var m=location.hash.match(/test=([\w-]+)/),v=location.hash.match(/view=([\w-]+)/);view=m?m[1]:null;if(view&&!curTest())view=null;vview=v&&/^(g1|g2|cov-geo|cov-his|cov-pol|cov-soc)$/.test(v[1])?v[1]:null;render();window.scrollTo(0,0)}
 window.addEventListener("hashchange",route);
 
 /* ---------- pdf ---------- */
 function getPdf(spec,btn){
   var p=spec.split("|"),s=D.subjects.filter(function(z){return z.id===p[0]})[0],item=p[1]==="vol"?s.vols[+p[2]]:s.tests[+p[2]];
-  var f=p[1]==="vol"?item.enc[med]:item.enc,name="Sulabham_"+(p[1]==="vol"?L(s.name).replace(/\W+/g,"_")+"_Vol"+item.n+"_"+med:item.id)+".pdf";
+  var f=p[1]==="vol"?item.enc[med]:item.enc,name="Sulabham_"+(p[1]==="vol"?s.name.en.replace(/\W+/g,"_")+"_Vol"+item.n+"_"+med:item.id)+".pdf";
   btn.disabled=true;var old=btn.innerHTML;btn.textContent=t().dlg;
   fetch(f.file).then(function(r){return r.arrayBuffer()}).then(function(b){return dec(KEY,new Uint8Array(b))}).then(function(pdf){var u=URL.createObjectURL(new Blob([pdf],{type:"application/pdf"})),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},60000)}).catch(function(){alert("Download failed. Please try again.")}).then(function(){btn.disabled=false;btn.innerHTML=old});
 }
