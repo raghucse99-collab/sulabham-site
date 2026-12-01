@@ -56,7 +56,12 @@ Run `python3 tools/cad/make_week.py caw/<id>.json` (it adds dates, labels and su
 1. Read all `cad/` files (and `days/` articles) of last month. Write a 50-question monthly test to a file OUTSIDE the repo,
    e.g. `/tmp/month-test.json` = `{"test": [50 questions]}` (all subjects of the month, APPSC pattern, answers spread a–d).
    NEVER commit the test file — questions 11–50 are paid content.
-2. Run `python3 tools/cad/make_month.py <YYYY-MM> /tmp/month-test.json /tmp/month-codes.json`.
+   Then join repeated stories (a cyclone tracked over many days, multi-phase local-body polls, a summit with
+   preview/opening/outcome, a visit spread over 2–3 days, a morning article on the same news as an evening item)
+   in `/tmp/month-merge.json` = `[{"title": {"en","te"}, "members": ["YYYY-MM-DD/<cad id>", "YYYY-MM-DD/#<days item index>", ...]}]`.
+   Each group becomes ONE topic with a dated timeline. Never mix free week 1 (days 1–7) with later weeks in one group
+   (the script refuses). Merge only true repeats of the same story — not two different news items on one theme.
+2. Run `python3 tools/cad/make_month.py <YYYY-MM> /tmp/month-test.json /tmp/month-codes.json --merge /tmp/month-merge.json`.
    It builds week-wise notes (week 1 free), the test (first 10 free), 4 encrypted PDFs, the UPI QR, and prints `UNLOCK CODE: XXX-XXXXXX`.
 3. Commit `ca/` with message `Monthly current affairs: <YYYY-MM>` and push.
 4. In your final message, give the owner the UNLOCK CODE clearly (it is the code paid students receive). Never write it in the repo.

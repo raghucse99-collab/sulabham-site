@@ -1,5 +1,8 @@
 """Sulabham — build a monthly current affairs package for ca.html (₹29, free preview) from the daily files.
-usage: python3 tools/cad/make_month.py YYYY-MM /path/outside/repo/test.json [/path/outside/repo/codes.json] [--extra /path/outside/repo/extra.json]
+usage: python3 tools/cad/make_month.py YYYY-MM /path/outside/repo/test.json [/path/outside/repo/codes.json] [--extra /path/outside/repo/extra.json] [--merge /path/merge.json]
+- merge.json (optional): [{"title": {en, te}, "members": ["YYYY-MM-DD/<cad id>" or "YYYY-MM-DD/#<days item index>", ...]}]
+  joins repeated updates of one story (cyclone, multi-phase polls, summits) into ONE topic with a dated timeline.
+  It is placed in the week of its first update; a group may not mix free week 1 with paid weeks.
 - extra.json (optional, NEVER commit — paid-only notes): [{date, id, cat, title, pts, facts, exam}] in the cad item format, for
   verified topics of the month that the daily files missed (e.g. days before the evening CA started). They are merged by date.
 - test.json: {"test": [50 questions in the daily-quiz format {q,st?,o,a,why}]}  — NEVER commit it (locked content).
@@ -7,7 +10,7 @@ usage: python3 tools/cad/make_month.py YYYY-MM /path/outside/repo/test.json [/pa
 - Week 1 notes + first 10 questions are free; the rest + 4 PDFs are AES-GCM encrypted with a new random code.
 - The code is printed and saved to the codes file (outside the repo). Give it ONLY to the owner.
 """
-import asyncio, base64, calendar, html, json, os, re, secrets, sys
+import asyncio, base64, calendar, difflib, html, json, os, re, secrets, sys
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
@@ -31,30 +34,76 @@ def enc(key, data): n = secrets.token_bytes(12); return n + AESGCM(key).encrypt(
 b64 = lambda b: base64.b64encode(b).decode()
 
 EXTRA = []
+MERGE = []   # optional: [{"title": {en, te}, "members": ["YYYY-MM-DD/<cad id>" | "YYYY-MM-DD/#<days item index>", ...]}]
+
+def _cad_html(it, m):
+    h = '<ul>' + ''.join(f'<li>{E(x[m])}</li>' for x in it['pts']) + '</ul>'
+    if it.get('facts'): h += '<ul>' + ''.join(f'<li><b>{E(r[0][m])}: </b>{E(r[1][m])}</li>' for r in it['facts']) + '</ul>'
+    return h
+
+def _day_html(it, m):
+    h = ''.join(f'<p>{E(x[m])}</p>' for x in it['easy'])
+    h += '<ul>' + ''.join(f'<li><b>{E(r[0][m])}: </b>{E(r[1][m])}</li>' for r in it['facts']) + '</ul>'
+    if it.get('trap'): h += f'<p><b>⚠️ </b>{E(it["trap"][m])}</p>'
+    return h
+
+def _records(mid):
+    """All topics of the month in date order: cad items (+EXTRA) then morning articles of each day."""
+    y, mo = map(int, mid.split('-')); last = calendar.monthrange(y, mo)[1]; recs = []
+    for d in range(1, last + 1):
+        ds = f'{mid}-{d:02d}'; wk = min(4, (d - 1) // 7 + 1)
+        p = os.path.join(ROOT, 'cad', ds + '.json')
+        cad_items = json.load(open(p, encoding='utf-8'))['items'] if os.path.exists(p) else []
+        for it in [x for x in EXTRA if x.get('date') == ds] + cad_items:
+            recs.append({'key': f'{ds}/{it["id"]}', 'd': d, 'wk': wk, 'kind': 'cad', 'it': it})
+        p = os.path.join(ROOT, 'days', ds + '.json')
+        if os.path.exists(p):
+            for j, it in enumerate(json.load(open(p, encoding='utf-8'))['items']):
+                if it['kind'] == 'article': recs.append({'key': f'{ds}/#{j}', 'd': d, 'wk': wk, 'kind': 'day', 'it': it})
+    return recs
+
+def check_merge(mid):
+    keys = {}
+    for r in _records(mid): keys.setdefault(r['key'], r)
+    seen = set()
+    for g in MERGE:
+        bi(g.get('title'), 'merge title'); assert len(g['members']) >= 2, g['title']['en']
+        for k in g['members']:
+            assert k in keys, f'merge: unknown topic {k}'; assert k not in seen, f'merge: {k} used twice'; seen.add(k)
+        wks = {keys[k]['wk'] for k in g['members']}
+        assert not (1 in wks and len(wks) > 1), f'merge: "{g["title"]["en"]}" mixes free week 1 with paid weeks'
 
 def topics_for(mid, m):
     y, mo = map(int, mid.split('-')); last = calendar.monthrange(y, mo)[1]
     ex = {'en': '🎯 Exam point: ', 'te': '🎯 పరీక్ష పాయింట్: '}[m]
+    mn = (EN_M if m == 'en' else TE_M)[mo - 1]
     weeks = {1: [], 2: [], 3: [], 4: []}
-    for d in range(1, last + 1):
-        ds = f'{mid}-{d:02d}'; wk = min(4, (d - 1) // 7 + 1); dl = f"{d} {(EN_M if m=='en' else TE_M)[mo-1]}"
-        p = os.path.join(ROOT, 'cad', ds + '.json')
-        cad_items = json.load(open(p, encoding='utf-8'))['items'] if os.path.exists(p) else []
-        if True:
-            for it in [x for x in EXTRA if x.get('date') == ds] + cad_items:
-                h = '<ul>' + ''.join(f'<li>{E(x[m])}</li>' for x in it['pts']) + '</ul>'
-                if it.get('facts'): h += '<ul>' + ''.join(f'<li><b>{E(r[0][m])}: </b>{E(r[1][m])}</li>' for r in it['facts']) + '</ul>'
-                h += f'<p><b>{ex}</b>{E(it["exam"][m])}</p><p class="small">{CATS[it["cat"]][0]} {E(CATS[it["cat"]][1 if m=="en" else 2])} · {dl}</p>'
-                weeks[wk].append({'t': it['title'][m], 'html': h})
-        p = os.path.join(ROOT, 'days', ds + '.json')
-        if os.path.exists(p):
-            for it in json.load(open(p, encoding='utf-8'))['items']:
-                if it['kind'] != 'article': continue
-                h = ''.join(f'<p>{E(x[m])}</p>' for x in it['easy'])
-                h += '<ul>' + ''.join(f'<li><b>{E(r[0][m])}: </b>{E(r[1][m])}</li>' for r in it['facts']) + '</ul>'
-                if it.get('trap'): h += f'<p><b>⚠️ </b>{E(it["trap"][m])}</p>'
-                h += f'<p class="small">📰 {dl}</p>'
-                weeks[wk].append({'t': it['title'][m], 'html': h})
+    recs = _records(mid); by = {}
+    for r in recs: by.setdefault(r['key'], r)
+    grp = {k: g for g in MERGE for k in g['members']}; done = set()
+    for r in recs:
+        g = grp.get(r['key'])
+        if g is None:
+            it = r['it']; dl = f"{r['d']} {mn}"
+            if r['kind'] == 'cad':
+                h = _cad_html(it, m) + f'<p><b>{ex}</b>{E(it["exam"][m])}</p><p class="small">{CATS[it["cat"]][0]} {E(CATS[it["cat"]][1 if m=="en" else 2])} · {dl}</p>'
+            else:
+                h = _day_html(it, m) + f'<p class="small">📰 {dl}</p>'
+            weeks[r['wk']].append({'t': it['title'][m], 'html': h}); continue
+        if id(g) in done: continue
+        done.add(id(g)); mem = sorted((by[k] for k in g['members']), key=lambda x: (x['d'], x['kind'] != 'cad'))
+        h = ''; exams = []; cat = None
+        for x in mem:
+            it = x['it']; h += f'<p><b>📅 {x["d"]} {E(mn)} — {E(it["title"][m])}</b></p>'
+            h += _cad_html(it, m) if x['kind'] == 'cad' else _day_html(it, m)
+            if x['kind'] == 'cad':
+                cat = it['cat']; e = it['exam'][m]
+                if not any(difflib.SequenceMatcher(None, e, o).ratio() > 0.55 for o in exams): exams.append(e)
+        h += ''.join(f'<p><b>{ex}</b>{E(e)}</p>' for e in exams)
+        dr = f'{mem[0]["d"]}–{mem[-1]["d"]} {mn}' if mem[0]['d'] != mem[-1]['d'] else f'{mem[0]["d"]} {mn}'
+        tag = (f'{CATS[cat][0]} {E(CATS[cat][1 if m=="en" else 2])} · ' if cat else '📰 ')
+        h += f'<p class="small">{tag}{dr} · {len(mem)} {"updates" if m=="en" else "అప్‌డేట్‌లు"}</p>'
+        weeks[mem[0]['wk']].append({'t': g['title'][m], 'html': h})
     n = 0; secs = []
     for wk in (1, 2, 3, 4):
         if not weeks[wk]: continue
@@ -142,4 +191,7 @@ if __name__ == '__main__':
         i = a.index('--extra'); EXTRA.extend(json.load(open(a[i + 1], encoding='utf-8'))); del a[i:i + 2]
         for x in EXTRA:
             assert x['cat'] in CATS and x['date'].startswith(a[0]) and x['pts'] and x['exam'], x.get('id')
+    if '--merge' in a:
+        i = a.index('--merge'); MERGE.extend(json.load(open(a[i + 1], encoding='utf-8'))); del a[i:i + 2]
+        check_merge(a[0])
     asyncio.run(main(a[0], a[1], a[2] if len(a) > 2 else None))
