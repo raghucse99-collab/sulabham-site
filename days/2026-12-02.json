@@ -1,0 +1,2071 @@
+{
+ "date": "2026-12-02",
+ "day": {
+  "en": "Wednesday, 2 December 2026",
+  "te": "బుధవారం, 2 డిసెంబర్ 2026"
+ },
+ "words": [
+  {
+   "w": "Delimitation",
+   "en": "fixing the boundaries and number of electoral constituencies",
+   "te": "నియోజకవర్గాల సరిహద్దులు, సంఖ్యను నిర్ణయించడం (పునర్విభజన)",
+   "ex": "The 132nd Amendment Bill provides for a fresh delimitation with 50% more seats for every State.",
+   "topic": "delim"
+  },
+  {
+   "w": "Ratification",
+   "en": "formal approval that makes an agreement or amendment valid",
+   "te": "ఒప్పందం/సవరణకు చెల్లుబాటు ఇచ్చే అధికారిక ఆమోదం (ధ్రువీకరణ)",
+   "ex": "An amendment that changes States' representation in Parliament needs ratification by half the State legislatures.",
+   "topic": "delim"
+  },
+  {
+   "w": "Institutionalise",
+   "en": "to turn an activity into a permanent, organised system",
+   "te": "ఒక కార్యక్రమాన్ని శాశ్వత, వ్యవస్థీకృత విధానంగా మార్చడం",
+   "ex": "Phase II of the Adi Karmayogi Abhiyan aims to institutionalise service delivery through Adi Sewa Kendras.",
+   "topic": "adikarma"
+  },
+  {
+   "w": "Interconnection",
+   "en": "the link between two telecom networks so their users can call each other",
+   "te": "రెండు టెలికాం నెట్‌వర్క్‌ల మధ్య అనుసంధానం — ఒకరి వినియోగదారులు మరొకరికి కాల్ చేయడానికి",
+   "ex": "TRAI cut interconnection charges for domestic calls but raised the ceiling for incoming international calls.",
+   "topic": "trai"
+  },
+  {
+   "w": "Bondage",
+   "en": "the state of being forced to work for someone without freedom",
+   "te": "స్వేచ్ఛ లేకుండా బలవంతంగా పని చేయించే స్థితి (వెట్టిచాకిరీ)",
+   "ex": "Debt bondage, where a loan can never be repaid, is a form of modern slavery.",
+   "topic": "slavery"
+  }
+ ],
+ "items": [
+  {
+   "id": "bhopal",
+   "kind": "day",
+   "color": "#9b2c2c",
+   "icon": "leaf",
+   "cf": [
+    0,
+    1,
+    2,
+    4,
+    6
+   ],
+   "tag": {
+    "en": "National day · 2 December",
+    "te": "జాతీయ దినోత్సవం · 2 డిసెంబర్"
+   },
+   "title": {
+    "en": "National Pollution Control Day — remembering the Bhopal gas tragedy",
+    "te": "జాతీయ కాలుష్య నియంత్రణ దినోత్సవం — భోపాల్ గ్యాస్ దుర్ఘటన స్మరణ"
+   },
+   "line": {
+    "en": "On the night of 2–3 December 1984, poisonous MIC gas leaked in Bhopal. India's worst industrial disaster changed its environment laws.",
+    "te": "1984 డిసెంబర్ 2–3 రాత్రి భోపాల్‌లో విషపూరిత MIC వాయువు లీకైంది. దేశంలోనే అత్యంత ఘోర పారిశ్రామిక దుర్ఘటన మన పర్యావరణ చట్టాలనే మార్చేసింది."
+   },
+   "easy": [
+    {
+     "en": "On the night of 2–3 December 1984, methyl isocyanate (MIC) gas leaked from the Union Carbide pesticide plant in Bhopal, Madhya Pradesh. Thousands of people died overnight and many more suffered lifelong illness. It is counted among the world's deadliest industrial disasters.",
+     "te": "1984 డిసెంబర్ 2–3 రాత్రి మధ్యప్రదేశ్‌లోని భోపాల్‌లో యూనియన్ కార్బైడ్ పురుగుమందుల ప్లాంట్ నుంచి మిథైల్ ఐసోసైనేట్ (MIC) వాయువు లీకైంది. ఒక్క రాత్రిలోనే వేలాది మంది చనిపోయారు; ఇంకా ఎంతో మంది జీవితాంతం రోగాలతో బాధపడ్డారు. ప్రపంచంలోనే అత్యంత ఘోర పారిశ్రామిక దుర్ఘటనల్లో ఇది ఒకటి."
+    },
+    {
+     "en": "India observes 2 December as National Pollution Control Day to remember the victims, and to remind industries and citizens that safety and pollution control are not optional.",
+     "te": "బాధితులను స్మరించుకోవడానికి, భద్రత-కాలుష్య నియంత్రణ ఐచ్ఛికం కాదని పరిశ్రమలకు, పౌరులకు గుర్తుచేయడానికి భారత్ డిసెంబర్ 2ను జాతీయ కాలుష్య నియంత్రణ దినోత్సవంగా పాటిస్తుంది."
+    },
+    {
+     "en": "Bhopal showed that the older laws (Water Act 1974, Air Act 1981) were not enough. So Parliament passed an umbrella law — the Environment (Protection) Act, 1986 — and later a law on insurance for hazardous industries (1991) and a special green court (NGT, 2010).",
+     "te": "పాత చట్టాలు (జల చట్టం 1974, వాయు చట్టం 1981) సరిపోవని భోపాల్ నిరూపించింది. అందుకే పార్లమెంటు ఒక 'గొడుగు' చట్టం — పర్యావరణ (పరిరక్షణ) చట్టం, 1986 — తెచ్చింది; తర్వాత ప్రమాదకర పరిశ్రమలకు బీమా చట్టం (1991), ప్రత్యేక హరిత న్యాయస్థానం (NGT, 2010) వచ్చాయి."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "When",
+      "te": "ఎప్పుడు"
+     },
+     {
+      "en": "Night of 2–3 December 1984",
+      "te": "1984 డిసెంబర్ 2–3 రాత్రి"
+     }
+    ],
+    [
+     {
+      "en": "Where",
+      "te": "ఎక్కడ"
+     },
+     {
+      "en": "Union Carbide pesticide plant, Bhopal (Madhya Pradesh)",
+      "te": "యూనియన్ కార్బైడ్ పురుగుమందుల ప్లాంట్, భోపాల్ (మధ్యప్రదేశ్)"
+     }
+    ],
+    [
+     {
+      "en": "Gas",
+      "te": "వాయువు"
+     },
+     {
+      "en": "Methyl isocyanate (MIC)",
+      "te": "మిథైల్ ఐసోసైనేట్ (MIC)"
+     }
+    ],
+    [
+     {
+      "en": "Day",
+      "te": "దినోత్సవం"
+     },
+     {
+      "en": "2 December — National Pollution Control Day",
+      "te": "డిసెంబర్ 2 — జాతీయ కాలుష్య నియంత్రణ దినోత్సవం"
+     }
+    ],
+    [
+     {
+      "en": "Law after Bhopal",
+      "te": "భోపాల్ తర్వాతి చట్టం"
+     },
+     {
+      "en": "Environment (Protection) Act, 1986 — umbrella law",
+      "te": "పర్యావరణ (పరిరక్షణ) చట్టం, 1986 — గొడుగు చట్టం"
+     }
+    ],
+    [
+     {
+      "en": "Insurance",
+      "te": "బీమా"
+     },
+     {
+      "en": "Public Liability Insurance Act, 1991 — for industries handling hazardous substances",
+      "te": "ప్రజా బాధ్యత బీమా చట్టం, 1991 — ప్రమాదకర పదార్థాలు వాడే పరిశ్రమలకు"
+     }
+    ],
+    [
+     {
+      "en": "Watchdog",
+      "te": "నియంత్రణ సంస్థ"
+     },
+     {
+      "en": "CPCB — statutory body set up in 1974 under the Water Act",
+      "te": "CPCB — జల చట్టం కింద 1974లో ఏర్పాటైన చట్టబద్ధ సంస్థ"
+     }
+    ],
+    [
+     {
+      "en": "Green court",
+      "te": "హరిత న్యాయస్థానం"
+     },
+     {
+      "en": "National Green Tribunal Act, 2010",
+      "te": "జాతీయ హరిత ట్రైబ్యునల్ చట్టం, 2010"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Environment in the Constitution & laws",
+     "te": "లింక్ చెయిన్ · రాజ్యాంగం, చట్టాల్లో పర్యావరణం"
+    },
+    "l": [
+     {
+      "en": "Article 48A (DPSP) — the State shall protect the environment; Article 51A(g) — a fundamental duty of citizens. Both were added by the 42nd Amendment, 1976.",
+      "te": "అధికరణ 48A (ఆదేశిక సూత్రం) — పర్యావరణాన్ని రాజ్యం రక్షించాలి; అధికరణ 51A(g) — పౌరుల ప్రాథమిక విధి. రెండూ 42వ సవరణ (1976) ద్వారా చేరాయి."
+     },
+     {
+      "en": "Courts read the right to a clean environment into Article 21 (right to life).",
+      "te": "స్వచ్ఛమైన పర్యావరణ హక్కును న్యాయస్థానాలు అధికరణ 21 (జీవించే హక్కు)లో భాగంగా చెప్పాయి."
+     },
+     {
+      "en": "Order of laws: Water 1974 → Air 1981 → (Bhopal 1984) → EPA 1986 → PLI Act 1991 → NGT Act 2010",
+      "te": "చట్టాల క్రమం: జల 1974 → వాయు 1981 → (భోపాల్ 1984) → EPA 1986 → PLI చట్టం 1991 → NGT చట్టం 2010"
+     },
+     {
+      "en": "AP link: the LG Polymers styrene gas leak at Visakhapatnam (May 2020) brought the Bhopal lessons back into the news.",
+      "te": "AP లింక్: విశాఖపట్నం LG పాలిమర్స్ స్టైరీన్ గ్యాస్ లీక్ (మే 2020) భోపాల్ పాఠాలను మళ్లీ గుర్తుచేసింది."
+     }
+    ]
+   },
+   "trap": {
+    "en": "MIC = methyl isocyanate (not methane or carbon monoxide). The Water Act (1974) and Air Act (1981) came BEFORE Bhopal; the EPA (1986) came after it. Don't mix up 2 December (National Pollution Control Day) with 5 June (World Environment Day).",
+    "te": "MIC = మిథైల్ ఐసోసైనేట్ (మీథేన్ లేదా కార్బన్ మోనాక్సైడ్ కాదు). జల చట్టం (1974), వాయు చట్టం (1981) భోపాల్‌కు ముందే వచ్చాయి; EPA (1986) తర్వాత వచ్చింది. డిసెంబర్ 2 (జాతీయ కాలుష్య నియంత్రణ దినోత్సవం), జూన్ 5 (ప్రపంచ పర్యావరణ దినోత్సవం) కలపవద్దు."
+   },
+   "tip": {
+    "en": "Ladder 74 → 81 → 84 → 86: Water, Air, Bhopal, EPA.",
+    "te": "నిచ్చెన 74 → 81 → 84 → 86: జలం, వాయువు, భోపాల్, EPA."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to the Bhopal gas tragedy and pollution laws, consider the following statements:",
+     "te": "భోపాల్ గ్యాస్ దుర్ఘటన, కాలుష్య చట్టాలకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "The gas that leaked at Bhopal was methyl isocyanate.",
+      "te": "భోపాల్‌లో లీకైన వాయువు మిథైల్ ఐసోసైనేట్."
+     },
+     {
+      "en": "The Environment (Protection) Act was passed before the Bhopal tragedy.",
+      "te": "పర్యావరణ (పరిరక్షణ) చట్టం భోపాల్ దుర్ఘటనకు ముందే వచ్చింది."
+     },
+     {
+      "en": "The Central Pollution Control Board was set up under the Water Act, 1974.",
+      "te": "కేంద్ర కాలుష్య నియంత్రణ మండలి జల చట్టం, 1974 కింద ఏర్పడింది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "I and III are correct. II is wrong: the EPA came in 1986, two years AFTER Bhopal (1984).",
+     "te": "I, III సరైనవి. II తప్పు: EPA 1986లో, అంటే భోపాల్ (1984) తర్వాత రెండేళ్లకు వచ్చింది."
+    }
+   },
+   "pics": [
+    {
+     "type": "timeline",
+     "h": {
+      "en": "Pollution laws in order",
+      "te": "క్రమంలో కాలుష్య చట్టాలు"
+     },
+     "items": [
+      {
+       "y": "1974",
+       "t": {
+        "en": "Water Act; CPCB set up",
+        "te": "జల చట్టం; CPCB ఏర్పాటు"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1981",
+       "t": {
+        "en": "Air Act",
+        "te": "వాయు చట్టం"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1984",
+       "t": {
+        "en": "Bhopal gas tragedy (2–3 Dec)",
+        "te": "భోపాల్ గ్యాస్ దుర్ఘటన (డిసెం 2–3)"
+       }
+      },
+      {
+       "y": "1986",
+       "t": {
+        "en": "Environment (Protection) Act",
+        "te": "పర్యావరణ (పరిరక్షణ) చట్టం"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1991",
+       "t": {
+        "en": "Public Liability Insurance Act",
+        "te": "ప్రజా బాధ్యత బీమా చట్టం"
+       }
+      },
+      {
+       "y": "2010",
+       "t": {
+        "en": "National Green Tribunal Act",
+        "te": "జాతీయ హరిత ట్రైబ్యునల్ చట్టం"
+       },
+       "hl": 1
+      }
+     ],
+     "cap": {
+      "en": "Bold = most-asked years. Two laws before Bhopal, the umbrella law after it.",
+      "te": "బోల్డ్ = ఎక్కువగా అడిగే సంవత్సరాలు. భోపాల్‌కు ముందు రెండు చట్టాలు, తర్వాత గొడుగు చట్టం."
+     }
+    },
+    {
+     "type": "map",
+     "h": {
+      "en": "Bhopal, Madhya Pradesh",
+      "te": "భోపాల్, మధ్యప్రదేశ్"
+     },
+     "view": "india",
+     "hl": [
+      "Madhya Pradesh"
+     ],
+     "hlc": "#9b2c2c",
+     "pts": [
+      {
+       "ll": [
+        23.26,
+        77.41
+       ],
+       "t": {
+        "en": "Bhopal",
+        "te": "భోపాల్"
+       }
+      },
+      {
+       "ll": [
+        17.69,
+        83.22
+       ],
+       "t": {
+        "en": "Visakhapatnam (2020 leak)",
+        "te": "విశాఖపట్నం (2020 లీక్)"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Two gas leaks, 36 years apart.",
+      "te": "36 ఏళ్ల తేడాతో రెండు గ్యాస్ లీక్‌లు."
+     },
+     "src": "cards/2026-12-02/map-bhopal-1-{m}.svg"
+    }
+   ],
+   "refs": [
+    {
+     "t": "Vajiram & Ravi — National Pollution Control Day 2026, Bhopal Gas Tragedy (Nov 2026)",
+     "u": "https://vajiramandravi.com/current-affairs/national-pollution-control-day/"
+    },
+    {
+     "t": "Business Standard — National Pollution Control Day: history, significance (2 Dec 2025)",
+     "u": "https://www.business-standard.com/india-news/national-pollution-control-day-2025-history-significance-theme-india-125120200197_1.html"
+    },
+    {
+     "t": "Outlook — India marks Pollution Control Day, remembering Bhopal tragedy (2 Dec 2025)",
+     "u": "https://www.outlookindia.com/national/india-marks-pollution-control-day-remembering-bhopal-tragedy-urging-action"
+    }
+   ]
+  },
+  {
+   "id": "slavery",
+   "kind": "day",
+   "color": "#2c5d63",
+   "icon": "shield",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tag": {
+    "en": "International Day · 2 December",
+    "te": "అంతర్జాతీయ దినోత్సవం · 2 డిసెంబర్"
+   },
+   "title": {
+    "en": "International Day for the Abolition of Slavery",
+    "te": "అంతర్జాతీయ బానిసత్వ నిర్మూలన దినోత్సవం"
+   },
+   "line": {
+    "en": "Slavery is not only history — the ILO estimates about 50 million people are in modern slavery today.",
+    "te": "బానిసత్వం గతం మాత్రమే కాదు — నేటికీ దాదాపు 5 కోట్ల మంది ఆధునిక బానిసత్వంలో ఉన్నారని ILO అంచనా."
+   },
+   "easy": [
+    {
+     "en": "On 2 December 1949, the UN General Assembly adopted the Convention for the Suppression of the Traffic in Persons and of the Exploitation of the Prostitution of Others (resolution 317(IV)). This day marks that date.",
+     "te": "1949 డిసెంబర్ 2న ఐరాస సర్వసభ్య సభ 'మనుషుల అక్రమ రవాణా, ఇతరుల వ్యభిచార దోపిడీ నిరోధక ఒప్పందం' (తీర్మానం 317(IV))ను ఆమోదించింది. ఆ తేదీనే ఈ దినోత్సవంగా పాటిస్తారు."
+    },
+    {
+     "en": "Today the focus is on 'contemporary slavery': human trafficking, sexual exploitation, the worst forms of child labour, forced marriage and forcing children to fight in wars. Debt bondage — working endlessly to repay a loan — is also modern slavery.",
+     "te": "ఇప్పుడు దృష్టి 'ఆధునిక బానిసత్వం' మీద: మనుషుల అక్రమ రవాణా, లైంగిక దోపిడీ, అత్యంత దారుణమైన బాల కార్మిక రూపాలు, బలవంతపు వివాహం, పిల్లలను బలవంతంగా యుద్ధాల్లోకి దించడం. తీరని అప్పు తీర్చడానికి జీవితాంతం పనిచేయించే వెట్టిచాకిరీ కూడా ఆధునిక బానిసత్వమే."
+    },
+    {
+     "en": "ILO estimates (2022): about 50 million people are in modern slavery — 28 million in forced labour and 22 million in forced marriage. Almost one in eight people in forced labour are children.",
+     "te": "ILO అంచనా (2022): దాదాపు 5 కోట్ల మంది ఆధునిక బానిసత్వంలో ఉన్నారు — 2.8 కోట్ల మంది బలవంతపు శ్రమలో, 2.2 కోట్ల మంది బలవంతపు వివాహాల్లో. బలవంతపు శ్రమలో ఉన్న ప్రతి ఎనిమిది మందిలో దాదాపు ఒకరు పిల్లలు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Date",
+      "te": "తేదీ"
+     },
+     {
+      "en": "2 December",
+      "te": "డిసెంబర్ 2"
+     }
+    ],
+    [
+     {
+      "en": "Origin",
+      "te": "మూలం"
+     },
+     {
+      "en": "UN Convention against traffic in persons — resolution 317(IV), 2 Dec 1949",
+      "te": "మనుషుల అక్రమ రవాణాపై ఐరాస ఒప్పందం — తీర్మానం 317(IV), 2 డిసెం 1949"
+     }
+    ],
+    [
+     {
+      "en": "Modern slavery",
+      "te": "ఆధునిక బానిసత్వం"
+     },
+     {
+      "en": "About 50 million people (ILO 2022)",
+      "te": "దాదాపు 5 కోట్ల మంది (ILO 2022)"
+     }
+    ],
+    [
+     {
+      "en": "Forced labour",
+      "te": "బలవంతపు శ్రమ"
+     },
+     {
+      "en": "28 million — almost 1 in 8 are children",
+      "te": "2.8 కోట్లు — దాదాపు 8 మందిలో ఒకరు పిల్లలు"
+     }
+    ],
+    [
+     {
+      "en": "Forced marriage",
+      "te": "బలవంతపు వివాహం"
+     },
+     {
+      "en": "22 million",
+      "te": "2.2 కోట్లు"
+     }
+    ],
+    [
+     {
+      "en": "Where",
+      "te": "ఎక్కడ"
+     },
+     {
+      "en": "86% of forced labour is in the private sector",
+      "te": "బలవంతపు శ్రమలో 86% ప్రైవేట్ రంగంలోనే"
+     }
+    ],
+    [
+     {
+      "en": "Women & girls",
+      "te": "మహిళలు, బాలికలు"
+     },
+     {
+      "en": "Almost 4 in 5 victims of forced commercial sexual exploitation",
+      "te": "బలవంతపు వాణిజ్య లైంగిక దోపిడీ బాధితుల్లో దాదాపు 5లో 4"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Slavery and the Indian Constitution",
+     "te": "లింక్ చెయిన్ · బానిసత్వం, భారత రాజ్యాంగం"
+    },
+    "l": [
+     {
+      "en": "Right against Exploitation (Arts 23–24): Art 23 bans traffic in human beings, begar and forced labour; Art 24 bans employing children below 14 in factories, mines or hazardous work.",
+      "te": "దోపిడీ నిరోధక హక్కు (అధికరణలు 23–24): అధికరణ 23 మనుషుల అక్రమ రవాణా, వెట్టిచాకిరీ, బలవంతపు శ్రమను నిషేధిస్తుంది; అధికరణ 24 14 ఏళ్లలోపు పిల్లలను కర్మాగారాలు, గనులు, ప్రమాదకర పనుల్లో పెట్టడాన్ని నిషేధిస్తుంది."
+     },
+     {
+      "en": "Bonded Labour System (Abolition) Act, 1976 — ended debt bondage by law.",
+      "te": "వెట్టిచాకిరీ వ్యవస్థ (రద్దు) చట్టం, 1976 — అప్పు బానిసత్వాన్ని చట్టపరంగా రద్దు చేసింది."
+     },
+     {
+      "en": "History: Britain's Slavery Abolition Act, 1833; Indian Slavery Act, 1843 (Act V) made slavery illegal in British India.",
+      "te": "చరిత్ర: బ్రిటన్ బానిసత్వ రద్దు చట్టం, 1833; భారత బానిసత్వ చట్టం, 1843 (చట్టం V) బ్రిటిష్ ఇండియాలో బానిసత్వాన్ని చట్టవిరుద్ధం చేసింది."
+     }
+    ]
+   },
+   "trap": {
+    "en": "Three similar UN days: 2 December = Abolition of Slavery; 25 March = Remembrance of Victims of Slavery and the Transatlantic Slave Trade; 23 August = Remembrance of the Slave Trade and its Abolition. 30 July = World Day against Trafficking in Persons. Forced LABOUR (28 m) is larger than forced MARRIAGE (22 m).",
+    "te": "మూడు ఒకేలాంటి రోజులు: డిసెంబర్ 2 = బానిసత్వ నిర్మూలన; మార్చి 25 = బానిసత్వం, అట్లాంటిక్ బానిస వ్యాపార బాధితుల స్మరణ; ఆగస్టు 23 = బానిస వ్యాపారం, దాని రద్దు స్మరణ. జూలై 30 = మనుషుల అక్రమ రవాణా వ్యతిరేక దినం. బలవంతపు శ్రమ (2.8 కోట్లు) బలవంతపు వివాహం (2.2 కోట్లు) కంటే ఎక్కువ."
+   },
+   "tip": {
+    "en": "'50 = 28 + 22' — labour first, marriage second.",
+    "te": "'50 = 28 + 22' — ముందు శ్రమ, తర్వాత వివాహం."
+   },
+   "mcq": {
+    "q": {
+     "en": "Consider the following statements:",
+     "te": "కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "The International Day for the Abolition of Slavery marks the adoption of a UN Convention on 2 December 1949.",
+      "te": "అంతర్జాతీయ బానిసత్వ నిర్మూలన దినోత్సవం 1949 డిసెంబర్ 2న ఐరాస ఒప్పందం ఆమోదాన్ని సూచిస్తుంది."
+     },
+     {
+      "en": "Article 23 of the Indian Constitution prohibits traffic in human beings and forced labour.",
+      "te": "భారత రాజ్యాంగంలోని అధికరణ 23 మనుషుల అక్రమ రవాణాను, బలవంతపు శ్రమను నిషేధిస్తుంది."
+     },
+     {
+      "en": "According to the ILO, more people are in forced marriage than in forced labour.",
+      "te": "ILO ప్రకారం బలవంతపు శ్రమలో కంటే బలవంతపు వివాహాల్లోనే ఎక్కువ మంది ఉన్నారు."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     }
+    ],
+    "a": 3,
+    "why": {
+     "en": "I and II are correct. III is wrong: forced labour 28 million > forced marriage 22 million.",
+     "te": "I, II సరైనవి. III తప్పు: బలవంతపు శ్రమ 2.8 కోట్లు > బలవంతపు వివాహం 2.2 కోట్లు."
+    }
+   },
+   "pics": [
+    {
+     "type": "dots",
+     "h": {
+      "en": "50 million in modern slavery (1 dot = 1 million)",
+      "te": "ఆధునిక బానిసత్వంలో 5 కోట్లు (1 చుక్క = 10 లక్షలు)"
+     },
+     "groups": [
+      {
+       "n": 28,
+       "color": "#2c5d63",
+       "t": {
+        "en": "Forced labour — 28 million",
+        "te": "బలవంతపు శ్రమ — 2.8 కోట్లు"
+       }
+      },
+      {
+       "n": 22,
+       "color": "#b3322b",
+       "t": {
+        "en": "Forced marriage — 22 million",
+        "te": "బలవంతపు వివాహం — 2.2 కోట్లు"
+       }
+      }
+     ],
+     "cap": {
+      "en": "ILO Global Estimates of Modern Slavery (2022), as quoted by the UN.",
+      "te": "ఐరాస ఉటంకించిన ILO ఆధునిక బానిసత్వ అంచనాలు (2022)."
+     }
+    },
+    {
+     "type": "mindmap",
+     "h": {
+      "en": "Forms of modern slavery",
+      "te": "ఆధునిక బానిసత్వ రూపాలు"
+     },
+     "c": {
+      "en": "Modern slavery",
+      "te": "ఆధునిక బానిసత్వం"
+     },
+     "br": [
+      {
+       "t": {
+        "en": "Trafficking",
+        "te": "అక్రమ రవాణా"
+       },
+       "l": [
+        {
+         "en": "Art 23",
+         "te": "అధికరణ 23"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Forced labour",
+        "te": "బలవంతపు శ్రమ"
+       },
+       "l": [
+        {
+         "en": "86% private sector",
+         "te": "86% ప్రైవేట్ రంగం"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Debt bondage",
+        "te": "వెట్టిచాకిరీ"
+       },
+       "l": [
+        {
+         "en": "Act of 1976",
+         "te": "1976 చట్టం"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Child labour",
+        "te": "బాల కార్మికులు"
+       },
+       "l": [
+        {
+         "en": "Art 24: below 14",
+         "te": "అధికరణ 24: 14 లోపు"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Forced marriage",
+        "te": "బలవంతపు వివాహం"
+       },
+       "l": [
+        {
+         "en": "22 million",
+         "te": "2.2 కోట్లు"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Child soldiers",
+        "te": "బాల సైనికులు"
+       },
+       "l": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "United Nations (Indonesia) — International Day for the Abolition of Slavery, 2 December",
+     "u": "https://indonesia.un.org/en/node/254086"
+    },
+    {
+     "t": "South African Government — International Day for the Abolition of Slavery 2026",
+     "u": "https://www.gov.za/InternationalDayfortheAbolitionofSlavery2026"
+    }
+   ]
+  },
+  {
+   "id": "delim",
+   "kind": "article",
+   "color": "#1d4f91",
+   "icon": "law",
+   "cf": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "src": {
+    "en": "LiveLaw / Bar & Bench / Outlook · 30 Nov–1 Dec 2026",
+    "te": "లైవ్‌లా / బార్ & బెంచ్ / ఔట్‌లుక్ · 30 నవం–1 డిసెం 2026"
+   },
+   "tag": {
+    "en": "Explained · GS-II Polity — Parliament & Constitution (Group 2, Group 1)",
+    "te": "వివరణ · GS-II పాలిటీ — పార్లమెంటు, రాజ్యాంగం (గ్రూప్ 2, గ్రూప్ 1)"
+   },
+   "title": {
+    "en": "Lok Sabha passes the Constitution (132nd Amendment) Bill: up to 850 seats",
+    "te": "లోక్‌సభలో రాజ్యాంగ (132వ సవరణ) బిల్లు ఆమోదం: గరిష్ఠంగా 850 సీట్లు"
+   },
+   "line": {
+    "en": "Every State's Lok Sabha and Assembly seats to rise by 50% through a fresh delimitation; women's one-third quota to be rolled out with it.",
+    "te": "కొత్త పునర్విభజనతో ప్రతి రాష్ట్రానికి లోక్‌సభ, శాసనసభ సీట్లు 50% పెరుగుతాయి; దానితోనే మహిళలకు మూడోవంతు రిజర్వేషన్ అమలు."
+   },
+   "easy": [
+    {
+     "en": "Delimitation means redrawing the boundaries of constituencies and fixing how many seats each State gets. Since the 1970s the number of seats has been frozen, so that States which controlled their population were not punished with fewer seats.",
+     "te": "పునర్విభజన (డీలిమిటేషన్) అంటే నియోజకవర్గాల సరిహద్దులను మళ్లీ గీయడం, ఏ రాష్ట్రానికి ఎన్ని సీట్లో నిర్ణయించడం. జనాభాను నియంత్రించిన రాష్ట్రాలకు సీట్లు తగ్గి నష్టం కలగకూడదని 1970ల నుంచి సీట్ల సంఖ్యను స్తంభింపజేశారు."
+    },
+    {
+     "en": "The Bill, introduced on 30 November 2026, raises the maximum Lok Sabha strength from 550 to 850 (815 from States, 35 from UTs) and the maximum for State Assemblies from 500 to 650. Every State and UT gets 50% more seats than now, so each State's share stays the same. It uses the latest published Census (now 2011) and freezes the State-wise allocation until 2051.",
+     "te": "2026 నవంబర్ 30న ప్రవేశపెట్టిన ఈ బిల్లు లోక్‌సభ గరిష్ఠ బలాన్ని 550 నుంచి 850కి (రాష్ట్రాల నుంచి 815, UTల నుంచి 35), శాసనసభల గరిష్ఠాన్ని 500 నుంచి 650కి పెంచుతుంది. ప్రతి రాష్ట్రానికి, UTకి ఇప్పటికంటే 50% ఎక్కువ సీట్లు వస్తాయి — కాబట్టి ప్రతి రాష్ట్రం వాటా మారదు. తాజాగా ప్రచురితమైన జనగణన (ప్రస్తుతం 2011) ఆధారం; రాష్ట్రాల వారీ కేటాయింపు 2051 వరకు స్తంభన."
+    },
+    {
+     "en": "One-third of seats will be reserved for women (including SC/ST women) through this delimitation, for 15 years, with rotation decided by the Delimitation Commission. On 1 December the Lok Sabha passed the Bill 363–166 by special majority; the Rajya Sabha must pass it next.",
+     "te": "ఈ పునర్విభజన ద్వారానే మహిళలకు (SC/ST మహిళలతో సహా) మూడోవంతు సీట్లు 15 ఏళ్లపాటు రిజర్వ్ అవుతాయి; రొటేషన్‌ను డీలిమిటేషన్ కమిషన్ నిర్ణయిస్తుంది. డిసెంబర్ 1న లోక్‌సభ ప్రత్యేక మెజారిటీతో 363–166 ఓట్లతో బిల్లును ఆమోదించింది; తర్వాత రాజ్యసభ ఆమోదించాలి."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Introduced",
+      "te": "ప్రవేశం"
+     },
+     {
+      "en": "30 Nov 2026, by Law Minister Arjun Ram Meghwal",
+      "te": "30 నవం 2026, న్యాయ శాఖ మంత్రి అర్జున్ రామ్ మేఘ్వాల్"
+     }
+    ],
+    [
+     {
+      "en": "Lok Sabha vote",
+      "te": "లోక్‌సభ ఓటింగ్"
+     },
+     {
+      "en": "1 Dec 2026: 363–166 (special majority)",
+      "te": "1 డిసెం 2026: 363–166 (ప్రత్యేక మెజారిటీ)"
+     }
+    ],
+    [
+     {
+      "en": "Lok Sabha maximum",
+      "te": "లోక్‌సభ గరిష్ఠం"
+     },
+     {
+      "en": "550 → 850 (States 815 + UTs 35)",
+      "te": "550 → 850 (రాష్ట్రాలు 815 + UTలు 35)"
+     }
+    ],
+    [
+     {
+      "en": "Assembly maximum",
+      "te": "శాసనసభ గరిష్ఠం"
+     },
+     {
+      "en": "500 → 650",
+      "te": "500 → 650"
+     }
+    ],
+    [
+     {
+      "en": "Increase",
+      "te": "పెంపు"
+     },
+     {
+      "en": "50% for every State/UT — shares unchanged",
+      "te": "ప్రతి రాష్ట్రం/UTకి 50% — వాటాలు మారవు"
+     }
+    ],
+    [
+     {
+      "en": "Census / freeze",
+      "te": "జనగణన / స్తంభన"
+     },
+     {
+      "en": "Latest published Census (2011 now); allocation frozen till 2051",
+      "te": "తాజా ప్రచురిత జనగణన (ప్రస్తుతం 2011); కేటాయింపు 2051 వరకు స్తంభన"
+     }
+    ],
+    [
+     {
+      "en": "Women",
+      "te": "మహిళలు"
+     },
+     {
+      "en": "One-third seats incl. SC/ST women; 15 years; rotation by Commission",
+      "te": "SC/ST మహిళలతో సహా మూడోవంతు సీట్లు; 15 ఏళ్లు; రొటేషన్ కమిషన్ చేతిలో"
+     }
+    ],
+    [
+     {
+      "en": "Commission",
+      "te": "కమిషన్"
+     },
+     {
+      "en": "Chair: sitting/former SC judge; CEC or an EC; State Election Commissioner; 5 MPs + 5 MLAs per State as non-voting associates",
+      "te": "చైర్: ప్రస్తుత/మాజీ సుప్రీంకోర్టు జడ్జి; CEC లేదా ఒక EC; రాష్ట్ర ఎన్నికల కమిషనర్; ప్రతి రాష్ట్రం నుంచి 5 ఎంపీలు + 5 ఎమ్మెల్యేలు ఓటు హక్కు లేని అసోసియేట్లు"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Delimitation in the Constitution",
+     "te": "లింక్ చెయిన్ · రాజ్యాంగంలో పునర్విభజన"
+    },
+    "l": [
+     {
+      "en": "Art 82: seats readjusted after every Census. Commissions so far: 1952, 1963, 1973, 2002.",
+      "te": "అధికరణ 82: ప్రతి జనగణన తర్వాత సీట్ల పునర్సర్దుబాటు. ఇప్పటి వరకు కమిషన్లు: 1952, 1963, 1973, 2002."
+     },
+     {
+      "en": "42nd Amendment (1976) froze seats on the 1971 Census till 2001; the 84th Amendment (2001) extended the freeze till the first Census after 2026.",
+      "te": "42వ సవరణ (1976) 1971 జనగణన ఆధారంగా సీట్లను 2001 వరకు స్తంభింపజేసింది; 84వ సవరణ (2001) ఈ స్తంభనను 2026 తర్వాతి మొదటి జనగణన వరకు పొడిగించింది."
+     },
+     {
+      "en": "106th Amendment (2023) — women's reservation, Art 334A; now tied to this delimitation.",
+      "te": "106వ సవరణ (2023) — మహిళా రిజర్వేషన్, అధికరణ 334A; ఇప్పుడు ఈ పునర్విభజనతో అనుసంధానం."
+     },
+     {
+      "en": "Art 329(a): delimitation orders cannot be questioned in any court. Art 368(2) proviso: an amendment changing States' representation in Parliament needs ratification by at least half the State legislatures.",
+      "te": "అధికరణ 329(a): పునర్విభజన ఉత్తర్వులను ఏ కోర్టులోనూ ప్రశ్నించలేరు. అధికరణ 368(2) నిబంధన: పార్లమెంటులో రాష్ట్రాల ప్రాతినిధ్యాన్ని మార్చే సవరణకు కనీసం సగం రాష్ట్రాల శాసనసభల ఆమోదం (ధ్రువీకరణ) కావాలి."
+     },
+     {
+      "en": "Articles the Bill amends: 54, 55, 81, 82, 170, 330, 332, 334A. Companion Bills: Delimitation (Second) Bill and UT Laws (Amendment) Second Bill — passed by voice vote.",
+      "te": "బిల్లు సవరించే అధికరణలు: 54, 55, 81, 82, 170, 330, 332, 334A. అనుబంధ బిల్లులు: డీలిమిటేషన్ (రెండో) బిల్లు, UT చట్టాల (సవరణ) రెండో బిల్లు — మూజువాణి ఓటుతో ఆమోదం."
+     }
+    ]
+   },
+   "trap": {
+    "en": "The Rajya Sabha is NOT enlarged — Art 80 maximum stays 250. 'Special majority' = two-thirds of members present and voting plus a majority of total membership — not a simple majority. Seats use the 2011 Census, and the new freeze runs till 2051 (not 2026).",
+    "te": "రాజ్యసభ పెరగదు — అధికరణ 80 గరిష్ఠం 250గానే ఉంటుంది. 'ప్రత్యేక మెజారిటీ' = హాజరై ఓటేసిన వారిలో మూడింట రెండొంతులు + మొత్తం సభ్యుల్లో మెజారిటీ — సాధారణ మెజారిటీ కాదు. సీట్లకు 2011 జనగణన ఆధారం; కొత్త స్తంభన 2051 వరకు (2026 కాదు)."
+   },
+   "tip": {
+    "en": "'5-8-6-51': 550 → 850, 500 → 650, frozen till 2051.",
+    "te": "'5-8-6-51': 550 → 850, 500 → 650, 2051 వరకు స్తంభన."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to the Constitution (132nd Amendment) Bill, 2026, consider the following statements:",
+     "te": "రాజ్యాంగ (132వ సవరణ) బిల్లు, 2026కు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "It raises the maximum strength of the Lok Sabha to 850.",
+      "te": "ఇది లోక్‌సభ గరిష్ఠ బలాన్ని 850కి పెంచుతుంది."
+     },
+     {
+      "en": "It raises the maximum strength of the Rajya Sabha in the same proportion.",
+      "te": "ఇది రాజ్యసభ గరిష్ఠ బలాన్ని కూడా అదే నిష్పత్తిలో పెంచుతుంది."
+     },
+     {
+      "en": "The State-wise allocation of Lok Sabha seats will be frozen until 2051.",
+      "te": "లోక్‌సభ సీట్ల రాష్ట్రాల వారీ కేటాయింపు 2051 వరకు స్తంభిస్తుంది."
+     },
+     {
+      "en": "Women's reservation operationalised through this delimitation will last 15 years.",
+      "te": "ఈ పునర్విభజన ద్వారా అమలయ్యే మహిళా రిజర్వేషన్ 15 ఏళ్లు ఉంటుంది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "I, III and IV only",
+      "te": "I, III, IV మాత్రమే"
+     },
+     {
+      "en": "II, III and IV only",
+      "te": "II, III, IV మాత్రమే"
+     },
+     {
+      "en": "I, II, III and IV",
+      "te": "I, II, III, IV"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "I, III and IV are correct. II is wrong: Article 80 is not amended; the Rajya Sabha maximum stays 250.",
+     "te": "I, III, IV సరైనవి. II తప్పు: అధికరణ 80 సవరించలేదు; రాజ్యసభ గరిష్ఠం 250గానే ఉంటుంది."
+    }
+   },
+   "pics": [
+    {
+     "type": "compare",
+     "h": {
+      "en": "Now vs after the Bill",
+      "te": "ఇప్పుడు vs బిల్లు తర్వాత"
+     },
+     "a": {
+      "h": {
+       "en": "Now",
+       "te": "ఇప్పుడు"
+      },
+      "l": [
+       {
+        "en": "Lok Sabha max 550",
+        "te": "లోక్‌సభ గరిష్ఠం 550"
+       },
+       {
+        "en": "Assembly max 500",
+        "te": "శాసనసభ గరిష్ఠం 500"
+       },
+       {
+        "en": "Seats based on 1971 Census",
+        "te": "1971 జనగణన ఆధారంగా సీట్లు"
+       },
+       {
+        "en": "Rajya Sabha max 250",
+        "te": "రాజ్యసభ గరిష్ఠం 250"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "After the Bill",
+       "te": "బిల్లు తర్వాత"
+      },
+      "l": [
+       {
+        "en": "Lok Sabha max 850 (815 + 35)",
+        "te": "లోక్‌సభ గరిష్ఠం 850 (815 + 35)"
+       },
+       {
+        "en": "Assembly max 650",
+        "te": "శాసనసభ గరిష్ఠం 650"
+       },
+       {
+        "en": "Latest Census (2011); freeze till 2051",
+        "te": "తాజా జనగణన (2011); 2051 వరకు స్తంభన"
+       },
+       {
+        "en": "Rajya Sabha unchanged — 250",
+        "te": "రాజ్యసభ మారదు — 250"
+       }
+      ]
+     }
+    },
+    {
+     "type": "flow",
+     "h": {
+      "en": "Road ahead for the Bill",
+      "te": "బిల్లు ముందున్న దారి"
+     },
+     "items": [
+      {
+       "i": "✅",
+       "t": {
+        "en": "Lok Sabha: passed 363–166 (1 Dec)",
+        "te": "లోక్‌సభ: 363–166తో ఆమోదం (డిసెం 1)"
+       }
+      },
+      {
+       "i": "🏛️",
+       "t": {
+        "en": "Rajya Sabha: special majority needed",
+        "te": "రాజ్యసభ: ప్రత్యేక మెజారిటీ అవసరం"
+       }
+      },
+      {
+       "i": "🗳️",
+       "t": {
+        "en": "Ratification by at least half the States",
+        "te": "కనీసం సగం రాష్ట్రాల ధ్రువీకరణ"
+       }
+      },
+      {
+       "i": "✍️",
+       "t": {
+        "en": "President's assent",
+        "te": "రాష్ట్రపతి ఆమోదం"
+       }
+      },
+      {
+       "i": "🗺️",
+       "t": {
+        "en": "Delimitation Commission redraws seats",
+        "te": "డీలిమిటేషన్ కమిషన్ సీట్ల పునర్విభజన"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "LiveLaw — Delimitation: Lok Sabha passes Constitution 132nd Amendment Bill by 363-166, 1 Dec 2026",
+     "u": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828"
+    },
+    {
+     "t": "Bar & Bench — Constitution (132nd Amendment) Bill: how delimitation will reshape India's electoral map, 30 Nov 2026",
+     "u": "https://www.barandbench.com/news/constitution-132nd-amendment-bill-how-delimitation-will-reshape-indias-electoral-map"
+    },
+    {
+     "t": "Outlook — Lok Sabha 850 seats: will Rajya Sabha strength increase? 1 Dec 2026",
+     "u": "https://www.outlookindia.com/national/lok-sabha-850-seats-rajya-sabha-strength-delimitation-bill-2026"
+    },
+    {
+     "t": "Legacy IAS — The Hindu news analysis, 1 Dec 2026 (cross-check)",
+     "u": "https://www.legacyias.com/the-hindu-upsc-news-analysis-for-01-december-2026/"
+    }
+   ],
+   "mains": {
+    "en": "A uniform 50% rise in seats keeps every State's share unchanged. Discuss whether this approach balances 'one person, one vote' with federal fairness, and the role of women's reservation in the exercise. (Group 1 Mains, Paper III)",
+    "te": "సీట్లను ఏకరీతిగా 50% పెంచితే ప్రతి రాష్ట్రం వాటా మారదు. ఈ విధానం 'ఒక వ్యక్తి, ఒక ఓటు' సూత్రాన్ని, సమాఖ్య న్యాయాన్ని ఎలా సమతుల్యం చేస్తుందో, ఇందులో మహిళా రిజర్వేషన్ పాత్రను చర్చించండి. (గ్రూప్ 1 మెయిన్స్, పేపర్ III)"
+   }
+  },
+  {
+   "id": "adikarma",
+   "kind": "article",
+   "color": "#2f6b2f",
+   "icon": "poverty",
+   "cf": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "src": {
+    "en": "PIB (Ministry of Tribal Affairs) · 30 Nov 2026",
+    "te": "PIB (గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ) · 30 నవం 2026"
+   },
+   "tag": {
+    "en": "Explained · GS-II Governance — Welfare of STs (Group 2, Group 1)",
+    "te": "వివరణ · GS-II పాలన — ఎస్టీల సంక్షేమం (గ్రూప్ 2, గ్రూప్ 1)"
+   },
+   "title": {
+    "en": "Adi Karmayogi Abhiyan Phase II: a service centre in every tribal village",
+    "te": "ఆది కర్మయోగి అభియాన్ రెండో దశ: ప్రతి గిరిజన గ్రామంలో సేవా కేంద్రం"
+   },
+   "line": {
+    "en": "'From campaign to institution': 65,419 Adi Sewa Kendras (85%) and 1.35 lakh volunteers (88%) registered so far.",
+    "te": "'ప్రచారం నుంచి వ్యవస్థ వైపు': ఇప్పటికి 65,419 ఆది సేవా కేంద్రాలు (85%), 1.35 లక్షల వాలంటీర్లు (88%) నమోదు."
+   },
+   "easy": [
+    {
+     "en": "Many tribal families miss schemes they are entitled to because offices are far away and information does not reach them. In 2025 the Ministry of Tribal Affairs launched the Adi Karmayogi Abhiyan — called 'the world's largest tribal grassroots leadership programme' — covering 1 lakh tribal-dominated villages in 30 States/UTs.",
+     "te": "కార్యాలయాలు దూరంగా ఉండటం, సమాచారం అందకపోవడంతో చాలా గిరిజన కుటుంబాలు తమకు రావాల్సిన పథకాలను పొందలేకపోతున్నాయి. అందుకే 2025లో గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ ఆది కర్మయోగి అభియాన్ ప్రారంభించింది — 'ప్రపంచంలోనే అతిపెద్ద గిరిజన క్షేత్రస్థాయి నాయకత్వ కార్యక్రమం'గా చెప్పే ఇది 30 రాష్ట్రాలు/UTల్లోని 1 లక్ష గిరిజన గ్రామాలను కవర్ చేస్తుంది."
+    },
+    {
+     "en": "Phase I (2025) mobilised the community. Phase II (2026) makes it permanent: every target village gets an Adi Sewa Kendra (ASK) — a single-window centre in an existing building such as the panchayat bhavan, school or anganwadi — and at least two Adi Karmayogi Volunteers (AKVs).",
+     "te": "మొదటి దశ (2025)లో సమాజాన్ని కదిలించారు. రెండో దశ (2026)లో దాన్ని శాశ్వతం చేస్తున్నారు: ప్రతి లక్ష్య గ్రామంలో ఒక ఆది సేవా కేంద్రం (ASK) — పంచాయతీ భవనం, పాఠశాల, అంగన్‌వాడీ లాంటి ఉన్న భవనాల్లోనే సింగిల్-విండో కేంద్రం — కనీసం ఇద్దరు ఆది కర్మయోగి వాలంటీర్లు (AKVలు)."
+    },
+    {
+     "en": "The target is 76,963 villages covered under DA-JGUA and PM-JANMAN, with about 1.54 lakh volunteers. By November 2026, 65,419 ASKs (85%) and 1,35,729 AKVs (88%) were registered on the Adi Karmayogi portal.",
+     "te": "లక్ష్యం: DA-JGUA, PM-JANMAN కింద ఉన్న 76,963 గ్రామాలు, దాదాపు 1.54 లక్షల వాలంటీర్లు. 2026 నవంబర్ నాటికి ఆది కర్మయోగి పోర్టల్‌లో 65,419 ASKలు (85%), 1,35,729 AKVలు (88%) నమోదయ్యారు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Run by",
+      "te": "నిర్వహణ"
+     },
+     {
+      "en": "Ministry of Tribal Affairs; launched 2025; values: Sewa, Sankalp, Samarpan",
+      "te": "గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ; 2025లో ప్రారంభం; విలువలు: సేవ, సంకల్పం, సమర్పణ"
+     }
+    ],
+    [
+     {
+      "en": "Phases",
+      "te": "దశలు"
+     },
+     {
+      "en": "Phase I (2025) mobilisation → Phase II (2026) institutionalisation",
+      "te": "దశ I (2025) సమీకరణ → దశ II (2026) వ్యవస్థీకరణ"
+     }
+    ],
+    [
+     {
+      "en": "Target villages",
+      "te": "లక్ష్య గ్రామాలు"
+     },
+     {
+      "en": "76,963 (under DA-JGUA and PM-JANMAN)",
+      "te": "76,963 (DA-JGUA, PM-JANMAN కింద)"
+     }
+    ],
+    [
+     {
+      "en": "Adi Sewa Kendra",
+      "te": "ఆది సేవా కేంద్రం"
+     },
+     {
+      "en": "Single-window centre in an existing building; first opened 2 Oct 2025",
+      "te": "ఉన్న భవనంలోనే సింగిల్-విండో కేంద్రం; మొదటివి 2 అక్టో 2025న ప్రారంభం"
+     }
+    ],
+    [
+     {
+      "en": "Volunteers (AKVs)",
+      "te": "వాలంటీర్లు (AKVలు)"
+     },
+     {
+      "en": "At least 2 per village; local youth/SHG members; min. Class VIII; voluntary, part-time, 6–12 months",
+      "te": "గ్రామానికి కనీసం 2; స్థానిక యువత/SHG సభ్యులు; కనీసం 8వ తరగతి; స్వచ్ఛంద, పార్ట్‌టైమ్, 6–12 నెలలు"
+     }
+    ],
+    [
+     {
+      "en": "Registered (Nov 2026)",
+      "te": "నమోదు (నవం 2026)"
+     },
+     {
+      "en": "65,419 ASKs (85%); 1,35,729 AKVs (88%)",
+      "te": "65,419 ASKలు (85%); 1,35,729 AKVలు (88%)"
+     }
+    ],
+    [
+     {
+      "en": "Weekly service",
+      "te": "వారపు సేవ"
+     },
+     {
+      "en": "Adi Sewa Samay (1 hour a week) + Adi Sewa Din (1 day a week with line-department staff)",
+      "te": "ఆది సేవా సమయ్ (వారానికి 1 గంట) + ఆది సేవా దిన్ (వారానికి 1 రోజు, శాఖల సిబ్బందితో)"
+     }
+    ],
+    [
+     {
+      "en": "ST welfare budget 2026-27",
+      "te": "ఎస్టీ సంక్షేమ బడ్జెట్ 2026-27"
+     },
+     {
+      "en": "₹1,41,088.60 crore — 236 schemes, 44 Ministries",
+      "te": "₹1,41,088.60 కోట్లు — 236 పథకాలు, 44 మంత్రిత్వ శాఖలు"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Scheduled Tribes in the Constitution",
+     "te": "లింక్ చెయిన్ · రాజ్యాంగంలో షెడ్యూల్డ్ తెగలు"
+    },
+    "l": [
+     {
+      "en": "Art 46 (DPSP): promote educational and economic interests of weaker sections, especially SCs and STs.",
+      "te": "అధికరణ 46 (ఆదేశిక సూత్రం): బలహీన వర్గాలు, ముఖ్యంగా SC, STల విద్యా, ఆర్థిక ప్రయోజనాలను ప్రోత్సహించాలి."
+     },
+     {
+      "en": "Art 244 with the Fifth & Sixth Schedules (Scheduled and Tribal Areas); Art 275(1) grants; Art 338A — National Commission for STs (89th Amendment, 2003).",
+      "te": "అధికరణ 244, ఐదో & ఆరో షెడ్యూళ్లు (షెడ్యూల్డ్, గిరిజన ప్రాంతాలు); అధికరణ 275(1) గ్రాంట్లు; అధికరణ 338A — జాతీయ ఎస్టీ కమిషన్ (89వ సవరణ, 2003)."
+     },
+     {
+      "en": "Laws: PESA, 1996; Forest Rights Act, 2006. Ministry of Tribal Affairs created in October 1999.",
+      "te": "చట్టాలు: PESA, 1996; అటవీ హక్కుల చట్టం, 2006. గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ ఏర్పాటు 1999 అక్టోబర్."
+     },
+     {
+      "en": "PM-JANMAN (15 Nov 2023) — for the 75 PVTGs; DA-JGUA (2 Oct 2024) — tribal villages broadly.",
+      "te": "PM-JANMAN (15 నవం 2023) — 75 PVTGల కోసం; DA-JGUA (2 అక్టో 2024) — సాధారణంగా గిరిజన గ్రామాల కోసం."
+     },
+     {
+      "en": "AP link: AP's Scheduled Areas fall under the Fifth Schedule and are served by ITDAs (Integrated Tribal Development Agencies).",
+      "te": "AP లింక్: AP షెడ్యూల్డ్ ప్రాంతాలు ఐదో షెడ్యూల్ కిందకు వస్తాయి; వాటికి ITDAలు (సమగ్ర గిరిజనాభివృద్ధి సంస్థలు) సేవలందిస్తాయి."
+     }
+    ]
+   },
+   "trap": {
+    "en": "Adi Karmayogi (tribal villages, Ministry of Tribal Affairs) ≠ Mission Karmayogi (civil-servant training). They meet only in training: AKVs learn on an iGOT Karmayogi microsite (MoU, 13 Oct 2026). Also, 76,963 target villages ≠ the 1 lakh villages of the whole Abhiyan. ASKs use existing buildings — no new construction.",
+    "te": "ఆది కర్మయోగి (గిరిజన గ్రామాలు, గిరిజన వ్యవహారాల శాఖ) ≠ మిషన్ కర్మయోగి (ప్రభుత్వ ఉద్యోగుల శిక్షణ). రెండూ కలిసేది శిక్షణలోనే: AKVలు iGOT కర్మయోగి మైక్రోసైట్‌లో నేర్చుకుంటారు (MoU, 13 అక్టో 2026). అలాగే 76,963 లక్ష్య గ్రామాలు ≠ మొత్తం అభియాన్‌లోని 1 లక్ష గ్రామాలు. ASKలు ఉన్న భవనాల్లోనే — కొత్త నిర్మాణం కాదు."
+   },
+   "tip": {
+    "en": "'ASK the AKV' — the Kendra is the place, the volunteer is the person.",
+    "te": "'ASKలో AKVని అడగండి' — కేంద్రం ఒక చోటు, వాలంటీర్ ఒక వ్యక్తి."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to Phase II of the Adi Karmayogi Abhiyan, consider the following statements:",
+     "te": "ఆది కర్మయోగి అభియాన్ రెండో దశకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "Adi Sewa Kendras are new buildings constructed in every tribal village.",
+      "te": "ప్రతి గిరిజన గ్రామంలో కొత్తగా నిర్మించిన భవనాలే ఆది సేవా కేంద్రాలు."
+     },
+     {
+      "en": "Each target village should have at least two Adi Karmayogi Volunteers.",
+      "te": "ప్రతి లక్ష్య గ్రామంలో కనీసం ఇద్దరు ఆది కర్మయోగి వాలంటీర్లు ఉండాలి."
+     },
+     {
+      "en": "Phase II focuses on turning the campaign into a permanent institution.",
+      "te": "రెండో దశ ప్రచారాన్ని శాశ్వత వ్యవస్థగా మార్చడంపై దృష్టి పెడుతుంది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "II only",
+      "te": "II మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 2,
+    "why": {
+     "en": "II and III are correct. I is wrong: ASKs are housed in existing buildings — panchayat bhavans, schools, anganwadis, health sub-centres.",
+     "te": "II, III సరైనవి. I తప్పు: ASKలు ఉన్న భవనాల్లోనే — పంచాయతీ భవనాలు, పాఠశాలలు, అంగన్‌వాడీలు, ఆరోగ్య ఉపకేంద్రాలు."
+    }
+   },
+   "pics": [
+    {
+     "type": "bars",
+     "h": {
+      "en": "Adi Sewa Kendras registered (2026)",
+      "te": "నమోదైన ఆది సేవా కేంద్రాలు (2026)"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "6 July",
+        "te": "6 జూలై"
+       },
+       "v": 21559,
+       "vl": "21,559"
+      },
+      {
+       "t": {
+        "en": "13 October",
+        "te": "13 అక్టోబర్"
+       },
+       "v": 60507,
+       "vl": "60,507"
+      },
+      {
+       "t": {
+        "en": "November",
+        "te": "నవంబర్"
+       },
+       "v": 65419,
+       "vl": "65,419 (85%)"
+      },
+      {
+       "t": {
+        "en": "Target",
+        "te": "లక్ష్యం"
+       },
+       "v": 76963,
+       "vl": "76,963"
+      }
+     ],
+     "cap": {
+      "en": "Volunteers: 16,260 (July) → 1,35,729 (Nov) of about 1.54 lakh.",
+      "te": "వాలంటీర్లు: 16,260 (జూలై) → 1,35,729 (నవం), లక్ష్యం దాదాపు 1.54 లక్షలు."
+     }
+    },
+    {
+     "type": "flow",
+     "h": {
+      "en": "How an Adi Sewa Kendra helps",
+      "te": "ఆది సేవా కేంద్రం ఎలా సాయపడుతుంది"
+     },
+     "items": [
+      {
+       "i": "🧑‍🌾",
+       "t": {
+        "en": "Tribal family needs a scheme or has a grievance",
+        "te": "గిరిజన కుటుంబానికి పథకం కావాలి / ఫిర్యాదు ఉంది"
+       }
+      },
+      {
+       "i": "🏠",
+       "t": {
+        "en": "Visits the ASK in the village",
+        "te": "గ్రామంలోని ASKకు వెళ్తుంది"
+       }
+      },
+      {
+       "i": "🙋",
+       "t": {
+        "en": "AKV helps with forms and information",
+        "te": "AKV దరఖాస్తు, సమాచారంలో సాయం"
+       }
+      },
+      {
+       "i": "📅",
+       "t": {
+        "en": "Adi Sewa Din: officials come once a week",
+        "te": "ఆది సేవా దిన్: వారానికోసారి అధికారులు వస్తారు"
+       }
+      },
+      {
+       "i": "✅",
+       "t": {
+        "en": "Entitlement delivered at the doorstep",
+        "te": "హక్కు/ప్రయోజనం గడప వద్దే"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "PIB — Adi Karmayogi Abhiyan (Backgrounder, Ministry of Tribal Affairs), 30 Nov 2026",
+     "u": "https://www.pib.gov.in/PressNoteDetails.aspx?id=160928&NoteId=160928&ModuleId=3&reg=6&lang=1"
+    },
+    {
+     "t": "NationPress — Adi Karmayogi Abhiyan covers 85% of 76,963 tribal villages, 30 Nov 2026",
+     "u": "https://www.nationpress.com/national/adi-karmayogi-drive-reaches-85percent-of-tribal-villages"
+    },
+    {
+     "t": "Legacy IAS — PIB summaries, 1 Dec 2026 (cross-check)",
+     "u": "https://www.legacyias.com/pib-summaries-01-december-2026/"
+    }
+   ],
+   "mains": {
+    "en": "Last-mile delivery is the weakest link in tribal welfare. Examine how Adi Sewa Kendras and community volunteers can improve access to entitlements in Fifth Schedule areas such as those of Andhra Pradesh. (Group 1 Mains, Paper II)",
+    "te": "గిరిజన సంక్షేమంలో చివరి మైలు అందజేతే బలహీనమైన లంకె. ఆంధ్రప్రదేశ్ లాంటి ఐదో షెడ్యూల్ ప్రాంతాల్లో ఆది సేవా కేంద్రాలు, సమాజ వాలంటీర్లు ప్రయోజనాల అందుబాటును ఎలా మెరుగుపరచగలవో పరిశీలించండి. (గ్రూప్ 1 మెయిన్స్, పేపర్ II)"
+   }
+  },
+  {
+   "id": "trai",
+   "kind": "article",
+   "color": "#7a3b8f",
+   "icon": "unsc",
+   "cf": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "src": {
+    "en": "PTI (Daily Excelsior) / MediaNama · 30 Nov–1 Dec 2026",
+    "te": "PTI (డైలీ ఎక్సెల్సియర్) / మీడియానామా · 30 నవం–1 డిసెం 2026"
+   },
+   "tag": {
+    "en": "Explained · GS-III Economy — Telecom & Regulation (Group 2, Group 1)",
+    "te": "వివరణ · GS-III ఆర్థిక వ్యవస్థ — టెలికాం, నియంత్రణ (గ్రూప్ 2, గ్రూప్ 1)"
+   },
+   "title": {
+    "en": "TRAI slashes call 'connection charges' between telecom companies; incoming ISD charge to rise",
+    "te": "టెలికాం కంపెనీల మధ్య కాల్ 'కనెక్షన్ ఛార్జీలు' తగ్గించిన TRAI; ఇన్‌కమింగ్ ISD ఛార్జీ పెంపు"
+   },
+   "line": {
+    "en": "Long-distance carriage ceiling cut from 35 to 6 paise a minute; incoming international call charge to rise to ₹1.65 by 2030.",
+    "te": "దూర ప్రాంత క్యారేజ్ పరిమితి నిమిషానికి 35 నుంచి 6 పైసలకు తగ్గింపు; ఇన్‌కమింగ్ అంతర్జాతీయ కాల్ ఛార్జీ 2030 నాటికి ₹1.65కు పెంపు."
+   },
+   "easy": [
+    {
+     "en": "When a user of one company calls a user of another company, the call travels on two networks. The first company pays the second for carrying or completing the call — like a toll for using someone else's road. These are interconnection charges, and TRAI, the telecom regulator, sets their ceilings. They are paid between companies, not directly by you.",
+     "te": "ఒక కంపెనీ వినియోగదారు మరో కంపెనీ వినియోగదారుకు కాల్ చేస్తే, ఆ కాల్ రెండు నెట్‌వర్క్‌ల మీదుగా వెళ్తుంది. కాల్‌ను మోసినందుకు/పూర్తిచేసినందుకు మొదటి కంపెనీ రెండో కంపెనీకి చెల్లిస్తుంది — వేరేవాళ్ల రోడ్డు వాడినందుకు టోల్ కట్టినట్టు. వీటినే ఇంటర్‌కనెక్షన్ ఛార్జీలు అంటారు; వాటి గరిష్ఠ పరిమితులను టెలికాం నియంత్రణ సంస్థ TRAI నిర్ణయిస్తుంది. ఇవి కంపెనీల మధ్య చెల్లింపులు, మనం నేరుగా కట్టేవి కావు."
+    },
+    {
+     "en": "On 30 November 2026, TRAI amended three interconnection regulations. Domestic charges were cut sharply: long-distance carriage 35 → 6 paise a minute, local transit 15 → 3 or 4 paise, toll-free access 52 → 7 paise. Local charges become zero from 1 January 2030.",
+     "te": "2026 నవంబర్ 30న TRAI మూడు ఇంటర్‌కనెక్షన్ నిబంధనలను సవరించింది. దేశీయ ఛార్జీలు భారీగా తగ్గాయి: దూర ప్రాంత క్యారేజ్ నిమిషానికి 35 → 6 పైసలు, లోకల్ ట్రాన్సిట్ 15 → 3 లేదా 4 పైసలు, టోల్-ఫ్రీ యాక్సెస్ 52 → 7 పైసలు. 2030 జనవరి 1 నుంచి లోకల్ ఛార్జీలు సున్నా."
+    },
+    {
+     "en": "But the international termination charge (ITC) — paid for completing incoming international calls in India — rises in steps from 65 paise to ₹1.65 a minute by January 2030. And an operator with 30% or more share in any one of four measures (revenue/AGR, subscribers, capacity, traffic) will be treated as having 'Significant Market Power' (SMP). The changes take effect from 1 January 2027.",
+     "te": "కానీ అంతర్జాతీయ టెర్మినేషన్ ఛార్జీ (ITC) — భారత్‌కు వచ్చే అంతర్జాతీయ కాల్‌ను పూర్తిచేసినందుకు చెల్లించేది — దశలవారీగా 65 పైసల నుంచి 2030 జనవరి నాటికి నిమిషానికి ₹1.65కు పెరుగుతుంది. అలాగే నాలుగు కొలమానాల్లో (ఆదాయం/AGR, వినియోగదారులు, సామర్థ్యం, ట్రాఫిక్) ఏ ఒక్కదానిలోనైనా 30% లేదా అంతకంటే ఎక్కువ వాటా ఉన్న ఆపరేటర్‌ను 'గణనీయ మార్కెట్ శక్తి' (SMP) గల సంస్థగా పరిగణిస్తారు. ఈ మార్పులు 2027 జనవరి 1 నుంచి అమల్లోకి వస్తాయి."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Regulator",
+      "te": "నియంత్రణ సంస్థ"
+     },
+     {
+      "en": "TRAI — set up under the TRAI Act, 1997",
+      "te": "TRAI — TRAI చట్టం, 1997 కింద ఏర్పాటు"
+     }
+    ],
+    [
+     {
+      "en": "Notified / effective",
+      "te": "నోటిఫై / అమలు"
+     },
+     {
+      "en": "30 Nov 2026 / 1 Jan 2027",
+      "te": "30 నవం 2026 / 1 జన 2027"
+     }
+    ],
+    [
+     {
+      "en": "Long-distance carriage",
+      "te": "దూర ప్రాంత క్యారేజ్"
+     },
+     {
+      "en": "35 → 6 paise/min (ceiling)",
+      "te": "35 → 6 పైసలు/నిమి (గరిష్ఠం)"
+     }
+    ],
+    [
+     {
+      "en": "Local transit",
+      "te": "లోకల్ ట్రాన్సిట్"
+     },
+     {
+      "en": "15 → 3 or 4 paise/min; zero from 1 Jan 2030",
+      "te": "15 → 3 లేదా 4 పైసలు/నిమి; 1 జన 2030 నుంచి సున్నా"
+     }
+    ],
+    [
+     {
+      "en": "Toll-free access",
+      "te": "టోల్-ఫ్రీ యాక్సెస్"
+     },
+     {
+      "en": "52 → 7 paise/min",
+      "te": "52 → 7 పైసలు/నిమి"
+     }
+    ],
+    [
+     {
+      "en": "Incoming international (ITC)",
+      "te": "ఇన్‌కమింగ్ అంతర్జాతీయ (ITC)"
+     },
+     {
+      "en": "65 paise → ₹1.03 (2027) → ₹1.24 (2028) → ₹1.44 (2029) → ₹1.65 (2030)",
+      "te": "65 పైసలు → ₹1.03 (2027) → ₹1.24 (2028) → ₹1.44 (2029) → ₹1.65 (2030)"
+     }
+    ],
+    [
+     {
+      "en": "SMP rule",
+      "te": "SMP నిబంధన"
+     },
+     {
+      "en": "≥30% share in any one of AGR, subscribers, capacity or traffic → must get its interconnect offer approved by TRAI",
+      "te": "AGR, వినియోగదారులు, సామర్థ్యం, ట్రాఫిక్‌లో ఏ ఒక్కదానిలోనైనా ≥30% → ఇంటర్‌కనెక్ట్ ఆఫర్‌కు TRAI ఆమోదం తప్పనిసరి"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Who does what in telecom",
+     "te": "లింక్ చెయిన్ · టెలికాంలో ఎవరు ఏం చేస్తారు"
+    },
+    "l": [
+     {
+      "en": "TRAI (1997) — regulator: sets tariffs and interconnection charges. TDSAT — tribunal that hears appeals against TRAI's decisions.",
+      "te": "TRAI (1997) — నియంత్రణ సంస్థ: టారిఫ్‌లు, ఇంటర్‌కనెక్షన్ ఛార్జీలు నిర్ణయిస్తుంది. TDSAT — TRAI నిర్ణయాలపై అప్పీళ్లు విచారించే ట్రైబ్యునల్."
+     },
+     {
+      "en": "Department of Telecommunications (DoT) — grants licences; Telecommunications Act, 2023 replaced the Indian Telegraph Act, 1885.",
+      "te": "టెలికమ్యూనికేషన్స్ విభాగం (DoT) — లైసెన్సులు ఇస్తుంది; టెలికమ్యూనికేషన్స్ చట్టం, 2023 భారత టెలిగ్రాఫ్ చట్టం, 1885 స్థానంలో వచ్చింది."
+     },
+     {
+      "en": "Dominance in markets generally: Competition Commission of India (Competition Act, 2002). TRAI's SMP rule is a telecom-specific test.",
+      "te": "సాధారణంగా మార్కెట్ ఆధిపత్యం: భారత పోటీ కమిషన్ (పోటీ చట్టం, 2002). TRAI SMP నిబంధన టెలికాంకు ప్రత్యేకమైన పరీక్ష."
+     }
+    ]
+   },
+   "trap": {
+    "en": "Domestic charges FALL, but the incoming international termination charge RISES. These are operator-to-operator charges, not your mobile tariff. Effective date is 1 Jan 2027; local charges become zero only from 1 Jan 2030. SMP = 30% in ANY ONE of the four measures, not all four.",
+    "te": "దేశీయ ఛార్జీలు తగ్గుతాయి, కానీ ఇన్‌కమింగ్ అంతర్జాతీయ టెర్మినేషన్ ఛార్జీ పెరుగుతుంది. ఇవి ఆపరేటర్ల మధ్య ఛార్జీలు, మీ మొబైల్ టారిఫ్ కాదు. అమలు 1 జన 2027 నుంచి; లోకల్ ఛార్జీలు సున్నా అయ్యేది 1 జన 2030 నుంచే. SMP = నాలుగు కొలమానాల్లో ఏ ఒక్కదానిలోనైనా 30%, నాలుగింటిలోనూ కాదు."
+   },
+   "tip": {
+    "en": "'35 → 6 down, 65 → 165 up': domestic down, ISD up.",
+    "te": "'35 → 6 కిందకు, 65 → 165 పైకి': దేశీయం తగ్గు, ISD పెరుగు."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to TRAI's amendments to interconnection regulations notified in November 2026, consider the following statements:",
+     "te": "2026 నవంబర్‌లో TRAI నోటిఫై చేసిన ఇంటర్‌కనెక్షన్ నిబంధనల సవరణలకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "The ceiling for domestic long-distance carriage charge has been cut from 35 paise to 6 paise per minute.",
+      "te": "దేశీయ దూర ప్రాంత క్యారేజ్ ఛార్జీ గరిష్ఠ పరిమితి నిమిషానికి 35 పైసల నుంచి 6 పైసలకు తగ్గింది."
+     },
+     {
+      "en": "The termination charge for incoming international calls has also been reduced.",
+      "te": "ఇన్‌కమింగ్ అంతర్జాతీయ కాల్స్ టెర్మినేషన్ ఛార్జీని కూడా తగ్గించారు."
+     },
+     {
+      "en": "An operator with 30% share in any one of four measures will be treated as having Significant Market Power.",
+      "te": "నాలుగు కొలమానాల్లో ఏ ఒక్కదానిలోనైనా 30% వాటా ఉన్న ఆపరేటర్‌ను గణనీయ మార్కెట్ శక్తి గల సంస్థగా పరిగణిస్తారు."
+     }
+    ],
+    "o": [
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 0,
+    "why": {
+     "en": "I and III are correct. II is wrong: the international termination charge rises from 65 paise to ₹1.65 per minute by 2030.",
+     "te": "I, III సరైనవి. II తప్పు: అంతర్జాతీయ టెర్మినేషన్ ఛార్జీ 2030 నాటికి 65 పైసల నుంచి నిమిషానికి ₹1.65కు పెరుగుతుంది."
+    }
+   },
+   "pics": [
+    {
+     "type": "bars",
+     "h": {
+      "en": "New ceilings (paise per minute)",
+      "te": "కొత్త గరిష్ఠ పరిమితులు (నిమిషానికి పైసలు)"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "Incoming international (2030)",
+        "te": "ఇన్‌కమింగ్ అంతర్జాతీయ (2030)"
+       },
+       "v": 165,
+       "vl": "65 → 165"
+      },
+      {
+       "t": {
+        "en": "Toll-free access",
+        "te": "టోల్-ఫ్రీ యాక్సెస్"
+       },
+       "v": 7,
+       "vl": "52 → 7"
+      },
+      {
+       "t": {
+        "en": "Long-distance carriage",
+        "te": "దూర ప్రాంత క్యారేజ్"
+       },
+       "v": 6,
+       "vl": "35 → 6"
+      },
+      {
+       "t": {
+        "en": "Local transit",
+        "te": "లోకల్ ట్రాన్సిట్"
+       },
+       "v": 4,
+       "vl": "15 → 3/4"
+      }
+     ],
+     "cap": {
+      "en": "Bars show the new ceiling; labels show old → new. Only the international charge goes up.",
+      "te": "బార్లు కొత్త పరిమితిని చూపిస్తాయి; లేబుళ్లు పాత → కొత్త. అంతర్జాతీయ ఛార్జీ మాత్రమే పెరుగుతుంది."
+     }
+    },
+    {
+     "type": "compare",
+     "h": {
+      "en": "Domestic vs international",
+      "te": "దేశీయ vs అంతర్జాతీయ"
+     },
+     "a": {
+      "h": {
+       "en": "Domestic calls",
+       "te": "దేశీయ కాల్స్"
+      },
+      "l": [
+       {
+        "en": "Charges cut by over 80%",
+        "te": "ఛార్జీలు 80%కు పైగా తగ్గింపు"
+       },
+       {
+        "en": "Local charges zero from 2030",
+        "te": "2030 నుంచి లోకల్ ఛార్జీలు సున్నా"
+       },
+       {
+        "en": "Aim: cheaper, IP-based networks",
+        "te": "లక్ష్యం: చౌక, IP ఆధారిత నెట్‌వర్క్‌లు"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "Incoming international calls",
+       "te": "ఇన్‌కమింగ్ అంతర్జాతీయ కాల్స్"
+      },
+      "l": [
+       {
+        "en": "Ceiling rises in 4 steps",
+        "te": "పరిమితి 4 దశల్లో పెంపు"
+       },
+       {
+        "en": "65 paise → ₹1.65 by 2030",
+        "te": "2030 నాటికి 65 పైసలు → ₹1.65"
+       },
+       {
+        "en": "Paid by foreign carriers",
+        "te": "విదేశీ క్యారియర్లు చెల్లిస్తారు"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "Daily Excelsior (PTI) — Trai slashes local, long-distance phone call connection costs; raises ISD charges, 1 Dec 2026",
+     "u": "https://www.dailyexcelsior.com/trai-slashes-local-long-distance-phone-call-connection-costs-raises-isd-charges"
+    },
+    {
+     "t": "MediaNama — TRAI's new interconnection rules: what 30% market share means, 1 Dec 2026",
+     "u": "https://www.medianama.com/2026/12/223-trai-telecom-interconnection-regulations-2026-30-percent-market-share-rule/"
+    }
+   ],
+   "mains": {
+    "en": "Interconnection charges shape competition in telecom. Evaluate TRAI's November 2026 changes, including the 30% 'Significant Market Power' rule, from the point of view of consumers and smaller operators. (Group 1 Mains, Paper IV)",
+    "te": "ఇంటర్‌కనెక్షన్ ఛార్జీలు టెలికాంలో పోటీని నిర్ణయిస్తాయి. 30% 'గణనీయ మార్కెట్ శక్తి' నిబంధనతో సహా TRAI 2026 నవంబర్ మార్పులను వినియోగదారులు, చిన్న ఆపరేటర్ల దృష్టితో మూల్యాంకనం చేయండి. (గ్రూప్ 1 మెయిన్స్, పేపర్ IV)"
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "topic": "bhopal",
+   "q": {
+    "en": "Consider the following statements about the Bhopal gas tragedy:",
+    "te": "భోపాల్ గ్యాస్ దుర్ఘటనకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. The leak took place on the night of 2–3 December 1984 at a pesticide plant.",
+     "te": "I. ఈ లీక్ 1984 డిసెంబర్ 2–3 రాత్రి ఒక పురుగుమందుల ప్లాంట్‌లో జరిగింది."
+    },
+    {
+     "en": "II. The gas that leaked was methyl isocyanate (MIC).",
+     "te": "II. లీకైన వాయువు మిథైల్ ఐసోసైనేట్ (MIC)."
+    },
+    {
+     "en": "III. The Air (Prevention and Control of Pollution) Act was passed as a direct response to Bhopal.",
+     "te": "III. భోపాల్‌కు ప్రత్యక్ష ప్రతిస్పందనగా వాయు (కాలుష్య నివారణ, నియంత్రణ) చట్టం వచ్చింది."
+    },
+    {
+     "en": "IV. National Pollution Control Day is observed on 2 December.",
+     "te": "IV. జాతీయ కాలుష్య నియంత్రణ దినోత్సవం డిసెంబర్ 2న."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "III is wrong: the Air Act came in 1981, before Bhopal. The umbrella law passed after Bhopal is the Environment (Protection) Act, 1986.",
+    "te": "III తప్పు: వాయు చట్టం 1981లోనే, భోపాల్‌కు ముందే వచ్చింది. భోపాల్ తర్వాత వచ్చిన గొడుగు చట్టం పర్యావరణ (పరిరక్షణ) చట్టం, 1986."
+   }
+  },
+  {
+   "topic": "bhopal",
+   "q": {
+    "en": "Arrange the following laws in chronological order:",
+    "te": "కింది చట్టాలను కాలక్రమంలో అమర్చండి:"
+   },
+   "st": [
+    {
+     "en": "I. Water (Prevention and Control of Pollution) Act",
+     "te": "I. జల (కాలుష్య నివారణ, నియంత్రణ) చట్టం"
+    },
+    {
+     "en": "II. Air (Prevention and Control of Pollution) Act",
+     "te": "II. వాయు (కాలుష్య నివారణ, నియంత్రణ) చట్టం"
+    },
+    {
+     "en": "III. Environment (Protection) Act",
+     "te": "III. పర్యావరణ (పరిరక్షణ) చట్టం"
+    },
+    {
+     "en": "IV. National Green Tribunal Act",
+     "te": "IV. జాతీయ హరిత ట్రైబ్యునల్ చట్టం"
+    }
+   ],
+   "o": [
+    {
+     "en": "I – II – III – IV",
+     "te": "I – II – III – IV"
+    },
+    {
+     "en": "II – I – III – IV",
+     "te": "II – I – III – IV"
+    },
+    {
+     "en": "I – III – II – IV",
+     "te": "I – III – II – IV"
+    },
+    {
+     "en": "II – I – IV – III",
+     "te": "II – I – IV – III"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Water 1974 → Air 1981 → EPA 1986 → NGT 2010. The trap is putting the Air Act before the Water Act, or the EPA before Bhopal.",
+    "te": "జల 1974 → వాయు 1981 → EPA 1986 → NGT 2010. వాయు చట్టాన్ని జల చట్టానికి ముందు, లేదా EPAను భోపాల్‌కు ముందు పెట్టడమే ఉచ్చు."
+   }
+  },
+  {
+   "topic": "slavery",
+   "q": {
+    "en": "Which of the following pairs are correctly matched?",
+    "te": "కింది జతల్లో సరిగ్గా జతపరచినవి ఏవి?"
+   },
+   "st": [
+    {
+     "en": "I. 2 December — adoption of the 1949 UN Convention against traffic in persons",
+     "te": "I. డిసెంబర్ 2 — మనుషుల అక్రమ రవాణాపై 1949 ఐరాస ఒప్పందం ఆమోదం"
+    },
+    {
+     "en": "II. Article 23 — prohibition of traffic in human beings and forced labour",
+     "te": "II. అధికరణ 23 — మనుషుల అక్రమ రవాణా, బలవంతపు శ్రమ నిషేధం"
+    },
+    {
+     "en": "III. Article 24 — no child below 14 in factories, mines or hazardous work",
+     "te": "III. అధికరణ 24 — 14 ఏళ్లలోపు పిల్లలు కర్మాగారాలు, గనులు, ప్రమాదకర పనుల్లో వద్దు"
+    },
+    {
+     "en": "IV. Bonded Labour System (Abolition) Act — 1986",
+     "te": "IV. వెట్టిచాకిరీ వ్యవస్థ (రద్దు) చట్టం — 1986"
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "IV is wrong: the Bonded Labour System (Abolition) Act is of 1976, not 1986.",
+    "te": "IV తప్పు: వెట్టిచాకిరీ వ్యవస్థ (రద్దు) చట్టం 1976 నాటిది, 1986 కాదు."
+   }
+  },
+  {
+   "topic": "slavery",
+   "q": {
+    "en": "According to the ILO estimates quoted by the UN, consider the following statements:",
+    "te": "ఐరాస ఉటంకించిన ILO అంచనాల ప్రకారం కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. About 50 million people are in modern slavery.",
+     "te": "I. దాదాపు 5 కోట్ల మంది ఆధునిక బానిసత్వంలో ఉన్నారు."
+    },
+    {
+     "en": "II. Forced marriage accounts for more people than forced labour.",
+     "te": "II. బలవంతపు శ్రమ కంటే బలవంతపు వివాహాల్లోనే ఎక్కువ మంది ఉన్నారు."
+    },
+    {
+     "en": "III. Almost one in eight people in forced labour are children.",
+     "te": "III. బలవంతపు శ్రమలో ఉన్న ప్రతి ఎనిమిది మందిలో దాదాపు ఒకరు పిల్లలు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "II is wrong: forced labour is 28 million and forced marriage 22 million (50 = 28 + 22).",
+    "te": "II తప్పు: బలవంతపు శ్రమ 2.8 కోట్లు, బలవంతపు వివాహం 2.2 కోట్లు (50 = 28 + 22)."
+   }
+  },
+  {
+   "topic": "delim",
+   "q": {
+    "en": "Consider the following statements about the Constitution (132nd Amendment) Bill, 2026:",
+    "te": "రాజ్యాంగ (132వ సవరణ) బిల్లు, 2026కు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. It raises the maximum Lok Sabha strength to 850, of which 35 seats are for Union Territories.",
+     "te": "I. ఇది లోక్‌సభ గరిష్ఠ బలాన్ని 850కి పెంచుతుంది; అందులో 35 సీట్లు కేంద్రపాలిత ప్రాంతాలవి."
+    },
+    {
+     "en": "II. Every State gets the same 50% increase, so each State's share of seats stays the same.",
+     "te": "II. ప్రతి రాష్ట్రానికి ఒకే విధంగా 50% పెంపు; కాబట్టి ప్రతి రాష్ట్రం సీట్ల వాటా మారదు."
+    },
+    {
+     "en": "III. The Rajya Sabha's maximum strength is raised to 375.",
+     "te": "III. రాజ్యసభ గరిష్ఠ బలాన్ని 375కు పెంచారు."
+    },
+    {
+     "en": "IV. The Lok Sabha passed it by a simple majority.",
+     "te": "IV. లోక్‌సభ దీన్ని సాధారణ మెజారిటీతో ఆమోదించింది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "II and IV only",
+     "te": "II, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "III is wrong: Article 80 is not amended; the Rajya Sabha maximum stays 250. IV is wrong: it passed 363–166 by special majority.",
+    "te": "III తప్పు: అధికరణ 80 సవరించలేదు; రాజ్యసభ గరిష్ఠం 250. IV తప్పు: 363–166తో ప్రత్యేక మెజారిటీతో ఆమోదం."
+   }
+  },
+  {
+   "topic": "delim",
+   "q": {
+    "en": "Which of the following statements is/are INCORRECT?",
+    "te": "కింది వాటిలో తప్పు వాక్యం/వాక్యాలు ఏవి?"
+   },
+   "st": [
+    {
+     "en": "I. Orders of the Delimitation Commission can be challenged in the High Courts.",
+     "te": "I. డీలిమిటేషన్ కమిషన్ ఉత్తర్వులను హైకోర్టుల్లో సవాలు చేయవచ్చు."
+    },
+    {
+     "en": "II. Under the Bill, the Commission will be chaired by a sitting or former Supreme Court judge.",
+     "te": "II. బిల్లు ప్రకారం కమిషన్‌కు ప్రస్తుత లేదా మాజీ సుప్రీంకోర్టు న్యాయమూర్తి చైర్‌పర్సన్."
+    },
+    {
+     "en": "III. The 84th Amendment (2001) extended the freeze on seats till the first Census after 2026.",
+     "te": "III. 84వ సవరణ (2001) సీట్ల స్తంభనను 2026 తర్వాతి మొదటి జనగణన వరకు పొడిగించింది."
+    },
+    {
+     "en": "IV. An amendment changing States' representation in Parliament needs ratification by at least half the State legislatures.",
+     "te": "IV. పార్లమెంటులో రాష్ట్రాల ప్రాతినిధ్యాన్ని మార్చే సవరణకు కనీసం సగం రాష్ట్ర శాసనసభల ధ్రువీకరణ కావాలి."
+    }
+   ],
+   "o": [
+    {
+     "en": "II only",
+     "te": "II మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and IV only",
+     "te": "I, IV మాత్రమే"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Only I is incorrect: under Article 329(a), delimitation orders cannot be questioned in any court.",
+    "te": "I మాత్రమే తప్పు: అధికరణ 329(a) ప్రకారం పునర్విభజన ఉత్తర్వులను ఏ కోర్టులోనూ ప్రశ్నించలేరు."
+   }
+  },
+  {
+   "topic": "adikarma",
+   "q": {
+    "en": "With reference to the Adi Karmayogi Abhiyan, consider the following statements:",
+    "te": "ఆది కర్మయోగి అభియాన్‌కు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. It is run by the Ministry of Tribal Affairs.",
+     "te": "I. దీన్ని గిరిజన వ్యవహారాల మంత్రిత్వ శాఖ నిర్వహిస్తుంది."
+    },
+    {
+     "en": "II. Adi Sewa Kendras are housed in existing public buildings.",
+     "te": "II. ఆది సేవా కేంద్రాలు ఇప్పటికే ఉన్న ప్రభుత్వ భవనాల్లో ఏర్పాటవుతాయి."
+    },
+    {
+     "en": "III. Phase II targets 76,963 villages under DA-JGUA and PM-JANMAN.",
+     "te": "III. రెండో దశ DA-JGUA, PM-JANMAN కింద 76,963 గ్రామాలను లక్ష్యంగా పెట్టుకుంది."
+    },
+    {
+     "en": "IV. Adi Karmayogi Volunteers are full-time salaried government employees.",
+     "te": "IV. ఆది కర్మయోగి వాలంటీర్లు పూర్తికాల జీతభత్యాల ప్రభుత్వ ఉద్యోగులు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "IV is wrong: AKVs are voluntary and part-time, serving for 6–12 months.",
+    "te": "IV తప్పు: AKVలు స్వచ్ఛంద, పార్ట్‌టైమ్ సేవకులు; 6–12 నెలలు సేవ చేస్తారు."
+   }
+  },
+  {
+   "topic": "adikarma",
+   "q": {
+    "en": "Which of the following pairs are correctly matched?",
+    "te": "కింది జతల్లో సరిగ్గా జతపరచినవి ఏవి?"
+   },
+   "st": [
+    {
+     "en": "I. Article 46 — promotion of educational and economic interests of SCs and STs",
+     "te": "I. అధికరణ 46 — SC, STల విద్యా, ఆర్థిక ప్రయోజనాల ప్రోత్సాహం"
+    },
+    {
+     "en": "II. Article 338A — National Commission for Scheduled Castes",
+     "te": "II. అధికరణ 338A — జాతీయ షెడ్యూల్డ్ కులాల కమిషన్"
+    },
+    {
+     "en": "III. PESA Act — 1996",
+     "te": "III. PESA చట్టం — 1996"
+    },
+    {
+     "en": "IV. Forest Rights Act — 2006",
+     "te": "IV. అటవీ హక్కుల చట్టం — 2006"
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, III and IV only",
+     "te": "I, III, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "II is wrong: Article 338A (89th Amendment, 2003) is the National Commission for Scheduled TRIBES; SCs are under Article 338.",
+    "te": "II తప్పు: అధికరణ 338A (89వ సవరణ, 2003) జాతీయ షెడ్యూల్డ్ తెగల కమిషన్; SCలది అధికరణ 338."
+   }
+  },
+  {
+   "topic": "trai",
+   "q": {
+    "en": "Consider the following statements about TRAI's November 2026 interconnection changes:",
+    "te": "TRAI 2026 నవంబర్ ఇంటర్‌కనెక్షన్ మార్పులకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. Interconnection charges are paid by one operator to another, not directly by the subscriber.",
+     "te": "I. ఇంటర్‌కనెక్షన్ ఛార్జీలను ఒక ఆపరేటర్ మరో ఆపరేటర్‌కు చెల్లిస్తారు, వినియోగదారు నేరుగా కాదు."
+    },
+    {
+     "en": "II. The domestic long-distance carriage ceiling is cut to 6 paise per minute.",
+     "te": "II. దేశీయ దూర ప్రాంత క్యారేజ్ పరిమితిని నిమిషానికి 6 పైసలకు తగ్గించారు."
+    },
+    {
+     "en": "III. The termination charge for incoming international calls is cut to 6 paise per minute.",
+     "te": "III. ఇన్‌కమింగ్ అంతర్జాతీయ కాల్స్ టెర్మినేషన్ ఛార్జీని నిమిషానికి 6 పైసలకు తగ్గించారు."
+    },
+    {
+     "en": "IV. Local transit charges become zero from 1 January 2030.",
+     "te": "IV. 2030 జనవరి 1 నుంచి లోకల్ ట్రాన్సిట్ ఛార్జీలు సున్నా."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "III is wrong: the international termination charge RISES, from 65 paise to ₹1.65 per minute by 2030.",
+    "te": "III తప్పు: అంతర్జాతీయ టెర్మినేషన్ ఛార్జీ పెరుగుతుంది — 2030 నాటికి 65 పైసల నుంచి నిమిషానికి ₹1.65."
+   }
+  },
+  {
+   "topic": "trai",
+   "q": {
+    "en": "A telecom operator has a 32% share of subscribers in a service area but only a 20% share of AGR. Under TRAI's new rules, which of the following statements is/are correct?",
+    "te": "ఒక సర్వీస్ ఏరియాలో ఒక టెలికాం ఆపరేటర్‌కు వినియోగదారుల్లో 32% వాటా ఉంది, కానీ AGRలో 20% మాత్రమే. TRAI కొత్త నిబంధనల ప్రకారం కింది వాటిలో సరైనది/సరైనవి ఏవి?"
+   },
+   "st": [
+    {
+     "en": "I. It will be classed as having Significant Market Power (SMP).",
+     "te": "I. దాన్ని గణనీయ మార్కెట్ శక్తి (SMP) గల సంస్థగా పరిగణిస్తారు."
+    },
+    {
+     "en": "II. It can be SMP only if it crosses 30% in all four measures.",
+     "te": "II. నాలుగు కొలమానాల్లోనూ 30% దాటితేనే అది SMP అవుతుంది."
+    },
+    {
+     "en": "III. As an SMP operator, it must get its Reference Interconnect Offer approved by TRAI before publishing it.",
+     "te": "III. SMP ఆపరేటర్‌గా తన రిఫరెన్స్ ఇంటర్‌కనెక్ట్ ఆఫర్‌ను ప్రచురించే ముందు TRAI ఆమోదం పొందాలి."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "II only",
+     "te": "II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "II is wrong: 30% in ANY ONE of the four measures (AGR, subscribers, capacity, traffic) is enough. With 32% of subscribers, the operator is SMP.",
+    "te": "II తప్పు: నాలుగు కొలమానాల్లో (AGR, వినియోగదారులు, సామర్థ్యం, ట్రాఫిక్) ఏ ఒక్కదానిలో 30% ఉన్నా చాలు. 32% వినియోగదారులతో ఆ ఆపరేటర్ SMP."
+   }
+  }
+ ]
+}
