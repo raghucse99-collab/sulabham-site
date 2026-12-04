@@ -1,0 +1,1965 @@
+{
+ "date": "2026-12-04",
+ "day": {
+  "en": "Friday, 4 December 2026",
+  "te": "శుక్రవారం, 4 డిసెంబర్ 2026"
+ },
+ "words": [
+  {
+   "w": "Immolation",
+   "en": "killing by burning, especially as a sacrifice",
+   "te": "సజీవ దహనం (బలిగా కాల్చివేయడం)",
+   "ex": "Ram Mohan Roy campaigned for years against the immolation of widows, which was banned on 4 December 1829.",
+   "topic": "sati"
+  },
+  {
+   "w": "Abet",
+   "en": "to help or encourage someone to do something wrong",
+   "te": "నేరానికి సహకరించడం / ప్రేరేపించడం",
+   "ex": "The 1829 Regulation punished not only sati but also those who aided or abetted it.",
+   "topic": "sati"
+  },
+  {
+   "w": "Cusec",
+   "en": "a unit of water flow: one cubic foot per second",
+   "te": "క్యూసెక్ — సెకనుకు ఒక ఘనపుటడుగు నీటి ప్రవాహం",
+   "ex": "When the flow at Farakka is above 75,000 cusecs, India gets 40,000 cusecs.",
+   "topic": "ganga"
+  },
+  {
+   "w": "Gerrymandering",
+   "en": "drawing constituency boundaries unfairly to help one party or group",
+   "te": "ఒక పార్టీ/వర్గానికి లాభం కలిగేలా నియోజకవర్గ సరిహద్దులను అన్యాయంగా గీయడం",
+   "ex": "Judges said deliberate partisan manipulation of boundaries — gerrymandering — could still be reviewed despite Article 329(a).",
+   "topic": "delim329"
+  },
+  {
+   "w": "Downstream",
+   "en": "the later stages of a supply chain that turn raw material into finished products",
+   "te": "అనుబంధ (తదుపరి దశ) పరిశ్రమలు — ముడిసరుకును తుది ఉత్పత్తిగా మార్చే దశలు",
+   "ex": "Each critical mineral park will be built around specific minerals and their downstream industries such as batteries.",
+   "topic": "cmpark"
+  }
+ ],
+ "items": [
+  {
+   "id": "navyday",
+   "kind": "day",
+   "color": "#1d4f91",
+   "icon": "shield",
+   "cf": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "tag": {
+    "en": "National Day · 4 December",
+    "te": "జాతీయ దినోత్సవం · 4 డిసెంబర్"
+   },
+   "title": {
+    "en": "Navy Day — 55 years of Operation Trident",
+    "te": "నౌకాదళ దినోత్సవం — ఆపరేషన్ ట్రైడెంట్‌కు 55 ఏళ్లు"
+   },
+   "line": {
+    "en": "4 December remembers the Navy's missile-boat attack on Karachi in the 1971 war; 2026 theme: 'Surakshit Sagar, Samridh Bharat'.",
+    "te": "1971 యుద్ధంలో కరాచీపై నౌకాదళం చేసిన క్షిపణి పడవల దాడిని 4 డిసెంబర్ గుర్తుచేస్తుంది; 2026 థీమ్: 'సురక్షిత్ సాగర్, సమృద్ధ్ భారత్'."
+   },
+   "easy": [
+    {
+     "en": "Navy Day is not the day the Indian Navy was born. It marks a victory. In the 1971 India–Pakistan war, on the night of 4–5 December, small Indian missile boats sailed to Karachi — then Pakistan's main naval base and fuel-import port — and fired anti-ship missiles. This was Operation Trident.",
+     "te": "నౌకాదళ దినోత్సవం భారత నౌకాదళం పుట్టిన రోజు కాదు. ఇది ఒక విజయానికి గుర్తు. 1971 భారత్–పాకిస్తాన్ యుద్ధంలో 4–5 డిసెంబర్ రాత్రి చిన్న భారత క్షిపణి పడవలు కరాచీ వరకు వెళ్లాయి — అప్పట్లో అది పాకిస్తాన్ ప్రధాన నౌకా స్థావరం, ఇంధన దిగుమతి రేవు — అక్కడ నౌకా విధ్వంసక క్షిపణులు ప్రయోగించాయి. ఇదే ఆపరేషన్ ట్రైడెంట్."
+    },
+    {
+     "en": "Three Vidyut-class missile boats — INS Nipat, INS Nirghat and INS Veer — fired Soviet-made P-15 (Styx) missiles. Pakistani ships PNS Khaibar and PNS Muhafiz were sunk and oil tanks at Kemari (Karachi) were set on fire. That is why the Navy celebrates on 4 December.",
+     "te": "మూడు విద్యుత్-శ్రేణి క్షిపణి పడవలు — INS నిపత్, INS నిర్ఘాత్, INS వీర్ — సోవియట్ తయారీ P-15 (స్టిక్స్) క్షిపణులు ప్రయోగించాయి. పాకిస్తాన్ నౌకలు PNS ఖైబర్, PNS ముహాఫిజ్ మునిగిపోయాయి; కరాచీలోని కెమారి చమురు ట్యాంకులు తగలబడ్డాయి. అందుకే నౌకాదళం 4 డిసెంబర్‌న పండుగ జరుపుకుంటుంది."
+    },
+    {
+     "en": "For Navy Day 2026, the Navy held an Operational Demonstration at Ernakulam Wharf, Kochi, on 3 December, with Chief of the Naval Staff Admiral Krishna Swaminathan as chief guest. Last year (2025) the demonstration was at Shangumugham beach, Thiruvananthapuram, with President Droupadi Murmu as chief guest.",
+     "te": "2026 నౌకాదళ దినోత్సవం సందర్భంగా డిసెంబర్ 3న కొచ్చిలోని ఎర్నాకుళం వార్ఫ్ వద్ద 'ఆపరేషనల్ డెమాన్‌స్ట్రేషన్' జరిగింది; నౌకాదళాధిపతి అడ్మిరల్ కృష్ణ స్వామినాథన్ ముఖ్య అతిథి. గత ఏడాది (2025) ఈ ప్రదర్శన తిరువనంతపురం శంఖుముఖం బీచ్‌లో జరిగింది; రాష్ట్రపతి ద్రౌపది ముర్ము ముఖ్య అతిథి."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Why 4 Dec",
+      "te": "ఎందుకు 4 డిసెం"
+     },
+     {
+      "en": "Operation Trident, night of 4–5 Dec 1971 — attack on Karachi harbour",
+      "te": "ఆపరేషన్ ట్రైడెంట్, 1971 డిసెం 4–5 రాత్రి — కరాచీ రేవుపై దాడి"
+     }
+    ],
+    [
+     {
+      "en": "Attacking boats",
+      "te": "దాడి చేసిన పడవలు"
+     },
+     {
+      "en": "INS Nipat, INS Nirghat, INS Veer (Vidyut-class missile boats)",
+      "te": "INS నిపత్, INS నిర్ఘాత్, INS వీర్ (విద్యుత్-శ్రేణి క్షిపణి పడవలు)"
+     }
+    ],
+    [
+     {
+      "en": "Missile",
+      "te": "క్షిపణి"
+     },
+     {
+      "en": "Soviet P-15 Termit (Styx) anti-ship missile",
+      "te": "సోవియట్ P-15 టెర్మిట్ (స్టిక్స్) నౌకా విధ్వంసక క్షిపణి"
+     }
+    ],
+    [
+     {
+      "en": "Results",
+      "te": "ఫలితం"
+     },
+     {
+      "en": "PNS Khaibar and PNS Muhafiz sunk; Kemari oil tanks destroyed",
+      "te": "PNS ఖైబర్, PNS ముహాఫిజ్ మునక; కెమారి చమురు ట్యాంకుల ధ్వంసం"
+     }
+    ],
+    [
+     {
+      "en": "2026 theme",
+      "te": "2026 థీమ్"
+     },
+     {
+      "en": "'Surakshit Sagar, Samridh Bharat – Indian Navy: Strengthening National Growth'",
+      "te": "'Surakshit Sagar, Samridh Bharat – Indian Navy: Strengthening National Growth' (సురక్షిత సముద్రం, సమృద్ధ భారత్)"
+     }
+    ],
+    [
+     {
+      "en": "2026 event",
+      "te": "2026 కార్యక్రమం"
+     },
+     {
+      "en": "Operational Demonstration, Ernakulam Wharf, Kochi (3 Dec) — chief guest CNS Adm Krishna Swaminathan",
+      "te": "ఆపరేషనల్ డెమాన్‌స్ట్రేషన్, ఎర్నాకుళం వార్ఫ్, కొచ్చి (డిసెం 3) — ముఖ్య అతిథి నౌకాదళాధిపతి అడ్మిరల్ కృష్ణ స్వామినాథన్"
+     }
+    ],
+    [
+     {
+      "en": "2025 event",
+      "te": "2025 కార్యక్రమం"
+     },
+     {
+      "en": "Shangumugham beach, Thiruvananthapuram — President Droupadi Murmu; INS Vikrant took part",
+      "te": "శంఖుముఖం బీచ్, తిరువనంతపురం — రాష్ట్రపతి ద్రౌపది ముర్ము; INS విక్రాంత్ పాల్గొంది"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · 1971 war and the Navy",
+     "te": "లింక్ చెయిన్ · 1971 యుద్ధం, నౌకాదళం"
+    },
+    "l": [
+     {
+      "en": "1971 war → Bangladesh liberated; Pakistan's surrender on 16 December is observed as Vijay Diwas.",
+      "te": "1971 యుద్ధం → బంగ్లాదేశ్ విముక్తి; డిసెంబర్ 16న పాకిస్తాన్ లొంగుబాటును 'విజయ్ దివస్'గా జరుపుతారు."
+     },
+     {
+      "en": "Three services, three days: Army Day 15 January, Air Force Day 8 October, Navy Day 4 December.",
+      "te": "మూడు దళాలు, మూడు రోజులు: సైనిక దినోత్సవం జనవరి 15, వైమానిక దళ దినోత్సవం అక్టోబర్ 8, నౌకాదళ దినోత్సవం డిసెంబర్ 4."
+     },
+     {
+      "en": "AP link: the Eastern Naval Command has its headquarters at Visakhapatnam.",
+      "te": "AP లింక్: తూర్పు నౌకాదళ కమాండ్ ప్రధాన కార్యాలయం విశాఖపట్నంలో ఉంది."
+     },
+     {
+      "en": "INS Vikrant — India's first indigenous aircraft carrier — took part in the 2025 Navy Day demonstration.",
+      "te": "INS విక్రాంత్ — భారత తొలి స్వదేశీ విమాన వాహక నౌక — 2025 నౌకాదళ దినోత్సవ ప్రదర్శనలో పాల్గొంది."
+     }
+    ]
+   },
+   "trap": {
+    "en": "Navy Day (4 Dec) is NOT the Navy's foundation day, and it is not Vijay Diwas (16 Dec). Operation Trident hit Karachi, not Chittagong or Dhaka (the eastern front).",
+    "te": "నౌకాదళ దినోత్సవం (డిసెం 4) నౌకాదళ స్థాపన దినం కాదు, విజయ్ దివస్ (డిసెం 16) కూడా కాదు. ఆపరేషన్ ట్రైడెంట్ దాడి కరాచీపై — చిట్టగాంగ్ లేదా ఢాకా (తూర్పు ఫ్రంట్) మీద కాదు."
+   },
+   "tip": {
+    "en": "'Trident = 3 prongs = 3 boats: Nipat, Nirghat, Veer' → Karachi, 4 Dec 1971.",
+    "te": "'ట్రైడెంట్ = త్రిశూలం = 3 పడవలు: నిపత్, నిర్ఘాత్, వీర్' → కరాచీ, 4 డిసెం 1971."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to Operation Trident, consider the following statements:",
+     "te": "ఆపరేషన్ ట్రైడెంట్‌కు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. It was an attack on Karachi harbour during the 1971 India–Pakistan war.",
+      "te": "I. ఇది 1971 భారత్–పాక్ యుద్ధంలో కరాచీ రేవుపై జరిగిన దాడి."
+     },
+     {
+      "en": "II. It was carried out by the aircraft carrier INS Vikrant.",
+      "te": "II. దీన్ని విమాన వాహక నౌక INS విక్రాంత్ నిర్వహించింది."
+     },
+     {
+      "en": "III. Navy Day is observed on 4 December to commemorate it.",
+      "te": "III. దీని జ్ఞాపకార్థం డిసెంబర్ 4న నౌకాదళ దినోత్సవం జరుపుతారు."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "II is wrong: the attack was made by missile boats Nipat, Nirghat and Veer, not by an aircraft carrier.",
+     "te": "II తప్పు: దాడి చేసింది క్షిపణి పడవలు నిపత్, నిర్ఘాత్, వీర్ — విమాన వాహక నౌక కాదు."
+    }
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "Where Operation Trident struck",
+      "te": "ఆపరేషన్ ట్రైడెంట్ దాడి చేసిన చోటు"
+     },
+     "view": [
+      62,
+      7,
+      82,
+      28
+     ],
+     "ctry": [
+      "Pakistan"
+     ],
+     "hl": [
+      "Kerala"
+     ],
+     "hlc": "#1d4f91",
+     "pts": [
+      {
+       "ll": [
+        24.86,
+        67.01
+       ],
+       "t": {
+        "en": "Karachi (target)",
+        "te": "కరాచీ (లక్ష్యం)"
+       },
+       "a": "l"
+      },
+      {
+       "ll": [
+        18.94,
+        72.84
+       ],
+       "t": {
+        "en": "Mumbai",
+        "te": "ముంబై"
+       }
+      },
+      {
+       "ll": [
+        9.97,
+        76.28
+       ],
+       "t": {
+        "en": "Kochi (2026 demo)",
+        "te": "కొచ్చి (2026 ప్రదర్శన)"
+       }
+      }
+     ],
+     "lines": [
+      {
+       "ll": [
+        [
+         18.94,
+         72.84
+        ],
+        [
+         24.5,
+         67.3
+        ]
+       ],
+       "arrow": 1,
+       "dash": 1
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        16.0,
+        66.0
+       ],
+       "t": {
+        "en": "Arabian Sea",
+        "te": "అరేబియా సముద్రం"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Missile boats sailed north-west along the Arabian Sea to strike Karachi; the 2026 Navy Day show was at Kochi.",
+      "te": "క్షిపణి పడవలు అరేబియా సముద్రం మీదుగా వాయవ్య దిశలో వెళ్లి కరాచీపై దాడి చేశాయి; 2026 ప్రదర్శన కొచ్చిలో జరిగింది."
+     },
+     "src": "cards/2026-12-04/map-navyday-1-{m}.svg"
+    },
+    {
+     "type": "flow",
+     "h": {
+      "en": "Operation Trident in 4 steps",
+      "te": "4 దశల్లో ఆపరేషన్ ట్రైడెంట్"
+     },
+     "items": [
+      {
+       "i": "🚤",
+       "t": {
+        "en": "3 missile boats + 2 escort ships sail to Karachi",
+        "te": "3 క్షిపణి పడవలు + 2 రక్షక నౌకలు కరాచీకి"
+       }
+      },
+      {
+       "i": "🚀",
+       "t": {
+        "en": "P-15 Styx missiles fired at night, 4–5 Dec 1971",
+        "te": "1971 డిసెం 4–5 రాత్రి P-15 స్టిక్స్ క్షిపణుల ప్రయోగం"
+       }
+      },
+      {
+       "i": "🔥",
+       "t": {
+        "en": "Khaibar, Muhafiz sunk; Kemari oil tanks burn",
+        "te": "ఖైబర్, ముహాఫిజ్ మునక; కెమారి చమురు ట్యాంకులు దగ్ధం"
+       }
+      },
+      {
+       "i": "⚓",
+       "t": {
+        "en": "4 December = Navy Day every year",
+        "te": "ప్రతి ఏటా డిసెం 4 = నౌకాదళ దినోత్సవం"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "ThePrint (PTI) — Indian Navy showcases maritime combat capabilities in Kochi ahead of Navy Day, 3 Dec 2026",
+     "u": "https://theprint.in/india/indian-navy-showcases-maritime-combat-capabilities-in-kochi-ahead-of-navy-day/3117031/"
+    },
+    {
+     "t": "BozokMedia — Indian Navy conducts Operational Demonstration at Ernakulam Wharf, 3 Dec 2026",
+     "u": "https://www.bozokmedia.com/en/national/2026/12/03/indian-navy-conducts-operational-demonstration-at-ernakulam-wharf-460969/"
+    },
+    {
+     "t": "PIB (Ministry of Defence) — Navy Day 2025 Operational Demonstration, Thiruvananthapuram, 4 Dec 2025",
+     "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2198758"
+    },
+    {
+     "t": "Testbook — Indian Navy Day 2026: Operation Trident (cross-check)",
+     "u": "https://testbook.com/news/indian-navy-day-2026/"
+    }
+   ]
+  },
+  {
+   "id": "sati",
+   "kind": "day",
+   "color": "#9b2c2c",
+   "icon": "law",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "tag": {
+    "en": "On this day · 4 Dec 1829",
+    "te": "ఈ రోజు · 4 డిసెంబర్ 1829"
+   },
+   "title": {
+    "en": "Bengal Sati Regulation, 1829 — sati declared a crime",
+    "te": "బెంగాల్ సతీ నిబంధన, 1829 — సతి నేరంగా ప్రకటన"
+   },
+   "line": {
+    "en": "Lord William Bentinck's Regulation XVII made sati illegal — the first major social-reform law of British India, won by Raja Ram Mohan Roy's campaign.",
+    "te": "లార్డ్ విలియం బెంటింక్ తెచ్చిన రెగ్యులేషన్ XVII సతిని చట్టవిరుద్ధం చేసింది — బ్రిటిష్ ఇండియాలో తొలి ప్రధాన సామాజిక సంస్కరణ చట్టం; రాజా రామ్మోహన్ రాయ్ ఉద్యమ ఫలితం."
+   },
+   "easy": [
+    {
+     "en": "Sati was the practice of a widow being burnt on her husband's funeral pyre. On 4 December 1829, Governor-General Lord William Bentinck, in Council at Calcutta, passed Regulation XVII of the Bengal Code. It declared sati 'illegal, and punishable by the criminal courts', and also punished those who aided or abetted it.",
+     "te": "భర్త చితిపై భార్యను సజీవంగా దహనం చేసే ఆచారమే సతి. 1829 డిసెంబర్ 4న గవర్నర్ జనరల్ లార్డ్ విలియం బెంటింక్, కలకత్తాలో తన కౌన్సిల్‌తో కలిసి, బెంగాల్ కోడ్‌లోని రెగ్యులేషన్ XVIIను ఆమోదించారు. సతి 'చట్టవిరుద్ధం, క్రిమినల్ కోర్టుల్లో శిక్షార్హం' అని ఇది ప్రకటించింది; సతికి సహకరించిన, ప్రేరేపించిన వారికీ శిక్ష విధించింది."
+    },
+    {
+     "en": "The law came after years of campaigning by Raja Ram Mohan Roy. He wrote against sati in his paper Sambad Kaumudi, organised petitions, and founded the Atmiya Sabha (1815) and the Brahmo Sabha (1828). Orthodox groups led by Radhakanta Deb formed the Dharma Sabha (1830) and appealed to the Privy Council in London, but the ban was upheld.",
+     "te": "రాజా రామ్మోహన్ రాయ్ ఏళ్ల తరబడి చేసిన ఉద్యమం తర్వాత ఈ చట్టం వచ్చింది. ఆయన తన 'సంబాద్ కౌముది' పత్రికలో సతికి వ్యతిరేకంగా రాశారు, పిటిషన్లు పంపారు, ఆత్మీయ సభ (1815), బ్రహ్మ సభ (1828) స్థాపించారు. రాధాకాంత దేవ్ నాయకత్వంలోని సంప్రదాయవాదులు ధర్మ సభ (1830) పెట్టి లండన్‌లోని ప్రివీ కౌన్సిల్‌కు అప్పీలు చేశారు; కానీ నిషేధం నిలిచింది."
+    },
+    {
+     "en": "Independent India passed the Commission of Sati (Prevention) Act, 1987 after the Roop Kanwar case at Deorala, Rajasthan. It punishes even the glorification of sati.",
+     "te": "రాజస్థాన్‌లోని దేవ్రాలాలో రూప్ కన్వర్ ఘటన తర్వాత స్వతంత్ర భారత్ 'కమిషన్ ఆఫ్ సతి (ప్రివెన్షన్) చట్టం, 1987' తెచ్చింది. సతిని కీర్తించడం కూడా ఇందులో శిక్షార్హం."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Date",
+      "te": "తేదీ"
+     },
+     {
+      "en": "4 December 1829",
+      "te": "4 డిసెంబర్ 1829"
+     }
+    ],
+    [
+     {
+      "en": "Law",
+      "te": "చట్టం"
+     },
+     {
+      "en": "Regulation XVII of 1829, Bengal Code",
+      "te": "1829 రెగ్యులేషన్ XVII, బెంగాల్ కోడ్"
+     }
+    ],
+    [
+     {
+      "en": "Governor-General",
+      "te": "గవర్నర్ జనరల్"
+     },
+     {
+      "en": "Lord William Bentinck (in Council, Calcutta)",
+      "te": "లార్డ్ విలియం బెంటింక్ (కౌన్సిల్‌తో, కలకత్తా)"
+     }
+    ],
+    [
+     {
+      "en": "Campaigner",
+      "te": "ఉద్యమకారుడు"
+     },
+     {
+      "en": "Raja Ram Mohan Roy — Sambad Kaumudi; Atmiya Sabha 1815; Brahmo Sabha 1828",
+      "te": "రాజా రామ్మోహన్ రాయ్ — సంబాద్ కౌముది; ఆత్మీయ సభ 1815; బ్రహ్మ సభ 1828"
+     }
+    ],
+    [
+     {
+      "en": "Opposition",
+      "te": "వ్యతిరేకత"
+     },
+     {
+      "en": "Dharma Sabha (1830), Radhakanta Deb — appeal to Privy Council failed (1832)",
+      "te": "ధర్మ సభ (1830), రాధాకాంత దేవ్ — ప్రివీ కౌన్సిల్ అప్పీలు విఫలం (1832)"
+     }
+    ],
+    [
+     {
+      "en": "Today's law",
+      "te": "నేటి చట్టం"
+     },
+     {
+      "en": "Commission of Sati (Prevention) Act, 1987 — glorification also punishable",
+      "te": "కమిషన్ ఆఫ్ సతి (ప్రివెన్షన్) చట్టం, 1987 — కీర్తించడమూ శిక్షార్హం"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Women's reform laws",
+     "te": "లింక్ చెయిన్ · మహిళా సంస్కరణ చట్టాలు"
+    },
+    "l": [
+     {
+      "en": "1829 Sati ban (Bentinck, Ram Mohan Roy) → 1856 Hindu Widows' Remarriage Act (Ishwar Chandra Vidyasagar's campaign).",
+      "te": "1829 సతి నిషేధం (బెంటింక్, రామ్మోహన్ రాయ్) → 1856 హిందూ వితంతు పునర్వివాహ చట్టం (ఈశ్వరచంద్ర విద్యాసాగర్ ఉద్యమం)."
+     },
+     {
+      "en": "1891 Age of Consent Act (age raised from 10 to 12) → 1929 Child Marriage Restraint Act (Sarda Act).",
+      "te": "1891 వయోపరిమితి సమ్మతి చట్టం (వయస్సు 10 నుంచి 12కు) → 1929 బాల్య వివాహ నిరోధక చట్టం (శారదా చట్టం)."
+     },
+     {
+      "en": "AP link: Kandukuri Veeresalingam carried the widow-remarriage movement to Andhra; the first such marriage he arranged was at Rajahmundry in 1881.",
+      "te": "AP లింక్: కందుకూరి వీరేశలింగం వితంతు పునర్వివాహ ఉద్యమాన్ని ఆంధ్రలో నడిపారు; ఆయన జరిపించిన తొలి వివాహం 1881లో రాజమహేంద్రవరంలో."
+     }
+    ]
+   },
+   "trap": {
+    "en": "Sati was banned by Bentinck (1829), not by Dalhousie or Canning; widow remarriage (1856) is a different law. Ram Mohan Roy founded the Brahmo Sabha — the Dharma Sabha was formed by his opponents.",
+    "te": "సతిని నిషేధించింది బెంటింక్ (1829) — డల్హౌసీ, కానింగ్ కాదు; వితంతు పునర్వివాహం (1856) వేరే చట్టం. రామ్మోహన్ రాయ్ స్థాపించింది బ్రహ్మ సభ — ధర్మ సభను ఆయన వ్యతిరేకులు స్థాపించారు."
+   },
+   "tip": {
+    "en": "'B-B-17': Bentinck banned in Bengal by Regulation 17 (1829).",
+    "te": "'బ-బ-17': బెంటింక్ బెంగాల్‌లో రెగ్యులేషన్ 17తో నిషేధించారు (1829)."
+   },
+   "mcq": {
+    "q": {
+     "en": "Consider the following statements about the abolition of sati:",
+     "te": "సతి నిర్మూలనకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. Sati was declared illegal by Regulation XVII of 1829.",
+      "te": "I. 1829 రెగ్యులేషన్ XVII ద్వారా సతిని చట్టవిరుద్ధంగా ప్రకటించారు."
+     },
+     {
+      "en": "II. Raja Ram Mohan Roy founded the Dharma Sabha to support the ban.",
+      "te": "II. నిషేధానికి మద్దతుగా రాజా రామ్మోహన్ రాయ్ ధర్మ సభను స్థాపించారు."
+     },
+     {
+      "en": "III. The 1987 Act makes even the glorification of sati punishable.",
+      "te": "III. 1987 చట్టం సతిని కీర్తించడాన్నీ శిక్షార్హం చేసింది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 2,
+    "why": {
+     "en": "II is wrong: the Dharma Sabha (1830, Radhakanta Deb) opposed the ban; Ram Mohan Roy founded the Brahmo Sabha.",
+     "te": "II తప్పు: ధర్మ సభ (1830, రాధాకాంత దేవ్) నిషేధాన్ని వ్యతిరేకించింది; రామ్మోహన్ రాయ్ స్థాపించింది బ్రహ్మ సభ."
+    }
+   },
+   "pics": [
+    {
+     "type": "timeline",
+     "h": {
+      "en": "From campaign to law",
+      "te": "ఉద్యమం నుంచి చట్టం వరకు"
+     },
+     "items": [
+      {
+       "y": "1815",
+       "t": {
+        "en": "Ram Mohan Roy's Atmiya Sabha",
+        "te": "రామ్మోహన్ రాయ్ ఆత్మీయ సభ"
+       }
+      },
+      {
+       "y": "1828",
+       "t": {
+        "en": "Brahmo Sabha founded",
+        "te": "బ్రహ్మ సభ స్థాపన"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1829",
+       "t": {
+        "en": "4 Dec: Regulation XVII bans sati (Bentinck)",
+        "te": "డిసెం 4: రెగ్యులేషన్ XVII సతి నిషేధం (బెంటింక్)"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1830",
+       "t": {
+        "en": "Dharma Sabha (Radhakanta Deb) opposes",
+        "te": "ధర్మ సభ (రాధాకాంత దేవ్) వ్యతిరేకత"
+       }
+      },
+      {
+       "y": "1832",
+       "t": {
+        "en": "Privy Council rejects the appeal",
+        "te": "ప్రివీ కౌన్సిల్ అప్పీలు తిరస్కరణ"
+       }
+      },
+      {
+       "y": "1856",
+       "t": {
+        "en": "Hindu Widows' Remarriage Act",
+        "te": "హిందూ వితంతు పునర్వివాహ చట్టం"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1987",
+       "t": {
+        "en": "Commission of Sati (Prevention) Act",
+        "te": "కమిషన్ ఆఫ్ సతి (ప్రివెన్షన్) చట్టం"
+       },
+       "hl": 1
+      }
+     ],
+     "cap": {
+      "en": "Bold = years most asked in exams.",
+      "te": "బోల్డ్ = పరీక్షల్లో ఎక్కువగా అడిగే సంవత్సరాలు."
+     }
+    },
+    {
+     "type": "compare",
+     "h": {
+      "en": "Two Sabhas students mix up",
+      "te": "విద్యార్థులు కలిపేసే రెండు సభలు"
+     },
+     "a": {
+      "h": {
+       "en": "Brahmo Sabha (1828)",
+       "te": "బ్రహ్మ సభ (1828)"
+      },
+      "l": [
+       {
+        "en": "Ram Mohan Roy",
+        "te": "రామ్మోహన్ రాయ్"
+       },
+       {
+        "en": "Reform: against sati, idol worship",
+        "te": "సంస్కరణ: సతి, విగ్రహారాధనకు వ్యతిరేకం"
+       },
+       {
+        "en": "Supported the 1829 ban",
+        "te": "1829 నిషేధానికి మద్దతు"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "Dharma Sabha (1830)",
+       "te": "ధర్మ సభ (1830)"
+      },
+      "l": [
+       {
+        "en": "Radhakanta Deb",
+        "te": "రాధాకాంత దేవ్"
+       },
+       {
+        "en": "Orthodox: 'no interference in religion'",
+        "te": "సంప్రదాయవాదం: 'మతంలో జోక్యం వద్దు'"
+       },
+       {
+        "en": "Appealed to Privy Council — lost",
+        "te": "ప్రివీ కౌన్సిల్‌కు అప్పీలు — ఓటమి"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "Wikipedia — Bengal Sati Regulation, 1829 (text of Regulation XVII)",
+     "u": "https://en.wikipedia.org/wiki/Bengal_Sati_Regulation,_1829"
+    },
+    {
+     "t": "GKToday — Abolition of Sati and Social Reform",
+     "u": "https://www.gktoday.in/abolition-of-sati-and-social-reform/"
+    },
+    {
+     "t": "BYJU'S — This Day in History, 4 December 1829",
+     "u": "https://byjus.com/free-ias-prep/this-day-in-history-dec04/"
+    }
+   ]
+  },
+  {
+   "id": "ganga",
+   "kind": "article",
+   "color": "#1f6f6a",
+   "icon": "unsc",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "src": {
+    "en": "Vajiram (The Hindu op-ed) / IBG News · 3 Dec 2026",
+    "te": "వాజీరామ్ (ది హిందూ వ్యాసం) / IBG న్యూస్ · 3 డిసెం 2026"
+   },
+   "tag": {
+    "en": "Explained · GS-II International Relations — India & neighbours (Group 1, Group 2)",
+    "te": "వివరణ · GS-II అంతర్జాతీయ సంబంధాలు — భారత్, పొరుగు దేశాలు (గ్రూప్ 1, గ్రూప్ 2)"
+   },
+   "title": {
+    "en": "Ganges Water Treaty with Bangladesh ends on 12 December — lapse, extend or renegotiate?",
+    "te": "బంగ్లాదేశ్‌తో గంగా జలాల ఒప్పందం డిసెంబర్ 12తో ముగింపు — రద్దా, పొడిగింపా, కొత్త చర్చలా?"
+   },
+   "line": {
+    "en": "The 30-year treaty of 1996 shares the Ganga's dry-season water at Farakka; it has no automatic renewal.",
+    "te": "1996 నాటి 30 ఏళ్ల ఒప్పందం ఫరక్కా వద్ద ఎండాకాలపు గంగా నీటిని పంచుతుంది; దీనికి ఆటోమేటిక్ పునరుద్ధరణ లేదు."
+   },
+   "easy": [
+    {
+     "en": "The Ganga enters Bangladesh after Farakka in West Bengal. India built the Farakka Barrage (Murshidabad district) and a feeder canal to push water into the Bhagirathi–Hooghly so that the Kolkata–Haldia port route stays navigable. In summer the river is low, so both countries need a rule for sharing it.",
+     "te": "పశ్చిమ బెంగాల్‌లోని ఫరక్కా తర్వాత గంగా బంగ్లాదేశ్‌లోకి ప్రవేశిస్తుంది. కోల్‌కతా–హల్దియా రేవు మార్గంలో నౌకాయానం సాగేందుకు భాగీరథి–హుగ్లీలోకి నీరు పంపడానికి భారత్ ఫరక్కా బ్యారేజీ (ముర్షిదాబాద్ జిల్లా), ఫీడర్ కాలువ నిర్మించింది. వేసవిలో నదిలో నీరు తక్కువ — అందుకే పంపకానికి ఇరుదేశాలకు ఒక నియమం అవసరం."
+    },
+    {
+     "en": "That rule is the Ganges Water Treaty, signed on 12 December 1996 by Prime Ministers H.D. Deve Gowda and Sheikh Hasina for 30 years. It applies in the lean season (1 January–31 May), in 10-day periods. If flow at Farakka is 70,000 cusecs or less, each gets 50%; at 70,000–75,000 cusecs Bangladesh gets 35,000; above 75,000 India gets 40,000 and Bangladesh the rest. From 11 March to 10 May each side gets 35,000 cusecs in alternate 10-day periods. If flow falls below 50,000 cusecs, both must consult at once.",
+     "te": "ఆ నియమమే గంగా జలాల ఒప్పందం — 1996 డిసెంబర్ 12న ప్రధానమంత్రులు హెచ్.డి. దేవెగౌడ, షేక్ హసీనా 30 ఏళ్లకు సంతకం చేశారు. ఇది ఎండాకాలం (జనవరి 1–మే 31)లో 10 రోజుల విడతలుగా అమలవుతుంది. ఫరక్కా వద్ద ప్రవాహం 70,000 క్యూసెక్కులు లేదా తక్కువైతే చెరో 50%; 70,000–75,000 మధ్య అయితే బంగ్లాదేశ్‌కు 35,000; 75,000 పైన అయితే భారత్‌కు 40,000, మిగతాది బంగ్లాదేశ్‌కు. మార్చి 11–మే 10 మధ్య చెరో దేశానికి ప్రత్యామ్నాయ 10 రోజుల విడతల్లో 35,000 క్యూసెక్కులు. ప్రవాహం 50,000 కంటే తగ్గితే వెంటనే సంప్రదింపులు జరపాలి."
+    },
+    {
+     "en": "The treaty expires on 12 December 2026 and can be renewed only by mutual consent. A Hindu op-ed (3 Dec) lists four choices — let it lapse, extend it for a while, renew it as it is, or renegotiate — and argues for a temporary extension followed by a wider deal (more rivers like the Teesta, environmental flows, transparent measurement). Bangladesh's BNP government (PM Tarique Rahman, since February 2026) has criticised the 1996 terms.",
+     "te": "ఈ ఒప్పందం 2026 డిసెంబర్ 12తో ముగుస్తుంది; ఇరుదేశాల అంగీకారంతోనే పునరుద్ధరించవచ్చు. ది హిందూ వ్యాసం (డిసెం 3) నాలుగు దారులు చెప్పింది — రద్దు కానివ్వడం, తాత్కాలికంగా పొడిగించడం, ఉన్నదే పునరుద్ధరించడం, కొత్తగా చర్చించడం — తాత్కాలిక పొడిగింపు తర్వాత విస్తృత ఒప్పందం (తీస్తా వంటి మరిన్ని నదులు, పర్యావరణ ప్రవాహాలు, పారదర్శక కొలతలు) మంచిదని సూచించింది. బంగ్లాదేశ్‌లోని BNP ప్రభుత్వం (ప్రధాని తారిక్ రెహమాన్, ఫిబ్రవరి 2026 నుంచి) 1996 షరతులను విమర్శించింది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Signed",
+      "te": "సంతకం"
+     },
+     {
+      "en": "12 Dec 1996 — PMs H.D. Deve Gowda and Sheikh Hasina; 30 years",
+      "te": "12 డిసెం 1996 — ప్రధానులు దేవెగౌడ, షేక్ హసీనా; 30 ఏళ్లు"
+     }
+    ],
+    [
+     {
+      "en": "Expiry",
+      "te": "ముగింపు"
+     },
+     {
+      "en": "12 Dec 2026; renewal only by mutual consent (Art. XII)",
+      "te": "12 డిసెం 2026; పరస్పర అంగీకారంతోనే పునరుద్ధరణ (అధికరణ XII)"
+     }
+    ],
+    [
+     {
+      "en": "Lean season",
+      "te": "ఎండాకాలం"
+     },
+     {
+      "en": "1 January–31 May, in 10-day periods, measured at Farakka",
+      "te": "జనవరి 1–మే 31, 10 రోజుల విడతలు, ఫరక్కా వద్ద కొలత"
+     }
+    ],
+    [
+     {
+      "en": "Formula",
+      "te": "పంపక సూత్రం"
+     },
+     {
+      "en": "≤70,000 cusecs: 50:50 · 70–75k: Bangladesh 35,000 · ≥75k: India 40,000",
+      "te": "≤70,000 క్యూసెక్కులు: 50:50 · 70–75 వేలు: బంగ్లాదేశ్‌కు 35,000 · ≥75 వేలు: భారత్‌కు 40,000"
+     }
+    ],
+    [
+     {
+      "en": "Safeguard",
+      "te": "రక్షణ నిబంధన"
+     },
+     {
+      "en": "11 Mar–10 May: 35,000 cusecs each in alternate 10-day periods; below 50,000 → consult",
+      "te": "మార్చి 11–మే 10: ప్రత్యామ్నాయ 10 రోజుల్లో చెరో 35,000; 50,000 కంటే తక్కువైతే → సంప్రదింపులు"
+     }
+    ],
+    [
+     {
+      "en": "Monitoring",
+      "te": "పర్యవేక్షణ"
+     },
+     {
+      "en": "Joint Committee at Farakka (India) and Hardinge Bridge (Bangladesh); disputes → Joint Rivers Commission",
+      "te": "జాయింట్ కమిటీ — ఫరక్కా (భారత్), హార్డింజ్ బ్రిడ్జ్ (బంగ్లాదేశ్); వివాదాలు → జాయింట్ రివర్స్ కమిషన్"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Rivers and treaties",
+     "te": "లింక్ చెయిన్ · నదులు, ఒప్పందాలు"
+    },
+    "l": [
+     {
+      "en": "Earlier: a 1977 Ganga agreement; after it expired (1982) only short-term MoUs until the 1996 treaty.",
+      "te": "ముందు: 1977 గంగా ఒప్పందం; అది ముగిశాక (1982) 1996 ఒప్పందం వచ్చే వరకు తాత్కాలిక అవగాహన ఒప్పందాలే."
+     },
+     {
+      "en": "Unsettled: the Teesta, important for irrigation in West Bengal and Bangladesh.",
+      "te": "ఇంకా తేలనిది: పశ్చిమ బెంగాల్, బంగ్లాదేశ్ సాగునీటికి కీలకమైన తీస్తా."
+     },
+     {
+      "en": "Same river, three names: Yarlung Tsangpo (China) → Brahmaputra (India) → Jamuna (Bangladesh); China plans a big dam upstream.",
+      "te": "ఒకే నది, మూడు పేర్లు: యార్లుంగ్ త్సాంగ్‌పో (చైనా) → బ్రహ్మపుత్ర (భారత్) → జమున (బంగ్లాదేశ్); ఎగువన చైనా భారీ డ్యామ్ యోచన."
+     },
+     {
+      "en": "AP link: inter-State river sharing (Krishna, Godavari) also uses dependable-flow formulas and tribunals — the same idea of sharing scarce water by rule.",
+      "te": "AP లింక్: అంతర్రాష్ట్ర నదీ జలాల పంపకం (కృష్ణా, గోదావరి)లోనూ ప్రవాహ సూత్రాలు, ట్రిబ్యునళ్లు ఉంటాయి — కొరత నీటిని నియమంతో పంచడమే ఆలోచన."
+     }
+    ]
+   },
+   "trap": {
+    "en": "The treaty is between India and Bangladesh (1996), not India and Nepal (Mahakali, 1996) — both are from the same year. Farakka is in West Bengal, not Bihar; it diverts water into the Hooghly for Kolkata port, not for irrigation.",
+    "te": "ఈ ఒప్పందం భారత్–బంగ్లాదేశ్ మధ్య (1996) — భారత్–నేపాల్ మహాకాళి ఒప్పందం (1996) కాదు; రెండూ ఒకే ఏడాది. ఫరక్కా పశ్చిమ బెంగాల్‌లో ఉంది, బిహార్‌లో కాదు; అది కోల్‌కతా రేవు కోసం హుగ్లీలోకి నీరు మళ్లిస్తుంది — సాగుకు కాదు."
+   },
+   "tip": {
+    "en": "'70-75-40-35': up to 70k half-half; 70–75k Bangladesh 35k; above 75k India 40k.",
+    "te": "'70-75-40-35': 70 వేల వరకు సగం-సగం; 70–75 వేలు బంగ్లాదేశ్‌కు 35 వేలు; 75 వేలు పైన భారత్‌కు 40 వేలు."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to the Ganges Water Treaty, 1996, consider the following statements:",
+     "te": "గంగా జలాల ఒప్పందం, 1996కు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. It shares the flow at Farakka during 1 January to 31 May.",
+      "te": "I. ఇది జనవరి 1 నుంచి మే 31 వరకు ఫరక్కా వద్ద ప్రవాహాన్ని పంచుతుంది."
+     },
+     {
+      "en": "II. It is renewed automatically after 30 years unless either side objects.",
+      "te": "II. ఏ దేశమూ అభ్యంతరం చెప్పకపోతే 30 ఏళ్ల తర్వాత ఆటోమేటిక్‌గా పునరుద్ధరణ అవుతుంది."
+     },
+     {
+      "en": "III. It was signed between India and Bangladesh in 1996.",
+      "te": "III. దీనిపై 1996లో భారత్, బంగ్లాదేశ్ సంతకం చేశాయి."
+     }
+    ],
+    "o": [
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "II is wrong: there is no automatic renewal — it can be renewed only by mutual consent.",
+     "te": "II తప్పు: ఆటోమేటిక్ పునరుద్ధరణ లేదు — పరస్పర అంగీకారంతోనే సాధ్యం."
+    }
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "Where the Ganga is shared",
+      "te": "గంగా నీటి పంపకం ఎక్కడ"
+     },
+     "view": [
+      85.5,
+      20.5,
+      93,
+      27.5
+     ],
+     "hl": [
+      "West Bengal"
+     ],
+     "hlc": "#1f6f6a",
+     "ctry": [
+      "Bangladesh"
+     ],
+     "rivers": [
+      "Ganga",
+      "Teesta",
+      "Brahmaputra"
+     ],
+     "pts": [
+      {
+       "ll": [
+        24.81,
+        87.92
+       ],
+       "t": {
+        "en": "Farakka Barrage",
+        "te": "ఫరక్కా బ్యారేజీ"
+       },
+       "a": "l"
+      },
+      {
+       "ll": [
+        22.57,
+        88.36
+       ],
+       "t": {
+        "en": "Kolkata port",
+        "te": "కోల్‌కతా రేవు"
+       },
+       "a": "l"
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        23.9,
+        90.4
+       ],
+       "t": {
+        "en": "Bangladesh",
+        "te": "బంగ్లాదేశ్"
+       }
+      },
+      {
+       "ll": [
+        21.2,
+        89.5
+       ],
+       "t": {
+        "en": "Bay of Bengal",
+        "te": "బంగాళాఖాతం"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Farakka sits just before the Ganga enters Bangladesh; its feeder canal sends water down the Hooghly to Kolkata.",
+      "te": "గంగా బంగ్లాదేశ్‌లోకి ప్రవేశించే ముందే ఫరక్కా ఉంది; దాని ఫీడర్ కాలువ హుగ్లీ ద్వారా కోల్‌కతాకు నీరు పంపుతుంది."
+     },
+     "src": "cards/2026-12-04/map-ganga-1-{m}.svg"
+    },
+    {
+     "type": "bars",
+     "h": {
+      "en": "Who gets what at Farakka (cusecs)",
+      "te": "ఫరక్కా వద్ద ఎవరికి ఎంత (క్యూసెక్కులు)"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "Flow ≤70,000: each side",
+        "te": "ప్రవాహం ≤70,000: చెరో దేశం"
+       },
+       "v": 35000,
+       "vl": "50% each (≤35,000)"
+      },
+      {
+       "t": {
+        "en": "70,000–75,000: Bangladesh",
+        "te": "70,000–75,000: బంగ్లాదేశ్"
+       },
+       "v": 35000,
+       "vl": "35,000"
+      },
+      {
+       "t": {
+        "en": "≥75,000: India",
+        "te": "≥75,000: భారత్"
+       },
+       "v": 40000,
+       "vl": "40,000"
+      }
+     ],
+     "cap": {
+      "en": "If total flow falls below 50,000 cusecs, the two governments must consult at once.",
+      "te": "మొత్తం ప్రవాహం 50,000 క్యూసెక్కుల కంటే తగ్గితే ఇరు ప్రభుత్వాలు వెంటనే సంప్రదించాలి."
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "Vajiram & Ravi — Daily Editorial Analysis, 3 Dec 2026 (The Hindu op-ed on the Ganges treaty)",
+     "u": "https://vajiramandravi.com/current-affairs/daily-editorial-analysis-3-december-2026/"
+    },
+    {
+     "t": "Vajiram & Ravi — Ganga Water Treaty 2026: provisions and renewal, 4 Nov 2026",
+     "u": "https://vajiramandravi.com/current-affairs/ganga-water-treaty-2026/"
+    },
+    {
+     "t": "IBG News — The Ganges water question, 3 Dec 2026",
+     "u": "https://ibgnews.com/2026/12/03/the-ganges-water-question-india-must-negotiate-from-strength-not-confrontation/"
+    },
+    {
+     "t": "The Tribune — Don't let Ganga treaty lapse, 18 Nov 2026",
+     "u": "https://www.tribuneindia.com/news/comment/dont-let-ganga-treaty-lapse/"
+    }
+   ],
+   "mains": {
+    "en": "The Ganges Water Treaty of 1996 expires in December 2026. Discuss its key provisions and suggest how India can balance its own needs (Kolkata port, West Bengal) with good relations with Bangladesh. (Group 1 Mains, Paper II)",
+    "te": "1996 గంగా జలాల ఒప్పందం 2026 డిసెంబర్‌లో ముగుస్తుంది. దాని ముఖ్య నిబంధనలను చర్చించి, భారత్ తన అవసరాలు (కోల్‌కతా రేవు, పశ్చిమ బెంగాల్), బంగ్లాదేశ్‌తో సత్సంబంధాల మధ్య సమతుల్యం ఎలా సాధించగలదో సూచించండి. (గ్రూప్ 1 మెయిన్స్, పేపర్ II)"
+   }
+  },
+  {
+   "id": "delim329",
+   "kind": "article",
+   "color": "#7a3b8f",
+   "icon": "law",
+   "cf": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "src": {
+    "en": "The Hindu op-ed via Vajiram / Legacy IAS · 3 Dec 2026",
+    "te": "ది హిందూ వ్యాసం — వాజీరామ్ / లెగసీ IAS · 3 డిసెం 2026"
+   },
+   "tag": {
+    "en": "Explained · GS-II Polity — Elections & Judiciary (Group 2, Group 1)",
+    "te": "వివరణ · GS-II పాలిటీ — ఎన్నికలు, న్యాయవ్యవస్థ (గ్రూప్ 2, గ్రూప్ 1)"
+   },
+   "title": {
+    "en": "Can courts check a new delimitation? Article 329(a) and its limits",
+    "te": "కొత్త డీలిమిటేషన్‌ను కోర్టులు ప్రశ్నించగలవా? అధికరణ 329(a), దాని పరిమితులు"
+   },
+   "line": {
+    "en": "With Parliament clearing the 132nd Amendment, a fresh delimitation is coming — the Constitution shields it from courts, but not absolutely.",
+    "te": "పార్లమెంటు 132వ సవరణను ఆమోదించడంతో కొత్త డీలిమిటేషన్ రానుంది — రాజ్యాంగం దాన్ని కోర్టుల నుంచి రక్షిస్తుంది, కానీ పూర్తిగా కాదు."
+   },
+   "easy": [
+    {
+     "en": "Delimitation means drawing the boundaries of Lok Sabha and Assembly constituencies. Under Articles 327 and 328, Parliament and State legislatures make laws on elections, including delimitation. Article 329(a) then says the validity of such laws on delimitation and seat allotment cannot be questioned in any court. Article 329(b) says an election can be challenged only through an election petition.",
+     "te": "డీలిమిటేషన్ అంటే లోక్‌సభ, శాసనసభ నియోజకవర్గాల సరిహద్దులు గీయడం. అధికరణలు 327, 328 ప్రకారం డీలిమిటేషన్ సహా ఎన్నికలపై పార్లమెంటు, రాష్ట్ర శాసనసభలు చట్టాలు చేస్తాయి. అలాంటి డీలిమిటేషన్, సీట్ల కేటాయింపు చట్టాల చెల్లుబాటును ఏ కోర్టులోనూ ప్రశ్నించరాదని అధికరణ 329(a) చెబుతుంది. ఎన్నికను ఎన్నికల పిటిషన్ ద్వారానే సవాలు చేయాలని అధికరణ 329(b) చెబుతుంది."
+    },
+    {
+     "en": "Why the shield? If every boundary could be challenged, elections could be held up for years. In Meghraj Kothari (1966) the Supreme Court upheld the finality of delimitation orders. Under the Delimitation Act, 2002, the Commission's orders are published in the Gazette, have the force of law and cannot be modified by the legislature.",
+     "te": "ఈ రక్షణ ఎందుకు? ప్రతి సరిహద్దునూ కోర్టులో సవాలు చేస్తే ఎన్నికలు ఏళ్ల తరబడి ఆగిపోతాయి. మేఘరాజ్ కొఠారి కేసు (1966)లో డీలిమిటేషన్ ఉత్తర్వులు అంతిమమని సుప్రీంకోర్టు సమర్థించింది. డీలిమిటేషన్ చట్టం, 2002 ప్రకారం కమిషన్ ఉత్తర్వులు గెజిట్‌లో ప్రచురితమై చట్టబలం పొందుతాయి; శాసనసభ వాటిని మార్చలేదు."
+    },
+    {
+     "en": "But the shield is not a blank cheque. In Kishorchandra Rathod (2024) the Court said Article 329(a) does not give every act of the Delimitation Commission absolute immunity — a manifestly arbitrary order that violates Article 14 and free and fair elections can be reviewed. Grounds the op-ed lists: manifest arbitrariness, deliberate partisan manipulation (gerrymandering), mala fide use of power, and unconstitutional discrimination against groups — to be examined at a stage that does not disrupt elections.",
+     "te": "కానీ ఈ రక్షణ అపరిమితం కాదు. కిశోర్‌చంద్ర రాథోడ్ కేసు (2024)లో — అధికరణ 329(a) డీలిమిటేషన్ కమిషన్ ప్రతి చర్యకూ సంపూర్ణ రక్షణ ఇవ్వదని, అధికరణ 14ను, స్వేచ్ఛాయుత-న్యాయమైన ఎన్నికలను ఉల్లంఘించే స్పష్టమైన ఏకపక్ష ఉత్తర్వును సమీక్షించవచ్చని కోర్టు చెప్పింది. వ్యాసం చెప్పిన కారణాలు: స్పష్టమైన ఏకపక్షత, ఉద్దేశపూర్వక పక్షపాత సరిహద్దులు (గెర్రీమాండరింగ్), దురుద్దేశ అధికార వినియోగం, వర్గాలపై రాజ్యాంగవిరుద్ధ వివక్ష — ఎన్నికలకు అంతరాయం కలగని దశలో పరిశీలించాలి."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Art. 327 / 328",
+      "te": "అధి. 327 / 328"
+     },
+     {
+      "en": "Parliament / State legislature make election laws, incl. delimitation",
+      "te": "పార్లమెంటు / రాష్ట్ర శాసనసభ ఎన్నికల చట్టాలు (డీలిమిటేషన్ సహా)"
+     }
+    ],
+    [
+     {
+      "en": "Art. 329(a)",
+      "te": "అధి. 329(a)"
+     },
+     {
+      "en": "Delimitation & seat-allotment laws cannot be questioned in any court",
+      "te": "డీలిమిటేషన్, సీట్ల కేటాయింపు చట్టాలను ఏ కోర్టులోనూ ప్రశ్నించరాదు"
+     }
+    ],
+    [
+     {
+      "en": "Art. 329(b)",
+      "te": "అధి. 329(b)"
+     },
+     {
+      "en": "Election challenged only by an election petition (N.P. Ponnuswami, 1952)",
+      "te": "ఎన్నికను ఎన్నికల పిటిషన్ ద్వారానే సవాలు (ఎన్.పి. పొన్నుస్వామి, 1952)"
+     }
+    ],
+    [
+     {
+      "en": "Meghraj Kothari (1966)",
+      "te": "మేఘరాజ్ కొఠారి (1966)"
+     },
+     {
+      "en": "Delimitation orders final; have force of law",
+      "te": "డీలిమిటేషన్ ఉత్తర్వులు అంతిమం; చట్టబలం"
+     }
+    ],
+    [
+     {
+      "en": "Kishorchandra Rathod (2024)",
+      "te": "కిశోర్‌చంద్ర రాథోడ్ (2024)"
+     },
+     {
+      "en": "No absolute immunity; manifestly arbitrary orders reviewable (Art. 14)",
+      "te": "సంపూర్ణ రక్షణ లేదు; స్పష్టంగా ఏకపక్ష ఉత్తర్వులు సమీక్షార్హం (అధి. 14)"
+     }
+    ],
+    [
+     {
+      "en": "Basic structure",
+      "te": "మౌలిక స్వరూపం"
+     },
+     {
+      "en": "L. Chandra Kumar (1997, 7 judges): judicial review is part of it",
+      "te": "ఎల్. చంద్రకుమార్ (1997, 7 మంది న్యాయమూర్తులు): న్యాయ సమీక్ష మౌలిక స్వరూపంలో భాగం"
+     }
+    ],
+    [
+     {
+      "en": "Commissions so far",
+      "te": "ఇప్పటివరకు కమిషన్లు"
+     },
+     {
+      "en": "1952, 1963, 1973, 2002",
+      "te": "1952, 1963, 1973, 2002"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Elections and the courts",
+     "te": "లింక్ చెయిన్ · ఎన్నికలు, కోర్టులు"
+    },
+    "l": [
+     {
+      "en": "Indira Gandhi v. Raj Narain (1975): struck down clause (4) of Art. 329A (39th Amendment) — free and fair elections are an essential feature.",
+      "te": "ఇందిరా గాంధీ vs రాజ్ నారాయణ్ (1975): అధి. 329A క్లాజ్ (4) (39వ సవరణ) రద్దు — స్వేచ్ఛాయుత-న్యాయమైన ఎన్నికలు మౌలిక లక్షణం."
+     },
+     {
+      "en": "Kihoto Hollohan (1992): Speaker's anti-defection decisions are final but open to limited judicial review — the same 'finality with a safety valve' idea.",
+      "te": "కిహోటో హొల్లోహాన్ (1992): ఫిరాయింపులపై స్పీకర్ నిర్ణయం అంతిమం, కానీ పరిమిత న్యాయ సమీక్షకు లోబడి — 'అంతిమత్వం + భద్రతా వాల్వ్' అదే ఆలోచన."
+     },
+     {
+      "en": "Delimitation Commission (2002 Act): retired Supreme Court judge (chair) + CEC or an Election Commissioner + the State Election Commissioner; MPs/MLAs are associate members without a vote.",
+      "te": "డీలిమిటేషన్ కమిషన్ (2002 చట్టం): రిటైర్డ్ సుప్రీంకోర్టు న్యాయమూర్తి (చైర్) + CEC లేదా ఎన్నికల కమిషనర్ + రాష్ట్ర ఎన్నికల కమిషనర్; MPలు/MLAలు ఓటు హక్కు లేని అసోసియేట్ సభ్యులు."
+     },
+     {
+      "en": "AP link: AP's 25 Lok Sabha and 175 Assembly seats will be redrawn in the new exercise — boundaries decide representation for every district.",
+      "te": "AP లింక్: కొత్త ప్రక్రియలో AP 25 లోక్‌సభ, 175 శాసనసభ సీట్లు మళ్లీ గీస్తారు — ప్రతి జిల్లా ప్రాతినిధ్యాన్ని సరిహద్దులే నిర్ణయిస్తాయి."
+     }
+    ]
+   },
+   "trap": {
+    "en": "Art. 329(a) bars courts from questioning delimitation LAWS; Art. 329(b) is about challenging ELECTIONS (only by election petition). And Art. 329A (with a capital A, 39th Amendment) is a different provision that was struck down in 1975.",
+    "te": "అధి. 329(a) డీలిమిటేషన్ చట్టాలను కోర్టులు ప్రశ్నించకుండా అడ్డుకుంటుంది; అధి. 329(b) ఎన్నికల సవాలు గురించి (ఎన్నికల పిటిషన్ ద్వారానే). అధి. 329A (పెద్ద A, 39వ సవరణ) వేరే నిబంధన — 1975లో రద్దయింది."
+   },
+   "tip": {
+    "en": "'a = area (boundaries), b = ballot (election petition)' — 329(a) vs 329(b).",
+    "te": "'a = area (సరిహద్దులు), b = ballot (ఎన్నికల పిటిషన్)' — 329(a) vs 329(b)."
+   },
+   "mcq": {
+    "q": {
+     "en": "Consider the following statements about delimitation and the courts:",
+     "te": "డీలిమిటేషన్, కోర్టులకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. Article 329(a) bars courts from questioning laws on delimitation of constituencies.",
+      "te": "I. నియోజకవర్గాల డీలిమిటేషన్ చట్టాలను కోర్టులు ప్రశ్నించకుండా అధికరణ 329(a) అడ్డుకుంటుంది."
+     },
+     {
+      "en": "II. In Kishorchandra Rathod (2024), the Supreme Court held that every action of the Delimitation Commission enjoys absolute immunity.",
+      "te": "II. డీలిమిటేషన్ కమిషన్ ప్రతి చర్యకూ సంపూర్ణ రక్షణ ఉందని కిశోర్‌చంద్ర రాథోడ్ (2024) కేసులో సుప్రీంకోర్టు చెప్పింది."
+     },
+     {
+      "en": "III. The orders of the Delimitation Commission have the force of law.",
+      "te": "III. డీలిమిటేషన్ కమిషన్ ఉత్తర్వులకు చట్టబలం ఉంటుంది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 2,
+    "why": {
+     "en": "II is wrong: Rathod (2024) said the immunity is NOT absolute; manifestly arbitrary orders can be reviewed.",
+     "te": "II తప్పు: రాథోడ్ (2024) రక్షణ సంపూర్ణం కాదని చెప్పింది; స్పష్టంగా ఏకపక్షమైన ఉత్తర్వులను సమీక్షించవచ్చు."
+    }
+   },
+   "pics": [
+    {
+     "type": "flow",
+     "h": {
+      "en": "How delimitation becomes final",
+      "te": "డీలిమిటేషన్ అంతిమం ఎలా అవుతుంది"
+     },
+     "items": [
+      {
+       "i": "📜",
+       "t": {
+        "en": "Parliament makes the law (Art. 327)",
+        "te": "పార్లమెంటు చట్టం (అధి. 327)"
+       }
+      },
+      {
+       "i": "🗺️",
+       "t": {
+        "en": "Delimitation Commission draws boundaries",
+        "te": "డీలిమిటేషన్ కమిషన్ సరిహద్దులు గీస్తుంది"
+       }
+      },
+      {
+       "i": "📰",
+       "t": {
+        "en": "Order in Gazette = force of law",
+        "te": "గెజిట్‌లో ఉత్తర్వు = చట్టబలం"
+       }
+      },
+      {
+       "i": "🚫",
+       "t": {
+        "en": "Courts barred — Art. 329(a)",
+        "te": "కోర్టులకు అడ్డు — అధి. 329(a)"
+       }
+      },
+      {
+       "i": "⚖️",
+       "t": {
+        "en": "Exception: manifest arbitrariness (Rathod 2024)",
+        "te": "మినహాయింపు: స్పష్టమైన ఏకపక్షత (రాథోడ్ 2024)"
+       }
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "h": {
+      "en": "329(a) vs 329(b)",
+      "te": "329(a) vs 329(b)"
+     },
+     "a": {
+      "h": {
+       "en": "Article 329(a)",
+       "te": "అధికరణ 329(a)"
+      },
+      "l": [
+       {
+        "en": "About delimitation & seat laws",
+        "te": "డీలిమిటేషన్, సీట్ల చట్టాల గురించి"
+       },
+       {
+        "en": "Their validity can't be questioned in court",
+        "te": "వాటి చెల్లుబాటును కోర్టులో ప్రశ్నించరాదు"
+       },
+       {
+        "en": "Meghraj Kothari 1966; Rathod 2024",
+        "te": "మేఘరాజ్ కొఠారి 1966; రాథోడ్ 2024"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "Article 329(b)",
+       "te": "అధికరణ 329(b)"
+      },
+      "l": [
+       {
+        "en": "About an election itself",
+        "te": "ఎన్నిక గురించి"
+       },
+       {
+        "en": "Only through an election petition",
+        "te": "ఎన్నికల పిటిషన్ ద్వారానే"
+       },
+       {
+        "en": "N.P. Ponnuswami 1952",
+        "te": "ఎన్.పి. పొన్నుస్వామి 1952"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "Vajiram & Ravi — Daily Editorial Analysis, 3 Dec 2026 (judicial safeguards in delimitation)",
+     "u": "https://vajiramandravi.com/current-affairs/daily-editorial-analysis-3-december-2026/"
+    },
+    {
+     "t": "Legacy IAS — Editorials/Opinions Analysis, 3 Dec 2026",
+     "u": "https://www.legacyias.com/editorials-opinions-analysis-for-upsc-03-december-2026/"
+    },
+    {
+     "t": "Legacy IAS — The Hindu UPSC News Analysis, 3 Dec 2026",
+     "u": "https://www.legacyias.com/the-hindu-upsc-news-analysis-for-03-december-2026/"
+    }
+   ],
+   "mains": {
+    "en": "Article 329(a) protects delimitation from court challenges, yet the Supreme Court has kept a narrow door open. Examine how this balance protects both timely elections and fair representation. (Group 1 Mains, Paper II)",
+    "te": "అధికరణ 329(a) డీలిమిటేషన్‌ను కోర్టు సవాళ్ల నుంచి రక్షిస్తుంది; అయినా సుప్రీంకోర్టు ఒక చిన్న దారి తెరిచి ఉంచింది. ఈ సమతుల్యం సకాలంలో ఎన్నికలను, న్యాయమైన ప్రాతినిధ్యాన్ని ఎలా కాపాడుతుందో పరిశీలించండి. (గ్రూప్ 1 మెయిన్స్, పేపర్ II)"
+   }
+  },
+  {
+   "id": "cmpark",
+   "kind": "article",
+   "color": "#a86b00",
+   "icon": "rupee",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "src": {
+    "en": "Business Standard · 2 Dec 2026 (Ministry of Mines at FIMI meet)",
+    "te": "బిజినెస్ స్టాండర్డ్ · 2 డిసెం 2026 (FIMI సమావేశంలో గనుల శాఖ)"
+   },
+   "tag": {
+    "en": "In the news · AP Economy & Industry (Group 2, Group 1)",
+    "te": "వార్తల్లో · AP ఆర్థిక వ్యవస్థ, పరిశ్రమలు (గ్రూప్ 2, గ్రూప్ 1)"
+   },
+   "title": {
+    "en": "Andhra Pradesh close to getting land for India's critical mineral processing park",
+    "te": "భారత క్రిటికల్ మినరల్ ప్రాసెసింగ్ పార్కు కోసం భూసేకరణ తుది దశలో ఆంధ్రప్రదేశ్"
+   },
+   "line": {
+    "en": "One of four ₹500-crore parks under the National Critical Mineral Mission — AP is the most advanced; Odisha may follow in a month or two.",
+    "te": "నేషనల్ క్రిటికల్ మినరల్ మిషన్ కింద ₹500 కోట్లతో నాలుగు పార్కులు — AP అందరికంటే ముందుంది; ఒడిశా నెల-రెండు నెలల్లో."
+   },
+   "easy": [
+    {
+     "en": "Critical minerals are minerals a modern economy cannot do without but has little of — like lithium, nickel, cobalt, graphite, titanium and rare earth elements. They go into EV batteries, electronics, solar panels and defence equipment. Mining them is only step one; the bigger value is in processing (refining) them — and about 90% of the world's processing is in China.",
+     "te": "ఆధునిక ఆర్థిక వ్యవస్థకు తప్పనిసరి, కానీ మనదగ్గర తక్కువగా ఉన్న ఖనిజాలే క్రిటికల్ మినరల్స్ — లిథియం, నికెల్, కోబాల్ట్, గ్రాఫైట్, టైటానియం, రేర్ ఎర్త్ మూలకాలు. ఇవి EV బ్యాటరీలు, ఎలక్ట్రానిక్స్, సౌర ఫలకాలు, రక్షణ పరికరాల్లో వాడతారు. తవ్వడం మొదటి అడుగే; అసలు విలువ ప్రాసెసింగ్ (శుద్ధి)లో ఉంది — ప్రపంచ ప్రాసెసింగ్‌లో సుమారు 90% చైనాలోనే."
+    },
+    {
+     "en": "So the Centre plans four critical mineral processing parks — in Gujarat, Maharashtra, Andhra Pradesh and Odisha — with a budget provision of ₹500 crore. Each park will build an ecosystem around specific minerals and their downstream industries, with shared infrastructure. On 2 December 2026, Ministry of Mines Joint Secretary Sandeep Vasant Kadam told a FIMI meeting in New Delhi that AP is at an advanced stage of securing land; water and power works start once more land is added, and States are expected to offer single-window clearance.",
+     "te": "అందుకే కేంద్రం నాలుగు క్రిటికల్ మినరల్ ప్రాసెసింగ్ పార్కులు — గుజరాత్, మహారాష్ట్ర, ఆంధ్రప్రదేశ్, ఒడిశాలో — ₹500 కోట్ల బడ్జెట్ కేటాయింపుతో ప్లాన్ చేసింది. ప్రతి పార్కు నిర్దిష్ట ఖనిజాలు, వాటి అనుబంధ (డౌన్‌స్ట్రీమ్) పరిశ్రమల చుట్టూ ఉమ్మడి మౌలిక వసతులతో ఏర్పడుతుంది. 2026 డిసెంబర్ 2న న్యూఢిల్లీలో FIMI సమావేశంలో గనుల శాఖ జాయింట్ సెక్రటరీ సందీప్ వసంత్ కదమ్ — AP భూసేకరణ తుది దశలో ఉందని, మరింత భూమి చేరాక నీరు, విద్యుత్ పనులు మొదలవుతాయని, రాష్ట్రాలు సింగిల్-విండో అనుమతులు ఇవ్వాలని చెప్పారు."
+    },
+    {
+     "en": "The parks are part of the National Critical Mineral Mission (NCMM), approved by the Union Cabinet on 29 January 2025 with ₹16,300 crore of expenditure and ₹18,000 crore expected from PSUs, running from 2024-25 to 2030-31. In November 2026 the Cabinet also approved a ₹2,814-crore scheme to support two lithium and two nickel processing plants.",
+     "te": "ఈ పార్కులు నేషనల్ క్రిటికల్ మినరల్ మిషన్ (NCMM)లో భాగం — కేంద్ర కేబినెట్ 2025 జనవరి 29న ₹16,300 కోట్ల వ్యయంతో, PSUల నుంచి ₹18,000 కోట్ల పెట్టుబడి అంచనాతో ఆమోదించింది; కాలం 2024-25 నుంచి 2030-31. 2026 నవంబర్‌లో రెండు లిథియం, రెండు నికెల్ ప్రాసెసింగ్ ప్లాంట్లకు ₹2,814 కోట్ల సహాయ పథకానికీ కేబినెట్ ఆమోదం తెలిపింది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Parks",
+      "te": "పార్కులు"
+     },
+     {
+      "en": "4 — Gujarat, Maharashtra, Andhra Pradesh, Odisha",
+      "te": "4 — గుజరాత్, మహారాష్ట్ర, ఆంధ్రప్రదేశ్, ఒడిశా"
+     }
+    ],
+    [
+     {
+      "en": "Budget",
+      "te": "బడ్జెట్"
+     },
+     {
+      "en": "₹500 crore for processing parks",
+      "te": "ప్రాసెసింగ్ పార్కులకు ₹500 కోట్లు"
+     }
+    ],
+    [
+     {
+      "en": "Status (2 Dec 2026)",
+      "te": "స్థితి (2 డిసెం 2026)"
+     },
+     {
+      "en": "AP: advanced stage of land; Odisha: progress in a month or two",
+      "te": "AP: భూసేకరణ తుది దశ; ఒడిశా: నెల-రెండు నెలల్లో"
+     }
+    ],
+    [
+     {
+      "en": "Mission",
+      "te": "మిషన్"
+     },
+     {
+      "en": "NCMM — Cabinet nod 29 Jan 2025; ₹16,300 cr + ₹18,000 cr PSU; till 2030-31",
+      "te": "NCMM — కేబినెట్ ఆమోదం 29 జన 2025; ₹16,300 కోట్లు + ₹18,000 కోట్లు PSU; 2030-31 వరకు"
+     }
+    ],
+    [
+     {
+      "en": "Legal list",
+      "te": "చట్టపరమైన జాబితా"
+     },
+     {
+      "en": "24 critical & strategic minerals in Part D, Schedule I, MMDR Act (2023 amendment)",
+      "te": "MMDR చట్టం షెడ్యూల్ I పార్ట్ Dలో 24 క్రిటికల్ & స్ట్రాటజిక్ ఖనిజాలు (2023 సవరణ)"
+     }
+    ],
+    [
+     {
+      "en": "Related schemes",
+      "te": "అనుబంధ పథకాలు"
+     },
+     {
+      "en": "₹1,500 cr recycling incentive; ₹2,814 cr for 2 lithium + 2 nickel plants (Nov 2026)",
+      "te": "₹1,500 కోట్ల రీసైక్లింగ్ ప్రోత్సాహకం; 2 లిథియం + 2 నికెల్ ప్లాంట్లకు ₹2,814 కోట్లు (నవం 2026)"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Minerals and AP",
+     "te": "లింక్ చెయిన్ · ఖనిజాలు, AP"
+    },
+    "l": [
+     {
+      "en": "Why these four States? Port connectivity — all four have long coastlines for importing ores and exporting products.",
+      "te": "ఈ నాలుగు రాష్ట్రాలే ఎందుకు? రేవుల అనుసంధానం — ముడి ఖనిజం దిగుమతి, ఉత్పత్తుల ఎగుమతికి నాలుగింటికీ పొడవైన తీరం ఉంది."
+     },
+     {
+      "en": "AP link: on 27 Nov 2026 the AP Cabinet cleared an Adani Integrated Titanium Complex in Srikakulam district (₹13,667 crore) — titanium is a critical mineral.",
+      "te": "AP లింక్: 2026 నవంబర్ 27న AP కేబినెట్ శ్రీకాకుళం జిల్లాలో అదానీ ఇంటిగ్రేటెడ్ టైటానియం కాంప్లెక్స్ (₹13,667 కోట్లు)కు ఆమోదం — టైటానియం ఒక క్రిటికల్ మినరల్."
+     },
+     {
+      "en": "Abroad: KABIL (Khanij Bidesh India Ltd) acquired 15,703 hectares in Catamarca, Argentina, for lithium.",
+      "te": "విదేశాల్లో: లిథియం కోసం అర్జెంటీనాలోని కటమార్కాలో KABIL (ఖనిజ్ బిదేశ్ ఇండియా లి.) 15,703 హెక్టార్లు సంపాదించింది."
+     },
+     {
+      "en": "Polity link: mines and minerals — Union regulates under the MMDR Act (Union List entry 54); States hold mineral rights and royalties.",
+      "te": "పాలిటీ లింక్: గనులు, ఖనిజాలు — MMDR చట్టం కింద కేంద్ర నియంత్రణ (కేంద్ర జాబితా ఎంట్రీ 54); ఖనిజ హక్కులు, రాయల్టీ రాష్ట్రాలవి."
+     }
+    ]
+   },
+   "trap": {
+    "en": "The parks are for PROCESSING, not mining. The number of minerals in the MMDR Part D list is 24 (not 30 — that is a different, broader list of 30 critical minerals identified in 2023). NCMM was approved in January 2025, not 2023.",
+    "te": "ఈ పార్కులు ప్రాసెసింగ్ కోసం, తవ్వకాల కోసం కాదు. MMDR పార్ట్ D జాబితాలో ఖనిజాలు 24 (30 కాదు — 2023లో గుర్తించిన 30 క్రిటికల్ మినరల్స్ వేరే, విస్తృత జాబితా). NCMMకు ఆమోదం 2025 జనవరిలో, 2023లో కాదు."
+   },
+   "tip": {
+    "en": "'4 parks, 4 coasts, ₹500 crore' — G-M-A-O: Gujarat, Maharashtra, AP, Odisha.",
+    "te": "'4 పార్కులు, 4 తీరాలు, ₹500 కోట్లు' — గు-మ-ఆం-ఒ: గుజరాత్, మహారాష్ట్ర, ఆంధ్ర, ఒడిశా."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to critical mineral processing parks, consider the following statements:",
+     "te": "క్రిటికల్ మినరల్ ప్రాసెసింగ్ పార్కులకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. Four parks are planned, including one in Andhra Pradesh.",
+      "te": "I. నాలుగు పార్కులు ప్లాన్ చేశారు; వాటిలో ఒకటి ఆంధ్రప్రదేశ్‌లో."
+     },
+     {
+      "en": "II. They are part of the National Critical Mineral Mission.",
+      "te": "II. ఇవి నేషనల్ క్రిటికల్ మినరల్ మిషన్‌లో భాగం."
+     },
+     {
+      "en": "III. Their main aim is to increase the mining of coal.",
+      "te": "III. బొగ్గు తవ్వకాన్ని పెంచడమే వీటి ప్రధాన లక్ష్యం."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "III is wrong: the parks are for processing critical minerals (lithium, nickel, rare earths), not coal mining.",
+     "te": "III తప్పు: పార్కులు క్రిటికల్ మినరల్స్ (లిథియం, నికెల్, రేర్ ఎర్త్స్) ప్రాసెసింగ్ కోసం — బొగ్గు తవ్వకం కోసం కాదు."
+    }
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "The four park States",
+      "te": "పార్కులు వచ్చే నాలుగు రాష్ట్రాలు"
+     },
+     "view": "india",
+     "hl": [
+      "Gujarat",
+      "Maharashtra",
+      "Andhra Pradesh",
+      "Odisha"
+     ],
+     "hlc": "#a86b00",
+     "labels": [
+      {
+       "ll": [
+        15.9,
+        79.7
+       ],
+       "t": {
+        "en": "AP — most advanced",
+        "te": "AP — అందరికంటే ముందు"
+       }
+      }
+     ],
+     "cap": {
+      "en": "All four are coastal States — ports make it easier to bring in ores and ship out products.",
+      "te": "నాలుగూ తీర రాష్ట్రాలే — రేవుల ద్వారా ముడి ఖనిజం తేవడం, ఉత్పత్తులు పంపడం సులభం."
+     },
+     "src": "cards/2026-12-04/map-cmpark-1-{m}.svg"
+    },
+    {
+     "type": "flow",
+     "h": {
+      "en": "From rock to battery",
+      "te": "రాయి నుంచి బ్యాటరీ వరకు"
+     },
+     "items": [
+      {
+       "i": "⛏️",
+       "t": {
+        "en": "Mine / import ore (lithium, nickel, rare earths)",
+        "te": "ఖనిజం తవ్వకం / దిగుమతి (లిథియం, నికెల్, రేర్ ఎర్త్స్)"
+       }
+      },
+      {
+       "i": "🏭",
+       "t": {
+        "en": "Process & refine in a park (shared infrastructure)",
+        "te": "పార్కులో ప్రాసెసింగ్, శుద్ధి (ఉమ్మడి వసతులు)"
+       }
+      },
+      {
+       "i": "🔋",
+       "t": {
+        "en": "Downstream: batteries, magnets, electronics",
+        "te": "డౌన్‌స్ట్రీమ్: బ్యాటరీలు, అయస్కాంతాలు, ఎలక్ట్రానిక్స్"
+       }
+      },
+      {
+       "i": "🇮🇳",
+       "t": {
+        "en": "Less dependence on China (~90% of processing)",
+        "te": "చైనాపై ఆధారం తగ్గుదల (~90% ప్రాసెసింగ్)"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "Business Standard — Andhra Pradesh at advanced stage of getting land for critical mineral park, 2 Dec 2026",
+     "u": "https://www.business-standard.com/economy/news/andhra-pradesh-at-advanced-stage-of-critical-mineral-park-official-126120201388_1.html"
+    },
+    {
+     "t": "PIB (via GlobalSecurity mirror) — National Critical Mineral Mission, Lok Sabha reply, 23 Jul 2025",
+     "u": "https://www.globalsecurity.org/wmd/library/news/india/2025/india-250723-india-pib02.htm"
+    },
+    {
+     "t": "Channel Hyderabad — Land acquisition nearly complete for critical mineral park in AP, 3 Dec 2026",
+     "u": "https://www.channelhyderabad.com/2026/12/land-acquisition-nearly-complete-for.html"
+    },
+    {
+     "t": "The Hans India — AP Cabinet clears Rs 36,000-crore investment plans, 28 Nov 2026",
+     "u": "https://www.thehansindia.com/news/cities/amaravati/ap-cabinet-clears-rs-36000-crore-investments-plans-1146435"
+    },
+    {
+     "t": "Ajmal IAS Academy — Critical Mineral Processing Parks, 3 Dec 2026 (cross-check)",
+     "u": "https://ajmaliasacademy.in/critical-mineral-processing-parks/"
+    }
+   ],
+   "mains": {
+    "en": "India mines some critical minerals but processes very little of them. How can processing parks and the National Critical Mineral Mission help Andhra Pradesh become a hub for battery and electronics supply chains? (Group 1 Mains, Paper III/IV)",
+    "te": "భారత్ కొన్ని క్రిటికల్ మినరల్స్ తవ్వుతున్నా వాటి ప్రాసెసింగ్ చాలా తక్కువ. ప్రాసెసింగ్ పార్కులు, నేషనల్ క్రిటికల్ మినరల్ మిషన్ ఆంధ్రప్రదేశ్‌ను బ్యాటరీ, ఎలక్ట్రానిక్స్ సరఫరా గొలుసులకు కేంద్రంగా ఎలా మార్చగలవు? (గ్రూప్ 1 మెయిన్స్, పేపర్ III/IV)"
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "topic": "navyday",
+   "q": {
+    "en": "With reference to Navy Day, consider the following statements:",
+    "te": "నౌకాదళ దినోత్సవానికి సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. It is observed on 4 December to mark the Indian Navy's foundation day.",
+     "te": "I. భారత నౌకాదళ స్థాపన దినం కాబట్టి డిసెంబర్ 4న జరుపుతారు."
+    },
+    {
+     "en": "II. It commemorates Operation Trident of the 1971 India–Pakistan war.",
+     "te": "II. ఇది 1971 భారత్–పాక్ యుద్ధంలోని ఆపరేషన్ ట్రైడెంట్‌ను స్మరిస్తుంది."
+    },
+    {
+     "en": "III. The Navy Day 2026 Operational Demonstration was held at Ernakulam Wharf, Kochi.",
+     "te": "III. 2026 నౌకాదళ దినోత్సవ ఆపరేషనల్ డెమాన్‌స్ట్రేషన్ కొచ్చిలోని ఎర్నాకుళం వార్ఫ్‌లో జరిగింది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "I is the trap: 4 December is not the Navy's foundation day — it marks the Karachi attack (Operation Trident, 1971).",
+    "te": "I ఉచ్చు: డిసెంబర్ 4 నౌకాదళ స్థాపన దినం కాదు — కరాచీ దాడి (ఆపరేషన్ ట్రైడెంట్, 1971)కి గుర్తు."
+   }
+  },
+  {
+   "topic": "navyday",
+   "q": {
+    "en": "Match List-I with List-II and choose the correct code:\nList-I: A. INS Nipat  B. P-15 Termit  C. PNS Khaibar  D. Kemari\nList-II: 1. Pakistani ship sunk  2. Oil tanks set on fire  3. Indian missile boat  4. Soviet anti-ship missile",
+    "te": "జాబితా-Iని జాబితా-IIతో జతపరచి సరైన కోడ్ ఎంచుకోండి:\nజాబితా-I: A. INS నిపత్  B. P-15 టెర్మిట్  C. PNS ఖైబర్  D. కెమారి\nజాబితా-II: 1. మునిగిన పాక్ నౌక  2. తగలబడిన చమురు ట్యాంకులు  3. భారత క్షిపణి పడవ  4. సోవియట్ నౌకా విధ్వంసక క్షిపణి"
+   },
+   "o": [
+    {
+     "en": "A-1, B-4, C-3, D-2",
+     "te": "A-1, B-4, C-3, D-2"
+    },
+    {
+     "en": "A-3, B-2, C-1, D-4",
+     "te": "A-3, B-2, C-1, D-4"
+    },
+    {
+     "en": "A-4, B-3, C-2, D-1",
+     "te": "A-4, B-3, C-2, D-1"
+    },
+    {
+     "en": "A-3, B-4, C-1, D-2",
+     "te": "A-3, B-4, C-1, D-2"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "Nipat = Indian missile boat; P-15 = Soviet missile; Khaibar = Pakistani ship sunk; Kemari = Karachi oil tanks. Option (a) swaps the Indian boat and the Pakistani ship.",
+    "te": "నిపత్ = భారత క్షిపణి పడవ; P-15 = సోవియట్ క్షిపణి; ఖైబర్ = మునిగిన పాక్ నౌక; కెమారి = కరాచీ చమురు ట్యాంకులు. (a)లో భారత పడవ, పాక్ నౌక తారుమారయ్యాయి."
+   }
+  },
+  {
+   "topic": "sati",
+   "q": {
+    "en": "Which of the following statements about the Bengal Sati Regulation, 1829 is/are INCORRECT?",
+    "te": "బెంగాల్ సతీ నిబంధన, 1829 గురించి కింది వాటిలో ఏది/ఏవి తప్పు?"
+   },
+   "st": [
+    {
+     "en": "I. It was passed by Governor-General Lord Dalhousie.",
+     "te": "I. దీన్ని గవర్నర్ జనరల్ లార్డ్ డల్హౌసీ ఆమోదించారు."
+    },
+    {
+     "en": "II. It declared sati illegal and punishable by the criminal courts.",
+     "te": "II. సతిని చట్టవిరుద్ధం, క్రిమినల్ కోర్టుల్లో శిక్షార్హం అని ప్రకటించింది."
+    },
+    {
+     "en": "III. Those who aided or abetted sati could also be punished.",
+     "te": "III. సతికి సహకరించిన/ప్రేరేపించిన వారికీ శిక్ష విధించవచ్చు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "None of the above",
+     "te": "పైవేవీ కావు"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Only I is incorrect: Regulation XVII was passed by Lord William Bentinck. Dalhousie's era is linked to the Widow Remarriage Act (1856).",
+    "te": "I మాత్రమే తప్పు: రెగ్యులేషన్ XVIIను ఆమోదించింది లార్డ్ విలియం బెంటింక్. డల్హౌసీ కాలానికి వితంతు పునర్వివాహ చట్టం (1856)తో సంబంధం."
+   }
+  },
+  {
+   "topic": "sati",
+   "q": {
+    "en": "Arrange the following in chronological order:\nI. Formation of the Dharma Sabha\nII. Founding of the Brahmo Sabha\nIII. Hindu Widows' Remarriage Act\nIV. Atmiya Sabha set up by Ram Mohan Roy",
+    "te": "కింది వాటిని కాలక్రమంలో అమర్చండి:\nI. ధర్మ సభ ఏర్పాటు\nII. బ్రహ్మ సభ స్థాపన\nIII. హిందూ వితంతు పునర్వివాహ చట్టం\nIV. రామ్మోహన్ రాయ్ ఆత్మీయ సభ ఏర్పాటు"
+   },
+   "o": [
+    {
+     "en": "II – IV – I – III",
+     "te": "II – IV – I – III"
+    },
+    {
+     "en": "IV – I – II – III",
+     "te": "IV – I – II – III"
+    },
+    {
+     "en": "IV – II – I – III",
+     "te": "IV – II – I – III"
+    },
+    {
+     "en": "IV – II – III – I",
+     "te": "IV – II – III – I"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Atmiya Sabha 1815 → Brahmo Sabha 1828 → Dharma Sabha 1830 (after the 1829 ban) → Widow Remarriage Act 1856.",
+    "te": "ఆత్మీయ సభ 1815 → బ్రహ్మ సభ 1828 → ధర్మ సభ 1830 (1829 నిషేధం తర్వాత) → వితంతు పునర్వివాహ చట్టం 1856."
+   }
+  },
+  {
+   "topic": "ganga",
+   "q": {
+    "en": "Under the Ganges Water Treaty, 1996, the flow at Farakka in a 10-day period is 80,000 cusecs. Consider the following statements:",
+    "te": "గంగా జలాల ఒప్పందం, 1996 ప్రకారం ఒక 10 రోజుల విడతలో ఫరక్కా వద్ద ప్రవాహం 80,000 క్యూసెక్కులు. కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. India gets 40,000 cusecs.",
+     "te": "I. భారత్‌కు 40,000 క్యూసెక్కులు వస్తాయి."
+    },
+    {
+     "en": "II. Bangladesh gets 40,000 cusecs.",
+     "te": "II. బంగ్లాదేశ్‌కు 40,000 క్యూసెక్కులు వస్తాయి."
+    },
+    {
+     "en": "III. The two governments must hold emergency consultations because the flow is low.",
+     "te": "III. ప్రవాహం తక్కువ కాబట్టి ఇరు ప్రభుత్వాలు అత్యవసర సంప్రదింపులు జరపాలి."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Above 75,000 cusecs India gets 40,000 and Bangladesh the balance (here 40,000). III is wrong: emergency consultation is needed only below 50,000 cusecs.",
+    "te": "75,000 పైన భారత్‌కు 40,000, మిగతాది బంగ్లాదేశ్‌కు (ఇక్కడ 40,000). III తప్పు: 50,000 కంటే తగ్గితేనే అత్యవసర సంప్రదింపులు."
+   }
+  },
+  {
+   "topic": "ganga",
+   "q": {
+    "en": "Consider the following statements about the Farakka Barrage and the Ganges treaty:",
+    "te": "ఫరక్కా బ్యారేజీ, గంగా ఒప్పందానికి సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. Farakka Barrage is in Murshidabad district of West Bengal.",
+     "te": "I. ఫరక్కా బ్యారేజీ పశ్చిమ బెంగాల్‌లోని ముర్షిదాబాద్ జిల్లాలో ఉంది."
+    },
+    {
+     "en": "II. Its feeder canal diverts water into the Bhagirathi–Hooghly to keep the Kolkata port route navigable.",
+     "te": "II. కోల్‌కతా రేవు మార్గంలో నౌకాయానం కోసం దాని ఫీడర్ కాలువ భాగీరథి–హుగ్లీలోకి నీరు మళ్లిస్తుంది."
+    },
+    {
+     "en": "III. Flows under the treaty are monitored at Farakka in India and at Hardinge Bridge in Bangladesh.",
+     "te": "III. ఒప్పంద ప్రవాహాలను భారత్‌లో ఫరక్కా వద్ద, బంగ్లాదేశ్‌లో హార్డింజ్ బ్రిడ్జ్ వద్ద పర్యవేక్షిస్తారు."
+    },
+    {
+     "en": "IV. Unresolved disputes go first to the Joint Rivers Commission.",
+     "te": "IV. పరిష్కారం కాని వివాదాలు ముందుగా జాయింట్ రివర్స్ కమిషన్‌కు వెళ్తాయి."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "II, III and IV only",
+     "te": "II, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "All four are correct. Common traps: placing Farakka in Bihar, or thinking it was built for irrigation — its purpose is the Kolkata port.",
+    "te": "నాలుగూ సరైనవే. సాధారణ ఉచ్చులు: ఫరక్కా బిహార్‌లో ఉందనుకోవడం, సాగు కోసం కట్టారనుకోవడం — అసలు ఉద్దేశం కోల్‌కతా రేవు."
+   }
+  },
+  {
+   "topic": "delim329",
+   "q": {
+    "en": "Assertion (A): Article 329(a) bars courts from questioning laws relating to delimitation of constituencies.\nReason (R): Repeated court challenges to boundaries could hold up elections indefinitely.",
+    "te": "వాదన (A): నియోజకవర్గాల డీలిమిటేషన్ చట్టాలను కోర్టులు ప్రశ్నించకుండా అధికరణ 329(a) అడ్డుకుంటుంది.\nకారణం (R): సరిహద్దులపై పదే పదే కోర్టు సవాళ్లు ఎన్నికలను నిరవధికంగా ఆపేయవచ్చు."
+   },
+   "o": [
+    {
+     "en": "A is true but R is false",
+     "te": "A నిజం, R తప్పు"
+    },
+    {
+     "en": "Both A and R are true but R is not the correct explanation of A",
+     "te": "A, R రెండూ నిజం, కానీ R, Aకి సరైన వివరణ కాదు"
+    },
+    {
+     "en": "Both A and R are true and R is the correct explanation of A",
+     "te": "A, R రెండూ నిజం; R, Aకి సరైన వివరణ"
+    },
+    {
+     "en": "A is false but R is true",
+     "te": "A తప్పు, R నిజం"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Both true, and R explains A: the bar exists so that elections are not stalled (Meghraj Kothari, 1966). Still, Rathod (2024) allows review of manifestly arbitrary orders.",
+    "te": "రెండూ నిజం, R Aని వివరిస్తుంది: ఎన్నికలు ఆగకూడదనే ఈ అడ్డు (మేఘరాజ్ కొఠారి, 1966). అయినా రాథోడ్ (2024) స్పష్టంగా ఏకపక్ష ఉత్తర్వుల సమీక్షకు అనుమతిస్తుంది."
+   }
+  },
+  {
+   "topic": "delim329",
+   "q": {
+    "en": "Match List-I (case) with List-II (holding):\nList-I: A. Meghraj Kothari (1966)  B. Indira Gandhi v. Raj Narain (1975)  C. L. Chandra Kumar (1997)  D. Kishorchandra Rathod (2024)\nList-II: 1. Judicial review is part of the basic structure  2. Delimitation orders are final  3. Art. 329(a) is not absolute immunity  4. Struck down clause (4) of Art. 329A",
+    "te": "జాబితా-I (కేసు)ను జాబితా-II (తీర్పు)తో జతపరచండి:\nజాబితా-I: A. మేఘరాజ్ కొఠారి (1966)  B. ఇందిరా గాంధీ vs రాజ్ నారాయణ్ (1975)  C. ఎల్. చంద్రకుమార్ (1997)  D. కిశోర్‌చంద్ర రాథోడ్ (2024)\nజాబితా-II: 1. న్యాయ సమీక్ష మౌలిక స్వరూపంలో భాగం  2. డీలిమిటేషన్ ఉత్తర్వులు అంతిమం  3. అధి. 329(a) సంపూర్ణ రక్షణ కాదు  4. అధి. 329A క్లాజ్ (4) రద్దు"
+   },
+   "o": [
+    {
+     "en": "A-2, B-4, C-1, D-3",
+     "te": "A-2, B-4, C-1, D-3"
+    },
+    {
+     "en": "A-2, B-1, C-4, D-3",
+     "te": "A-2, B-1, C-4, D-3"
+    },
+    {
+     "en": "A-3, B-4, C-1, D-2",
+     "te": "A-3, B-4, C-1, D-2"
+    },
+    {
+     "en": "A-4, B-2, C-3, D-1",
+     "te": "A-4, B-2, C-3, D-1"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Kothari = finality; Raj Narain = 329A(4) struck down; Chandra Kumar = judicial review is basic structure; Rathod = no absolute immunity. (c) wrongly swaps the 1966 and 2024 rulings.",
+    "te": "కొఠారి = అంతిమత్వం; రాజ్ నారాయణ్ = 329A(4) రద్దు; చంద్రకుమార్ = న్యాయ సమీక్ష మౌలిక స్వరూపం; రాథోడ్ = సంపూర్ణ రక్షణ లేదు. (c) 1966, 2024 తీర్పులను తారుమారు చేసింది."
+   }
+  },
+  {
+   "topic": "cmpark",
+   "q": {
+    "en": "Consider the following statements about the National Critical Mineral Mission (NCMM):",
+    "te": "నేషనల్ క్రిటికల్ మినరల్ మిషన్ (NCMM) గురించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. It was approved by the Union Cabinet in January 2025.",
+     "te": "I. దీనికి కేంద్ర కేబినెట్ 2025 జనవరిలో ఆమోదం తెలిపింది."
+    },
+    {
+     "en": "II. It runs up to 2030-31.",
+     "te": "II. ఇది 2030-31 వరకు అమలవుతుంది."
+    },
+    {
+     "en": "III. The MMDR Act lists 30 critical and strategic minerals in Part D of Schedule I.",
+     "te": "III. MMDR చట్టం షెడ్యూల్ I పార్ట్ Dలో 30 క్రిటికల్, స్ట్రాటజిక్ ఖనిజాలను పేర్కొంది."
+    },
+    {
+     "en": "IV. It includes a ₹1,500-crore incentive scheme for recycling critical minerals.",
+     "te": "IV. క్రిటికల్ మినరల్స్ రీసైక్లింగ్ కోసం ₹1,500 కోట్ల ప్రోత్సాహక పథకం ఇందులో ఉంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, III and IV only",
+     "te": "I, III, IV మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "III is the trap: Part D of Schedule I lists 24 critical & strategic minerals (added by the 2023 amendment), not 30.",
+    "te": "III ఉచ్చు: షెడ్యూల్ I పార్ట్ Dలో ఉన్నవి 24 క్రిటికల్ & స్ట్రాటజిక్ ఖనిజాలు (2023 సవరణ) — 30 కాదు."
+   }
+  },
+  {
+   "topic": "cmpark",
+   "q": {
+    "en": "A battery company wants to set up a lithium refining unit in a processing park that has shared water, power and port access. Which of the following statements about India's planned critical mineral processing parks are correct?",
+    "te": "ఉమ్మడి నీరు, విద్యుత్, రేవు సౌకర్యం ఉన్న ప్రాసెసింగ్ పార్కులో ఒక బ్యాటరీ కంపెనీ లిథియం శుద్ధి యూనిట్ పెట్టాలనుకుంటోంది. భారత్ ప్లాన్ చేసిన క్రిటికల్ మినరల్ ప్రాసెసింగ్ పార్కుల గురించి కింది వాటిలో సరైనవి ఏవి?"
+   },
+   "st": [
+    {
+     "en": "I. The parks are planned in Gujarat, Maharashtra, Andhra Pradesh and Odisha.",
+     "te": "I. పార్కులు గుజరాత్, మహారాష్ట్ర, ఆంధ్రప్రదేశ్, ఒడిశాలో ప్లాన్ చేశారు."
+    },
+    {
+     "en": "II. Each park is to be built around specific minerals and their downstream industries.",
+     "te": "II. ప్రతి పార్కు నిర్దిష్ట ఖనిజాలు, వాటి డౌన్‌స్ట్రీమ్ పరిశ్రమల చుట్టూ ఏర్పడుతుంది."
+    },
+    {
+     "en": "III. Odisha was reported to be at the most advanced stage of land acquisition in December 2026.",
+     "te": "III. 2026 డిసెంబర్‌లో భూసేకరణలో ఒడిశా అందరికంటే ముందుందని తెలిపారు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "III is wrong: Andhra Pradesh is at the advanced stage of land acquisition; Odisha may follow in a month or two.",
+    "te": "III తప్పు: భూసేకరణలో ముందున్నది ఆంధ్రప్రదేశ్; ఒడిశా నెల-రెండు నెలల్లో."
+   }
+  }
+ ]
+}
