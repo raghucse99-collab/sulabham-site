@@ -1,0 +1,1558 @@
+{
+ "date": "2026-12-04",
+ "day": {
+  "en": "Friday, 4 December 2026",
+  "te": "శుక్రవారం, 4 డిసెంబర్ 2026"
+ },
+ "items": [
+  {
+   "id": "pmayu",
+   "cat": "ap",
+   "title": {
+    "en": "PMAY-Urban 2.0: 10,709 houses approved for AP's urban poor in 2026-27",
+    "te": "PMAY-అర్బన్ 2.0: 2026-27లో ఏపీ పట్టణ పేదలకు 10,709 ఇళ్లు మంజూరు"
+   },
+   "pts": [
+    {
+     "en": "The AP government approved 10,709 houses for 2026-27 under Pradhan Mantri Awas Yojana – Urban 2.0 (PMAY-U 2.0).",
+     "te": "ప్రధాన మంత్రి ఆవాస్ యోజన – అర్బన్ 2.0 (PMAY-U 2.0) కింద 2026-27కి 10,709 ఇళ్లను ఏపీ ప్రభుత్వం మంజూరు చేసింది."
+    },
+    {
+     "en": "They come under the Beneficiary Led Construction (BLC) component — the poor family builds its own house on its own land with government help.",
+     "te": "ఇవి 'లబ్ధిదారుడే నిర్మించుకునే' (BLC) విభాగం కింద వస్తాయి — పేద కుటుంబం తన సొంత స్థలంలో ప్రభుత్వ సాయంతో ఇల్లు కట్టుకుంటుంది."
+    },
+    {
+     "en": "Help per house: ₹2.50 lakh — Centre ₹1.50 lakh + State ₹1 lakh, paid by DBT (direct benefit transfer to the bank account).",
+     "te": "ఒక్కో ఇంటికి సాయం: ₹2.50 లక్షలు — కేంద్రం ₹1.50 లక్షలు + రాష్ట్రం ₹1 లక్ష, DBT (నేరుగా బ్యాంకు ఖాతాకు) ద్వారా."
+    },
+    {
+     "en": "Split: 6,498 houses in Urban Local Bodies (ULBs) and 4,211 under Urban Development Authorities (UDAs). Most: Kakinada 2,232, Visakhapatnam 1,263, East Godavari 935.",
+     "te": "విభజన: పట్టణ స్థానిక సంస్థల్లో (ULBs) 6,498, పట్టణాభివృద్ధి సంస్థల (UDAs) పరిధిలో 4,211. ఎక్కువ: కాకినాడ 2,232, విశాఖపట్నం 1,263, తూర్పు గోదావరి 935."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Total houses",
+      "te": "మొత్తం ఇళ్లు"
+     },
+     {
+      "en": "10,709 (2026-27)",
+      "te": "10,709 (2026-27)"
+     }
+    ],
+    [
+     {
+      "en": "Component",
+      "te": "విభాగం"
+     },
+     {
+      "en": "BLC — Beneficiary Led Construction",
+      "te": "BLC — లబ్ధిదారుడే నిర్మాణం"
+     }
+    ],
+    [
+     {
+      "en": "Centre : State",
+      "te": "కేంద్రం : రాష్ట్రం"
+     },
+     {
+      "en": "₹1.50 lakh : ₹1 lakh",
+      "te": "₹1.50 లక్ష : ₹1 లక్ష"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: PMAY-U is a scheme of the Union Ministry of Housing & Urban Affairs; PMAY-Gramin is under the Ministry of Rural Development. Trap: the ₹2.50 lakh is Centre + State together, not the Centre alone.",
+    "te": "స్టాటిక్ లింక్: PMAY-U కేంద్ర గృహ, పట్టణ వ్యవహారాల మంత్రిత్వ శాఖ పథకం; PMAY-గ్రామీణ్ గ్రామీణాభివృద్ధి శాఖ కింద. ట్రాప్: ₹2.50 లక్షలు కేంద్రం + రాష్ట్రం కలిపి, కేంద్రం ఒక్కటే కాదు."
+   },
+   "pics": [
+    {
+     "type": "bars",
+     "h": {
+      "en": "Who pays for one PMAY-U 2.0 (BLC) house in AP",
+      "te": "ఏపీలో ఒక PMAY-U 2.0 (BLC) ఇంటికి ఎవరు ఎంత"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "Centre",
+        "te": "కేంద్రం"
+       },
+       "v": 150000,
+       "vl": "₹1.50 lakh"
+      },
+      {
+       "t": {
+        "en": "State (DBT)",
+        "te": "రాష్ట్రం (DBT)"
+       },
+       "v": 100000,
+       "vl": "₹1.00 lakh"
+      },
+      {
+       "t": {
+        "en": "Total",
+        "te": "మొత్తం"
+       },
+       "v": 250000,
+       "vl": "₹2.50 lakh"
+      }
+     ]
+    },
+    {
+     "type": "map",
+     "h": {
+      "en": "Districts with the most houses",
+      "te": "ఎక్కువ ఇళ్లు వచ్చిన జిల్లాలు"
+     },
+     "view": "ap",
+     "hl": [
+      "Andhra Pradesh"
+     ],
+     "pts": [
+      {
+       "ll": [
+        16.99,
+        82.25
+       ],
+       "t": {
+        "en": "Kakinada 2,232",
+        "te": "కాకినాడ 2,232"
+       }
+      },
+      {
+       "ll": [
+        17.69,
+        83.22
+       ],
+       "t": {
+        "en": "Visakhapatnam 1,263",
+        "te": "విశాఖ 1,263"
+       }
+      },
+      {
+       "ll": [
+        17.0,
+        81.8
+       ],
+       "t": {
+        "en": "East Godavari 935",
+        "te": "తూ.గోదావరి 935"
+       },
+       "a": "l"
+      }
+     ],
+     "src": "cards/cad/2026-12-04/map-pmayu-1-{m}.svg"
+    }
+   ],
+   "refs": [
+    {
+     "t": "Deccan Chronicle — AP Govt Approves 10K Houses For Urban Poor Under PMAY-U, 4 Dec 2026",
+     "u": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/centre-ap-govt-approve-10709-houses-under-pmay-urban-20-for-2026-27-2010734"
+    }
+   ]
+  },
+  {
+   "id": "dgp61",
+   "cat": "ap",
+   "title": {
+    "en": "PM in Tirupati: 61st DGPs/IGPs Conference at IISER Tirupati, 4–6 December",
+    "te": "తిరుపతిలో ప్రధాని: IISER తిరుపతిలో 61వ డీజీపీలు/ఐజీపీల సదస్సు, డిసెంబర్ 4–6"
+   },
+   "pts": [
+    {
+     "en": "PM Narendra Modi began a three-day visit (4–6 December) to Andhra Pradesh and Tamil Nadu. In Tirupati he attends the 61st All India Conference of Directors General and Inspectors General of Police.",
+     "te": "ప్రధాని నరేంద్ర మోదీ ఆంధ్రప్రదేశ్, తమిళనాడుల్లో మూడు రోజుల (డిసెంబర్ 4–6) పర్యటన ప్రారంభించారు. తిరుపతిలో 61వ అఖిల భారత డైరెక్టర్ జనరల్స్, ఇన్‌స్పెక్టర్ జనరల్స్ ఆఫ్ పోలీస్ సదస్సులో పాల్గొంటారు."
+    },
+    {
+     "en": "Venue: IISER Tirupati. Union Home Minister Amit Shah, NSA Ajit Doval, State/UT police chiefs and heads of CAPFs attend; about 700 officers join online.",
+     "te": "వేదిక: IISER తిరుపతి. కేంద్ర హోంమంత్రి అమిత్ షా, జాతీయ భద్రతా సలహాదారు అజిత్ డోభాల్, రాష్ట్రాలు/UTల పోలీస్ అధిపతులు, CAPF అధిపతులు హాజరు; సుమారు 700 మంది అధికారులు ఆన్‌లైన్‌లో."
+    },
+    {
+     "en": "Agenda: Vision Document on Narcotics Control 2026-29, review of the new criminal laws, a roadmap for policing towards 2047, cybercrime, AI, coastal security and counter-terrorism.",
+     "te": "అజెండా: మాదకద్రవ్యాల నియంత్రణ విజన్ డాక్యుమెంట్ 2026-29, కొత్త క్రిమినల్ చట్టాల సమీక్ష, 2047 దిశగా పోలీసింగ్ రోడ్‌మ్యాప్, సైబర్ నేరాలు, AI, తీర భద్రత, ఉగ్రవాద నిరోధం."
+    },
+    {
+     "en": "The PM will give the President's Police Medals for Distinguished Service. On 6 December he visits Thiruparankundram temple near Madurai, Tamil Nadu.",
+     "te": "విశిష్ట సేవకు రాష్ట్రపతి పోలీస్ పతకాలను ప్రధాని ప్రదానం చేస్తారు. డిసెంబర్ 6న తమిళనాడు మదురై దగ్గరి తిరుప్పరంకుండ్రం ఆలయాన్ని సందర్శిస్తారు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Conference",
+      "te": "సదస్సు"
+     },
+     {
+      "en": "61st DGsP/IGsP Conference",
+      "te": "61వ DGsP/IGsP సదస్సు"
+     }
+    ],
+    [
+     {
+      "en": "Venue",
+      "te": "వేదిక"
+     },
+     {
+      "en": "IISER Tirupati",
+      "te": "IISER తిరుపతి"
+     }
+    ],
+    [
+     {
+      "en": "Dates",
+      "te": "తేదీలు"
+     },
+     {
+      "en": "4–6 December 2026",
+      "te": "2026 డిసెంబర్ 4–6"
+     }
+    ],
+    [
+     {
+      "en": "Key document",
+      "te": "ముఖ్య పత్రం"
+     },
+     {
+      "en": "Narcotics Control Vision 2026-29",
+      "te": "మాదకద్రవ్యాల నియంత్రణ విజన్ 2026-29"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: 'Police' and 'Public order' are State List subjects (Seventh Schedule, List II); the conference is a Centre–State coordination platform. Trap: since 2014 it has been held in many cities (Guwahati, Kevadiya, Pune, Jaipur, Raipur…), not only Delhi.",
+    "te": "స్టాటిక్ లింక్: 'పోలీస్', 'పబ్లిక్ ఆర్డర్' రాష్ట్ర జాబితా అంశాలు (ఏడో షెడ్యూల్, జాబితా II); ఈ సదస్సు కేంద్ర–రాష్ట్ర సమన్వయ వేదిక. ట్రాప్: 2014 నుంచి ఇది ఢిల్లీ మాత్రమే కాకుండా గువాహటి, కెవాడియా, పుణె, జైపూర్, రాయ్‌పూర్ వంటి నగరాల్లో జరిగింది."
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "PM's visit, 4–6 December",
+      "te": "ప్రధాని పర్యటన, డిసెంబర్ 4–6"
+     },
+     "view": "south",
+     "hl": [
+      "Andhra Pradesh",
+      "Tamil Nadu"
+     ],
+     "pts": [
+      {
+       "ll": [
+        13.63,
+        79.42
+       ],
+       "t": {
+        "en": "Tirupati: DGP meet",
+        "te": "తిరుపతి: డీజీపీ సదస్సు"
+       }
+      },
+      {
+       "ll": [
+        9.93,
+        78.12
+       ],
+       "t": {
+        "en": "Madurai (6 Dec)",
+        "te": "మదురై (డిసె 6)"
+       }
+      }
+     ],
+     "src": "cards/cad/2026-12-04/map-dgp61-1-{m}.svg"
+    },
+    {
+     "type": "mindmap",
+     "h": {
+      "en": "What the police chiefs discuss",
+      "te": "పోలీస్ అధిపతులు చర్చించే అంశాలు"
+     },
+     "c": {
+      "en": "61st DGP Conference",
+      "te": "61వ డీజీపీ సదస్సు"
+     },
+     "br": [
+      {
+       "t": {
+        "en": "Narcotics",
+        "te": "మాదకద్రవ్యాలు"
+       },
+       "l": [
+        {
+         "en": "Vision 2026-29",
+         "te": "విజన్ 2026-29"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "New criminal laws",
+        "te": "కొత్త క్రిమినల్ చట్టాలు"
+       },
+       "l": [
+        {
+         "en": "Review",
+         "te": "సమీక్ష"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "Cyber & AI",
+        "te": "సైబర్ & AI"
+       },
+       "l": []
+      },
+      {
+       "t": {
+        "en": "Coastal security",
+        "te": "తీర భద్రత"
+       },
+       "l": []
+      },
+      {
+       "t": {
+        "en": "Policing 2047",
+        "te": "పోలీసింగ్ 2047"
+       },
+       "l": [
+        {
+         "en": "SMART stations",
+         "te": "SMART స్టేషన్లు"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "Dainik Jagran English — PM Modi to visit Andhra Pradesh, Tamil Nadu Dec 4–6, 4 Dec 2026",
+     "u": "https://english.dainikjagranmpcg.com/top-stories/pm-modi-to-visit-andhra-pradesh-tamil-nadu-dec-4-6/article-48653"
+    },
+    {
+     "t": "India TV — PM Modi's visit to Andhra Pradesh and Tamil Nadu, 4 Dec 2026",
+     "u": "https://www.indiatvnews.com/news/india/pm-modi-andhra-pradesh-and-tamil-nadu-visit-after-delimitation-bill-passage-seeks-blessing-at-tirupati-temple-madurai-latest-updates-2026-12-04-1061027"
+    },
+    {
+     "t": "Deccan Chronicle — PM to attend 61st National Police Conference in Tirupati, 29 Nov 2026",
+     "u": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/pm-to-attend-61st-national-police-conference-in-tirupati-2009177"
+    }
+   ]
+  },
+  {
+   "id": "apfin",
+   "cat": "ap",
+   "title": {
+    "en": "'Reimagining Public Finance Summit 2026' in Vijayawada: CM calls for new ways to fund growth; 7 MoUs",
+    "te": "విజయవాడలో 'రీఇమాజినింగ్ పబ్లిక్ ఫైనాన్స్ సమ్మిట్ 2026': వృద్ధికి కొత్త నిధుల మార్గాలు అన్న సీఎం; 7 ఒప్పందాలు"
+   },
+   "pts": [
+    {
+     "en": "At the valedictory session on 3 December, CM N. Chandrababu Naidu said AP must use innovative public finance — better use of government assets and alternative funding — to reach its growth targets.",
+     "te": "డిసెంబర్ 3న ముగింపు సభలో, వృద్ధి లక్ష్యాలు చేరడానికి వినూత్న ప్రజా ఆర్థిక విధానాలు — ప్రభుత్వ ఆస్తుల మెరుగైన వినియోగం, ప్రత్యామ్నాయ నిధులు — అవసరమని సీఎం ఎన్. చంద్రబాబు నాయుడు చెప్పారు."
+    },
+    {
+     "en": "Why: spending beyond the limits of the FRBM (Fiscal Responsibility and Budget Management) law is a challenge, so new sources are needed.",
+     "te": "ఎందుకు: FRBM (ఆర్థిక బాధ్యత, బడ్జెట్ నిర్వహణ) చట్టం పరిమితులు దాటి ఖర్చు చేయడం సవాలు, అందుకే కొత్త నిధుల మార్గాలు అవసరం."
+    },
+    {
+     "en": "Tools named: viability gap funding, blended finance, green bonds for urban infrastructure, carbon credits, social stock exchanges, and AI in revenue collection.",
+     "te": "ప్రస్తావించిన సాధనాలు: వయబిలిటీ గ్యాప్ ఫండింగ్, బ్లెండెడ్ ఫైనాన్స్, పట్టణ మౌలిక వసతులకు గ్రీన్ బాండ్లు, కార్బన్ క్రెడిట్లు, సోషల్ స్టాక్ ఎక్స్ఛేంజీలు, ఆదాయ సేకరణలో AI."
+    },
+    {
+     "en": "Seven agreements were signed, including with NIIF, NSE, India Ratings, Janaagraha, TERI and NIPFP. Goal: all 123 urban local bodies as hubs of jobs and innovation.",
+     "te": "NIIF, NSE, ఇండియా రేటింగ్స్, జనాగ్రహ, TERI, NIPFP సహా ఏడు ఒప్పందాలు జరిగాయి. లక్ష్యం: మొత్తం 123 పట్టణ స్థానిక సంస్థలను ఉపాధి, ఆవిష్కరణ కేంద్రాలుగా మార్చడం."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Event",
+      "te": "కార్యక్రమం"
+     },
+     {
+      "en": "Reimagining Public Finance Summit 2026",
+      "te": "రీఇమాజినింగ్ పబ్లిక్ ఫైనాన్స్ సమ్మిట్ 2026"
+     }
+    ],
+    [
+     {
+      "en": "Place, date",
+      "te": "స్థలం, తేదీ"
+     },
+     {
+      "en": "Vijayawada, 3 Dec 2026",
+      "te": "విజయవాడ, 3 డిసె 2026"
+     }
+    ],
+    [
+     {
+      "en": "Agreements",
+      "te": "ఒప్పందాలు"
+     },
+     {
+      "en": "7",
+      "te": "7"
+     }
+    ],
+    [
+     {
+      "en": "Urban local bodies in AP",
+      "te": "ఏపీలో పట్టణ స్థానిక సంస్థలు"
+     },
+     {
+      "en": "123",
+      "te": "123"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Terms to know: Green bond = loan raised only for climate-friendly projects; Viability Gap Funding = a government grant that makes a useful but low-profit PPP project viable. Static: the Central FRBM Act is of 2003.",
+    "te": "తెలుసుకోవాల్సిన పదాలు: గ్రీన్ బాండ్ = పర్యావరణహిత ప్రాజెక్టులకే సేకరించే రుణం; వయబిలిటీ గ్యాప్ ఫండింగ్ = ఉపయోగకరమైనా లాభం తక్కువ ఉన్న PPP ప్రాజెక్టును సాధ్యం చేసే ప్రభుత్వ గ్రాంట్. స్టాటిక్: కేంద్ర FRBM చట్టం 2003."
+   },
+   "pics": [
+    {
+     "type": "flow",
+     "h": {
+      "en": "How new finance tools help AP",
+      "te": "కొత్త ఆర్థిక సాధనాలు ఏపీకి ఎలా ఉపయోగం"
+     },
+     "items": [
+      {
+       "i": "📏",
+       "t": {
+        "en": "FRBM limit on borrowing",
+        "te": "అప్పులపై FRBM పరిమితి"
+       }
+      },
+      {
+       "i": "🏢",
+       "t": {
+        "en": "Idle govt assets → productive capital",
+        "te": "నిరుపయోగ ఆస్తులు → ఉత్పాదక మూలధనం"
+       }
+      },
+      {
+       "i": "🌱",
+       "t": {
+        "en": "Green bonds, blended finance, VGF",
+        "te": "గ్రీన్ బాండ్లు, బ్లెండెడ్ ఫైనాన్స్, VGF"
+       }
+      },
+      {
+       "i": "🏙️",
+       "t": {
+        "en": "123 ULBs as growth hubs",
+        "te": "123 ULBలు వృద్ధి కేంద్రాలు"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "ThePrint (PTI) — Andhra CM calls for innovative public finance models to drive state's growth, 3 Dec 2026",
+     "u": "https://theprint.in/india/andhra-cm-calls-for-innovative-public-finance-models-to-drive-states-growth/3117029/"
+    },
+    {
+     "t": "Deccan Chronicle — Naidu calls for new financing plans to accelerate AP's growth, 3 Dec 2026",
+     "u": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-calls-for-new-financing-plans-to-accelerate-aps-growth-2010604"
+    }
+   ]
+  },
+  {
+   "id": "rushikonda",
+   "cat": "ap",
+   "title": {
+    "en": "Rushikonda buildings in Visakhapatnam to be run as a hospitality facility through private partners",
+    "te": "విశాఖపట్నం రుషికొండ భవనాలు ప్రైవేటు భాగస్వామ్యంతో ఆతిథ్య (హాస్పిటాలిటీ) కేంద్రంగా"
+   },
+   "pts": [
+    {
+     "en": "The State government accepted the recommendations of a ministerial committee on using the buildings on Rushikonda Hill, Visakhapatnam, built with public funds.",
+     "te": "ప్రజాధనంతో విశాఖపట్నం రుషికొండ కొండపై నిర్మించిన భవనాల వినియోగంపై మంత్రివర్గ ఉపసంఘం సిఫార్సులను రాష్ట్ర ప్రభుత్వం ఆమోదించింది."
+    },
+    {
+     "en": "Decision: develop them as a hospitality facility (resort) with private-sector participation. A Request for Proposals (RFP) will invite bids to manage and operate it.",
+     "te": "నిర్ణయం: ప్రైవేటు భాగస్వామ్యంతో వీటిని హాస్పిటాలిటీ కేంద్రం (రిసార్ట్)గా అభివృద్ధి. నిర్వహణకు RFP (ప్రతిపాదనల ఆహ్వానం) ద్వారా బిడ్లు పిలుస్తారు."
+    },
+    {
+     "en": "Deadline: four months from issuing the RFP to the Letter of Award. Till then APTDC (AP Tourism Development Corporation) will allow public visits.",
+     "te": "గడువు: RFP జారీ నుంచి లెటర్ ఆఫ్ అవార్డ్ వరకు నాలుగు నెలలు. అప్పటివరకు APTDC (ఏపీ పర్యాటకాభివృద్ధి సంస్థ) ప్రజల సందర్శనకు ఏర్పాట్లు చేస్తుంది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Committee",
+      "te": "ఉపసంఘం"
+     },
+     {
+      "en": "Ministers Kandula Durgesh, Payyavula Keshav, Dola Bala Veeranjaneya Swamy",
+      "te": "మంత్రులు కందుల దుర్గేష్, పయ్యావుల కేశవ్, డోల బాల వీరాంజనేయ స్వామి"
+     }
+    ],
+    [
+     {
+      "en": "Model",
+      "te": "నమూనా"
+     },
+     {
+      "en": "Private operator via RFP",
+      "te": "RFP ద్వారా ప్రైవేటు నిర్వాహకుడు"
+     }
+    ],
+    [
+     {
+      "en": "Timeline",
+      "te": "గడువు"
+     },
+     {
+      "en": "4 months (RFP → LoA)",
+      "te": "4 నెలలు (RFP → LoA)"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Concept: this is asset monetisation — earning from an existing public asset without selling it. Trap: the government keeps ownership; a private operator only manages the facility.",
+    "te": "కాన్సెప్ట్: ఇది ఆస్తి మానిటైజేషన్ — ఉన్న ప్రభుత్వ ఆస్తిని అమ్మకుండా దాని నుంచి ఆదాయం పొందడం. ట్రాప్: యాజమాన్యం ప్రభుత్వానిదే; ప్రైవేటు సంస్థ నిర్వహణ మాత్రమే చేస్తుంది."
+   },
+   "pics": [
+    {
+     "type": "flow",
+     "h": {
+      "en": "Rushikonda: the steps",
+      "te": "రుషికొండ: దశలు"
+     },
+     "items": [
+      {
+       "i": "👥",
+       "t": {
+        "en": "Ministerial committee report",
+        "te": "మంత్రివర్గ ఉపసంఘం నివేదిక"
+       }
+      },
+      {
+       "i": "✅",
+       "t": {
+        "en": "Govt approves",
+        "te": "ప్రభుత్వ ఆమోదం"
+       }
+      },
+      {
+       "i": "📄",
+       "t": {
+        "en": "RFP + transaction advisor",
+        "te": "RFP + లావాదేవీల సలహాదారు"
+       }
+      },
+      {
+       "i": "🏨",
+       "t": {
+        "en": "Private operator in 4 months",
+        "te": "4 నెలల్లో ప్రైవేటు నిర్వాహకుడు"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "The Hans India — Govt okays hospitality plan for Rushikonda complex, 4 Dec 2026",
+     "u": "https://www.thehansindia.com/news/cities/amaravati/govt-okays-hospitality-plan-for-rushikonda-complex-1148329"
+    }
+   ]
+  },
+  {
+   "id": "navyvizag",
+   "cat": "defence",
+   "title": {
+    "en": "Navy Day in Visakhapatnam: Eastern Naval Command shows its strength on RK Beach",
+    "te": "విశాఖలో నౌకాదళ దినోత్సవం: ఆర్కే బీచ్‌లో తూర్పు నౌకాదళ కమాండ్ ప్రదర్శన"
+   },
+   "pts": [
+    {
+     "en": "Navy Day (4 December) was marked in Visakhapatnam along RK Beach Road with the theme 'Surakshit Sagar, Samridhh Bharat' (Safe Seas, Prosperous India).",
+     "te": "నౌకాదళ దినోత్సవం (డిసెంబర్ 4)ను విశాఖపట్నం ఆర్కే బీచ్ రోడ్‌లో 'సురక్షిత్ సాగర్, సమృద్ధ్ భారత్' (సురక్షిత సముద్రాలు, సమృద్ధ భారత్) థీమ్‌తో జరిపారు."
+    },
+    {
+     "en": "Vice Admiral Sanjay Bhalla, Flag Officer Commanding-in-Chief, Eastern Naval Command, said the Navy now has 154 ships and about 269 aircraft.",
+     "te": "నౌకాదళంలో ఇప్పుడు 154 నౌకలు, సుమారు 269 విమానాలు ఉన్నాయని తూర్పు నౌకాదళ కమాండ్ ఫ్లాగ్ ఆఫీసర్ కమాండింగ్-ఇన్-చీఫ్ వైస్ అడ్మిరల్ సంజయ్ భల్లా చెప్పారు."
+    },
+    {
+     "en": "Targets: over 200 ships by 2035; 250 ships and about 500 aircraft by 2047. Eastern Naval Command was set up in 1968; about 2,000 personnel are at sea every day.",
+     "te": "లక్ష్యాలు: 2035 నాటికి 200కు పైగా నౌకలు; 2047 నాటికి 250 నౌకలు, సుమారు 500 విమానాలు. తూర్పు నౌకాదళ కమాండ్ 1968లో ఏర్పడింది; రోజూ సుమారు 2,000 మంది సముద్రంలో ఉంటారు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Theme",
+      "te": "థీమ్"
+     },
+     {
+      "en": "Surakshit Sagar, Samridhh Bharat",
+      "te": "సురక్షిత్ సాగర్, సమృద్ధ్ భారత్"
+     }
+    ],
+    [
+     {
+      "en": "ENC set up",
+      "te": "ENC ఏర్పాటు"
+     },
+     {
+      "en": "1968 · HQ Visakhapatnam",
+      "te": "1968 · ప్రధాన కేంద్రం విశాఖపట్నం"
+     }
+    ],
+    [
+     {
+      "en": "Fleet now",
+      "te": "ప్రస్తుత బలం"
+     },
+     {
+      "en": "154 ships, ~269 aircraft",
+      "te": "154 నౌకలు, ~269 విమానాలు"
+     }
+    ],
+    [
+     {
+      "en": "2047 goal",
+      "te": "2047 లక్ష్యం"
+     },
+     {
+      "en": "250 ships, ~500 aircraft",
+      "te": "250 నౌకలు, ~500 విమానాలు"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: 4 December recalls the Navy's attack on Karachi harbour in the 1971 war. Navy has three commands — Western (Mumbai), Eastern (Visakhapatnam), Southern (Kochi, training). Trap: Southern Naval Command is a training command, not Chennai.",
+    "te": "స్టాటిక్ లింక్: డిసెంబర్ 4 — 1971 యుద్ధంలో కరాచీ రేవుపై నౌకాదళ దాడి జ్ఞాపకం. నౌకాదళానికి మూడు కమాండ్‌లు — పశ్చిమ (ముంబై), తూర్పు (విశాఖపట్నం), దక్షిణ (కొచ్చి, శిక్షణ). ట్రాప్: దక్షిణ కమాండ్ కొచ్చిలో ఉన్న శిక్షణ కమాండ్, చెన్నై కాదు."
+   },
+   "pics": [
+    {
+     "type": "bars",
+     "h": {
+      "en": "Indian Navy: now and the targets",
+      "te": "భారత నౌకాదళం: ఇప్పుడు, లక్ష్యాలు"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "Ships now",
+        "te": "ఇప్పటి నౌకలు"
+       },
+       "v": 154,
+       "vl": "154"
+      },
+      {
+       "t": {
+        "en": "Ships by 2035",
+        "te": "2035 నాటికి"
+       },
+       "v": 200,
+       "vl": "200+"
+      },
+      {
+       "t": {
+        "en": "Ships by 2047",
+        "te": "2047 నాటికి"
+       },
+       "v": 250,
+       "vl": "250"
+      }
+     ]
+    },
+    {
+     "type": "map",
+     "h": {
+      "en": "Three naval commands",
+      "te": "మూడు నౌకాదళ కమాండ్‌లు"
+     },
+     "view": "india",
+     "pts": [
+      {
+       "ll": [
+        17.69,
+        83.22
+       ],
+       "t": {
+        "en": "Eastern — Vizag",
+        "te": "తూర్పు — విశాఖ"
+       }
+      },
+      {
+       "ll": [
+        18.96,
+        72.82
+       ],
+       "t": {
+        "en": "Western — Mumbai",
+        "te": "పశ్చిమ — ముంబై"
+       },
+       "a": "l"
+      },
+      {
+       "ll": [
+        9.93,
+        76.27
+       ],
+       "t": {
+        "en": "Southern — Kochi",
+        "te": "దక్షిణ — కొచ్చి"
+       },
+       "a": "l"
+      }
+     ],
+     "seas": true,
+     "src": "cards/cad/2026-12-04/map-navyvizag-1-{m}.svg"
+    }
+   ],
+   "refs": [
+    {
+     "t": "Yo! Vizag — Navy Day: Eastern Naval Command plans Visakhapatnam events, 3 Dec 2026",
+     "u": "https://www.yovizag.com/navy-day-eastern-naval-command-plans-visakhapatnam-events/"
+    }
+   ]
+  },
+  {
+   "id": "rbihike",
+   "cat": "economy",
+   "title": {
+    "en": "RBI raises repo rate by 50 basis points to 6%; stance stays 'calibrated tightening'",
+    "te": "రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచి 6%కు చేర్చిన RBI; వైఖరి 'క్యాలిబ్రేటెడ్ టైటనింగ్'"
+   },
+   "pts": [
+    {
+     "en": "On 4 December the RBI's Monetary Policy Committee (MPC) raised the repo rate from 5.50% to 6.00% — the second hike in a row after a 25 bps hike in October.",
+     "te": "డిసెంబర్ 4న RBI ద్రవ్య విధాన కమిటీ (MPC) రెపో రేటును 5.50% నుంచి 6.00%కు పెంచింది — అక్టోబర్‌లో 25 bps పెంపు తర్వాత వరుసగా రెండో పెంపు."
+    },
+    {
+     "en": "Why: CPI inflation rose to 6.1% in October (5.5% in September) — above the 6% upper tolerance limit. Repo = the rate at which RBI lends to banks; a higher repo makes loans costlier and cools demand.",
+     "te": "ఎందుకు: అక్టోబర్‌లో CPI ద్రవ్యోల్బణం 6.1%కు పెరిగింది (సెప్టెంబర్ 5.5%) — 6% ఎగువ పరిమితి దాటింది. రెపో = బ్యాంకులకు RBI ఇచ్చే రుణ వడ్డీ రేటు; రెపో పెరిగితే రుణాలు ఖరీదై డిమాండ్ తగ్గుతుంది."
+    },
+    {
+     "en": "Vote 5–1: Dr Nagesh Kumar wanted only a 25 bps hike. New corridor: SDF 5.75%, MSF and Bank Rate 6.25%.",
+     "te": "ఓటింగ్ 5–1: డా. నాగేశ్ కుమార్ 25 bps పెంపు మాత్రమే కోరారు. కొత్త కారిడార్: SDF 5.75%, MSF, బ్యాంక్ రేటు 6.25%."
+    },
+    {
+     "en": "Projections: FY27 CPI inflation raised to 5.3% (from 5.2%); FY27 GDP growth raised to 7.5% (from 7.2%). Inflation is expected to stay above or near 6% for the next three quarters.",
+     "te": "అంచనాలు: FY27 CPI ద్రవ్యోల్బణం 5.3%కు (5.2% నుంచి); FY27 GDP వృద్ధి 7.5%కు (7.2% నుంచి) పెంపు. రాబోయే మూడు త్రైమాసికాలు ద్రవ్యోల్బణం 6% పైన లేదా దగ్గర ఉంటుందని అంచనా."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Repo rate",
+      "te": "రెపో రేటు"
+     },
+     {
+      "en": "6.00% (+50 bps)",
+      "te": "6.00% (+50 bps)"
+     }
+    ],
+    [
+     {
+      "en": "SDF / MSF",
+      "te": "SDF / MSF"
+     },
+     {
+      "en": "5.75% / 6.25%",
+      "te": "5.75% / 6.25%"
+     }
+    ],
+    [
+     {
+      "en": "Vote",
+      "te": "ఓటింగ్"
+     },
+     {
+      "en": "5–1",
+      "te": "5–1"
+     }
+    ],
+    [
+     {
+      "en": "Oct 2026 CPI",
+      "te": "అక్టో 2026 CPI"
+     },
+     {
+      "en": "6.1%",
+      "te": "6.1%"
+     }
+    ],
+    [
+     {
+      "en": "FY27 GDP forecast",
+      "te": "FY27 GDP అంచనా"
+     },
+     {
+      "en": "7.5%",
+      "te": "7.5%"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: MPC has 6 members (3 RBI + 3 Centre-nominated), set up under the RBI Act, 1934 (amended 2016); target CPI 4% ± 2%. Trap: SDF is the floor and MSF the ceiling of the corridor — repo sits in the middle (±25 bps).",
+    "te": "స్టాటిక్ లింక్: MPCలో 6 మంది (3 RBI + 3 కేంద్రం నియమించినవారు), RBI చట్టం 1934 (2016 సవరణ) కింద ఏర్పాటు; లక్ష్యం CPI 4% ± 2%. ట్రాప్: కారిడార్‌లో SDF కింది హద్దు, MSF పై హద్దు — రెపో మధ్యలో (±25 bps)."
+   },
+   "pics": [
+    {
+     "type": "bars",
+     "h": {
+      "en": "RBI's new interest-rate corridor (4 Dec 2026)",
+      "te": "RBI కొత్త వడ్డీ రేట్ల కారిడార్ (4 డిసె 2026)"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "SDF (floor)",
+        "te": "SDF (కింది హద్దు)"
+       },
+       "v": 5.75,
+       "vl": "5.75%"
+      },
+      {
+       "t": {
+        "en": "Repo",
+        "te": "రెపో"
+       },
+       "v": 6.0,
+       "vl": "6.00%"
+      },
+      {
+       "t": {
+        "en": "MSF = Bank Rate (ceiling)",
+        "te": "MSF = బ్యాంక్ రేటు (పై హద్దు)"
+       },
+       "v": 6.25,
+       "vl": "6.25%"
+      }
+     ]
+    },
+    {
+     "type": "flow",
+     "h": {
+      "en": "Why a rate hike cools prices",
+      "te": "రేటు పెంపు ధరలను ఎలా తగ్గిస్తుంది"
+     },
+     "items": [
+      {
+       "i": "📈",
+       "t": {
+        "en": "CPI 6.1% > 6% limit",
+        "te": "CPI 6.1% > 6% పరిమితి"
+       }
+      },
+      {
+       "i": "🏦",
+       "t": {
+        "en": "Repo up to 6%",
+        "te": "రెపో 6%కు పెంపు"
+       }
+      },
+      {
+       "i": "💳",
+       "t": {
+        "en": "Loans cost more",
+        "te": "రుణాలు ఖరీదు"
+       }
+      },
+      {
+       "i": "🛒",
+       "t": {
+        "en": "Less demand → prices ease",
+        "te": "డిమాండ్ తగ్గి ధరలు తగ్గుతాయి"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "Upstox — RBI MPC December 2026 highlights: repo rate hiked by 50 bps to 6%, 4 Dec 2026",
+     "u": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
+    },
+    {
+     "t": "StockAnalysis (Reuters-based) — India's central bank raises key rate from 5.5% to 6%, 4 Dec 2026",
+     "u": "https://stockanalysis.com/news/india-rbi-raises-rates-december-2026/"
+    },
+    {
+     "t": "Monetary Policy Statement 2026-27, MPC resolution 2–4 Dec 2026 (summary)",
+     "u": "https://urgent.news/2026/12/04/monetary-policy-statement-2026-27-resolution-of-the-monetary-policy"
+    }
+   ]
+  },
+  {
+   "id": "quadct",
+   "cat": "ir",
+   "title": {
+    "en": "Quad Counter-Terrorism Working Group meets in Canberra; condemns cross-border terrorism",
+    "te": "కాన్‌బెర్రాలో క్వాడ్ ఉగ్రవాద నిరోధక వర్కింగ్ గ్రూప్ భేటీ; సరిహద్దు ఉగ్రవాదాన్ని ఖండన"
+   },
+   "pts": [
+    {
+     "en": "The 4th meeting of the Quad Counter-Terrorism Working Group (CTWG) was hosted by Australia in Canberra on 3 December 2026.",
+     "te": "క్వాడ్ ఉగ్రవాద నిరోధక వర్కింగ్ గ్రూప్ (CTWG) 4వ సమావేశాన్ని 2026 డిసెంబర్ 3న ఆస్ట్రేలియా కాన్‌బెర్రాలో నిర్వహించింది."
+    },
+    {
+     "en": "All members — India, Australia, Japan and the US — unequivocally condemned terrorism in all its forms, including cross-border terrorism.",
+     "te": "సభ్య దేశాలు — భారత్, ఆస్ట్రేలియా, జపాన్, అమెరికా — సరిహద్దు ఉగ్రవాదం సహా అన్ని రూపాల ఉగ్రవాదాన్ని నిస్సందేహంగా ఖండించాయి."
+    },
+    {
+     "en": "India was led by Suhel Ajaz Khan, Additional Secretary (Counter Terrorism), MEA. The CTWG was created at the Quad Foreign Ministers' Meeting in New Delhi in March 2023; the 3rd meeting was in New Delhi (Dec 2025).",
+     "te": "భారత బృందానికి MEA అదనపు కార్యదర్శి (ఉగ్రవాద నిరోధం) సుహేల్ అజాజ్ ఖాన్ నేతృత్వం వహించారు. CTWGని 2023 మార్చిలో న్యూఢిల్లీలో జరిగిన క్వాడ్ విదేశాంగ మంత్రుల భేటీలో ఏర్పాటు చేశారు; 3వ సమావేశం న్యూఢిల్లీలో (డిసె 2025)."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Meeting",
+      "te": "సమావేశం"
+     },
+     {
+      "en": "4th Quad CTWG",
+      "te": "4వ క్వాడ్ CTWG"
+     }
+    ],
+    [
+     {
+      "en": "Host, date",
+      "te": "ఆతిథ్యం, తేదీ"
+     },
+     {
+      "en": "Canberra, Australia · 3 Dec 2026",
+      "te": "కాన్‌బెర్రా, ఆస్ట్రేలియా · 3 డిసె 2026"
+     }
+    ],
+    [
+     {
+      "en": "CTWG set up",
+      "te": "CTWG ఏర్పాటు"
+     },
+     {
+      "en": "March 2023, New Delhi",
+      "te": "మార్చి 2023, న్యూఢిల్లీ"
+     }
+    ],
+    [
+     {
+      "en": "Last Quad summit",
+      "te": "చివరి క్వాడ్ శిఖరాగ్రం"
+     },
+     {
+      "en": "Manila, 17 Nov 2026",
+      "te": "మనీలా, 17 నవం 2026"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: Quad = India, US, Japan, Australia (began after the 2004 tsunami response; revived 2017). Trap: Quad is not a military alliance and has no secretariat or treaty.",
+    "te": "స్టాటిక్ లింక్: క్వాడ్ = భారత్, అమెరికా, జపాన్, ఆస్ట్రేలియా (2004 సునామీ సహాయం తర్వాత మొదలై, 2017లో పునరుద్ధరణ). ట్రాప్: క్వాడ్ సైనిక కూటమి కాదు; దానికి సచివాలయం, ఒప్పందం లేవు."
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "The four Quad members",
+      "te": "నాలుగు క్వాడ్ సభ్య దేశాలు"
+     },
+     "view": "world",
+     "hl": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Chandigarh",
+      "Karnataka",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tripura",
+      "Uttarakhand",
+      "Telangana",
+      "Bihar",
+      "Kerala",
+      "Madhya Pradesh",
+      "Andaman & Nicobar",
+      "Gujarat",
+      "Lakshadweep",
+      "Odisha",
+      "Dadra and Nagar Haveli and Daman and Diu",
+      "Jammu & Kashmir",
+      "Chhattisgarh",
+      "Delhi",
+      "Goa",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jharkhand",
+      "Tamil Nadu",
+      "Uttar Pradesh",
+      "West Bengal",
+      "Andhra Pradesh",
+      "Puducherry",
+      "Maharashtra",
+      "Ladakh"
+     ],
+     "ctry": [
+      "Australia",
+      "Japan",
+      "United States of America"
+     ],
+     "pts": [
+      {
+       "ll": [
+        -35.28,
+        149.13
+       ],
+       "t": {
+        "en": "Canberra (host)",
+        "te": "కాన్‌బెర్రా (ఆతిథ్యం)"
+       }
+      },
+      {
+       "ll": [
+        28.61,
+        77.21
+       ],
+       "t": {
+        "en": "New Delhi",
+        "te": "న్యూఢిల్లీ"
+       },
+       "a": "l"
+      },
+      {
+       "ll": [
+        35.68,
+        139.69
+       ],
+       "t": {
+        "en": "Tokyo",
+        "te": "టోక్యో"
+       }
+      },
+      {
+       "ll": [
+        38.9,
+        -77.04
+       ],
+       "t": {
+        "en": "Washington",
+        "te": "వాషింగ్టన్"
+       }
+      }
+     ],
+     "src": "cards/cad/2026-12-04/map-quadct-1-{m}.svg"
+    }
+   ],
+   "refs": [
+    {
+     "t": "IANS — Quad members unequivocally condemn cross-border terrorism and violent extremism, 3 Dec 2026",
+     "u": "https://ianslive.in/quad-members-unequivocally-condemn-cross-border-terrorism-and-violent-extremism--20261203183111"
+    },
+    {
+     "t": "Webindia123 (ANI) — Quad members condemn cross-border terrorism at 4th CTWG meeting in Canberra: MEA, 3 Dec 2026",
+     "u": "https://news.webindia123.com/news/Articles/World/20261203/4527948.html"
+    }
+   ]
+  },
+  {
+   "id": "divyang",
+   "cat": "awards",
+   "title": {
+    "en": "President presents National Awards for Empowerment of Persons with Disabilities 2026 to 32 achievers",
+    "te": "దివ్యాంగుల సాధికారత జాతీయ అవార్డులు 2026ను 32 మందికి/సంస్థలకు ప్రదానం చేసిన రాష్ట్రపతి"
+   },
+   "pts": [
+    {
+     "en": "On 3 December — International Day of Persons with Disabilities — President Droupadi Murmu presented the National Awards in New Delhi.",
+     "te": "డిసెంబర్ 3న — అంతర్జాతీయ దివ్యాంగుల దినోత్సవం — రాష్ట్రపతి ద్రౌపది ముర్ము న్యూఢిల్లీలో జాతీయ అవార్డులు ప్రదానం చేశారు."
+    },
+    {
+     "en": "32 awards: 24 for individual excellence and 8 for institutions. Organised by the Department of Empowerment of Persons with Disabilities (DEPwD), Ministry of Social Justice and Empowerment.",
+     "te": "32 అవార్డులు: వ్యక్తిగత ప్రతిభకు 24, సంస్థలకు 8. నిర్వహణ: దివ్యాంగుల సాధికారత విభాగం (DEPwD), సామాజిక న్యాయం, సాధికారత మంత్రిత్వ శాఖ."
+    },
+    {
+     "en": "The President said accessibility is 'not a favour to divyangjan but a necessity' for an inclusive society; a developed India must also be an accessible India.",
+     "te": "అందుబాటు (accessibility) 'దివ్యాంగులకు చేసే దయ కాదు, సమ్మిళిత సమాజానికి అవసరం' అని, వికసిత భారత్ అంటే అందరికీ అందుబాటులో ఉండే భారత్ కూడా అని రాష్ట్రపతి అన్నారు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Awards",
+      "te": "అవార్డులు"
+     },
+     {
+      "en": "32 (24 individual + 8 institutional)",
+      "te": "32 (24 వ్యక్తిగత + 8 సంస్థాగత)"
+     }
+    ],
+    [
+     {
+      "en": "Instituted",
+      "te": "ప్రారంభం"
+     },
+     {
+      "en": "1969",
+      "te": "1969"
+     }
+    ],
+    [
+     {
+      "en": "Law",
+      "te": "చట్టం"
+     },
+     {
+      "en": "Rights of Persons with Disabilities Act, 2016",
+      "te": "దివ్యాంగుల హక్కుల చట్టం, 2016"
+     }
+    ],
+    [
+     {
+      "en": "Union Minister",
+      "te": "కేంద్ర మంత్రి"
+     },
+     {
+      "en": "Dr Virendra Kumar",
+      "te": "డా. వీరేంద్ర కుమార్"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: the RPwD Act, 2016 recognises 21 types of disabilities (old 1995 Act: 7) and gives 4% reservation in government jobs. 3 December is a UN day (since 1992). Trap: UDID = Unique Disability ID card, not an Aadhaar variant.",
+    "te": "స్టాటిక్ లింక్: RPwD చట్టం 2016 21 రకాల వైకల్యాలను గుర్తిస్తుంది (పాత 1995 చట్టం: 7); ప్రభుత్వ ఉద్యోగాల్లో 4% రిజర్వేషన్. డిసెంబర్ 3 ఐక్యరాజ్యసమితి దినోత్సవం (1992 నుంచి). ట్రాప్: UDID = విశిష్ట వైకల్య గుర్తింపు కార్డు, ఆధార్ రూపం కాదు."
+   },
+   "pics": [
+    {
+     "type": "dots",
+     "h": {
+      "en": "32 National Awards 2026",
+      "te": "32 జాతీయ అవార్డులు 2026"
+     },
+     "groups": [
+      {
+       "n": 24,
+       "color": "#1d4f91",
+       "t": {
+        "en": "Individual excellence",
+        "te": "వ్యక్తిగత ప్రతిభ"
+       }
+      },
+      {
+       "n": 8,
+       "color": "#a86b00",
+       "t": {
+        "en": "Institutions",
+        "te": "సంస్థలు"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "GSM Global News (PIB-based) — President Murmu presents 2026 National Awards for the Empowerment of Persons with Disabilities to 32 individuals and institutions, 4 Dec 2026",
+     "u": "https://gsmglobalnews.com/article/d20261204-bfrc25.html"
+    },
+    {
+     "t": "Kashmir Convener — President Murmu presents National Awards for Empowerment of Persons with Disabilities, 3 Dec 2026",
+     "u": "https://kashmirconvener.com/president-murmu-presents-national-awards-for-empowerment-of-persons-with-disabilities/"
+    },
+    {
+     "t": "The NewsMill — President Murmu honours disability empowerment at 2026 National Awards, Dec 2026",
+     "u": "https://thenewsmill.com/2026/12/president-murmu-honours-disability-empowerment-at-2026-national-awards/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "topic": "pmayu",
+   "q": {
+    "en": "Consider the following statements about houses approved for Andhra Pradesh under PMAY-Urban 2.0 for 2026-27:",
+    "te": "2026-27కి PMAY-అర్బన్ 2.0 కింద ఏపీకి మంజూరైన ఇళ్ల గురించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II only",
+     "te": "II మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). I and III are correct (Kakinada 2,232 is the highest). II is the trap — ₹2.50 lakh = Centre ₹1.50 lakh + State ₹1 lakh (via DBT).",
+    "te": "(a). I, III సరైనవి (కాకినాడ 2,232 అత్యధికం). II ట్రాప్ — ₹2.50 లక్షలు = కేంద్రం ₹1.50 లక్ష + రాష్ట్రం ₹1 లక్ష (DBT ద్వారా)."
+   },
+   "st": [
+    {
+     "en": "I. 10,709 houses were approved under the Beneficiary Led Construction (BLC) component.",
+     "te": "I. 'లబ్ధిదారుడే నిర్మాణం' (BLC) విభాగం కింద 10,709 ఇళ్లు మంజూరయ్యాయి."
+    },
+    {
+     "en": "II. The assistance of ₹2.50 lakh per house is paid entirely by the Centre.",
+     "te": "II. ఒక్కో ఇంటికి ₹2.50 లక్షల సాయాన్ని పూర్తిగా కేంద్రమే ఇస్తుంది."
+    },
+    {
+     "en": "III. Kakinada district received the largest number of these houses.",
+     "te": "III. ఈ ఇళ్లలో ఎక్కువ కాకినాడ జిల్లాకు వచ్చాయి."
+    }
+   ]
+  },
+  {
+   "topic": "rbihike",
+   "q": {
+    "en": "Consider the following statements about the RBI monetary policy of 4 December 2026:",
+    "te": "2026 డిసెంబర్ 4 RBI ద్రవ్య విధానం గురించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). I and III are correct (CPI was 6.1% in October). II is wrong — the vote was 5–1; Dr Nagesh Kumar wanted only a 25 bps hike.",
+    "te": "(d). I, III సరైనవి (అక్టోబర్ CPI 6.1%). II తప్పు — ఓటింగ్ 5–1; డా. నాగేశ్ కుమార్ 25 bps పెంపు మాత్రమే కోరారు."
+   },
+   "st": [
+    {
+     "en": "I. The repo rate was raised by 50 basis points to 6.00%.",
+     "te": "I. రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచి 6.00%కు చేర్చారు."
+    },
+    {
+     "en": "II. The MPC decision was unanimous.",
+     "te": "II. MPC నిర్ణయం ఏకగ్రీవం."
+    },
+    {
+     "en": "III. The hike came after CPI inflation crossed the 6% upper tolerance limit in October 2026.",
+     "te": "III. 2026 అక్టోబర్‌లో CPI ద్రవ్యోల్బణం 6% ఎగువ పరిమితి దాటిన తర్వాత ఈ పెంపు వచ్చింది."
+    }
+   ]
+  },
+  {
+   "topic": "rbihike",
+   "q": {
+    "en": "Match List-I (policy rate after 4 Dec 2026) with List-II (rate):\nA. Standing Deposit Facility (SDF)\nB. Policy repo rate\nC. Marginal Standing Facility (MSF)\nD. Old repo rate (before the hike)\n1. 6.25%  2. 5.50%  3. 5.75%  4. 6.00%",
+    "te": "జాబితా-I (2026 డిసె 4 తర్వాత రేటు)ను జాబితా-II (రేటు)తో జతపరచండి:\nA. SDF\nB. పాలసీ రెపో రేటు\nC. MSF\nD. పాత రెపో రేటు (పెంపుకు ముందు)\n1. 6.25%  2. 5.50%  3. 5.75%  4. 6.00%"
+   },
+   "o": [
+    {
+     "en": "A-3, B-4, C-1, D-2",
+     "te": "A-3, B-4, C-1, D-2"
+    },
+    {
+     "en": "A-4, B-3, C-1, D-2",
+     "te": "A-4, B-3, C-1, D-2"
+    },
+    {
+     "en": "A-3, B-4, C-2, D-1",
+     "te": "A-3, B-4, C-2, D-1"
+    },
+    {
+     "en": "A-1, B-4, C-3, D-2",
+     "te": "A-1, B-4, C-3, D-2"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). SDF = repo − 25 bps = 5.75% (floor); MSF = repo + 25 bps = 6.25% (ceiling, also the Bank Rate); old repo 5.50%. Trap (d) swaps floor and ceiling.",
+    "te": "(a). SDF = రెపో − 25 bps = 5.75% (కింది హద్దు); MSF = రెపో + 25 bps = 6.25% (పై హద్దు, బ్యాంక్ రేటు కూడా); పాత రెపో 5.50%. ట్రాప్ (d) హద్దులను తారుమారు చేసింది."
+   }
+  },
+  {
+   "topic": "dgp61",
+   "q": {
+    "en": "Consider the following statements about the 61st All India Conference of DGsP/IGsP:",
+    "te": "61వ అఖిల భారత DGsP/IGsP సదస్సు గురించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). I and II are correct. III is wrong — since 2014 it has moved to Guwahati, Rann of Kachchh, Hyderabad, Kevadiya, Pune, Lucknow, Jaipur, Bhubaneswar, Raipur etc.",
+    "te": "(b). I, II సరైనవి. III తప్పు — 2014 నుంచి గువాహటి, రణ్ ఆఫ్ కచ్, హైదరాబాద్, కెవాడియా, పుణె, లక్నో, జైపూర్, భువనేశ్వర్, రాయ్‌పూర్ వంటి చోట్ల జరిగింది."
+   },
+   "st": [
+    {
+     "en": "I. It is being held at IISER Tirupati from 4 to 6 December 2026.",
+     "te": "I. ఇది 2026 డిసెంబర్ 4–6 తేదీల్లో IISER తిరుపతిలో జరుగుతోంది."
+    },
+    {
+     "en": "II. A Vision Document on Narcotics Control 2026-29 is a key item on its agenda.",
+     "te": "II. మాదకద్రవ్యాల నియంత్రణ విజన్ డాక్యుమెంట్ 2026-29 దీని అజెండాలో ముఖ్యాంశం."
+    },
+    {
+     "en": "III. Since 2014 this conference has been held only in New Delhi.",
+     "te": "III. 2014 నుంచి ఈ సదస్సు న్యూఢిల్లీలో మాత్రమే జరిగింది."
+    }
+   ]
+  },
+  {
+   "topic": "dgp61",
+   "q": {
+    "en": "Assertion (A): The Centre holds an annual conference of State police chiefs to coordinate internal security.\nReason (R): 'Police' and 'Public order' are subjects in the State List of the Seventh Schedule.",
+    "te": "నిశ్చితం (A): అంతర్గత భద్రత సమన్వయం కోసం కేంద్రం ఏటా రాష్ట్రాల పోలీస్ అధిపతుల సదస్సు నిర్వహిస్తుంది.\nకారణం (R): 'పోలీస్', 'పబ్లిక్ ఆర్డర్' ఏడో షెడ్యూల్‌లోని రాష్ట్ర జాబితా అంశాలు."
+   },
+   "o": [
+    {
+     "en": "Both A and R are true and R explains A",
+     "te": "A, R రెండూ నిజం; R, Aకు సరైన వివరణ"
+    },
+    {
+     "en": "Both A and R are true but R does not explain A",
+     "te": "A, R రెండూ నిజం; కానీ R, Aకు వివరణ కాదు"
+    },
+    {
+     "en": "A is true but R is false",
+     "te": "A నిజం, R తప్పు"
+    },
+    {
+     "en": "A is false but R is true",
+     "te": "A తప్పు, R నిజం"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). Because police is a State subject, the Centre cannot command State police; it coordinates through forums like this conference. Trap (c): many think police is in the Union or Concurrent List.",
+    "te": "(a). పోలీస్ రాష్ట్ర అంశం కాబట్టి కేంద్రం రాష్ట్ర పోలీసులను ఆదేశించలేదు; ఇలాంటి సదస్సుల ద్వారా సమన్వయం చేస్తుంది. ట్రాప్ (c): పోలీస్ కేంద్ర లేదా ఉమ్మడి జాబితాలో ఉందని చాలామంది భావిస్తారు."
+   }
+  },
+  {
+   "topic": "apfin",
+   "q": {
+    "en": "With reference to the 'Reimagining Public Finance Summit 2026', which of the following statements is INCORRECT?",
+    "te": "'రీఇమాజినింగ్ పబ్లిక్ ఫైనాన్స్ సమ్మిట్ 2026'కు సంబంధించి కింది వాటిలో సరికానిది ఏది?"
+   },
+   "o": [
+    {
+     "en": "It concluded in Vijayawada on 3 December 2026",
+     "te": "ఇది 2026 డిసెంబర్ 3న విజయవాడలో ముగిసింది"
+    },
+    {
+     "en": "Seven agreements were signed, including with NSE and NIIF",
+     "te": "NSE, NIIF సహా ఏడు ఒప్పందాలు జరిగాయి"
+    },
+    {
+     "en": "Green bonds were proposed for urban infrastructure",
+     "te": "పట్టణ మౌలిక వసతులకు గ్రీన్ బాండ్లు ప్రతిపాదించారు"
+    },
+    {
+     "en": "The CM said FRBM limits allow unlimited borrowing",
+     "te": "FRBM పరిమితులు అపరిమిత అప్పులకు అనుమతిస్తాయని సీఎం అన్నారు"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d) is incorrect. The CM said spending beyond FRBM limits is a challenge — that is why alternative finance (VGF, blended finance, green bonds) is needed. (a), (b), (c) are facts from the summit.",
+    "te": "(d) సరికానిది. FRBM పరిమితులు దాటి ఖర్చు చేయడం సవాలు అని సీఎం చెప్పారు — అందుకే ప్రత్యామ్నాయ నిధులు (VGF, బ్లెండెడ్ ఫైనాన్స్, గ్రీన్ బాండ్లు) అవసరం. (a), (b), (c) సదస్సు వాస్తవాలు."
+   }
+  },
+  {
+   "topic": "rushikonda",
+   "q": {
+    "en": "Consider the following statements about the Rushikonda buildings decision:",
+    "te": "రుషికొండ భవనాల నిర్ణయం గురించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c). I and III are correct. II is the trap — the plan is to let a private operator manage it as a hospitality facility through an RFP (asset monetisation), not to sell it.",
+    "te": "(c). I, III సరైనవి. II ట్రాప్ — RFP ద్వారా ప్రైవేటు నిర్వాహకుడికి హాస్పిటాలిటీ కేంద్రంగా నిర్వహణ ఇవ్వడమే ప్రణాళిక (ఆస్తి మానిటైజేషన్), అమ్మకం కాదు."
+   },
+   "st": [
+    {
+     "en": "I. The buildings are on Rushikonda Hill in Visakhapatnam.",
+     "te": "I. ఈ భవనాలు విశాఖపట్నం రుషికొండ కొండపై ఉన్నాయి."
+    },
+    {
+     "en": "II. The government will sell the buildings to a private company.",
+     "te": "II. ప్రభుత్వం ఈ భవనాలను ప్రైవేటు సంస్థకు అమ్ముతుంది."
+    },
+    {
+     "en": "III. APTDC will make provisions for public visits until a private operator is chosen.",
+     "te": "III. ప్రైవేటు నిర్వాహకుడిని ఎంపిక చేసే వరకు ప్రజల సందర్శనకు APTDC ఏర్పాట్లు చేస్తుంది."
+    }
+   ]
+  },
+  {
+   "topic": "navyvizag",
+   "q": {
+    "en": "Match List-I (Indian Navy command) with List-II (headquarters):\nA. Eastern Naval Command\nB. Western Naval Command\nC. Southern Naval Command\n1. Mumbai  2. Kochi  3. Visakhapatnam",
+    "te": "జాబితా-I (నౌకాదళ కమాండ్)ను జాబితా-II (ప్రధాన కేంద్రం)తో జతపరచండి:\nA. తూర్పు నౌకాదళ కమాండ్\nB. పశ్చిమ నౌకాదళ కమాండ్\nC. దక్షిణ నౌకాదళ కమాండ్\n1. ముంబై  2. కొచ్చి  3. విశాఖపట్నం"
+   },
+   "o": [
+    {
+     "en": "A-3, B-2, C-1",
+     "te": "A-3, B-2, C-1"
+    },
+    {
+     "en": "A-1, B-3, C-2",
+     "te": "A-1, B-3, C-2"
+    },
+    {
+     "en": "A-2, B-1, C-3",
+     "te": "A-2, B-1, C-3"
+    },
+    {
+     "en": "A-3, B-1, C-2",
+     "te": "A-3, B-1, C-2"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). Eastern — Visakhapatnam (set up 1968, Navy Day 2026 events on RK Beach); Western — Mumbai; Southern — Kochi (training command). Trap: Southern is not Chennai.",
+    "te": "(d). తూర్పు — విశాఖపట్నం (1968లో ఏర్పాటు, 2026 నౌకాదళ దినోత్సవం ఆర్కే బీచ్‌లో); పశ్చిమ — ముంబై; దక్షిణ — కొచ్చి (శిక్షణ కమాండ్). ట్రాప్: దక్షిణ కమాండ్ చెన్నై కాదు."
+   }
+  },
+  {
+   "topic": "quadct",
+   "q": {
+    "en": "Consider the following statements about the 4th meeting of the Quad Counter-Terrorism Working Group:",
+    "te": "క్వాడ్ ఉగ్రవాద నిరోధక వర్కింగ్ గ్రూప్ 4వ సమావేశం గురించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). All three are correct. Trap: students may think the group was set up in Tokyo or at a leaders' summit — it was created at the Foreign Ministers' Meeting in New Delhi, March 2023.",
+    "te": "(b). మూడూ సరైనవి. ట్రాప్: ఈ గ్రూప్ టోక్యోలో లేదా నేతల శిఖరాగ్రంలో ఏర్పడిందని భావించవచ్చు — 2023 మార్చి న్యూఢిల్లీ విదేశాంగ మంత్రుల భేటీలో ఏర్పడింది."
+   },
+   "st": [
+    {
+     "en": "I. It was hosted by Australia in Canberra on 3 December 2026.",
+     "te": "I. దీనిని 2026 డిసెంబర్ 3న ఆస్ట్రేలియా కాన్‌బెర్రాలో నిర్వహించింది."
+    },
+    {
+     "en": "II. The working group was set up at the Quad Foreign Ministers' Meeting in New Delhi in March 2023.",
+     "te": "II. ఈ వర్కింగ్ గ్రూప్‌ను 2023 మార్చిలో న్యూఢిల్లీ క్వాడ్ విదేశాంగ మంత్రుల భేటీలో ఏర్పాటు చేశారు."
+    },
+    {
+     "en": "III. Quad members condemned terrorism in all forms, including cross-border terrorism.",
+     "te": "III. సరిహద్దు ఉగ్రవాదం సహా అన్ని రూపాల ఉగ్రవాదాన్ని క్వాడ్ సభ్యులు ఖండించారు."
+    }
+   ]
+  },
+  {
+   "topic": "divyang",
+   "q": {
+    "en": "Consider the following statements about the National Awards for Empowerment of Persons with Disabilities 2026:",
+    "te": "దివ్యాంగుల సాధికారత జాతీయ అవార్డులు 2026 గురించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c). I and III are correct. II is the trap — DEPwD is under the Ministry of Social Justice and Empowerment, not Health. 32 awards were given (24 individual, 8 institutional).",
+    "te": "(c). I, III సరైనవి. II ట్రాప్ — DEPwD సామాజిక న్యాయం, సాధికారత మంత్రిత్వ శాఖ కింద ఉంది, ఆరోగ్య శాఖ కాదు. 32 అవార్డులు (24 వ్యక్తిగత, 8 సంస్థాగత) ఇచ్చారు."
+   },
+   "st": [
+    {
+     "en": "I. They were presented on 3 December, International Day of Persons with Disabilities.",
+     "te": "I. వీటిని డిసెంబర్ 3న — అంతర్జాతీయ దివ్యాంగుల దినోత్సవం — ప్రదానం చేశారు."
+    },
+    {
+     "en": "II. They are given by the Department of Empowerment of Persons with Disabilities under the Ministry of Health and Family Welfare.",
+     "te": "II. ఆరోగ్య, కుటుంబ సంక్షేమ మంత్రిత్వ శాఖ కింది దివ్యాంగుల సాధికారత విభాగం వీటిని ఇస్తుంది."
+    },
+    {
+     "en": "III. The Rights of Persons with Disabilities Act, 2016 recognises 21 types of disabilities.",
+     "te": "III. దివ్యాంగుల హక్కుల చట్టం, 2016 21 రకాల వైకల్యాలను గుర్తిస్తుంది."
+    }
+   ]
+  }
+ ]
+}
