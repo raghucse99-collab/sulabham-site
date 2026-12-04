@@ -33,17 +33,30 @@
     },
     "milan-night": {
       "name": "Milan Night",
-      "result": "278-7",
+      "result": "278-74-455",
       "source": "https://dpbossss.com/",
       "source_label": "MILAN NIGHT",
-      "result_changed_at": "2026-12-04T16:00:23+00:00"
+      "result_changed_at": "2026-12-04T18:23:35+00:00"
+    },
+    "kalyan-night": {
+      "name": "Kalyan Night",
+      "result": "239-40-190",
+      "source": "https://dpbossss.com/",
+      "source_label": "KALYAN NIGHT"
+    },
+    "rajdhani-night": {
+      "name": "Rajdhani Night",
+      "result": "159-5",
+      "source": "https://dpbossss.com/",
+      "source_label": "RAJDHANI NIGHT",
+      "result_changed_at": "2026-12-04T18:23:35+00:00"
     },
     "main-bazar": {
       "name": "Main Bazar",
-      "result": "356-47-467",
+      "result": "147-2",
       "source": "https://dpbossss.com/",
       "source_label": "MAIN BAZAR",
-      "result_changed_at": "2026-12-04T07:15:31+00:00"
+      "result_changed_at": "2026-12-04T18:23:35+00:00"
     },
     "sridevi": {
       "name": "Sridevi",
@@ -60,9 +73,9 @@
       "result_changed_at": "2026-12-04T16:00:23+00:00"
     }
   },
-  "live_fetched_at": "2026-12-04T16:00:23+00:00",
+  "live_fetched_at": "2026-12-04T18:23:35+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "partial",
+  "live_status": "ok",
   "charts": {
     "rajdhani-night": {
       "title": "Rajdhani Night historical records",
