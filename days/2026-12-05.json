@@ -1,0 +1,2073 @@
+{
+ "date": "2026-12-05",
+ "day": {
+  "en": "Saturday, 5 December 2026",
+  "te": "శనివారం, 5 డిసెంబర్ 2026"
+ },
+ "words": [
+  {
+   "w": "Compaction",
+   "en": "pressing something tightly together so it becomes dense",
+   "te": "ఒత్తిడితో గట్టిపడటం / కుదించుకుపోవడం",
+   "ex": "FAO warns that soil compaction can cut grain yields by 6–34%.",
+   "topic": "soilday"
+  },
+  {
+   "w": "Sedition",
+   "en": "speech or action that urges people to rebel against the government",
+   "te": "రాజద్రోహం",
+   "ex": "Sri Aurobindo moved to French Pondicherry in 1910 to escape a sedition warrant.",
+   "topic": "aurobindo"
+  },
+  {
+   "w": "Tightening",
+   "en": "(monetary) making money costlier and scarcer to control inflation",
+   "te": "ద్రవ్య బిగింపు — వడ్డీ పెంచి డబ్బు ప్రవాహాన్ని తగ్గించడం",
+   "ex": "The RBI kept its stance at 'calibrated tightening' after raising the repo rate to 6%.",
+   "topic": "rbihike"
+  },
+  {
+   "w": "Inscription",
+   "en": "the formal act of adding something to an official list",
+   "te": "అధికారిక జాబితాలో నమోదు / చేర్పు",
+   "ex": "The inscription of Henna on UNESCO's list makes it India's 17th intangible heritage element.",
+   "topic": "henna"
+  },
+  {
+   "w": "Anomaly",
+   "en": "something different from what is normal or expected",
+   "te": "అసాధారణత / సాధారణం నుంచి విచలనం",
+   "ex": "A large warm anomaly in the Pacific has made this the strongest El Niño since 1950.",
+   "topic": "elnino"
+  }
+ ],
+ "items": [
+  {
+   "id": "soilday",
+   "kind": "day",
+   "color": "#8a4b14",
+   "icon": "food",
+   "cf": [
+    0,
+    1,
+    3,
+    5,
+    6
+   ],
+   "tag": {
+    "en": "World Soil Day · 5 December",
+    "te": "ప్రపంచ నేల దినోత్సవం · డిసెంబర్ 5"
+   },
+   "title": {
+    "en": "World Soil Day 2026 — theme: Soil compaction",
+    "te": "ప్రపంచ నేల దినోత్సవం 2026 — థీమ్: నేల గట్టిపడటం (Soil compaction)"
+   },
+   "line": {
+    "en": "When heavy machines and trampling squeeze the soil, roots cannot get air, water and nutrients — FAO's focus for 2026.",
+    "te": "బరువైన యంత్రాలు, పశువుల తొక్కిడితో నేల గట్టిపడితే వేర్లకు గాలి, నీరు, పోషకాలు అందవు — 2026లో FAO దృష్టి దీనిపైనే."
+   },
+   "easy": [
+    {
+     "en": "Soil is not just dust. Between its grains there are tiny spaces (pores) that hold air and water, and roots grow through them. When heavy tractors run again and again over wet fields, or animals trample wet ground, the grains are pressed together and the pores close. This is soil compaction.",
+     "te": "నేల అంటే కేవలం మట్టి కాదు. మట్టి రేణువుల మధ్య చిన్న ఖాళీలు (రంధ్రాలు) ఉంటాయి; వాటిలో గాలి, నీరు నిలుస్తాయి, వేర్లు వాటి గుండా పెరుగుతాయి. తడి పొలాల్లో బరువైన ట్రాక్టర్లు మళ్లీ మళ్లీ తిరిగినా, పశువులు తడి నేలను తొక్కినా రేణువులు ఒత్తుకుపోయి ఖాళీలు మూసుకుపోతాయి. దీన్నే నేల గట్టిపడటం (soil compaction) అంటారు."
+    },
+    {
+     "en": "FAO says compaction restricts root growth and reduces the air, water and nutrients crops need. It can cut grain yields by 6–34% in crops such as wheat, barley and soybean. The good news: it is preventable — avoid working very wet soils, limit repeated passes over the same ground, and give farmers training and advice (FAO's Global Soil Doctors Programme).",
+     "te": "నేల గట్టిపడితే వేర్ల పెరుగుదల ఆగిపోయి, పంటకు కావలసిన గాలి, నీరు, పోషకాలు తగ్గుతాయని FAO చెబుతోంది. గోధుమ, బార్లీ, సోయాబీన్ వంటి పంటల్లో దిగుబడి 6–34% వరకు తగ్గవచ్చు. శుభవార్త: దీన్ని నివారించవచ్చు — బాగా తడిగా ఉన్న నేలలో పనులు చేయకపోవడం, ఒకే చోట మళ్లీ మళ్లీ యంత్రాలు నడపకపోవడం, రైతులకు శిక్షణ-సలహా (FAO గ్లోబల్ సాయిల్ డాక్టర్స్ ప్రోగ్రామ్)."
+    },
+    {
+     "en": "Why 5 December? It is the official birthday of the late King Bhumibol Adulyadej of Thailand, one of the main supporters of the idea. The International Union of Soil Sciences (IUSS) proposed the day in 2002; the FAO Conference endorsed it in June 2013; and in December 2013 the UN General Assembly named 5 December 2014 as the first official World Soil Day.",
+     "te": "డిసెంబర్ 5 ఎందుకు? ఈ ఆలోచనకు ప్రధాన మద్దతుదారైన దివంగత థాయ్‌లాండ్ రాజు భూమిబోల్ అదుల్యదేజ్ అధికారిక జన్మదినం అది. 2002లో అంతర్జాతీయ నేల శాస్త్రాల సంఘం (IUSS) ఈ దినాన్ని ప్రతిపాదించింది; 2013 జూన్‌లో FAO సదస్సు ఆమోదించింది; 2013 డిసెంబర్‌లో ఐరాస సాధారణ సభ 2014 డిసెంబర్ 5ను తొలి అధికారిక ప్రపంచ నేల దినోత్సవంగా ప్రకటించింది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "2026 theme",
+      "te": "2026 థీమ్"
+     },
+     {
+      "en": "Soil compaction (FAO)",
+      "te": "నేల గట్టిపడటం — Soil compaction (FAO)"
+     }
+    ],
+    [
+     {
+      "en": "Proposed by",
+      "te": "ప్రతిపాదించింది"
+     },
+     {
+      "en": "International Union of Soil Sciences (IUSS), 2002",
+      "te": "అంతర్జాతీయ నేల శాస్త్రాల సంఘం (IUSS), 2002"
+     }
+    ],
+    [
+     {
+      "en": "Led by",
+      "te": "నాయకత్వం"
+     },
+     {
+      "en": "Kingdom of Thailand, within FAO's Global Soil Partnership (GSP, set up 2012)",
+      "te": "థాయ్‌లాండ్ రాజ్యం — FAO గ్లోబల్ సాయిల్ పార్ట్‌నర్‌షిప్ (GSP, 2012) పరిధిలో"
+     }
+    ],
+    [
+     {
+      "en": "UN approval",
+      "te": "ఐరాస ఆమోదం"
+     },
+     {
+      "en": "UNGA, December 2013 (A/RES/68/232) → first official day 5 Dec 2014",
+      "te": "ఐరాస సాధారణ సభ, డిసెంబర్ 2013 (A/RES/68/232) → తొలి అధికారిక దినం 5 డిసెంబర్ 2014"
+     }
+    ],
+    [
+     {
+      "en": "Why 5 Dec",
+      "te": "5 డిసెంబర్ ఎందుకు"
+     },
+     {
+      "en": "Official birthday of King Bhumibol Adulyadej of Thailand",
+      "te": "థాయ్ రాజు భూమిబోల్ అదుల్యదేజ్ అధికారిక జన్మదినం"
+     }
+    ],
+    [
+     {
+      "en": "Yield loss",
+      "te": "దిగుబడి నష్టం"
+     },
+     {
+      "en": "Compaction can cut grain yields by 6–34% (wheat, barley, soybean)",
+      "te": "గట్టిపడిన నేలతో ధాన్యం దిగుబడి 6–34% తగ్గవచ్చు (గోధుమ, బార్లీ, సోయాబీన్)"
+     }
+    ],
+    [
+     {
+      "en": "Soil numbers (FAO)",
+      "te": "నేల గణాంకాలు (FAO)"
+     },
+     {
+      "en": "95% of food comes from soils · 33% of soils degraded · up to 1,000 years to form 2–3 cm of soil",
+      "te": "95% ఆహారం నేల నుంచే · 33% నేలలు క్షీణించాయి · 2–3 సెం.మీ. నేల ఏర్పడటానికి 1,000 ఏళ్ల వరకు"
+     }
+    ],
+    [
+     {
+      "en": "2026 official celebration",
+      "te": "2026 అధికారిక వేడుక"
+     },
+     {
+      "en": "Tashkent, Uzbekistan (3 Dec 2026)",
+      "te": "తాష్కెంట్, ఉజ్బెకిస్తాన్ (3 డిసెంబర్ 2026)"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Soil themes & India",
+     "te": "లింక్ చెయిన్ · నేల థీమ్‌లు & భారత్"
+    },
+    "l": [
+     {
+      "en": "Recent themes: 2022 'Soil, Where Food Begins' · 2023 'Soil and Water, a Source of Life' · 2024 'Caring for Soils: Measure, Monitor, Manage'",
+      "te": "ఇటీవలి థీమ్‌లు: 2022 'Soil, Where Food Begins' · 2023 'Soil and Water, a Source of Life' · 2024 'Caring for Soils: Measure, Monitor, Manage'"
+     },
+     {
+      "en": "2019 theme was 'Stop Soil Erosion, Save Our Future' — erosion (soil carried away) is different from compaction (soil pressed down)",
+      "te": "2019 థీమ్ 'Stop Soil Erosion, Save Our Future' — కోత (నేల కొట్టుకుపోవడం) వేరు, గట్టిపడటం (నేల ఒత్తుకుపోవడం) వేరు"
+     },
+     {
+      "en": "India: the Soil Health Card scheme (2015) gives farmers a soil-test report — 'measure before you manage'",
+      "te": "భారత్: సాయిల్ హెల్త్ కార్డ్ పథకం (2015) రైతులకు నేల పరీక్ష నివేదిక ఇస్తుంది — 'కొలిచి, తర్వాత నిర్వహించు'"
+     },
+     {
+      "en": "AP link: alluvial soils in the Godavari–Krishna deltas, red soils in Rayalaseema and black soils in parts of the State — knowing the soil type decides how to till",
+      "te": "AP లింక్: గోదావరి–కృష్ణా డెల్టాల్లో ఒండ్రు నేలలు, రాయలసీమలో ఎర్ర నేలలు, కొన్ని ప్రాంతాల్లో నల్లరేగడి — నేల రకాన్ని బట్టే దుక్కి పద్ధతి"
+     }
+    ]
+   },
+   "trap": {
+    "en": "5 December is the Thai King's birthday, not the date of the UN resolution. IUSS proposed the day in 2002, but the first OFFICIAL World Soil Day was in 2014. Also: World Day to Combat Desertification is 17 June — a different day.",
+    "te": "డిసెంబర్ 5 థాయ్ రాజు జన్మదినం — ఐరాస తీర్మానం తేదీ కాదు. IUSS 2002లో ప్రతిపాదించినా, తొలి అధికారిక ప్రపంచ నేల దినోత్సవం 2014లో. అలాగే ఎడారీకరణ వ్యతిరేక దినం జూన్ 17 — అది వేరు."
+   },
+   "tip": {
+    "en": "Ladder 2002 → 2013 → 2014: IUSS proposes, UN approves, world celebrates. 'Thai King's birthday = Soil's birthday.'",
+    "te": "నిచ్చెన 2002 → 2013 → 2014: IUSS ప్రతిపాదన, ఐరాస ఆమోదం, ప్రపంచ వేడుక. 'థాయ్ రాజు పుట్టినరోజే నేల పుట్టినరోజు.'"
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to World Soil Day, consider the following statements:",
+     "te": "ప్రపంచ నేల దినోత్సవానికి సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. The International Union of Soil Sciences recommended an international day for soil in 2002.",
+      "te": "I. 2002లో అంతర్జాతీయ నేల శాస్త్రాల సంఘం నేల కోసం ఒక అంతర్జాతీయ దినాన్ని సిఫార్సు చేసింది."
+     },
+     {
+      "en": "II. The first official World Soil Day was observed on 5 December 2002.",
+      "te": "II. తొలి అధికారిక ప్రపంచ నేల దినోత్సవం 2002 డిసెంబర్ 5న జరిగింది."
+     },
+     {
+      "en": "III. The theme for 2026 is soil compaction.",
+      "te": "III. 2026 థీమ్ నేల గట్టిపడటం (soil compaction)."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "I and III are correct. II is wrong: the first official World Soil Day was 5 December 2014, after the UNGA decision of December 2013.",
+     "te": "I, III సరైనవి. II తప్పు: 2013 డిసెంబర్ ఐరాస నిర్ణయం తర్వాత తొలి అధికారిక దినం 2014 డిసెంబర్ 5న జరిగింది."
+    }
+   },
+   "pics": [
+    {
+     "type": "flow",
+     "h": {
+      "en": "How soil compaction hurts crops",
+      "te": "నేల గట్టిపడటం పంటను ఎలా దెబ్బతీస్తుంది"
+     },
+     "items": [
+      {
+       "i": "🚜",
+       "t": {
+        "en": "Heavy machines / trampling on WET soil",
+        "te": "తడి నేలపై బరువైన యంత్రాలు / పశువుల తొక్కిడి"
+       }
+      },
+      {
+       "i": "🧱",
+       "t": {
+        "en": "Grains pressed together, pores close",
+        "te": "రేణువులు ఒత్తుకుపోయి ఖాళీలు మూసుకుపోతాయి"
+       }
+      },
+      {
+       "i": "🌱",
+       "t": {
+        "en": "Roots get less air, water, nutrients",
+        "te": "వేర్లకు గాలి, నీరు, పోషకాలు తగ్గుతాయి"
+       }
+      },
+      {
+       "i": "📉",
+       "t": {
+        "en": "Grain yields fall 6–34%",
+        "te": "ధాన్యం దిగుబడి 6–34% తగ్గుదల"
+       }
+      },
+      {
+       "i": "🧑‍🌾",
+       "t": {
+        "en": "Prevent: no work on wet soil, fewer passes, training",
+        "te": "నివారణ: తడి నేలలో పని వద్దు, తక్కువ రాకపోకలు, శిక్షణ"
+       }
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "h": {
+      "en": "How the day was born",
+      "te": "ఈ దినం ఎలా వచ్చింది"
+     },
+     "items": [
+      {
+       "y": "2002",
+       "t": {
+        "en": "IUSS recommends a day for soil",
+        "te": "నేల దినాన్ని IUSS సిఫార్సు"
+       },
+       "hl": 1
+      },
+      {
+       "y": "2012",
+       "t": {
+        "en": "FAO sets up the Global Soil Partnership",
+        "te": "FAO గ్లోబల్ సాయిల్ పార్ట్‌నర్‌షిప్ ఏర్పాటు"
+       }
+      },
+      {
+       "y": "Jun 2013",
+       "t": {
+        "en": "FAO Conference endorses the day",
+        "te": "FAO సదస్సు ఆమోదం"
+       }
+      },
+      {
+       "y": "Dec 2013",
+       "t": {
+        "en": "UNGA resolution A/RES/68/232",
+        "te": "ఐరాస తీర్మానం A/RES/68/232"
+       },
+       "hl": 1
+      },
+      {
+       "y": "2014",
+       "t": {
+        "en": "First official World Soil Day (5 Dec)",
+        "te": "తొలి అధికారిక దినం (5 డిసెంబర్)"
+       },
+       "hl": 1
+      },
+      {
+       "y": "2026",
+       "t": {
+        "en": "Theme: soil compaction",
+        "te": "థీమ్: నేల గట్టిపడటం"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Bold = the three dates asked most: 2002 proposal, 2013 UN approval, 2014 first day.",
+      "te": "బోల్డ్ = ఎక్కువగా అడిగే 3 తేదీలు: 2002 ప్రతిపాదన, 2013 ఐరాస ఆమోదం, 2014 తొలి దినం."
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "FAO — Soil compaction: World Soil Day 2026 theme in focus (key messages)",
+     "u": "https://www.fao.org/world-soil-day/key-messages-2026/en"
+    },
+    {
+     "t": "United Nations — World Soil Day, 5 December (history, why 5 December)",
+     "u": "https://www.un.org/en/observances/world-soil-day"
+    },
+    {
+     "t": "FAO — World Soil Day: Our future is rooted in soil (past themes, UN mandate)",
+     "u": "https://www.fao.org/world-soil-day/about/our-future-is-rooted-in-soil/en"
+    },
+    {
+     "t": "Agriland — World Soil Day 2026 to focus on tackling soil compaction",
+     "u": "https://agriland.ie/farming-news/world-soil-day-2026-to-focus-on-tackling-soil-compaction"
+    }
+   ]
+  },
+  {
+   "id": "aurobindo",
+   "kind": "day",
+   "color": "#7a3b8f",
+   "icon": "sirsyed",
+   "cf": [
+    0,
+    3,
+    4,
+    5,
+    7
+   ],
+   "tag": {
+    "en": "Death anniversary · 5 Dec 1950",
+    "te": "వర్ధంతి · 5 డిసెంబర్ 1950"
+   },
+   "title": {
+    "en": "Sri Aurobindo — from revolutionary to yogi",
+    "te": "శ్రీ అరబిందో — విప్లవకారుడి నుంచి యోగి వరకు"
+   },
+   "line": {
+    "en": "A leader of the extremist (radical) nationalists in Bengal who later became the philosopher of 'Integral Yoga' at Pondicherry.",
+    "te": "బెంగాల్ అతివాద జాతీయవాదుల నాయకుడు; తర్వాత పాండిచ్చేరిలో 'సమగ్ర యోగం' (Integral Yoga) తత్వవేత్త అయ్యారు."
+   },
+   "easy": [
+    {
+     "en": "Aurobindo Ghose was born in Calcutta on 15 August 1872. His father wanted him in the Indian Civil Service, so he studied in England (Cambridge). He passed the ICS examination but was disqualified after he deliberately reached late for a test — he had no interest in serving the British.",
+     "te": "అరబిందో ఘోష్ 1872 ఆగస్టు 15న కలకత్తాలో జన్మించారు. ఆయన ICSలో చేరాలని తండ్రి కోరుకోవడంతో ఇంగ్లాండ్‌లో (కేంబ్రిడ్జ్) చదివారు. ICS పరీక్ష పాసైనా, కావాలనే ఒక పరీక్షకు ఆలస్యంగా వెళ్లి అనర్హులయ్యారు — బ్రిటిష్ వారికి సేవ చేయడం ఆయనకు ఇష్టం లేదు."
+    },
+    {
+     "en": "Back in India he worked in Baroda, then plunged into the freedom struggle (1902–1910). He helped the Anushilan Samiti in Calcutta (1902) and started the English paper 'Bande Mataram' (1905). In 1908 he was arrested in the Alipore Bomb Case, which followed the attempt by Khudiram Bose and Prafulla Chaki on magistrate Kingsford. The case against him collapsed and he was freed after about a year.",
+     "te": "భారత్‌కు తిరిగొచ్చి బరోడాలో పనిచేశారు; తర్వాత స్వాతంత్ర్య పోరాటంలో దూకారు (1902–1910). కలకత్తాలో అనుశీలన్ సమితికి (1902) తోడ్పడ్డారు; 'బందే మాతరం' అనే ఆంగ్ల పత్రిక (1905) ప్రారంభించారు. ఖుదీరాం బోస్, ప్రఫుల్ల చాకీ మేజిస్ట్రేట్ కింగ్స్‌ఫోర్డ్‌పై దాడి యత్నం తర్వాత 1908లో అలీపూర్ బాంబు కేసులో అరెస్టయ్యారు. కేసు నిలవకపోవడంతో సుమారు ఏడాది తర్వాత విడుదలయ్యారు."
+    },
+    {
+     "en": "In Alipore jail he turned to spirituality. In 1910, to escape a sedition warrant, he moved to Pondicherry — then a French colony, outside British reach. There he started the journal 'Arya' (1914); the Sri Aurobindo Ashram took shape in 1926 with the Mother (Mirra Alfassa). He died at Pondicherry on 5 December 1950.",
+     "te": "అలీపూర్ జైలులోనే ఆయన ఆధ్యాత్మికత వైపు మళ్లారు. రాజద్రోహ వారెంట్ నుంచి తప్పించుకోవడానికి 1910లో పాండిచ్చేరి వెళ్లారు — అప్పుడది ఫ్రెంచ్ కాలనీ, బ్రిటిష్ అధికారం చెల్లదు. అక్కడ 'ఆర్య' పత్రిక (1914) ప్రారంభించారు; 1926లో 'మదర్' (మీరా అల్ఫాస్సా)తో శ్రీ అరబిందో ఆశ్రమం రూపుదిద్దుకుంది. 1950 డిసెంబర్ 5న పాండిచ్చేరిలో కన్నుమూశారు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Born",
+      "te": "జననం"
+     },
+     {
+      "en": "15 August 1872, Calcutta",
+      "te": "15 ఆగస్టు 1872, కలకత్తా"
+     }
+    ],
+    [
+     {
+      "en": "Education",
+      "te": "విద్య"
+     },
+     {
+      "en": "England — Cambridge; passed ICS exam but disqualified (came late for a test on purpose)",
+      "te": "ఇంగ్లాండ్ — కేంబ్రిడ్జ్; ICS పాసైనా అనర్హత (కావాలనే ఆలస్యం)"
+     }
+    ],
+    [
+     {
+      "en": "Baroda",
+      "te": "బరోడా"
+     },
+     {
+      "en": "Baroda State service, later teacher at Baroda College",
+      "te": "బరోడా సంస్థానం సర్వీసు, తర్వాత బరోడా కళాశాలలో అధ్యాపకుడు"
+     }
+    ],
+    [
+     {
+      "en": "1905",
+      "te": "1905"
+     },
+     {
+      "en": "English newspaper 'Bande Mataram'",
+      "te": "'బందే మాతరం' ఆంగ్ల పత్రిక"
+     }
+    ],
+    [
+     {
+      "en": "1908",
+      "te": "1908"
+     },
+     {
+      "en": "Arrested in the Alipore Bomb (Conspiracy) Case; freed after about a year",
+      "te": "అలీపూర్ బాంబు (కుట్ర) కేసులో అరెస్టు; సుమారు ఏడాదికి విడుదల"
+     }
+    ],
+    [
+     {
+      "en": "1910",
+      "te": "1910"
+     },
+     {
+      "en": "Moved to French Pondicherry",
+      "te": "ఫ్రెంచ్ పాండిచ్చేరికి వెళ్లారు"
+     }
+    ],
+    [
+     {
+      "en": "Arya / Ashram",
+      "te": "ఆర్య / ఆశ్రమం"
+     },
+     {
+      "en": "Journal Arya 1914 · Ashram 1926 with the Mother (Mirra Alfassa)",
+      "te": "ఆర్య పత్రిక 1914 · మదర్ (మీరా అల్ఫాస్సా)తో ఆశ్రమం 1926"
+     }
+    ],
+    [
+     {
+      "en": "Major works",
+      "te": "ప్రధాన రచనలు"
+     },
+     {
+      "en": "The Life Divine · Savitri (epic poem, about 24,000 lines) · Essays on the Gita · The Synthesis of Yoga · The Human Cycle · The Ideal of Human Unity",
+      "te": "ద లైఫ్ డివైన్ · సావిత్రి (సుమారు 24,000 పంక్తుల మహాకావ్యం) · ఎస్సేస్ ఆన్ ద గీత · ద సింథసిస్ ఆఫ్ యోగ · ద హ్యూమన్ సైకిల్ · ద ఐడియల్ ఆఫ్ హ్యూమన్ యూనిటీ"
+     }
+    ],
+    [
+     {
+      "en": "Died",
+      "te": "మరణం"
+     },
+     {
+      "en": "5 December 1950, Pondicherry",
+      "te": "5 డిసెంబర్ 1950, పాండిచ్చేరి"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Bengal's radical nationalism",
+     "te": "లింక్ చెయిన్ · బెంగాల్ అతివాద జాతీయవాదం"
+    },
+    "l": [
+     {
+      "en": "Jugantar — he and his brother Barin Ghose wrote for it",
+      "te": "జుగాంతర్ — ఆయన, తమ్ముడు బారిన్ ఘోష్ ఇందులో రాశారు"
+     },
+     {
+      "en": "Khudiram Bose & Prafulla Chaki — Muzaffarpur bomb attempt on Kingsford (1908) → Alipore case",
+      "te": "ఖుదీరాం బోస్, ప్రఫుల్ల చాకీ — కింగ్స్‌ఫోర్డ్‌పై ముజఫర్‌పూర్ బాంబు యత్నం (1908) → అలీపూర్ కేసు"
+     },
+     {
+      "en": "Song 'Vande Mataram' is from Bankim Chandra's Anandamath — Aurobindo's paper only borrowed the name",
+      "te": "'వందేమాతరం' గీతం బంకించంద్రుడి 'ఆనందమఠ్' నుంచి — అరబిందో పత్రిక ఆ పేరును మాత్రమే తీసుకుంది"
+     },
+     {
+      "en": "Pondicherry (Puducherry) — French until 1954; today a Union Territory",
+      "te": "పాండిచ్చేరి (పుదుచ్చేరి) — 1954 వరకు ఫ్రెంచ్ పాలన; నేడు కేంద్రపాలిత ప్రాంతం"
+     }
+    ]
+   },
+   "trap": {
+    "en": "Three look-alikes: (1) 'Bande Mataram' newspaper (Aurobindo, 1905) ≠ the song (Bankim Chandra). (2) 'Arya' journal (Aurobindo, 1914) ≠ Arya Samaj (Dayananda Saraswati). (3) He went to Pondicherry because it was FRENCH, not British.",
+    "te": "మూడు గందరగోళాలు: (1) 'బందే మాతరం' పత్రిక (అరబిందో, 1905) ≠ గీతం (బంకించంద్ర). (2) 'ఆర్య' పత్రిక (అరబిందో, 1914) ≠ ఆర్య సమాజం (దయానంద సరస్వతి). (3) ఆయన పాండిచ్చేరి వెళ్లింది అది ఫ్రెంచ్ ప్రాంతం కాబట్టి — బ్రిటిష్ కాదు."
+   },
+   "tip": {
+    "en": "Born on 15 August — the date that later became India's Independence Day. Then 08-10-14-26: Jail, Pondy, Arya, Ashram.",
+    "te": "ఆగస్టు 15న జననం — తర్వాత అదే భారత స్వాతంత్ర్య దినం. తర్వాత 08-10-14-26: జైలు, పాండి, ఆర్య, ఆశ్రమం."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to Sri Aurobindo, consider the following statements:",
+     "te": "శ్రీ అరబిందోకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. He was arrested in the Alipore Bomb Case in 1908.",
+      "te": "I. 1908లో అలీపూర్ బాంబు కేసులో ఆయన అరెస్టయ్యారు."
+     },
+     {
+      "en": "II. He moved to Pondicherry in 1910 because it was under French rule.",
+      "te": "II. ఫ్రెంచ్ పాలనలో ఉన్నందున ఆయన 1910లో పాండిచ్చేరి వెళ్లారు."
+     },
+     {
+      "en": "III. He founded the Arya Samaj to publish the journal 'Arya'.",
+      "te": "III. 'ఆర్య' పత్రిక కోసం ఆయన ఆర్య సమాజాన్ని స్థాపించారు."
+     },
+     {
+      "en": "IV. His epic poem 'Savitri' has about 24,000 lines.",
+      "te": "IV. ఆయన మహాకావ్యం 'సావిత్రి'లో సుమారు 24,000 పంక్తులు ఉన్నాయి."
+     }
+    ],
+    "o": [
+     {
+      "en": "I and II only",
+      "te": "I, II మాత్రమే"
+     },
+     {
+      "en": "I, II and IV only",
+      "te": "I, II, IV మాత్రమే"
+     },
+     {
+      "en": "II, III and IV only",
+      "te": "II, III, IV మాత్రమే"
+     },
+     {
+      "en": "I, II, III and IV",
+      "te": "I, II, III, IV"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "I, II and IV are correct. III is wrong: Arya Samaj was founded by Dayananda Saraswati; Aurobindo only started the journal 'Arya' (1914).",
+     "te": "I, II, IV సరైనవి. III తప్పు: ఆర్య సమాజాన్ని దయానంద సరస్వతి స్థాపించారు; అరబిందో 'ఆర్య' పత్రిక (1914) మాత్రమే ప్రారంభించారు."
+    }
+   },
+   "pics": [
+    {
+     "type": "timeline",
+     "h": {
+      "en": "His life in dates",
+      "te": "తేదీల్లో ఆయన జీవితం"
+     },
+     "items": [
+      {
+       "y": "1872",
+       "t": {
+        "en": "Born in Calcutta (15 Aug)",
+        "te": "కలకత్తాలో జననం (15 ఆగస్టు)"
+       }
+      },
+      {
+       "y": "1902",
+       "t": {
+        "en": "Helps Anushilan Samiti, Calcutta",
+        "te": "అనుశీలన్ సమితికి తోడ్పాటు, కలకత్తా"
+       }
+      },
+      {
+       "y": "1905",
+       "t": {
+        "en": "Starts 'Bande Mataram' paper",
+        "te": "'బందే మాతరం' పత్రిక"
+       }
+      },
+      {
+       "y": "1908",
+       "t": {
+        "en": "Alipore Bomb Case — jail",
+        "te": "అలీపూర్ బాంబు కేసు — జైలు"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1910",
+       "t": {
+        "en": "Moves to French Pondicherry",
+        "te": "ఫ్రెంచ్ పాండిచ్చేరికి"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1914",
+       "t": {
+        "en": "Journal 'Arya'",
+        "te": "'ఆర్య' పత్రిక"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1926",
+       "t": {
+        "en": "Sri Aurobindo Ashram, with the Mother",
+        "te": "మదర్‌తో శ్రీ అరబిందో ఆశ్రమం"
+       },
+       "hl": 1
+      },
+      {
+       "y": "1950",
+       "t": {
+        "en": "Dies at Pondicherry (5 Dec)",
+        "te": "పాండిచ్చేరిలో మరణం (5 డిసెంబర్)"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Bold = the four dates most asked: 1908 jail → 1910 Pondy → 1914 Arya → 1926 Ashram.",
+      "te": "బోల్డ్ = ఎక్కువగా అడిగే 4 తేదీలు: 1908 జైలు → 1910 పాండి → 1914 ఆర్య → 1926 ఆశ్రమం."
+     }
+    },
+    {
+     "type": "compare",
+     "h": {
+      "en": "Two phases of one life",
+      "te": "ఒకే జీవితంలో రెండు దశలు"
+     },
+     "a": {
+      "h": {
+       "en": "Revolutionary (1902–1910)",
+       "te": "విప్లవకారుడు (1902–1910)"
+      },
+      "l": [
+       {
+        "en": "Anushilan Samiti, Jugantar",
+        "te": "అనుశీలన్ సమితి, జుగాంతర్"
+       },
+       {
+        "en": "Bande Mataram paper (1905)",
+        "te": "బందే మాతరం పత్రిక (1905)"
+       },
+       {
+        "en": "Alipore Bomb Case (1908)",
+        "te": "అలీపూర్ బాంబు కేసు (1908)"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "Yogi-philosopher (1910–1950)",
+       "te": "యోగి-తత్వవేత్త (1910–1950)"
+      },
+      "l": [
+       {
+        "en": "Pondicherry, Arya (1914)",
+        "te": "పాండిచ్చేరి, ఆర్య (1914)"
+       },
+       {
+        "en": "Integral Yoga — 'supermind'",
+        "te": "సమగ్ర యోగం — 'సూపర్‌మైండ్'"
+       },
+       {
+        "en": "The Life Divine, Savitri",
+        "te": "ద లైఫ్ డివైన్, సావిత్రి"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "Britannica — Sri Aurobindo (biography)",
+     "u": "https://www.britannica.com/biography/Sri-Aurobindo"
+    },
+    {
+     "t": "BYJU'S — This Day in History, 5 December: Death of Sri Aurobindo",
+     "u": "https://byjus.com/free-ias-prep/this-day-in-history-dec05"
+    }
+   ]
+  },
+  {
+   "id": "rbihike",
+   "kind": "article",
+   "color": "#1d4f91",
+   "icon": "rupee",
+   "cf": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "src": {
+    "en": "Business Standard · RBI policy · 4 Dec 2026",
+    "te": "బిజినెస్ స్టాండర్డ్ · RBI పాలసీ · 4 డిసెంబర్ 2026"
+   },
+   "tag": {
+    "en": "Explained · GS-III Economy · Monetary policy",
+    "te": "వివరణ · GS-III ఆర్థిక వ్యవస్థ · ద్రవ్య విధానం"
+   },
+   "title": {
+    "en": "RBI raises the repo rate by 50 bps to 6% — why, and what it means",
+    "te": "RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచి 6% చేసింది — ఎందుకు, దాని అర్థం ఏమిటి"
+   },
+   "line": {
+    "en": "Retail inflation crossed the 6% upper limit in October, so the Monetary Policy Committee made money costlier — the biggest hike since September 2022.",
+    "te": "అక్టోబర్‌లో రిటైల్ ద్రవ్యోల్బణం 6% గరిష్ఠ పరిమితిని దాటడంతో ద్రవ్య విధాన కమిటీ అప్పును ఖరీదు చేసింది — 2022 సెప్టెంబర్ తర్వాత ఇదే అతిపెద్ద పెంపు."
+   },
+   "easy": [
+    {
+     "en": "Repo rate = the interest rate at which RBI lends short-term money to banks. When it rises, banks pay more to borrow, so they raise loan rates. People and firms borrow and spend a little less, and that slowly cools prices. On 4 December 2026 the Monetary Policy Committee (MPC) raised the repo rate from 5.50% to 6.00%.",
+     "te": "రెపో రేటు = బ్యాంకులకు RBI స్వల్పకాలిక రుణం ఇచ్చే వడ్డీ రేటు. ఇది పెరిగితే బ్యాంకుల అప్పు ఖర్చు పెరిగి, అవి రుణ వడ్డీలు పెంచుతాయి. ప్రజలు, సంస్థలు కాస్త తక్కువ అప్పు తీసుకుని తక్కువ ఖర్చు చేస్తారు; దాంతో ధరలు నెమ్మదిగా తగ్గుతాయి. 2026 డిసెంబర్ 4న ద్రవ్య విధాన కమిటీ (MPC) రెపో రేటును 5.50% నుంచి 6.00%కి పెంచింది."
+    },
+    {
+     "en": "Why now? Headline CPI inflation rose to 6.1% in October from 5.5% in September — the first breach of the 6% upper tolerance limit in about two years. The rise is broad-based (food, fuel and others) and core inflation also went up to 4.5%. Risks ahead include an extended El Niño, high inflation expectations and fast credit growth.",
+     "te": "ఇప్పుడెందుకు? సెప్టెంబర్‌లో 5.5% ఉన్న CPI ద్రవ్యోల్బణం అక్టోబర్‌లో 6.1%కి పెరిగింది — సుమారు రెండేళ్లలో 6% గరిష్ఠ సహన పరిమితిని దాటడం ఇదే తొలిసారి. పెరుగుదల విస్తృతంగా ఉంది (ఆహారం, ఇంధనం తదితరాలు); కోర్ ద్రవ్యోల్బణం కూడా 4.5%కి పెరిగింది. ముందున్న ముప్పులు: ఎక్కువ కాలం కొనసాగే ఎల్ నినో, అధిక ద్రవ్యోల్బణ అంచనాలు, వేగంగా పెరుగుతున్న రుణాలు."
+    },
+    {
+     "en": "The decision was 5–1: Nagesh Kumar wanted only a 25 bps hike. The stance stays 'calibrated tightening' (more hikes possible, depending on data). Growth is strong, so RBI raised its 2026-27 GDP forecast to 7.5% and CPI forecast to 5.3%. This is the second hike in a row (25 bps in October) — 75 bps in this cycle.",
+     "te": "నిర్ణయం 5–1 ఓట్లతో: నాగేశ్ కుమార్ 25 బేసిస్ పాయింట్ల పెంపు మాత్రమే కోరారు. వైఖరి 'క్యాలిబ్రేటెడ్ టైటనింగ్' (డేటాను బట్టి మరిన్ని పెంపులు ఉండవచ్చు) గానే ఉంది. వృద్ధి బలంగా ఉండటంతో 2026-27 GDP అంచనాను 7.5%కి, CPI అంచనాను 5.3%కి RBI పెంచింది. వరుసగా ఇది రెండో పెంపు (అక్టోబర్‌లో 25 bps) — ఈ దఫాలో మొత్తం 75 bps."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Repo rate",
+      "te": "రెపో రేటు"
+     },
+     {
+      "en": "6.00% (up 50 bps from 5.50%)",
+      "te": "6.00% (5.50% నుంచి 50 bps పెంపు)"
+     }
+    ],
+    [
+     {
+      "en": "SDF / MSF / Bank Rate",
+      "te": "SDF / MSF / బ్యాంక్ రేటు"
+     },
+     {
+      "en": "5.75% / 6.25% / 6.25%",
+      "te": "5.75% / 6.25% / 6.25%"
+     }
+    ],
+    [
+     {
+      "en": "Stance",
+      "te": "వైఖరి"
+     },
+     {
+      "en": "Calibrated tightening (unchanged)",
+      "te": "క్యాలిబ్రేటెడ్ టైటనింగ్ (మార్పు లేదు)"
+     }
+    ],
+    [
+     {
+      "en": "Vote",
+      "te": "ఓటింగ్"
+     },
+     {
+      "en": "5–1 · Nagesh Kumar voted for 25 bps; Ram Singh preferred a neutral stance",
+      "te": "5–1 · నాగేశ్ కుమార్ 25 bps కోరారు; రామ్ సింగ్ తటస్థ వైఖరి కోరారు"
+     }
+    ],
+    [
+     {
+      "en": "Trigger",
+      "te": "కారణం"
+     },
+     {
+      "en": "CPI inflation 6.1% in October (5.5% in September) — above the 6% upper limit",
+      "te": "అక్టోబర్ CPI ద్రవ్యోల్బణం 6.1% (సెప్టెంబర్ 5.5%) — 6% గరిష్ఠ పరిమితి పైన"
+     }
+    ],
+    [
+     {
+      "en": "2026-27 forecasts",
+      "te": "2026-27 అంచనాలు"
+     },
+     {
+      "en": "GDP growth 7.5% (was 7.1%) · CPI 5.3% (was 5.2%)",
+      "te": "GDP వృద్ధి 7.5% (గతంలో 7.1%) · CPI 5.3% (గతంలో 5.2%)"
+     }
+    ],
+    [
+     {
+      "en": "Quarterly CPI forecast",
+      "te": "త్రైమాసిక CPI అంచనా"
+     },
+     {
+      "en": "Q3 6.3% · Q4 6.1%",
+      "te": "Q3 6.3% · Q4 6.1%"
+     }
+    ],
+    [
+     {
+      "en": "This cycle",
+      "te": "ఈ దఫా"
+     },
+     {
+      "en": "Oct 2026: +25 bps (5.25 → 5.50%); Dec 2026: +50 bps → total 75 bps",
+      "te": "అక్టోబర్ 2026: +25 bps (5.25 → 5.50%); డిసెంబర్ 2026: +50 bps → మొత్తం 75 bps"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Static GK on monetary policy",
+     "te": "లింక్ చెయిన్ · ద్రవ్య విధానం స్థిర అంశాలు"
+    },
+    "l": [
+     {
+      "en": "MPC: 6 members (3 from RBI incl. Governor + 3 appointed by the Centre); Governor has a casting vote — set up under the RBI Act, 1934 (amended 2016)",
+      "te": "MPC: 6 మంది (గవర్నర్‌తో సహా RBI నుంచి 3 + కేంద్రం నియమించే 3); సమానమైతే గవర్నర్‌కు నిర్ణాయక ఓటు — RBI చట్టం 1934 (2016 సవరణ) కింద"
+     },
+     {
+      "en": "Inflation target: CPI 4% with a band of ±2% (2%–6%) — the target is fixed by the Central Government",
+      "te": "ద్రవ్యోల్బణ లక్ష్యం: CPI 4%, ±2% పరిధి (2%–6%) — లక్ష్యాన్ని కేంద్ర ప్రభుత్వం నిర్ణయిస్తుంది"
+     },
+     {
+      "en": "Corridor: SDF = repo − 0.25% (floor); MSF = repo + 0.25% (ceiling); Bank Rate = MSF",
+      "te": "కారిడార్: SDF = రెపో − 0.25% (కింది హద్దు); MSF = రెపో + 0.25% (పై హద్దు); బ్యాంక్ రేటు = MSF"
+     },
+     {
+      "en": "Link to today's El Niño item: a weak monsoon pushes up food prices — RBI listed an extended El Niño as an inflation risk",
+      "te": "నేటి ఎల్ నినో అంశంతో లింక్: బలహీన రుతుపవనాలు ఆహార ధరలను పెంచుతాయి — ఎక్కువ కాలం ఎల్ నినోను RBI ద్రవ్యోల్బణ ముప్పుగా పేర్కొంది"
+     }
+    ]
+   },
+   "trap": {
+    "en": "Raising the repo rate is 'tightening' (dearer money), not 'easing'. SDF (5.75%) is the FLOOR and MSF (6.25%) the CEILING of the corridor — students often swap them. And 6% is the UPPER tolerance limit; the target itself is 4%.",
+    "te": "రెపో రేటు పెంపు 'టైటనింగ్' (డబ్బు ఖరీదు), 'ఈజింగ్' కాదు. కారిడార్‌లో SDF (5.75%) కింది హద్దు, MSF (6.25%) పై హద్దు — విద్యార్థులు తరచూ తారుమారు చేస్తారు. 6% అనేది గరిష్ఠ సహన పరిమితి; అసలు లక్ష్యం 4%."
+   },
+   "tip": {
+    "en": "'S-R-M = 5.75 – 6 – 6.25': SDF below, Repo in the middle, MSF above — each 25 bps apart.",
+    "te": "'S-R-M = 5.75 – 6 – 6.25': కింద SDF, మధ్యలో రెపో, పైన MSF — ఒక్కొక్కటి 25 bps దూరం."
+   },
+   "mcq": {
+    "q": {
+     "en": "After the RBI monetary policy of 4 December 2026, consider the following statements:",
+     "te": "2026 డిసెంబర్ 4 RBI ద్రవ్య విధానం తర్వాత కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. The repo rate is 6.00% and the Standing Deposit Facility rate is 6.25%.",
+      "te": "I. రెపో రేటు 6.00%, స్టాండింగ్ డిపాజిట్ ఫెసిలిటీ రేటు 6.25%."
+     },
+     {
+      "en": "II. The Marginal Standing Facility rate and the Bank Rate are both 6.25%.",
+      "te": "II. మార్జినల్ స్టాండింగ్ ఫెసిలిటీ రేటు, బ్యాంక్ రేటు రెండూ 6.25%."
+     },
+     {
+      "en": "III. The decision to hike by 50 bps was taken unanimously by the MPC.",
+      "te": "III. 50 bps పెంపు నిర్ణయాన్ని MPC ఏకగ్రీవంగా తీసుకుంది."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "II only",
+      "te": "II మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "Only II is correct. I is wrong: SDF is 5.75% (repo − 25 bps), not 6.25%. III is wrong: the vote was 5–1; Nagesh Kumar wanted 25 bps.",
+     "te": "II మాత్రమే సరైనది. I తప్పు: SDF 5.75% (రెపో − 25 bps), 6.25% కాదు. III తప్పు: ఓటింగ్ 5–1; నాగేశ్ కుమార్ 25 bps కోరారు."
+    }
+   },
+   "pics": [
+    {
+     "type": "bars",
+     "h": {
+      "en": "The policy corridor after 4 Dec 2026 (%)",
+      "te": "2026 డిసెంబర్ 4 తర్వాత పాలసీ కారిడార్ (%)"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "SDF (floor)",
+        "te": "SDF (కింది హద్దు)"
+       },
+       "v": 5.75,
+       "vl": "5.75%"
+      },
+      {
+       "t": {
+        "en": "Repo rate",
+        "te": "రెపో రేటు"
+       },
+       "v": 6.0,
+       "vl": "6.00%"
+      },
+      {
+       "t": {
+        "en": "MSF / Bank Rate (ceiling)",
+        "te": "MSF / బ్యాంక్ రేటు (పై హద్దు)"
+       },
+       "v": 6.25,
+       "vl": "6.25%"
+      }
+     ],
+     "cap": {
+      "en": "Each step is 25 bps. All three went up by 50 bps on 4 December.",
+      "te": "ప్రతి మెట్టు 25 bps. డిసెంబర్ 4న మూడూ 50 bps పెరిగాయి."
+     }
+    },
+    {
+     "type": "flow",
+     "h": {
+      "en": "How a repo hike cools prices",
+      "te": "రెపో పెంపు ధరలను ఎలా తగ్గిస్తుంది"
+     },
+     "items": [
+      {
+       "i": "📈",
+       "t": {
+        "en": "CPI 6.1% in Oct — above 6% limit",
+        "te": "అక్టోబర్ CPI 6.1% — 6% పరిమితి పైన"
+       }
+      },
+      {
+       "i": "🏦",
+       "t": {
+        "en": "RBI: repo 5.50% → 6.00%",
+        "te": "RBI: రెపో 5.50% → 6.00%"
+       }
+      },
+      {
+       "i": "💳",
+       "t": {
+        "en": "Banks raise loan rates",
+        "te": "బ్యాంకులు రుణ వడ్డీ పెంచుతాయి"
+       }
+      },
+      {
+       "i": "🛒",
+       "t": {
+        "en": "Less borrowing and spending",
+        "te": "అప్పు, ఖర్చు తగ్గుతాయి"
+       }
+      },
+      {
+       "i": "📉",
+       "t": {
+        "en": "Demand cools → prices ease (with a lag)",
+        "te": "డిమాండ్ తగ్గి → ధరలు నెమ్మదిగా దిగివస్తాయి"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "Business Standard — RBI's MPC hikes repo rate by 50 bps, raises FY27 projection to 5.3% (4 Dec 2026)",
+     "u": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-gdp-growth-126120400246_1.html"
+    },
+    {
+     "t": "Univest — RBI Policy Highlights December 2026: repo hiked 50 bps to 6% (cross-check of corridor rates and forecasts)",
+     "u": "https://univest.in/blogs/rbi-policy-highlights-december-2026-repo-rate-hike-50-bps-6-percent-gdp-inflation"
+    }
+   ],
+   "mains": {
+    "en": "The RBI has raised the repo rate twice in three months even as GDP growth stays above 7%. Explain how the flexible inflation-targeting framework guides such decisions, and discuss the trade-off between controlling inflation and supporting growth.",
+    "te": "GDP వృద్ధి 7% పైన ఉన్నప్పటికీ RBI మూడు నెలల్లో రెండుసార్లు రెపో రేటు పెంచింది. సౌకర్యవంతమైన ద్రవ్యోల్బణ లక్ష్య విధానం (flexible inflation targeting) ఇలాంటి నిర్ణయాలకు ఎలా మార్గదర్శనం చేస్తుందో వివరించి, ద్రవ్యోల్బణ నియంత్రణ–వృద్ధి మద్దతు మధ్య సమతుల్యతను చర్చించండి."
+   }
+  },
+  {
+   "id": "henna",
+   "kind": "article",
+   "color": "#2f6b2f",
+   "icon": "leaf",
+   "cf": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "src": {
+    "en": "UNESCO · DD News (PIB) · 3–4 Dec 2026",
+    "te": "యునెస్కో · డీడీ న్యూస్ (PIB) · 3–4 డిసెంబర్ 2026"
+   },
+   "tag": {
+    "en": "In the news · GS-I Art & Culture",
+    "te": "వార్తల్లో · GS-I కళలు & సంస్కృతి"
+   },
+   "title": {
+    "en": "Henna (mehndi) joins UNESCO's list — India's 17th intangible heritage element",
+    "te": "గోరింటాకు (మెహందీ)కి యునెస్కో గుర్తింపు — భారత్‌కు 17వ అమూర్త వారసత్వ అంశం"
+   },
+   "line": {
+    "en": "India joined 16 Arab countries in the multinational 'Henna' inscription — approved on 3 December 2026 at Xiamen, China.",
+    "te": "బహుళదేశ 'హెన్నా' జాబితాలో 16 అరబ్ దేశాలతో భారత్ చేరింది — 2026 డిసెంబర్ 3న చైనాలోని షియామెన్‌లో ఆమోదం."
+   },
+   "easy": [
+    {
+     "en": "UNESCO keeps lists of 'intangible' cultural heritage — living traditions such as festivals, songs, dances, crafts and rituals (not buildings). On 3 December 2026, its Intergovernmental Committee, meeting for its 21st session at Xiamen in China, added India to the element 'Henna: rituals, aesthetic and social practices' on the Representative List.",
+     "te": "యునెస్కో 'అమూర్త' (intangible) సాంస్కృతిక వారసత్వ జాబితాలు నిర్వహిస్తుంది — పండుగలు, పాటలు, నృత్యాలు, చేతివృత్తులు, ఆచారాల వంటి సజీవ సంప్రదాయాలు (భవనాలు కావు). 2026 డిసెంబర్ 3న చైనాలోని షియామెన్‌లో జరిగిన 21వ సమావేశంలో దాని అంతర్ ప్రభుత్వ కమిటీ 'Henna: rituals, aesthetic and social practices' అంశంలో భారత్‌ను ప్రతినిధి జాబితాలో చేర్చింది."
+    },
+    {
+     "en": "This was an 'extension': henna was first inscribed in 2024 by 16 Arab States. The extension was led by the UAE, and now 17 countries share it. For India it is the 17th element. Henna paste is made from dried, ground leaves and decorates hands and feet at weddings, festivals and life-cycle rituals — in India it is commonly called mehndi.",
+     "te": "ఇది 'విస్తరణ' (extension): 2024లోనే 16 అరబ్ దేశాలు హెన్నాను జాబితాలో చేర్చాయి. UAE నాయకత్వంలో ఈ విస్తరణ జరిగింది; ఇప్పుడు 17 దేశాలు పంచుకుంటున్నాయి. భారత్‌కు ఇది 17వ అంశం. ఎండబెట్టి పొడి చేసిన ఆకులతో హెన్నా ముద్ద తయారవుతుంది; పెళ్లిళ్లు, పండుగలు, జీవిత సంస్కారాల్లో చేతులు, పాదాలకు అలంకరిస్తారు — భారత్‌లో దీన్ని సాధారణంగా మెహందీ అంటారు."
+    },
+    {
+     "en": "India's delegation was led by Dr Sandhya Purecha, Chairman of the Sangeet Natak Akademi. In Telugu homes the same tradition is 'gorintaku' — a good example of how one living practice links India and the Arab world.",
+     "te": "భారత ప్రతినిధి బృందానికి సంగీత నాటక అకాడమీ చైర్మన్ డా. సంధ్యా పురేచా నాయకత్వం వహించారు. తెలుగు ఇళ్లలో ఇదే సంప్రదాయం 'గోరింటాకు' — ఒకే సజీవ ఆచారం భారత్‌ను, అరబ్ ప్రపంచాన్ని ఎలా కలుపుతుందో చెప్పే మంచి ఉదాహరణ."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Element",
+      "te": "అంశం"
+     },
+     {
+      "en": "Henna: rituals, aesthetic and social practices",
+      "te": "Henna: rituals, aesthetic and social practices (హెన్నా: ఆచారాలు, సౌందర్య, సామాజిక పద్ధతులు)"
+     }
+    ],
+    [
+     {
+      "en": "Decision",
+      "te": "నిర్ణయం"
+     },
+     {
+      "en": "3 Dec 2026 · 21st session of the Intergovernmental Committee · Xiamen, China",
+      "te": "3 డిసెంబర్ 2026 · అంతర్ ప్రభుత్వ కమిటీ 21వ సమావేశం · షియామెన్, చైనా"
+     }
+    ],
+    [
+     {
+      "en": "List",
+      "te": "జాబితా"
+     },
+     {
+      "en": "Representative List of the Intangible Cultural Heritage of Humanity",
+      "te": "మానవాళి అమూర్త సాంస్కృతిక వారసత్వ ప్రతినిధి జాబితా"
+     }
+    ],
+    [
+     {
+      "en": "Type",
+      "te": "రకం"
+     },
+     {
+      "en": "Extension of a 2024 multinational inscription (16 Arab States) — led by the UAE; now 17 countries",
+      "te": "2024 బహుళదేశ జాబితా (16 అరబ్ దేశాలు) విస్తరణ — UAE నాయకత్వం; ఇప్పుడు 17 దేశాలు"
+     }
+    ],
+    [
+     {
+      "en": "India's count",
+      "te": "భారత్ సంఖ్య"
+     },
+     {
+      "en": "17th element",
+      "te": "17వ అంశం"
+     }
+    ],
+    [
+     {
+      "en": "India's delegation",
+      "te": "భారత బృందం"
+     },
+     {
+      "en": "Led by Dr Sandhya Purecha, Chairman, Sangeet Natak Akademi",
+      "te": "నాయకత్వం: డా. సంధ్యా పురేచా, చైర్మన్, సంగీత నాటక అకాడమీ"
+     }
+    ],
+    [
+     {
+      "en": "Session totals",
+      "te": "సమావేశ గణాంకాలు"
+     },
+     {
+      "en": "60 new elements; lists now hold 903 elements from 161 countries",
+      "te": "60 కొత్త అంశాలు; జాబితాల్లో ఇప్పుడు 161 దేశాల 903 అంశాలు"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · India on UNESCO's intangible list",
+     "te": "లింక్ చెయిన్ · యునెస్కో అమూర్త జాబితాలో భారత్"
+    },
+    "l": [
+     {
+      "en": "2008: Vedic chanting, Ramlila, Kutiyattam · 2009: Ramman · 2010: Kalbelia, Chhau, Mudiyettu",
+      "te": "2008: వేద పఠనం, రామ్‌లీలా, కూడియాట్టం · 2009: రమ్మన్ · 2010: కల్బేలియా, ఛౌ, ముడియెట్టు"
+     },
+     {
+      "en": "2012: Buddhist chanting of Ladakh · 2013: Sankirtana of Manipur · 2016: Yoga · 2017: Kumbh Mela",
+      "te": "2012: లద్దాఖ్ బౌద్ధ పఠనం · 2013: మణిపూర్ సంకీర్తన · 2016: యోగా · 2017: కుంభమేళా"
+     },
+     {
+      "en": "2021: Durga Puja in Kolkata · 2023: Garba of Gujarat · 2025: Deepavali (session held at Red Fort, Delhi) · 2026: Henna",
+      "te": "2021: కోల్‌కతా దుర్గాపూజ · 2023: గుజరాత్ గర్బా · 2025: దీపావళి (ఢిల్లీ ఎర్రకోటలో సమావేశం) · 2026: హెన్నా"
+     },
+     {
+      "en": "Nowruz is another multinational element that includes India",
+      "te": "భారత్ భాగమైన మరో బహుళదేశ అంశం నౌరోజ్"
+     },
+     {
+      "en": "Basis: UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage (World Heritage SITES come under the 1972 Convention)",
+      "te": "ఆధారం: యునెస్కో 2003 అమూర్త సాంస్కృతిక వారసత్వ పరిరక్షణ ఒప్పందం (ప్రపంచ వారసత్వ ప్రదేశాలు 1972 ఒప్పందం కింద)"
+     }
+    ]
+   },
+   "trap": {
+    "en": "Henna is NOT India's solo nomination — India was added by extension to a 2024 file of 16 Arab States (led by the UAE). Do not confuse the intangible list (2003 Convention) with World Heritage Sites (1972 Convention). The 2026 session was in Xiamen, China; the 2025 session (Deepavali) was in Delhi.",
+    "te": "హెన్నా భారత్ ఒంటరి నామినేషన్ కాదు — 16 అరబ్ దేశాల 2024 జాబితాకు (UAE నాయకత్వం) విస్తరణగా భారత్ చేరింది. అమూర్త జాబితా (2003 ఒప్పందం)ను ప్రపంచ వారసత్వ ప్రదేశాల (1972 ఒప్పందం)తో కలపవద్దు. 2026 సమావేశం చైనాలోని షియామెన్‌లో; 2025 సమావేశం (దీపావళి) ఢిల్లీలో."
+   },
+   "tip": {
+    "en": "'16 + 1 = 17 twice': 16 Arab States + India = 17 countries share Henna, and Henna is India's 17th element.",
+    "te": "'16 + 1 = 17 రెండుసార్లు': 16 అరబ్ దేశాలు + భారత్ = 17 దేశాలు హెన్నాను పంచుకుంటాయి; హెన్నా భారత్‌కు 17వ అంశం."
+   },
+   "mcq": {
+    "q": {
+     "en": "Consider the following statements about the inscription of 'Henna' on UNESCO's list in December 2026:",
+     "te": "2026 డిసెంబర్‌లో యునెస్కో జాబితాలో 'హెన్నా' చేరికపై కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. It was India's first independent nomination of a beauty practice.",
+      "te": "I. ఇది ఒక సౌందర్య పద్ధతిపై భారత్ వేసిన తొలి స్వతంత్ర నామినేషన్."
+     },
+     {
+      "en": "II. The decision was taken at the 21st session of the Intergovernmental Committee in Xiamen, China.",
+      "te": "II. ఈ నిర్ణయం చైనాలోని షియామెన్‌లో జరిగిన అంతర్ ప్రభుత్వ కమిటీ 21వ సమావేశంలో జరిగింది."
+     },
+     {
+      "en": "III. It was inscribed under the 1972 World Heritage Convention.",
+      "te": "III. దీనిని 1972 ప్రపంచ వారసత్వ ఒప్పందం కింద చేర్చారు."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "II only",
+      "te": "II మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "II and III only",
+      "te": "II, III మాత్రమే"
+     }
+    ],
+    "a": 1,
+    "why": {
+     "en": "Only II is correct. I is wrong: India joined, by extension, a 2024 multinational file of 16 Arab States. III is wrong: intangible heritage comes under the 2003 Convention; 1972 is for World Heritage Sites.",
+     "te": "II మాత్రమే సరైనది. I తప్పు: 16 అరబ్ దేశాల 2024 బహుళదేశ జాబితాలో విస్తరణ ద్వారా భారత్ చేరింది. III తప్పు: అమూర్త వారసత్వం 2003 ఒప్పందం కింద; 1972 ప్రపంచ వారసత్వ ప్రదేశాల కోసం."
+    }
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "Who shares the Henna element (17 countries)",
+      "te": "హెన్నా అంశాన్ని పంచుకునే దేశాలు (17)"
+     },
+     "view": "world",
+     "ctry": [
+      "Algeria",
+      "Egypt",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Mauritania",
+      "Morocco",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "Palestine",
+      "Sudan",
+      "Tunisia",
+      "United Arab Emirates",
+      "Yemen"
+     ],
+     "hlc": "#2f6b2f",
+     "pts": [
+      {
+       "ll": [
+        24.47,
+        54.37
+       ],
+       "t": {
+        "en": "UAE (led)",
+        "te": "UAE (నాయకత్వం)"
+       },
+       "a": "l"
+      },
+      {
+       "ll": [
+        28.61,
+        77.21
+       ],
+       "t": {
+        "en": "India",
+        "te": "భారత్"
+       }
+      },
+      {
+       "ll": [
+        34.02,
+        -6.84
+       ],
+       "t": {
+        "en": "Morocco",
+        "te": "మొరాకో"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Coloured = the 16 Arab States of the 2024 file (Bahrain is too small to show) + India. Official boundary of India shown.",
+      "te": "రంగు = 2024 జాబితాలోని 16 అరబ్ దేశాలు (బహ్రెయిన్ చాలా చిన్నది, కనిపించదు) + భారత్. భారత అధికారిక సరిహద్దు చూపించాం."
+     },
+     "src": "cards/2026-12-05/map-henna-1-{m}.svg"
+    },
+    {
+     "type": "dots",
+     "h": {
+      "en": "17 countries in one element",
+      "te": "ఒకే అంశంలో 17 దేశాలు"
+     },
+     "groups": [
+      {
+       "n": 16,
+       "color": "#a86b00",
+       "t": {
+        "en": "Arab States (2024 inscription)",
+        "te": "అరబ్ దేశాలు (2024 జాబితా)"
+       }
+      },
+      {
+       "n": 1,
+       "color": "#2f6b2f",
+       "t": {
+        "en": "India (added 2026)",
+        "te": "భారత్ (2026లో చేరిక)"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "UNESCO — Henna is now India's 17th element on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity (4 Dec 2026)",
+     "u": "https://www.unesco.org/en/articles/henna-now-indias-17th-element-unescos-representative-list-intangible-cultural-heritage-humanity"
+    },
+    {
+     "t": "DD News — UNESCO recognises henna as intangible cultural heritage; India's tally rises to 17 (4 Dec 2026)",
+     "u": "https://ddnews.gov.in/en/henna-inscription-on-unesco-heritage-list-takes-indias-intangible-cultural-heritage-count-to-17/"
+    },
+    {
+     "t": "OdishaBytes — India's intangible cultural heritage count now 17; know the others (4 Dec 2026)",
+     "u": "https://odishabytes.com/unesco-recognition-for-henna-indias-intangible-cultural-heritage-count-now-17-know-the-others/"
+    },
+    {
+     "t": "Next IAS — Headlines of the Day, 04 Dec 2026 (The Hindu: Henna makes it to UNESCO list)",
+     "u": "https://nextias.com/ca/headlines-of-the-day/04-12-2026/90158"
+    }
+   ],
+   "mains": {
+    "en": "Multinational nominations to UNESCO's intangible heritage lists are becoming common. With the example of Henna, discuss how shared living traditions can serve as a tool of India's cultural diplomacy.",
+    "te": "యునెస్కో అమూర్త వారసత్వ జాబితాలకు బహుళదేశ నామినేషన్లు పెరుగుతున్నాయి. హెన్నా ఉదాహరణతో, పంచుకునే సజీవ సంప్రదాయాలు భారత సాంస్కృతిక దౌత్యానికి ఎలా ఉపకరిస్తాయో చర్చించండి."
+   }
+  },
+  {
+   "id": "elnino",
+   "kind": "article",
+   "color": "#9b2c2c",
+   "icon": "unsc",
+   "cf": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "src": {
+    "en": "Al Jazeera (AFP/Reuters) on WMO update · 3 Dec 2026",
+    "te": "WMO తాజా నివేదికపై అల్ జజీరా (AFP/రాయిటర్స్) · 3 డిసెంబర్ 2026"
+   },
+   "tag": {
+    "en": "In the news · GS-I Geography · Climate",
+    "te": "వార్తల్లో · GS-I భూగోళశాస్త్రం · వాతావరణం"
+   },
+   "title": {
+    "en": "WMO: the strongest El Niño since 1950 will last at least till March 2027",
+    "te": "WMO: 1950 తర్వాత అత్యంత బలమైన ఎల్ నినో — కనీసం 2027 మార్చి వరకు కొనసాగుతుంది"
+   },
+   "line": {
+    "en": "A 'very strong' El Niño peaks in December–January; it can push up temperatures, upset rainfall and — through food prices — even affect RBI's decisions.",
+    "te": "'చాలా బలమైన' ఎల్ నినో డిసెంబర్–జనవరిలో గరిష్ఠ స్థాయికి చేరుతుంది; ఉష్ణోగ్రతలు పెంచి, వర్షపాతాన్ని దెబ్బతీసి — ఆహార ధరల ద్వారా RBI నిర్ణయాలపైనా ప్రభావం చూపగలదు."
+   },
+   "easy": [
+    {
+     "en": "El Niño is the unusual warming of the surface waters of the central and eastern tropical Pacific Ocean. It changes winds and rainfall across the world. It occurs typically every two to seven years and lasts about nine to 12 months. Its opposite, La Niña, brings cooler temperatures.",
+     "te": "మధ్య, తూర్పు ఉష్ణమండల పసిఫిక్ మహాసముద్ర ఉపరితల జలాలు అసాధారణంగా వేడెక్కడమే ఎల్ నినో. ఇది ప్రపంచమంతా గాలులు, వర్షపాతాన్ని మారుస్తుంది. సాధారణంగా 2 నుంచి 7 ఏళ్లకోసారి వచ్చి 9–12 నెలలు ఉంటుంది. దీనికి వ్యతిరేకమైన లా నినా చల్లని ఉష్ణోగ్రతలు తెస్తుంది."
+    },
+    {
+     "en": "On 3 December 2026 the World Meteorological Organization (WMO) said the 2026/27 El Niño is the strongest since modern datasets began in 1950 — 'very strong', the top class. It will peak in December–January. The chance that El Niño conditions continue is near 100% through March, 90% through April and 80% through May 2027.",
+     "te": "2026 డిసెంబర్ 3న ప్రపంచ వాతావరణ సంస్థ (WMO) 2026/27 ఎల్ నినో ఆధునిక గణాంకాలు మొదలైన 1950 తర్వాత అత్యంత బలమైనదని ప్రకటించింది — 'చాలా బలమైన' (very strong), అత్యున్నత వర్గం. డిసెంబర్–జనవరిలో గరిష్ఠ స్థాయికి చేరుతుంది. ఎల్ నినో పరిస్థితులు కొనసాగే అవకాశం మార్చి వరకు దాదాపు 100%, ఏప్రిల్ వరకు 90%, 2027 మే వరకు 80%."
+    },
+    {
+     "en": "Why it matters: 2026 is on track to be one of the hottest years on record and El Niño is expected to make 2027 even warmer (the last El Niño made 2023 the second-hottest and 2024 the hottest year). For India, El Niño years are often linked with a weak monsoon — that is why RBI, on 4 December, listed an extended El Niño as a risk to food prices and inflation.",
+     "te": "ఎందుకు ముఖ్యం: 2026 అత్యంత వేడి సంవత్సరాల్లో ఒకటిగా నిలిచే దిశలో ఉంది; ఎల్ నినో వల్ల 2027 ఇంకా వేడిగా ఉంటుందని అంచనా (గత ఎల్ నినోతో 2023 రెండో అత్యంత వేడి సంవత్సరం, 2024 అత్యంత వేడి సంవత్సరం అయ్యాయి). భారత్‌లో ఎల్ నినో సంవత్సరాలు తరచూ బలహీన రుతుపవనాలతో ముడిపడి ఉంటాయి — అందుకే డిసెంబర్ 4న RBI ఎక్కువ కాలం కొనసాగే ఎల్ నినోను ఆహార ధరలు, ద్రవ్యోల్బణానికి ముప్పుగా పేర్కొంది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Announced by",
+      "te": "ప్రకటించింది"
+     },
+     {
+      "en": "World Meteorological Organization (WMO), 3 Dec 2026",
+      "te": "ప్రపంచ వాతావరణ సంస్థ (WMO), 3 డిసెంబర్ 2026"
+     }
+    ],
+    [
+     {
+      "en": "Strength",
+      "te": "బలం"
+     },
+     {
+      "en": "Strongest since modern datasets began in 1950 — 'very strong' (highest WMO class)",
+      "te": "1950లో ఆధునిక గణాంకాలు మొదలైన తర్వాత అత్యంత బలమైనది — 'చాలా బలమైన' (WMO అత్యున్నత వర్గం)"
+     }
+    ],
+    [
+     {
+      "en": "Peak",
+      "te": "గరిష్ఠ దశ"
+     },
+     {
+      "en": "December 2026 – January 2027",
+      "te": "డిసెంబర్ 2026 – జనవరి 2027"
+     }
+    ],
+    [
+     {
+      "en": "Chance it continues",
+      "te": "కొనసాగే అవకాశం"
+     },
+     {
+      "en": "Near 100% through March · 90% through April · 80% through May 2027",
+      "te": "మార్చి వరకు దాదాపు 100% · ఏప్రిల్ వరకు 90% · 2027 మే వరకు 80%"
+     }
+    ],
+    [
+     {
+      "en": "Frequency",
+      "te": "తరచుదనం"
+     },
+     {
+      "en": "Every 2–7 years; lasts about 9–12 months",
+      "te": "2–7 ఏళ్లకోసారి; సుమారు 9–12 నెలలు"
+     }
+    ],
+    [
+     {
+      "en": "Temperature",
+      "te": "ఉష్ణోగ్రత"
+     },
+     {
+      "en": "2026 among the hottest on record; 2027 expected to be warmer",
+      "te": "2026 అత్యంత వేడి సంవత్సరాల్లో ఒకటి; 2027 ఇంకా వేడిగా ఉండే అవకాశం"
+     }
+    ],
+    [
+     {
+      "en": "WMO chief",
+      "te": "WMO అధిపతి"
+     },
+     {
+      "en": "Secretary-General Celeste Saulo",
+      "te": "సెక్రటరీ జనరల్ సెలెస్టే సౌలో"
+     }
+    ]
+   ],
+   "chain": {
+    "h": {
+     "en": "Link chain · Static geography",
+     "te": "లింక్ చెయిన్ · స్థిర భూగోళశాస్త్రం"
+    },
+    "l": [
+     {
+      "en": "Name: Spanish for 'the boy (Christ child)' — Peruvian fishermen noticed warm water near Christmas",
+      "te": "పేరు: స్పానిష్‌లో 'బాలుడు (బాల యేసు)' — క్రిస్మస్ సమయంలో వెచ్చని నీటిని పెరూ జాలర్లు గమనించారు"
+     },
+     {
+      "en": "Normal year: trade winds push warm water west (towards Indonesia–Australia); El Niño: trade winds weaken, warm water shifts east (towards Peru)",
+      "te": "సాధారణ సంవత్సరం: వ్యాపార పవనాలు వెచ్చని నీటిని పశ్చిమానికి (ఇండోనేషియా–ఆస్ట్రేలియా) నెడతాయి; ఎల్ నినో: వ్యాపార పవనాలు బలహీనపడి వెచ్చని నీరు తూర్పుకు (పెరూ) జరుగుతుంది"
+     },
+     {
+      "en": "ENSO = El Niño–Southern Oscillation; the Indian Ocean Dipole (IOD) can soften or worsen its effect on India's monsoon",
+      "te": "ENSO = ఎల్ నినో–దక్షిణ డోలనం; హిందూ మహాసముద్ర డైపోల్ (IOD) భారత రుతుపవనాలపై దీని ప్రభావాన్ని తగ్గించగలదు లేదా పెంచగలదు"
+     },
+     {
+      "en": "WMO: UN specialised agency, HQ Geneva; World Meteorological Day = 23 March",
+      "te": "WMO: ఐరాస ప్రత్యేక సంస్థ, ప్రధాన కార్యాలయం జెనీవా; ప్రపంచ వాతావరణ దినం = మార్చి 23"
+     }
+    ]
+   },
+   "trap": {
+    "en": "El Niño = WARMING of the central/eastern Pacific (not the Indian Ocean); La Niña = cooling. El Niño usually WEAKENS India's monsoon — but not every El Niño year is a drought year, because the IOD also matters. The WMO is the UN weather body; the IMD is India's.",
+    "te": "ఎల్ నినో = మధ్య/తూర్పు పసిఫిక్ వేడెక్కడం (హిందూ మహాసముద్రం కాదు); లా నినా = చల్లబడటం. ఎల్ నినో సాధారణంగా భారత రుతుపవనాలను బలహీనపరుస్తుంది — కానీ ప్రతి ఎల్ నినో సంవత్సరం కరవు కాదు, ఎందుకంటే IOD కూడా ప్రభావం చూపుతుంది. WMO ఐరాస వాతావరణ సంస్థ; IMD భారత సంస్థ."
+   },
+   "tip": {
+    "en": "'Niño = boy = hot-headed (warm Pacific); Niña = girl = cool.' Odds ladder 100 → 90 → 80 for March → April → May.",
+    "te": "'నినో = అబ్బాయి = వేడి (వెచ్చని పసిఫిక్); నినా = అమ్మాయి = చల్లదనం.' అవకాశాల నిచ్చెన 100 → 90 → 80 = మార్చి → ఏప్రిల్ → మే."
+   },
+   "mcq": {
+    "q": {
+     "en": "With reference to the El Niño update issued by the WMO in December 2026, consider the following statements:",
+     "te": "2026 డిసెంబర్‌లో WMO విడుదల చేసిన ఎల్ నినో తాజా నివేదికకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+    },
+    "st": [
+     {
+      "en": "I. The 2026/27 El Niño is the strongest since modern datasets began in 1950.",
+      "te": "I. 1950లో ఆధునిక గణాంకాలు మొదలైన తర్వాత 2026/27 ఎల్ నినో అత్యంత బలమైనది."
+     },
+     {
+      "en": "II. It is expected to peak in June–July 2027, during India's monsoon.",
+      "te": "II. ఇది 2027 జూన్–జులైలో, భారత రుతుపవనాల సమయంలో గరిష్ఠ స్థాయికి చేరుతుందని అంచనా."
+     },
+     {
+      "en": "III. El Niño refers to the abnormal warming of the central and eastern tropical Pacific.",
+      "te": "III. మధ్య, తూర్పు ఉష్ణమండల పసిఫిక్ అసాధారణంగా వేడెక్కడాన్ని ఎల్ నినో అంటారు."
+     }
+    ],
+    "o": [
+     {
+      "en": "I only",
+      "te": "I మాత్రమే"
+     },
+     {
+      "en": "II only",
+      "te": "II మాత్రమే"
+     },
+     {
+      "en": "I and III only",
+      "te": "I, III మాత్రమే"
+     },
+     {
+      "en": "I, II and III",
+      "te": "I, II, III"
+     }
+    ],
+    "a": 2,
+    "why": {
+     "en": "I and III are correct. II is wrong: the WMO expects the peak in December–January; conditions are likely to last till about March–May 2027.",
+     "te": "I, III సరైనవి. II తప్పు: డిసెంబర్–జనవరిలో గరిష్ఠ దశ అని WMO అంచనా; పరిస్థితులు 2027 మార్చి–మే వరకు కొనసాగే అవకాశం."
+    }
+   },
+   "pics": [
+    {
+     "type": "compare",
+     "h": {
+      "en": "El Niño vs La Niña",
+      "te": "ఎల్ నినో vs లా నినా"
+     },
+     "a": {
+      "h": {
+       "en": "El Niño (now)",
+       "te": "ఎల్ నినో (ఇప్పుడు)"
+      },
+      "l": [
+       {
+        "en": "Central & east Pacific WARMS",
+        "te": "మధ్య, తూర్పు పసిఫిక్ వేడెక్కుతుంది"
+       },
+       {
+        "en": "Trade winds weaken",
+        "te": "వ్యాపార పవనాలు బలహీనం"
+       },
+       {
+        "en": "Warmer world years (2023, 2024)",
+        "te": "ప్రపంచ ఉష్ణోగ్రతలు పెరుగుతాయి (2023, 2024)"
+       },
+       {
+        "en": "India: often a weaker monsoon",
+        "te": "భారత్: తరచూ బలహీన రుతుపవనాలు"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "La Niña (opposite)",
+       "te": "లా నినా (వ్యతిరేకం)"
+      },
+      "l": [
+       {
+        "en": "Central & east Pacific COOLS",
+        "te": "మధ్య, తూర్పు పసిఫిక్ చల్లబడుతుంది"
+       },
+       {
+        "en": "Trade winds strengthen",
+        "te": "వ్యాపార పవనాలు బలపడతాయి"
+       },
+       {
+        "en": "Cooler temperatures",
+        "te": "చల్లని ఉష్ణోగ్రతలు"
+       },
+       {
+        "en": "India: usually a good monsoon",
+        "te": "భారత్: సాధారణంగా మంచి రుతుపవనాలు"
+       }
+      ]
+     }
+    },
+    {
+     "type": "flow",
+     "h": {
+      "en": "From the Pacific to your plate",
+      "te": "పసిఫిక్ నుంచి మీ కంచం వరకు"
+     },
+     "items": [
+      {
+       "i": "🌊",
+       "t": {
+        "en": "Pacific warms — 'very strong' El Niño",
+        "te": "పసిఫిక్ వేడెక్కింది — 'చాలా బలమైన' ఎల్ నినో"
+       }
+      },
+      {
+       "i": "🌬️",
+       "t": {
+        "en": "Winds and rain belts shift",
+        "te": "గాలులు, వర్ష పట్టీలు మారతాయి"
+       }
+      },
+      {
+       "i": "🌡️",
+       "t": {
+        "en": "Hotter years; risk to rainfall",
+        "te": "మరింత వేడి; వర్షాలకు ముప్పు"
+       }
+      },
+      {
+       "i": "🌾",
+       "t": {
+        "en": "Crops and food prices at risk",
+        "te": "పంటలు, ఆహార ధరలకు ముప్పు"
+       }
+      },
+      {
+       "i": "🏦",
+       "t": {
+        "en": "RBI watches it as an inflation risk",
+        "te": "ద్రవ్యోల్బణ ముప్పుగా RBI పరిశీలన"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "Al Jazeera (AFP/Reuters) — 'Strongest El Nino on record' to peak in December-January, UN warns (3 Dec 2026)",
+     "u": "https://aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns"
+    },
+    {
+     "t": "Business Standard — RBI's MPC hikes repo rate by 50 bps (El Niño listed as an upside inflation risk), 4 Dec 2026",
+     "u": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-gdp-growth-126120400246_1.html"
+    },
+    {
+     "t": "Next IAS — Headlines of the Day, 04 Dec 2026 (The Hindu: UN weather agency forecasts El Nino to last through next March)",
+     "u": "https://nextias.com/ca/headlines-of-the-day/04-12-2026/90158"
+    }
+   ],
+   "mains": {
+    "en": "A very strong El Niño is expected to last into 2027. Explain the mechanism of El Niño and assess its likely impact on Indian agriculture, food inflation and water security, with special reference to rain-fed regions such as Rayalaseema.",
+    "te": "చాలా బలమైన ఎల్ నినో 2027 వరకు కొనసాగుతుందని అంచనా. ఎల్ నినో యంత్రాంగాన్ని వివరించి, భారత వ్యవసాయం, ఆహార ద్రవ్యోల్బణం, నీటి భద్రతపై — ముఖ్యంగా రాయలసీమ వంటి వర్షాధార ప్రాంతాలపై — దాని ప్రభావాన్ని అంచనా వేయండి."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "topic": "soilday",
+   "q": {
+    "en": "Consider the following statements about soil compaction, the World Soil Day 2026 theme:",
+    "te": "2026 ప్రపంచ నేల దినోత్సవ థీమ్ అయిన నేల గట్టిపడటంపై కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. It restricts root growth and reduces the air, water and nutrients available to crops.",
+     "te": "I. ఇది వేర్ల పెరుగుదలను అడ్డుకుని, పంటకు అందే గాలి, నీరు, పోషకాలను తగ్గిస్తుంది."
+    },
+    {
+     "en": "II. Working on very wet soil and repeated passes of machinery increase the risk.",
+     "te": "II. బాగా తడిగా ఉన్న నేలలో పని, యంత్రాల పదేపదే రాకపోకలు ఈ ముప్పును పెంచుతాయి."
+    },
+    {
+     "en": "III. It means the washing away of topsoil by rain and wind.",
+     "te": "III. వర్షం, గాలితో పై మట్టి కొట్టుకుపోవడమే దీని అర్థం."
+    },
+    {
+     "en": "IV. FAO calls it a preventable threat.",
+     "te": "IV. FAO దీన్ని నివారించదగిన ముప్పుగా పేర్కొంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV",
+     "te": "II, III, IV"
+    },
+    {
+     "en": "I, II, III and IV",
+     "te": "I, II, III, IV"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "I, II and IV are correct. III describes soil EROSION (2019 theme), not compaction, which is soil being pressed down.",
+    "te": "I, II, IV సరైనవి. III నేల కోత (2019 థీమ్)ను వివరిస్తుంది; గట్టిపడటం అంటే నేల ఒత్తుకుపోవడం."
+   }
+  },
+  {
+   "topic": "soilday",
+   "q": {
+    "en": "Arrange the following events related to World Soil Day in chronological order:",
+    "te": "ప్రపంచ నేల దినోత్సవానికి సంబంధించిన కింది ఘటనలను కాలక్రమంలో అమర్చండి:"
+   },
+   "st": [
+    {
+     "en": "I. UNGA designates 5 December 2014 as the first official World Soil Day",
+     "te": "I. ఐరాస సాధారణ సభ 2014 డిసెంబర్ 5ను తొలి అధికారిక దినంగా ప్రకటన"
+    },
+    {
+     "en": "II. IUSS recommends an international day for soil",
+     "te": "II. నేల కోసం అంతర్జాతీయ దినాన్ని IUSS సిఫార్సు"
+    },
+    {
+     "en": "III. FAO sets up the Global Soil Partnership",
+     "te": "III. FAO గ్లోబల్ సాయిల్ పార్ట్‌నర్‌షిప్ ఏర్పాటు"
+    },
+    {
+     "en": "IV. FAO Conference unanimously endorses the day",
+     "te": "IV. FAO సదస్సు ఏకగ్రీవ ఆమోదం"
+    }
+   ],
+   "o": [
+    {
+     "en": "II – III – IV – I",
+     "te": "II – III – IV – I"
+    },
+    {
+     "en": "III – II – IV – I",
+     "te": "III – II – IV – I"
+    },
+    {
+     "en": "II – IV – III – I",
+     "te": "II – IV – III – I"
+    },
+    {
+     "en": "II – III – I – IV",
+     "te": "II – III – I – IV"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "II (IUSS, 2002) → III (GSP, 2012) → IV (FAO Conference, June 2013) → I (UNGA, December 2013). Trap: GSP came before the FAO endorsement; the UNGA step was last.",
+    "te": "II (IUSS, 2002) → III (GSP, 2012) → IV (FAO సదస్సు, జూన్ 2013) → I (ఐరాస, డిసెంబర్ 2013). ఉచ్చు: FAO ఆమోదానికి ముందే GSP ఏర్పడింది; ఐరాస అడుగు చివరిది."
+   }
+  },
+  {
+   "topic": "aurobindo",
+   "q": {
+    "en": "Which of the following statements about Sri Aurobindo is/are INCORRECT?",
+    "te": "శ్రీ అరబిందోకు సంబంధించి కింది వాటిలో తప్పు వాక్యం/వాక్యాలు ఏవి?"
+   },
+   "st": [
+    {
+     "en": "I. He wrote the song 'Vande Mataram' and named his newspaper after it.",
+     "te": "I. 'వందేమాతరం' గీతాన్ని ఆయనే రాసి, తన పత్రికకు అదే పేరు పెట్టారు."
+    },
+    {
+     "en": "II. He passed the ICS examination but was disqualified.",
+     "te": "II. ICS పరీక్ష పాసైనా ఆయన అనర్హులయ్యారు."
+    },
+    {
+     "en": "III. He was born on 15 August 1872 in Calcutta.",
+     "te": "III. ఆయన 1872 ఆగస్టు 15న కలకత్తాలో జన్మించారు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "II only",
+     "te": "II మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Only I is incorrect: the song is from Bankim Chandra's Anandamath; Aurobindo's English paper 'Bande Mataram' (1905) only used the name. II and III are correct.",
+    "te": "I మాత్రమే తప్పు: గీతం బంకించంద్రుడి 'ఆనందమఠ్' నుంచి; అరబిందో ఆంగ్ల పత్రిక 'బందే మాతరం' (1905) పేరు మాత్రమే తీసుకుంది. II, III సరైనవి."
+   }
+  },
+  {
+   "topic": "aurobindo",
+   "q": {
+    "en": "Match List-I (year) with List-II (event in Sri Aurobindo's life):",
+    "te": "జాబితా-I (సంవత్సరం)ను జాబితా-II (అరబిందో జీవిత ఘటన)తో జతపరచండి:"
+   },
+   "st": [
+    {
+     "en": "List-I: A. 1905   B. 1908   C. 1914   D. 1926",
+     "te": "జాబితా-I: A. 1905   B. 1908   C. 1914   D. 1926"
+    },
+    {
+     "en": "List-II: 1. Journal 'Arya'   2. Ashram with the Mother   3. 'Bande Mataram' newspaper   4. Alipore Bomb Case",
+     "te": "జాబితా-II: 1. 'ఆర్య' పత్రిక   2. మదర్‌తో ఆశ్రమం   3. 'బందే మాతరం' పత్రిక   4. అలీపూర్ బాంబు కేసు"
+    }
+   ],
+   "o": [
+    {
+     "en": "A-4, B-3, C-1, D-2",
+     "te": "A-4, B-3, C-1, D-2"
+    },
+    {
+     "en": "A-3, B-4, C-2, D-1",
+     "te": "A-3, B-4, C-2, D-1"
+    },
+    {
+     "en": "A-1, B-4, C-3, D-2",
+     "te": "A-1, B-4, C-3, D-2"
+    },
+    {
+     "en": "A-3, B-4, C-1, D-2",
+     "te": "A-3, B-4, C-1, D-2"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "1905 Bande Mataram paper → 1908 Alipore Bomb Case → 1914 Arya → 1926 Ashram. Option (b) swaps Arya and the Ashram — the usual trap.",
+    "te": "1905 బందే మాతరం పత్రిక → 1908 అలీపూర్ బాంబు కేసు → 1914 ఆర్య → 1926 ఆశ్రమం. (b) ఆర్య, ఆశ్రమాన్ని తారుమారు చేసింది — సాధారణ ఉచ్చు."
+   }
+  },
+  {
+   "topic": "rbihike",
+   "q": {
+    "en": "Consider the following statements about the RBI policy of 4 December 2026:",
+    "te": "2026 డిసెంబర్ 4 RBI పాలసీపై కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. Headline CPI inflation of 6.1% in October breached the upper tolerance limit of the inflation target.",
+     "te": "I. అక్టోబర్‌లో 6.1% CPI ద్రవ్యోల్బణం లక్ష్యపు గరిష్ఠ సహన పరిమితిని దాటింది."
+    },
+    {
+     "en": "II. RBI cut its GDP growth forecast for 2026-27 because of the rate hike.",
+     "te": "II. రేటు పెంపు కారణంగా 2026-27 GDP వృద్ధి అంచనాను RBI తగ్గించింది."
+    },
+    {
+     "en": "III. This was the second consecutive hike, taking the cumulative increase in this cycle to 75 bps.",
+     "te": "III. ఇది వరుసగా రెండో పెంపు; ఈ దఫాలో మొత్తం పెంపు 75 bps."
+    },
+    {
+     "en": "IV. The MPC changed its stance from 'calibrated tightening' to 'neutral'.",
+     "te": "IV. MPC తన వైఖరిని 'క్యాలిబ్రేటెడ్ టైటనింగ్' నుంచి 'తటస్థం'కి మార్చింది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I, II and III only",
+     "te": "I, II, III మాత్రమే"
+    },
+    {
+     "en": "III and IV only",
+     "te": "III, IV మాత్రమే"
+    },
+    {
+     "en": "I, III and IV only",
+     "te": "I, III, IV మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "I and III are correct. II is wrong: RBI RAISED the 2026-27 GDP forecast to 7.5% (from 7.1%). IV is wrong: the stance stayed 'calibrated tightening'; only Ram Singh preferred neutral.",
+    "te": "I, III సరైనవి. II తప్పు: 2026-27 GDP అంచనాను RBI 7.1% నుంచి 7.5%కి పెంచింది. IV తప్పు: వైఖరి 'క్యాలిబ్రేటెడ్ టైటనింగ్' గానే ఉంది; రామ్ సింగ్ ఒక్కరే తటస్థం కోరారు."
+   }
+  },
+  {
+   "topic": "rbihike",
+   "q": {
+    "en": "A bank needs money overnight after the inter-bank market has dried up, and it has already used its normal repo window. Consider the following statements:",
+    "te": "ఇంటర్‌బ్యాంక్ మార్కెట్‌లో నిధులు దొరక్క, సాధారణ రెపో విండో కూడా వాడేసిన బ్యాంకుకు రాత్రికి రాత్రే డబ్బు కావాలి. కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. It can borrow from RBI under the Marginal Standing Facility at 6.25%.",
+     "te": "I. మార్జినల్ స్టాండింగ్ ఫెసిలిటీ కింద 6.25%కు RBI నుంచి అప్పు తీసుకోవచ్చు."
+    },
+    {
+     "en": "II. It can borrow under the Standing Deposit Facility at 5.75%.",
+     "te": "II. స్టాండింగ్ డిపాజిట్ ఫెసిలిటీ కింద 5.75%కు అప్పు తీసుకోవచ్చు."
+    },
+    {
+     "en": "III. A bank with surplus money can park it with RBI under the SDF and earn 5.75%.",
+     "te": "III. మిగులు నిధులున్న బ్యాంకు SDF కింద RBI వద్ద ఉంచి 5.75% పొందవచ్చు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "II only",
+     "te": "II మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "I and III are correct. II is wrong: the SDF is for DEPOSITING surplus funds with RBI (the floor), not for borrowing. MSF (6.25%) is the emergency borrowing window (the ceiling).",
+    "te": "I, III సరైనవి. II తప్పు: SDF మిగులు నిధులను RBI వద్ద జమ చేయడానికి (కింది హద్దు), అప్పు కోసం కాదు. అత్యవసర అప్పు కిటికీ MSF (6.25%) — పై హద్దు."
+   }
+  },
+  {
+   "topic": "henna",
+   "q": {
+    "en": "Consider the following pairs (element — year of UNESCO inscription for India):",
+    "te": "కింది జతలను పరిశీలించండి (అంశం — భారత్‌కు యునెస్కో గుర్తింపు సంవత్సరం):"
+   },
+   "st": [
+    {
+     "en": "I. Kumbh Mela — 2017",
+     "te": "I. కుంభమేళా — 2017"
+    },
+    {
+     "en": "II. Garba of Gujarat — 2021",
+     "te": "II. గుజరాత్ గర్బా — 2021"
+    },
+    {
+     "en": "III. Yoga — 2016",
+     "te": "III. యోగా — 2016"
+    },
+    {
+     "en": "IV. Henna — 2026",
+     "te": "IV. హెన్నా — 2026"
+    }
+   ],
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "I, III and IV only",
+     "te": "I, III, IV మాత్రమే"
+    },
+    {
+     "en": "II, III and IV",
+     "te": "II, III, IV"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "I, III and IV are correctly matched. II is wrong: Garba was inscribed in 2023; 2021 was Durga Puja in Kolkata.",
+    "te": "I, III, IV సరిగా జతయ్యాయి. II తప్పు: గర్బా 2023లో; 2021లో కోల్‌కతా దుర్గాపూజ."
+   }
+  },
+  {
+   "topic": "henna",
+   "q": {
+    "en": "With reference to the Henna inscription of December 2026, consider the following statements:",
+    "te": "2026 డిసెంబర్ హెన్నా చేరికకు సంబంధించి కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. The extension was led by the United Arab Emirates.",
+     "te": "I. ఈ విస్తరణకు యునైటెడ్ అరబ్ ఎమిరేట్స్ నాయకత్వం వహించింది."
+    },
+    {
+     "en": "II. After India's inclusion, 17 States Parties share the element.",
+     "te": "II. భారత్ చేరిక తర్వాత 17 దేశాలు ఈ అంశాన్ని పంచుకుంటున్నాయి."
+    },
+    {
+     "en": "III. India's delegation was led by the Chairman of the Sahitya Akademi.",
+     "te": "III. భారత ప్రతినిధి బృందానికి సాహిత్య అకాడమీ చైర్మన్ నాయకత్వం వహించారు."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "I and II are correct. III is wrong: the delegation was led by Dr Sandhya Purecha, Chairman of the Sangeet Natak Akademi (the body for performing arts), not the Sahitya Akademi.",
+    "te": "I, II సరైనవి. III తప్పు: బృందానికి సంగీత నాటక అకాడమీ చైర్మన్ డా. సంధ్యా పురేచా నాయకత్వం వహించారు — సాహిత్య అకాడమీ కాదు."
+   }
+  },
+  {
+   "topic": "elnino",
+   "q": {
+    "en": "Consider the following statements about El Niño:",
+    "te": "ఎల్ నినోపై కింది వాక్యాలను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "I. During El Niño the trade winds weaken and warm water shifts towards the eastern Pacific.",
+     "te": "I. ఎల్ నినో సమయంలో వ్యాపార పవనాలు బలహీనపడి వెచ్చని నీరు తూర్పు పసిఫిక్ వైపు జరుగుతుంది."
+    },
+    {
+     "en": "II. El Niño typically occurs every two to seven years.",
+     "te": "II. ఎల్ నినో సాధారణంగా 2–7 ఏళ్లకోసారి వస్తుంది."
+    },
+    {
+     "en": "III. El Niño is a warming of the western Indian Ocean.",
+     "te": "III. ఎల్ నినో పశ్చిమ హిందూ మహాసముద్రం వేడెక్కడం."
+    },
+    {
+     "en": "IV. Every El Niño year necessarily causes a drought in India.",
+     "te": "IV. ప్రతి ఎల్ నినో సంవత్సరం భారత్‌లో తప్పనిసరిగా కరవు తెస్తుంది."
+    }
+   ],
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "I and II are correct. III is wrong: El Niño is a warming of the central and eastern tropical PACIFIC. IV is wrong: El Niño often weakens the monsoon, but the Indian Ocean Dipole can offset it, so drought is not certain.",
+    "te": "I, II సరైనవి. III తప్పు: ఎల్ నినో మధ్య, తూర్పు ఉష్ణమండల పసిఫిక్ వేడెక్కడం. IV తప్పు: ఎల్ నినో తరచూ రుతుపవనాలను బలహీనపరుస్తుంది, కానీ IOD దాన్ని భర్తీ చేయగలదు; కరవు ఖాయం కాదు."
+   }
+  },
+  {
+   "topic": "elnino",
+   "q": {
+    "en": "Consider the following Assertion (A) and Reason (R):",
+    "te": "కింది నిశ్చితం (A), కారణం (R)లను పరిశీలించండి:"
+   },
+   "st": [
+    {
+     "en": "A: In its December 2026 policy, the RBI listed a possibly extended El Niño as an upside risk to inflation.",
+     "te": "A: 2026 డిసెంబర్ పాలసీలో ఎక్కువ కాలం కొనసాగే ఎల్ నినోను RBI ద్రవ్యోల్బణ పెరుగుదల ముప్పుగా పేర్కొంది."
+    },
+    {
+     "en": "R: El Niño years are often linked with weaker monsoon rainfall in India, which can hurt crops and raise food prices.",
+     "te": "R: ఎల్ నినో సంవత్సరాల్లో భారత్‌లో తరచూ వర్షాలు బలహీనపడి, పంటలు దెబ్బతిని ఆహార ధరలు పెరగవచ్చు."
+    }
+   ],
+   "o": [
+    {
+     "en": "Both A and R are true, and R is the correct explanation of A",
+     "te": "A, R రెండూ నిజం; A కు R సరైన వివరణ"
+    },
+    {
+     "en": "Both A and R are true, but R is not the correct explanation of A",
+     "te": "A, R రెండూ నిజం; కానీ A కు R సరైన వివరణ కాదు"
+    },
+    {
+     "en": "A is true, but R is false",
+     "te": "A నిజం, R తప్పు"
+    },
+    {
+     "en": "A is false, but R is true",
+     "te": "A తప్పు, R నిజం"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Both are true and R explains A: a weak monsoon hurts crops, food prices rise, and food is a big part of CPI — so RBI treats El Niño as an inflation risk. Trap: El Niño is a Pacific event, yet it still affects Indian prices.",
+    "te": "రెండూ నిజం, A కు R వివరణ: బలహీన రుతుపవనాలు పంటలను దెబ్బతీసి ఆహార ధరలు పెరుగుతాయి; CPIలో ఆహారం పెద్ద భాగం — అందుకే ఎల్ నినోను RBI ద్రవ్యోల్బణ ముప్పుగా చూస్తుంది. ఉచ్చు: ఎల్ నినో పసిఫిక్ ఘటన అయినా భారత ధరలపై ప్రభావం చూపుతుంది."
+   }
+  }
+ ]
+}
