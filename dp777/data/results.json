@@ -5,10 +5,10 @@
   "latest_results": {
     "time-bazar": {
       "name": "Time Bazar",
-      "result": "770-40-569",
+      "result": "288-8",
       "source": "https://dpbossss.com/",
       "source_label": "TIME BAZAR",
-      "result_changed_at": "2026-12-05T09:12:12+00:00"
+      "result_changed_at": "2026-12-07T07:54:07+00:00"
     },
     "milan-day": {
       "name": "Milan Day",
@@ -60,10 +60,10 @@
     },
     "sridevi": {
       "name": "Sridevi",
-      "result": "560-13-238",
+      "result": "790-64-130",
       "source": "https://dpbossss.com/",
       "source_label": "SRIDEVI",
-      "result_changed_at": "2026-12-06T07:16:49+00:00"
+      "result_changed_at": "2026-12-07T07:54:07+00:00"
     },
     "sridevi-night": {
       "name": "Sridevi Night",
@@ -73,7 +73,7 @@
       "result_changed_at": "2026-12-06T16:28:57+00:00"
     }
   },
-  "live_fetched_at": "2026-12-07T04:02:32+00:00",
+  "live_fetched_at": "2026-12-07T07:54:07+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
