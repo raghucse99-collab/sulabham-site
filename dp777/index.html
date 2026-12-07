@@ -2814,7 +2814,7 @@ async function runOppositeSingleGapSearch(){
      const j=String(row[day+' Jodi']??'').trim();
      const roles=marks.get(ri+'|'+day)||[];
      const cls=roles.length?'osg-circle-'+(roles.includes('anchor')?'anchor':roles.includes('target1')?'target1':'target2'):'';
-     return '<td><span class="osg-original-cell '+cls+'">'+(/^\\d{2}$/.test(j)?esc(j):(j==='*'?'★':''))+'</span></td>';
+     return '<td><span class="osg-original-cell '+cls+'">'+(j.length===2&&j.charCodeAt(0)>=48&&j.charCodeAt(0)<=57&&j.charCodeAt(1)>=48&&j.charCodeAt(1)<=57?esc(j):(j==='*'?'★':''))+'</span></td>';
     }).join('');
     return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
    }).join('');
