@@ -2808,8 +2808,7 @@ async function runOppositeSingleGapSearch(){
     });
    });
    const head='<tr><th class="osg-week-date">DATE</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
-   const body=rows.slice(from,to+1).map((row,offset)=>{
-    const ri=from+offset;
+   const body=rows.map((row,ri)=>{
     const cells=days.map(day=>{
      const j=String(row[day+' Jodi']??'').trim();
      const roles=marks.get(ri+'|'+day)||[];
