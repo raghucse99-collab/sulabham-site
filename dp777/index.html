@@ -2832,7 +2832,7 @@ async function runMarkedPairTest(){
     }).join('');
     return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
    }).join('');
-   const anchorList=m.anchors.slice(-8).map(a=>esc(a.j)+' ('+esc(a.date)+')').join(' · ');
+   const anchorList=[...m.anchors].sort((a,b)=>Math.abs(a.ri-m.q.ri)-Math.abs(b.ri-m.q.ri)||b.ri-a.ri).slice(0,15).map(a=>esc(a.j)+' ('+esc(a.date)+')').join(' · ');
    return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Pair '+(i+1)+' · '+m.day+'</span><span class="repeat-pattern-status">'+esc(m.p.j)+' + '+esc(m.q.j)+' · digit sum '+m.sum+' · '+m.weekGap+' chart-week gap · '+m.anchors.length+' matching Saturday anchors</span></div><div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Matching Saturday anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi</span></div><div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="osg-gap-details"><b>Nearest anchor:</b> '+esc(m.anchor.j)+' ('+esc(m.anchor.date)+') · opposite '+m.anchor.expected+'<div class="osg-pattern-summary">Other matching Saturday anchors: '+anchorList+'</div><div>Check: ('+esc(m.p.j)+' digits + '+esc(m.q.j)+' digits) mod 10 = '+m.sum+'</div></div></section>';
   }).join('');
   $('count').textContent=pairs.length+' same-weekday pair matches · '+anchors.length+' Saturday anchors checked'+(pairs.length>displayed.length?' · showing latest '+displayed.length:'');
