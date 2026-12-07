@@ -737,6 +737,9 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 
 /* Simple original-chart view: circle only the matching Jodis */
 .osg-week-card .osg-legend{display:none!important}.osg-week-chart{min-width:100%!important;width:100%!important;table-layout:fixed!important}.osg-week-chart th:first-child{width:92px!important}.osg-week-chart td{padding:5px 1px!important;height:48px!important;background:#eaf2ff!important}.osg-original-cell{display:inline-flex;align-items:center;justify-content:center;min-width:31px;min-height:31px;border-radius:50%;font-weight:850;font-size:14px;color:#1e293b}.osg-circle-anchor{outline:3px solid #2563eb;background:#dbeafe;color:#1d4ed8}.osg-circle-target1{outline:3px solid #2563eb;background:#dbeafe;color:#1d4ed8}.osg-circle-target2{outline:3px solid #2563eb;background:#dbeafe;color:#1d4ed8}.osg-simple-summary{padding:8px;display:grid;gap:4px;font-size:11px;color:#334155}.osg-simple-summary span{padding:5px 7px;background:#f8fafc;border-radius:5px}@media(max-width:520px){.osg-week-chart th:first-child{width:68px!important}.osg-original-cell{min-width:25px;min-height:25px;font-size:12px}.osg-week-chart td{height:42px!important}.osg-week-chart .osg-week-date{font-size:7px!important}}
+
+/* One full chart for all matches, avoiding repeated full-history tables */
+.osg-all-patterns{padding:8px;display:grid;gap:8px}.osg-all-patterns h3{margin:8px 2px;color:#312e81;font-size:16px}.osg-pattern-summary{padding:9px;background:#f8fafc;border:1px solid #dbe2ea;border-radius:8px;font-size:12px;line-height:1.5;color:#334155}.osg-pattern-summary>div{padding-top:4px}.osg-week-card .osg-legend{display:flex!important}
 </style>
 <style id="weekly-chart-readable-values">
 /* Make every గత నమూనాలు result number clearly readable on mobile. */
@@ -2795,31 +2798,29 @@ async function runOppositeSingleGapSearch(){
    const sig=m.gap+':'+m.chain.map(x=>x.i).join(',');
    if(!seen.has(sig)){seen.add(sig);unique.push(m);}
   }
-  const cards=unique.slice(0,100).map((m,n)=>{
-   const first=m.chain[0],last=m.chain[m.chain.length-1];
-   const from=Math.min(...m.chain.map(x=>x.a.ri)),to=Math.max(...m.chain.map(x=>x.q.ri));
-   const marks=new Map();
-   m.chain.forEach(x=>{
-    [[x.a,'anchor'],[x.p,'target1'],[x.q,'target2']].forEach(([ev,role])=>{
-     const key=ev.ri+'|'+ev.day;
-     const old=marks.get(key)||[];
-     old.push(role);
-     marks.set(key,old);
-    });
+  const allMarks=new Map();
+  unique.forEach(m=>m.chain.forEach(x=>{
+   [[x.a,'anchor'],[x.p,'target1'],[x.q,'target2']].forEach(([ev,role])=>{
+    const key=ev.ri+'|'+ev.day;
+    const old=allMarks.get(key)||[];
+    if(!old.includes(role))old.push(role);
+    allMarks.set(key,old);
    });
-   const head='<tr><th class="osg-week-date">DATE</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
-   const body=rows.map((row,ri)=>{
-    const cells=days.map(day=>{
-     const j=String(row[day+' Jodi']??'').trim();
-     const roles=marks.get(ri+'|'+day)||[];
-     const cls=roles.length?'osg-circle-'+(roles.includes('anchor')?'anchor':roles.includes('target1')?'target1':'target2'):'';
-     return '<td><span class="osg-original-cell '+cls+'">'+(j.length===2&&j.charCodeAt(0)>=48&&j.charCodeAt(0)<=57&&j.charCodeAt(1)>=48&&j.charCodeAt(1)<=57?esc(j):(j==='*'?'★':''))+'</span></td>';
-    }).join('');
-    return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
+  }));
+  const head='<tr><th class="osg-week-date">DATE</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
+  const body=rows.map((row,ri)=>{
+   const cells=days.map(day=>{
+    const j=String(row[day+' Jodi']??'').trim();
+    const roles=allMarks.get(ri+'|'+day)||[];
+    const cls=roles.length?'osg-circle-'+(roles.includes('anchor')?'anchor':roles.includes('target1')?'target1':'target2'):'';
+    return '<td><span class="osg-original-cell '+cls+'">'+(j.length===2&&j.charCodeAt(0)>=48&&j.charCodeAt(0)<=57&&j.charCodeAt(1)>=48&&j.charCodeAt(1)<=57?esc(j):(j==='*'?'★':''))+'</span></td>';
    }).join('');
-   const detail='<div class="osg-simple-summary">'+m.chain.map((x,k)=>'<span>Match '+(k+1)+': '+esc(x.a.j)+' → opposite '+x.expected+'; '+esc(x.p.j)+' + '+esc(x.q.j)+' = '+x.total+' ✓</span>').join('')+'</div>';
-   return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Pattern '+(n+1)+'</span><span class="repeat-pattern-gaps">Same gap: '+m.gap+' intervening results</span><span class="repeat-pattern-status">'+m.chain.length+' matches</span></div><div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+detail+'</section>';
+   return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
   }).join('');
+  const legend='<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Anchor</span><span><i class="osg-key osg-key-target1"></i>Target 1</span><span><i class="osg-key osg-key-target2"></i>Target 2</span></div>';
+  const chart='<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Complete historical chart</span><span class="repeat-pattern-status">'+rows.length+' weeks · '+events.length+' published Jodis</span></div>'+legend+'<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div></section>';
+  const details=unique.slice(0,100).map((m,n)=>'<div class="osg-pattern-summary"><b>Pattern '+(n+1)+'</b> · Same gap: '+m.gap+' intervening results · '+m.chain.length+' consecutive matches'+m.chain.map((x,k)=>'<div>Match '+(k+1)+': Anchor '+esc(x.a.j)+' ('+x.a.day+') → opposite '+x.expected+'; targets '+esc(x.p.j)+' + '+esc(x.q.j)+' = '+x.total+' ✓</div>').join('')+'</div>').join('');
+  const cards=chart+'<div class="osg-all-patterns"><h3>Where the rule matched</h3>'+(details||'<div class="empty">No matching sequences found.</div>')+'</div>';
   $('count').textContent=unique.length+' repeated-gap patterns · '+events.length+' historical results checked';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc(market.name.toUpperCase())+' — OPPOSITE SINGLE + SAME GAP</div><div class="chart-hint">Each anchor uses the last digit of its Jodi. Its opposite is +5 modulo 10. After the stated number of intervening published Jodi results, the next two Jodis are reduced individually by digit sum modulo 10; their anks are added modulo 10. Only sequences of at least 3 consecutive matching anchors are shown. Gaps are discovered from the archive; no fixed gap is assumed. Historical pattern analysis only, not a prediction.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No sequence of at least 3 consecutive matches was found in this chart.</div>')+'</div>';
  }catch(e){
