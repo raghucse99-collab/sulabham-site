@@ -2836,43 +2836,40 @@ async function runOppositeSingleGapSearch(){
    gapGroups.get(m.gap).push(m);
   });
   const head='<tr><th class="osg-week-date">DATE</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
-  const cards=[...gapGroups.entries()].sort((a,b)=>a[0]-b[0]).map(([gap,group],groupIndex)=>{
-   const marks=new Map();
-   group.forEach(m=>m.chain.forEach(x=>{
-    [[x.a,'anchor'],[x.p,'target1'],[x.q,'target2']].forEach(([ev,role])=>{
-     const key=ev.ri+'|'+ev.day;
-     const roles=marks.get(key)||[];
-     if(!roles.includes(role))roles.push(role);
-     marks.set(key,roles);
+  const cards=[...gapGroups.entries()].sort((a,b)=>a[0]-b[0]).flatMap(([gap,group])=>
+   group.map((m,sequenceIndex)=>{
+    const marks=new Map();
+    m.chain.forEach(x=>{
+     [[x.a,'anchor'],[x.p,'target1'],[x.q,'target2']].forEach(([ev,role])=>{
+      const key=ev.ri+'|'+ev.day;
+      const roles=marks.get(key)||[];
+      if(!roles.includes(role))roles.push(role);
+      marks.set(key,roles);
+     });
     });
-   }));
-   // Show only weeks containing verified matches, plus the latest partially
-   // published week so the user can see the next anchor/target positions due.
-   const relevantRows=new Set();
-   group.forEach(m=>m.chain.forEach(x=>[x.a.ri,x.p.ri,x.q.ri].forEach(ri=>relevantRows.add(ri))));
-   const latestIndex=rows.length-1;
-   const latestRow=rows[latestIndex];
-   const latestHasAny=days.some(day=>/^\\d{2}$/.test(String(latestRow?.[day+' Jodi']??'').trim()));
-   const latestAnchor=String(latestRow?.[anchorDay+' Jodi']??'').trim();
-   const hasUpcoming=latestIndex>=0&&latestHasAny&&!/^\\d{2}$/.test(latestAnchor);
-   if(hasUpcoming)relevantRows.add(latestIndex);
-   // Omit completely empty weeks: they are not published results.
-   const displayRows=[...relevantRows].filter(ri=>days.some(day=>/^\\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim()))).sort((a,b)=>a-b);
-   const body=displayRows.map(ri=>{
-    const row=rows[ri];
-    const cells=days.map(day=>{
-     const j=String(row[day+' Jodi']??'').trim();
-     const roles=marks.get(ri+'|'+day)||[];
-     const cls=roles.length?'osg-circle-'+(roles.includes('anchor')?'anchor':roles.includes('target1')?'target1':'target2'):'';
-     const value=j.length===2&&j.charCodeAt(0)>=48&&j.charCodeAt(0)<=57&&j.charCodeAt(1)>=48&&j.charCodeAt(1)<=57?esc(j):(j==='*'?'★':'');
-     return '<td><span class="osg-original-cell '+cls+'">'+value+'</span></td>';
+    // One sequence per chart: never combine independent runs that happen
+    // to share the same gap value.
+    const relevantRows=new Set();
+    m.chain.forEach(x=>[x.a.ri,x.p.ri,x.q.ri].forEach(ri=>relevantRows.add(ri)));
+    const displayRows=[...relevantRows]
+     .filter(ri=>days.some(day=>/^\\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim())))
+     .sort((a,b)=>a-b);
+    const body=displayRows.map(ri=>{
+     const row=rows[ri];
+     const cells=days.map(day=>{
+      const j=String(row[day+' Jodi']??'').trim();
+      const roles=marks.get(ri+'|'+day)||[];
+      const cls=roles.length?'osg-circle-'+(roles.includes('anchor')?'anchor':roles.includes('target1')?'target1':'target2'):'';
+      const value=j.length===2&&j.charCodeAt(0)>=48&&j.charCodeAt(0)<=57&&j.charCodeAt(1)>=48&&j.charCodeAt(1)<=57?esc(j):(j==='*'?'★':'');
+      return '<td><span class="osg-original-cell '+cls+'">'+value+'</span></td>';
+     }).join('');
+     return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
     }).join('');
-    return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
-   }).join('');
-   const legend='<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Anchor Jodi</span><span><i class="osg-key osg-key-target1"></i>Target 1</span><span><i class="osg-key osg-key-target2"></i>Target 2</span></div>';
-   const chart='<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Gap '+gap+' — Complete historical chart</span><span class="repeat-pattern-status">'+group.length+' matching sequences · '+displayRows.length+' relevant weeks</span></div>'+legend+'<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="osg-gap-details"><b>Verified matches for gap '+gap+'</b>'+group.map((m,n)=>'<div class="osg-pattern-summary"><b>Sequence '+(n+1)+'</b> · '+m.chain.length+' consecutive matches'+m.chain.map((x,k)=>'<div>Match '+(k+1)+': Anchor '+esc(x.a.j)+' ('+x.a.day+') → opposite '+x.expected+'; targets '+esc(x.p.j)+' + '+esc(x.q.j)+' = '+x.total+' ✓</div>').join('')+'</div>').join('')+'</div></section>';
-   return chart;
-  }).join('');
+    const legend='<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Anchor Jodi</span><span><i class="osg-key osg-key-target1"></i>Target 1</span><span><i class="osg-key osg-key-target2"></i>Target 2</span></div>';
+    const details='<div class="osg-gap-details"><b>Verified matches · Gap '+gap+'</b><div class="osg-pattern-summary"><b>Sequence '+(sequenceIndex+1)+'</b> · '+m.chain.length+' consecutive matches'+m.chain.map((x,k)=>'<div>Match '+(k+1)+': Anchor '+esc(x.a.j)+' ('+x.a.day+') → opposite '+x.expected+'; targets '+esc(x.p.j)+' + '+esc(x.q.j)+' = '+x.total+' ✓</div>').join('')+'</div></div>';
+    return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Gap '+gap+' — Sequence '+(sequenceIndex+1)+'</span><span class="repeat-pattern-status">'+m.chain.length+' consecutive matches · '+displayRows.length+' relevant weeks</span></div>'+legend+'<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+details+'</section>';
+   })
+  ).join('');
   const cardsHtml=cards||'<div class="empty">No same-gap sequence of at least 3 consecutive matches was found.</div>';
   $('count').textContent=unique.length+' repeated-gap patterns · '+events.length+' historical results checked';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc(market.name.toUpperCase())+' — OPPOSITE SINGLE + SAME GAP</div><div class="chart-hint">Each anchor uses the last digit of its Jodi. Its opposite is +5 modulo 10. After the stated number of intervening published Jodi results, the next two Jodis are reduced individually by digit sum modulo 10; their anks are added modulo 10. Only weeks containing verified matches are shown, plus the latest partially published week when available for the next anchor. Gaps are discovered from the archive; no fixed gap is assumed. Upcoming positions are due for checking, not predictions.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No sequence of at least 3 consecutive matches was found in this chart.</div>')+'</div>';
