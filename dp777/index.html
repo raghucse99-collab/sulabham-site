@@ -2856,7 +2856,8 @@ async function runOppositeSingleGapSearch(){
    const latestAnchor=String(latestRow?.[anchorDay+' Jodi']??'').trim();
    const hasUpcoming=latestIndex>=0&&latestHasAny&&!/^\\d{2}$/.test(latestAnchor);
    if(hasUpcoming)relevantRows.add(latestIndex);
-   const displayRows=[...relevantRows].sort((a,b)=>a-b);
+   // Omit completely empty weeks: they are not published results.
+   const displayRows=[...relevantRows].filter(ri=>days.some(day=>/^\\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim()))).sort((a,b)=>a-b);
    const body=displayRows.map(ri=>{
     const row=rows[ri];
     const cells=days.map(day=>{
