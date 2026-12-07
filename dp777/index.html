@@ -2781,7 +2781,7 @@ async function runMarkedPairTest(){
   const rows=sortOldestFirst(collapseChartWeeks(parsed.charts?.[key]?.rows||[]));
   if(!rows.length)throw new Error('Milan Night chart data is empty');
   const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
-  const valid=v=>/^\\d{2}$/.test(String(v??'').trim());
+  const valid=v=>/^\d{2}$/.test(String(v??'').trim());
   const events=[];
   rows.forEach((row,ri)=>days.forEach(day=>{
    const j=String(row[day+' Jodi']??'').trim();
