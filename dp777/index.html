@@ -2772,7 +2772,7 @@ async function runOppositeSingleGapSearch(){
  const market=markets.find(m=>m.id===selected);
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Opposite Single + Same Gap';
- $('chartDesc').textContent='Historical result sequence · discover a repeated gap';
+ $('chartDesc').textContent='Rightmost-column anchor · same-gap historical check';
  $('count').textContent='Loading chart…';
  $('tableArea').innerHTML='<div class="empty">Scanning historical results…</div>';
  try{
@@ -2791,22 +2791,35 @@ async function runOppositeSingleGapSearch(){
   }
   const ank=j=>((Number(j[0])+Number(j[1]))%10);
   const opposite=n=>(n+5)%10;
+  // The anchor is ONLY the rightmost published market-day column,
+  // as in the user's hand-marked example. Target Jodis are counted in
+  // the full chronological stream of published Jodis.
+  const anchorDay=days[days.length-1];
+  const anchors=events.filter(ev=>ev.day===anchorDay);
+  const eventPosition=new Map(events.map((ev,index)=>[ev,index]));
   const matches=[];
   const maxGap=Math.min(80,events.length-3);
-  let checks=0;
   for(let gap=0;gap<=maxGap;gap++){
    let chain=[];
    const chains=[];
-   for(let i=0;i+gap+2<events.length;i++){
-    const a=events[i],p=events[i+gap+1],q=events[i+gap+2];
+   for(let ai=0;ai<anchors.length;ai++){
+    const a=anchors[ai];
+    const pos=eventPosition.get(a);
+    const p=events[pos+gap+1],q=events[pos+gap+2];
+    if(!p||!q){
+     if(chain.length>=3)chains.push(chain);
+     chain=[];
+     continue;
+    }
     const total=(ank(p.j)+ank(q.j))%10;
-    const ok=total===opposite(a.single);
-    if(ok){
-     const item={i,gap,a,p,q,expected:opposite(a.single),total};
-     if(chain.length&&item.i===chain[chain.length-1].i+1)chain.push(item);
-     else{if(chain.length>=3)chains.push(chain);chain=[item];}
-    }else{if(chain.length>=3)chains.push(chain);chain=[];}
-    checks++;
+    const expected=opposite(a.single);
+    if(total===expected){
+     const item={i:ai,gap,a,p,q,expected,total};
+     chain.push(item);
+    }else{
+     if(chain.length>=3)chains.push(chain);
+     chain=[];
+    }
    }
    if(chain.length>=3)chains.push(chain);
    for(const c of chains)matches.push({gap,chain:c});
