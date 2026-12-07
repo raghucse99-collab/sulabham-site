@@ -2830,14 +2830,18 @@ async function runOppositeSingleGapSearch(){
    const sig=m.gap+':'+m.chain.map(x=>x.i).join(',');
    if(!seen.has(sig)){seen.add(sig);unique.push(m);}
   }
-  const gapGroups=new Map();
-  unique.forEach(m=>{
-   if(!gapGroups.has(m.gap))gapGroups.set(m.gap,[]);
-   gapGroups.get(m.gap).push(m);
-  });
+  // A sequence is marked running only when its last successful anchor
+  // is the newest anchor position that has been tested in this archive.
+  unique.forEach(m=>{m.running=m.chain[m.chain.length-1]?.i===anchors.length-1;});
+  const sequenceNumbers=new Map();
   const head='<tr><th class="osg-week-date">DATE</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
-  const cards=[...gapGroups.entries()].sort((a,b)=>a[0]-b[0]).flatMap(([gap,group])=>
-   group.map((m,sequenceIndex)=>{
+  const cards=unique.slice().sort((a,b)=>
+   Number(b.running)-Number(a.running)||a.gap-b.gap||
+   b.chain.length-a.chain.length||a.chain[0].i-b.chain[0].i
+  ).map(m=>{
+   const gap=m.gap;
+   const sequenceIndex=(sequenceNumbers.get(gap)||0);
+   sequenceNumbers.set(gap,sequenceIndex+1);
     const marks=new Map();
     m.chain.forEach(x=>{
      [[x.a,'anchor'],[x.p,'target1'],[x.q,'target2']].forEach(([ev,role])=>{
@@ -2872,9 +2876,8 @@ async function runOppositeSingleGapSearch(){
     }).join('');
     const legend='<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Anchor Jodi</span><span><i class="osg-key osg-key-target1"></i>Target 1</span><span><i class="osg-key osg-key-target2"></i>Target 2</span></div>';
     const details='<div class="osg-gap-details"><b>Verified matches · Gap '+gap+'</b><div class="osg-pattern-summary"><b>Sequence '+(sequenceIndex+1)+'</b> · '+m.chain.length+' consecutive matches'+m.chain.map((x,k)=>'<div>Match '+(k+1)+': Anchor '+esc(x.a.j)+' ('+x.a.day+') → opposite '+x.expected+'; targets '+esc(x.p.j)+' + '+esc(x.q.j)+' = '+x.total+' ✓</div>').join('')+'</div></div>';
-    return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Gap '+gap+' — Sequence '+(sequenceIndex+1)+'</span><span class="repeat-pattern-status">'+m.chain.length+' consecutive matches · '+displayRows.length+' relevant weeks</span></div>'+legend+'<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+details+'</section>';
-   })
-  ).join('');
+    return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">'+(m.running?'PRESENT RUNNING · ':'')+'Gap '+gap+' — Sequence '+(sequenceIndex+1)+'</span><span class="repeat-pattern-status">'+m.chain.length+' consecutive matches · '+displayRows.length+' relevant weeks</span></div>'+legend+'<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+details+'</section>';
+  }).join('');
   const cardsHtml=cards||'<div class="empty">No same-gap sequence of at least 3 consecutive matches was found.</div>';
   $('count').textContent=unique.length+' repeated-gap patterns · '+events.length+' historical results checked';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc(market.name.toUpperCase())+' — OPPOSITE SINGLE + SAME GAP</div><div class="chart-hint">Each anchor uses the last digit of its Jodi. Its opposite is +5 modulo 10. After the stated number of intervening published Jodi results, the next two Jodis are reduced individually by digit sum modulo 10; their anks are added modulo 10. Only weeks containing verified matches are shown, plus the latest partially published week when available for the next anchor. Gaps are discovered from the archive; no fixed gap is assumed. Upcoming positions are due for checking, not predictions.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No sequence of at least 3 consecutive matches was found in this chart.</div>')+'</div>';
