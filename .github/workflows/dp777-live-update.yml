@@ -10,8 +10,8 @@ on:
       - ".github/workflows/dp777-live-update.yml"
       - "dp777/index.html"
   schedule:
-    # Check Telegram and the public result board every five minutes; push-triggered runs also refresh immediately. Manual re-runs can be triggered by workflow edits.
-    - cron: "*/5 * * * *"
+    # Run every ten minutes, offset from the busiest top-of-hour window; pushes to this workflow also trigger an immediate refresh.
+    - cron: "3,13,23,33,43,53 * * * *"
 
 permissions:
   contents: write
