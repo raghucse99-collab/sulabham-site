@@ -2833,9 +2833,8 @@ async function runOppositeSingleGapSearch(){
    const newest=scanEvents.length-1-m.chain[m.chain.length-1];
    m.weeksSinceLastMatch=Math.max(0,Math.floor(newest/Math.max(1,days.length)));
    m.running=false;
-   m.windowLabel=m.running?'LATEST PUBLISHED JODI':
-    m.weeksSinceLastMatch<=1?'RECENT HISTORICAL SEQUENCE':
-    m.weeksSinceLastMatch<=3?'RECENT · CHECK LATEST WEEKS':'OLDER HISTORICAL SEQUENCE';
+   m.windowLabel=m.weeksSinceLastMatch<=1?'RECENT HISTORICAL SEQUENCE':
+    m.weeksSinceLastMatch<=3?'RECENT HISTORICAL SEQUENCE':'OLDER HISTORICAL SEQUENCE';
   });
   unique.sort((a,b)=>
    Number(b.running)-Number(a.running)||
@@ -2881,13 +2880,12 @@ async function runOppositeSingleGapSearch(){
    const sequenceText=m.chain.map((eventIndex,k)=>{
     const ev=scanEvents[eventIndex];
     if(k===0)return esc(ev.j)+' ('+esc(ev.day)+')';
-    const prev=scanEvents[m.chain[k-1]];
-    return ' → '+esc(ev.j)+' ('+esc(ev.day)+') · '+(m.step-1)+' published Jodis between';
+     return ' → '+esc(ev.j)+' ('+esc(ev.day)+') · '+(m.step-1)+' published Jodis between';
    }).join('');
    const details='<div class="osg-gap-details"><b>Opposite single '+m.expected+' · Gap '+(m.step-1)+' published Jodis</b><div class="osg-pattern-summary"><b>Sequence '+(sequenceIndex+1)+'</b> · '+m.chain.length+' Jodis · '+(m.chain.length-1)+' matching sum results<div>'+sequenceText+'</div><div>Each adjacent pair has ank sum '+m.expected+'; the second Jodi of one sum result is the first Jodi of the next.</div></div></div>';
    return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">'+m.windowLabel+' · Opposite '+m.expected+' · Gap '+(m.step-1)+' — Sequence '+(sequenceIndex+1)+'</span><span class="repeat-pattern-status">'+m.chain.length+' linked Jodis · '+displayRows.length+' chart weeks</span></div>'+legend+'<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+details+'</section>';
   }).join('');
-  $('count').textContent=unique.length+' same-gap sequences · '+scanEvents.length+' published Jodis scanned upward from '+esc(latestAnchor.j)';
+  $('count').textContent=unique.length+' same-gap sequences · '+scanEvents.length+' published Jodis scanned upward from '+esc(latestAnchor.j);
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — OPPOSITE SINGLE + SAME GAP</div><div class="chart-hint">The latest published rightmost-column Jodi ('+esc(latestAnchor.j)+') supplies the anchor single; its last digit is changed to its opposite (+5 modulo 10). A matching sum-result joins two Jodis when their individual anks add to that opposite. The next sum-result starts at the previous sum-result’s second Jodi. Every link in a sequence uses the same distance, counted only in published two-digit Jodis; blanks and *** are skipped. Sequences are scanned across the historical chart. This is historical pattern matching, not a prediction.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No repeated-gap sequence of at least two matching sum-results was found in this chart.</div>')+'</div>';
  }catch(e){
   $('count').textContent='Search failed';
