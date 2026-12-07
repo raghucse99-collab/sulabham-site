@@ -2852,7 +2852,7 @@ async function runOppositeSingleGapSearch(){
     const relevantRows=new Set();
     m.chain.forEach(x=>[x.a.ri,x.p.ri,x.q.ri].forEach(ri=>relevantRows.add(ri)));
     const displayRows=[...relevantRows]
-     .filter(ri=>days.some(day=>/^\\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim())))
+     .filter(ri=>days.some(day=>/^\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim())))
      .sort((a,b)=>a-b);
     const body=displayRows.map(ri=>{
      const row=rows[ri];
