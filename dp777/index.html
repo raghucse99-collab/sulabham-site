@@ -2851,9 +2851,14 @@ async function runOppositeSingleGapSearch(){
     // to share the same gap value.
     const relevantRows=new Set();
     m.chain.forEach(x=>[x.a.ri,x.p.ri,x.q.ri].forEach(ri=>relevantRows.add(ri)));
-    const displayRows=[...relevantRows]
-     .filter(ri=>days.some(day=>/^\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim())))
-     .sort((a,b)=>a-b);
+    // Show every published week between the first anchor and last target,
+    // not only rows that contain a highlighted match. Still omit fully empty weeks.
+    const relevantIndexes=[...relevantRows];
+    const firstRelevant=Math.min(...relevantIndexes);
+    const lastRelevant=Math.max(...relevantIndexes);
+    const displayRows=rows.map((_,ri)=>ri)
+     .filter(ri=>ri>=firstRelevant&&ri<=lastRelevant)
+     .filter(ri=>days.some(day=>/^\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim())));
     const body=displayRows.map(ri=>{
      const row=rows[ri];
      const cells=days.map(day=>{
