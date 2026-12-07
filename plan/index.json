@@ -1625,16 +1625,16 @@
    "ph": 2,
    "items": [
     {
+     "s": "aph",
+     "id": "aph-1",
+     "en": "Pre-historic cultures of Andhra; the Satavahanas",
+     "te": "ఆంధ్రలో చరిత్రపూర్వ సంస్కృతులు; శాతవాహనులు"
+    },
+    {
      "s": "ma",
      "id": "g1-ma-1",
      "en": "Paper II catch-up: clocks, calendar and age problems; Venn diagrams",
      "te": "పేపర్ II క్యాచ్-అప్: గడియారాలు, క్యాలెండర్, వయసు సమస్యలు; వెన్ చిత్రాలు"
-    },
-    {
-     "s": "ca",
-     "id": "ca-61",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
     }
    ],
    "n": 61,
@@ -1644,16 +1644,16 @@
    "ph": 2,
    "items": [
     {
+     "s": "aph",
+     "id": "aph-2",
+     "en": "The Ikshvakus and Vishnukundins",
+     "te": "ఇక్ష్వాకులు, విష్ణుకుండినులు"
+    },
+    {
      "s": "ma",
      "id": "g1-ma-2",
      "en": "Paper II catch-up: powers, square and cube roots, HCF and LCM, BODMAS and symbols; profit and loss",
      "te": "పేపర్ II క్యాచ్-అప్: ఘాతాలు, వర్గ, ఘన మూలాలు, గ.సా.భా, క.సా.గు, BODMAS, గుర్తులు; లాభనష్టాలు"
-    },
-    {
-     "s": "ca",
-     "id": "ca-62",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
     }
    ],
    "n": 62,
@@ -1663,16 +1663,16 @@
    "ph": 2,
    "items": [
     {
+     "s": "aph",
+     "id": "aph-3",
+     "en": "Eastern Chalukyas of Vengi",
+     "te": "వేంగి తూర్పు చాళుక్యులు"
+    },
+    {
      "s": "ma",
      "id": "g1-ma-3",
      "en": "Paper II catch-up: mean, median, mode and weighted mean; area, volume and basic geometry",
      "te": "పేపర్ II క్యాచ్-అప్: సగటు, మధ్యగతం, బహుళకం, భారిత సగటు; వైశాల్యం, ఘనపరిమాణం, ప్రాథమిక జ్యామితి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-63",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
     }
    ],
    "n": 63,
@@ -1682,16 +1682,16 @@
    "ph": 2,
    "items": [
     {
+     "s": "aph",
+     "id": "aph-4",
+     "en": "Andhra Cholas: society, religion, Telugu language, art",
+     "te": "ఆంధ్ర చోళులు: సమాజం, మతం, తెలుగు భాష, కళ"
+    },
+    {
      "s": "ma",
      "id": "g1-ma-4",
      "en": "Paper II catch-up: data sufficiency and probability; emotional and social intelligence, decision making",
      "te": "పేపర్ II క్యాచ్-అప్: డేటా సఫిషియెన్సీ, సంభావ్యత; భావోద్వేగ, సామాజిక ప్రజ్ఞ, నిర్ణయాలు"
-    },
-    {
-     "s": "ca",
-     "id": "ca-64",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
     }
    ],
    "n": 64,
@@ -1701,16 +1701,16 @@
    "ph": 2,
    "items": [
     {
+     "s": "aph",
+     "id": "aph-5",
+     "en": "Kakatiyas (11th–14th century)",
+     "te": "కాకతీయులు (11–14వ శతాబ్దం)"
+    },
+    {
      "s": "his",
      "id": "g1-his-1",
      "en": "History catch-up: Gandhi's ideas, Patel, Bose and Ambedkar; Kanauj, Hoysalas and Yadavas; Governor-Generals and Viceroys",
      "te": "చరిత్ర క్యాచ్-అప్: గాంధీ ఆలోచనలు, పటేల్, బోస్, అంబేద్కర్; కనౌజ్, హొయసళులు, యాదవులు; గవర్నర్ జనరళ్లు, వైస్రాయ్‌లు"
-    },
-    {
-     "s": "ca",
-     "id": "ca-65",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
     }
    ],
    "n": 65,
@@ -1720,16 +1720,16 @@
    "ph": 2,
    "items": [
     {
+     "s": "aph",
+     "id": "aph-6",
+     "en": "Reddy kingdoms, Recherla Velamas and other dynasties",
+     "te": "రెడ్డి రాజ్యాలు, రేచర్ల వెలమలు, ఇతర వంశాలు"
+    },
+    {
      "s": "sci",
      "id": "g1-sci-1",
      "en": "Science catch-up: nanotechnology, biotech ethics, cyber security and netiquette, Indian scientists; Geography: air masses and fronts",
      "te": "సైన్స్ క్యాచ్-అప్: నానోటెక్నాలజీ, బయోటెక్ నైతికత, సైబర్ భద్రత, నెటికెట్, భారత శాస్త్రవేత్తలు; భౌగోళికం: వాయురాశులు, వాతాగ్రాలు"
-    },
-    {
-     "s": "ca",
-     "id": "ca-66",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
     }
    ],
    "n": 66,
@@ -1744,16 +1744,16 @@
    "ph": 2,
    "items": [
     {
-     "s": "mock",
-     "id": "g1m-1A",
-     "en": "Group 1 Mock 1 – Paper I: General Studies (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 1 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
+     "s": "aph",
+     "id": "aph-7",
+     "en": "Vijayanagara Empire in Andhra: society and economy",
+     "te": "ఆంధ్రలో విజయనగర సామ్రాజ్యం: సమాజం, ఆర్థికం"
     },
     {
-     "s": "ca",
-     "id": "ca-67",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "eco",
+     "id": "ape-7",
+     "en": "Rural credit, cooperatives and agricultural marketing in AP",
+     "te": "ఏపీలో గ్రామీణ రుణం, సహకార సంఘాలు, వ్యవసాయ మార్కెటింగ్"
     }
    ],
    "n": 67,
@@ -1763,16 +1763,16 @@
    "ph": 2,
    "items": [
     {
-     "s": "mock",
-     "id": "g1m-1B",
-     "en": "Group 1 Mock 1 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 1 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
+     "s": "aph",
+     "id": "aph-8",
+     "en": "Telugu language and literature; art and architecture (11th–16th c.)",
+     "te": "తెలుగు భాష, సాహిత్యం; కళ, వాస్తుశిల్పం (11–16వ శ.)"
     },
     {
-     "s": "ca",
-     "id": "ca-68",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "eco",
+     "id": "ape-8",
+     "en": "AP schemes for agriculture and allied sectors: horticulture, fisheries, livestock",
+     "te": "ఏపీ వ్యవసాయ, అనుబంధ రంగ పథకాలు: ఉద్యాన, మత్స్య, పశుసంవర్ధక"
     }
    ],
    "n": 68,
@@ -1782,16 +1782,16 @@
    "ph": 2,
    "items": [
     {
-     "s": "mock",
-     "id": "g1m-2A",
-     "en": "Group 1 Mock 2 – Paper I: General Studies (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 2 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
+     "s": "aph",
+     "id": "aph-9",
+     "en": "Europeans in Andhra: trade centres; Andhra under the Company",
+     "te": "ఆంధ్రలో యూరోపియన్లు: వాణిజ్య కేంద్రాలు; కంపెనీ పాలనలో ఆంధ్ర"
     },
     {
-     "s": "ca",
-     "id": "ca-69",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "eco",
+     "id": "ape-9",
+     "en": "Growth and structure of industries; recent AP Industrial Development Policy",
+     "te": "పరిశ్రమల వృద్ధి, నిర్మాణం; ఇటీవలి ఏపీ పారిశ్రామిక విధానం"
     }
    ],
    "n": 69,
@@ -1801,16 +1801,16 @@
    "ph": 2,
    "items": [
     {
-     "s": "mock",
-     "id": "g1m-2B",
-     "en": "Group 1 Mock 2 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 2 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
+     "s": "aph",
+     "id": "aph-10",
+     "en": "1857 Revolt and Andhra; establishment of British rule",
+     "te": "1857 తిరుగుబాటు, ఆంధ్ర; బ్రిటిష్ పాలన స్థాపన"
     },
     {
-     "s": "ca",
-     "id": "ca-70",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "eco",
+     "id": "ape-10",
+     "en": "Single window mechanism, industrial incentives, MSMEs",
+     "te": "సింగిల్ విండో, పారిశ్రామిక ప్రోత్సాహకాలు, MSMEలు"
     }
    ],
    "n": 70,
@@ -1820,16 +1820,16 @@
    "ph": 2,
    "items": [
     {
-     "s": "mock",
-     "id": "g1m-3A",
-     "en": "Group 1 Mock 3 – Paper I: General Studies (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 3 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
+     "s": "aph",
+     "id": "aph-11",
+     "en": "Socio-cultural awakening; Justice Party and Self-Respect Movement",
+     "te": "సామాజిక, సాంస్కృతిక చైతన్యం; జస్టిస్ పార్టీ, ఆత్మగౌరవ ఉద్యమం"
     },
     {
-     "s": "ca",
-     "id": "ca-71",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "eco",
+     "id": "ape-11",
+     "en": "Industrial corridors",
+     "te": "పారిశ్రామిక కారిడార్లు"
     }
    ],
    "n": 71,
@@ -1839,16 +1839,16 @@
    "ph": 2,
    "items": [
     {
-     "s": "mock",
-     "id": "g1m-3B",
-     "en": "Group 1 Mock 3 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 3 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
+     "s": "aph",
+     "id": "aph-12",
+     "en": "Nationalist movement in Andhra 1885–1920",
+     "te": "ఆంధ్రలో జాతీయోద్యమం 1885–1920"
     },
     {
-     "s": "ca",
-     "id": "ca-72",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "eco",
+     "id": "ape-12",
+     "en": "Services sector in AP: IT, electronics and communications; recent AP IT policy",
+     "te": "ఏపీలో సేవా రంగం: IT, ఎలక్ట్రానిక్స్, కమ్యూనికేషన్లు; ఇటీవలి ఐటీ విధానం"
     }
    ],
    "n": 72,
@@ -1860,150 +1860,114 @@
    "rev": 1
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-1",
-     "en": "Pre-historic cultures of Andhra; the Satavahanas",
-     "te": "ఆంధ్రలో చరిత్రపూర్వ సంస్కృతులు; శాతవాహనులు"
+     "id": "aph-13",
+     "en": "Nationalist movement in Andhra 1920–1947",
+     "te": "ఆంధ్రలో జాతీయోద్యమం 1920–1947"
     },
     {
-     "s": "eco",
-     "id": "ape-7",
-     "en": "Rural credit, cooperatives and agricultural marketing in AP",
-     "te": "ఏపీలో గ్రామీణ రుణం, సహకార సంఘాలు, వ్యవసాయ మార్కెటింగ్"
-    },
-    {
-     "s": "ca",
-     "id": "ca-73",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-1A",
+     "en": "Group 1 Mock 1 – Paper I: General Studies (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 1 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 73,
    "w": 13
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-2",
-     "en": "The Ikshvakus and Vishnukundins",
-     "te": "ఇక్ష్వాకులు, విష్ణుకుండినులు"
+     "id": "aph-14",
+     "en": "Socialists, Communists, anti-zamindari and Kisan movements",
+     "te": "సోషలిస్టులు, కమ్యూనిస్టులు, జమీందారీ వ్యతిరేక, రైతు ఉద్యమాలు"
     },
     {
-     "s": "eco",
-     "id": "ape-8",
-     "en": "AP schemes for agriculture and allied sectors: horticulture, fisheries, livestock",
-     "te": "ఏపీ వ్యవసాయ, అనుబంధ రంగ పథకాలు: ఉద్యాన, మత్స్య, పశుసంవర్ధక"
-    },
-    {
-     "s": "ca",
-     "id": "ca-74",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-1B",
+     "en": "Group 1 Mock 1 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 1 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 74,
    "w": 13
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-3",
-     "en": "Eastern Chalukyas of Vengi",
-     "te": "వేంగి తూర్పు చాళుక్యులు"
+     "id": "aph-15",
+     "en": "Nationalist poetry, revolutionary literature, Nataka Samasthalu, women's participation",
+     "te": "జాతీయ కవిత్వం, విప్లవ సాహిత్యం, నాటక సమాజాలు, మహిళల భాగస్వామ్యం"
     },
     {
-     "s": "eco",
-     "id": "ape-9",
-     "en": "Growth and structure of industries; recent AP Industrial Development Policy",
-     "te": "పరిశ్రమల వృద్ధి, నిర్మాణం; ఇటీవలి ఏపీ పారిశ్రామిక విధానం"
-    },
-    {
-     "s": "ca",
-     "id": "ca-75",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-2A",
+     "en": "Group 1 Mock 2 – Paper I: General Studies (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 2 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 75,
    "w": 13
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-4",
-     "en": "Andhra Cholas: society, religion, Telugu language, art",
-     "te": "ఆంధ్ర చోళులు: సమాజం, మతం, తెలుగు భాష, కళ"
+     "id": "aph-16",
+     "en": "Origin and growth of the Andhra Movement; Andhra Mahasabhas",
+     "te": "ఆంధ్రోద్యమ ఆవిర్భావం, వృద్ధి; ఆంధ్ర మహాసభలు"
     },
     {
-     "s": "eco",
-     "id": "ape-10",
-     "en": "Single window mechanism, industrial incentives, MSMEs",
-     "te": "సింగిల్ విండో, పారిశ్రామిక ప్రోత్సాహకాలు, MSMEలు"
-    },
-    {
-     "s": "ca",
-     "id": "ca-76",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-2B",
+     "en": "Group 1 Mock 2 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 2 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 76,
    "w": 13
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-5",
-     "en": "Kakatiyas (11th–14th century)",
-     "te": "కాకతీయులు (11–14వ శతాబ్దం)"
+     "id": "aph-17",
+     "en": "Prominent leaders and events leading to Andhra State 1953",
+     "te": "ప్రముఖ నాయకులు; 1953 ఆంధ్ర రాష్ట్ర ఏర్పాటుకు దారితీసిన ఘటనలు"
     },
     {
-     "s": "eco",
-     "id": "ape-11",
-     "en": "Industrial corridors",
-     "te": "పారిశ్రామిక కారిడార్లు"
-    },
-    {
-     "s": "ca",
-     "id": "ca-77",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-3A",
+     "en": "Group 1 Mock 3 – Paper I: General Studies (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 3 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 77,
    "w": 13
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-6",
-     "en": "Reddy kingdoms, Recherla Velamas and other dynasties",
-     "te": "రెడ్డి రాజ్యాలు, రేచర్ల వెలమలు, ఇతర వంశాలు"
+     "id": "aph-18",
+     "en": "Press, newspapers, library movement, folk and tribal culture",
+     "te": "పత్రికలు, గ్రంథాలయ ఉద్యమం, జానపద, గిరిజన సంస్కృతి"
     },
     {
-     "s": "eco",
-     "id": "ape-12",
-     "en": "Services sector in AP: IT, electronics and communications; recent AP IT policy",
-     "te": "ఏపీలో సేవా రంగం: IT, ఎలక్ట్రానిక్స్, కమ్యూనికేషన్లు; ఇటీవలి ఐటీ విధానం"
-    },
-    {
-     "s": "ca",
-     "id": "ca-78",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-3B",
+     "en": "Group 1 Mock 3 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 3 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 78,
@@ -2015,150 +1979,102 @@
    "rev": 1
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-7",
-     "en": "Vijayanagara Empire in Andhra: society and economy",
-     "te": "ఆంధ్రలో విజయనగర సామ్రాజ్యం: సమాజం, ఆర్థికం"
+     "id": "aph-19",
+     "en": "Visalandhra Mahasabha and the States Reorganisation Commission",
+     "te": "విశాలాంధ్ర మహాసభ, రాష్ట్రాల పునర్వ్యవస్థీకరణ సంఘం"
     },
     {
-     "s": "prac",
-     "id": "prac-17",
-     "en": "Timed practice: 30 questions in APPSC pattern — Science and Environment (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — సైన్స్, పర్యావరణం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-79",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-4A",
+     "en": "Group 1 Mock 4 – Paper I: General Studies (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 4 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 79,
    "w": 14
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-8",
-     "en": "Telugu language and literature; art and architecture (11th–16th c.)",
-     "te": "తెలుగు భాష, సాహిత్యం; కళ, వాస్తుశిల్పం (11–16వ శ.)"
+     "id": "aph-20",
+     "en": "Formation of Andhra Pradesh 1956; Gentlemen's Agreement",
+     "te": "1956 ఆంధ్రప్రదేశ్ ఏర్పాటు; పెద్దమనుషుల ఒప్పందం"
     },
     {
-     "s": "prac",
-     "id": "prac-18",
-     "en": "Timed practice: 30 questions in APPSC pattern — Indian Society (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — భారత సమాజం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-80",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-4B",
+     "en": "Group 1 Mock 4 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 4 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 80,
    "w": 14
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-9",
-     "en": "Europeans in Andhra: trade centres; Andhra under the Company",
-     "te": "ఆంధ్రలో యూరోపియన్లు: వాణిజ్య కేంద్రాలు; కంపెనీ పాలనలో ఆంధ్ర"
+     "id": "aph-21",
+     "en": "Important social and cultural events 1956–1985",
+     "te": "ముఖ్య సామాజిక, సాంస్కృతిక సంఘటనలు 1956–1985"
     },
     {
-     "s": "prac",
-     "id": "prac-14",
-     "en": "Timed practice: 30 questions in APPSC pattern — History (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — చరిత్ర (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-81",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-5A",
+     "en": "Group 1 Mock 5 – Paper I: General Studies (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 5 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 81,
    "w": 14
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
      "s": "aph",
-     "id": "aph-10",
-     "en": "1857 Revolt and Andhra; establishment of British rule",
-     "te": "1857 తిరుగుబాటు, ఆంధ్ర; బ్రిటిష్ పాలన స్థాపన"
+     "id": "aph-22",
+     "en": "Important social and cultural events 1985–2014",
+     "te": "ముఖ్య సామాజిక, సాంస్కృతిక సంఘటనలు 1985–2014"
     },
     {
-     "s": "prac",
-     "id": "prac-21",
-     "en": "Timed practice: 30 questions in APPSC pattern — Geography (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — భౌగోళికం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-82",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g1m-5B",
+     "en": "Group 1 Mock 5 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
+     "te": "గ్రూప్ 1 మాక్ 5 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
     }
    ],
    "n": 82,
    "w": 14
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-11",
-     "en": "Socio-cultural awakening; Justice Party and Self-Respect Movement",
-     "te": "సామాజిక, సాంస్కృతిక చైతన్యం; జస్టిస్ పార్టీ, ఆత్మగౌరవ ఉద్యమం"
-    },
-    {
-     "s": "prac",
-     "id": "prac-15",
-     "en": "Timed practice: 30 questions in APPSC pattern — Geography (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — భౌగోళికం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
      "s": "ca",
-     "id": "ca-83",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "id": "g1-ca-1",
+     "en": "12-month current affairs revision I (Jan–Jun 2026) with a 60-question test",
+     "te": "12 నెలల కరెంట్ అఫైర్స్ పునశ్చరణ I (జన–జూన్ 2026), 60 ప్రశ్నల టెస్ట్"
     }
    ],
    "n": 83,
    "w": 14
   },
   {
-   "ph": 3,
+   "ph": 2,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-12",
-     "en": "Nationalist movement in Andhra 1885–1920",
-     "te": "ఆంధ్రలో జాతీయోద్యమం 1885–1920"
-    },
-    {
-     "s": "prac",
-     "id": "prac-22",
-     "en": "Timed practice: 30 questions in APPSC pattern — Economy (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — ఆర్థికం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
      "s": "ca",
-     "id": "ca-84",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "id": "g1-ca-2",
+     "en": "12-month current affairs revision II (Jul 2026–Jan 2027) and last-week one-page sheets for every subject",
+     "te": "12 నెలల కరెంట్ అఫైర్స్ పునశ్చరణ II (జూలై 2026–జన 2027), ప్రతి సబ్జెక్టుకు చివరి వారం ఒక పేజీ షీట్లు"
     }
    ],
    "n": 84,
@@ -2173,22 +2089,10 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-13",
-     "en": "Nationalist movement in Andhra 1920–1947",
-     "te": "ఆంధ్రలో జాతీయోద్యమం 1920–1947"
-    },
-    {
-     "s": "prac",
-     "id": "prac-16",
-     "en": "Timed practice: 30 questions in APPSC pattern — Economy (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — ఆర్థికం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-85",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g2f-1",
+     "en": "Group 2 Screening mock 1 (150 questions, 150 minutes) and analysis",
+     "te": "గ్రూప్ 2 స్క్రీనింగ్ మాక్ 1 (150 ప్రశ్నలు, 150 ని.), విశ్లేషణ"
     }
    ],
    "n": 85,
@@ -2198,22 +2102,16 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-14",
-     "en": "Socialists, Communists, anti-zamindari and Kisan movements",
-     "te": "సోషలిస్టులు, కమ్యూనిస్టులు, జమీందారీ వ్యతిరేక, రైతు ఉద్యమాలు"
+     "s": "sci",
+     "id": "g2m-sci-1",
+     "en": "Mains top-up (Paper II): energy management – installed capacity, National Energy Policy, biofuels policy, Bharat Stage norms, renewables",
+     "te": "మెయిన్స్ టాప్-అప్ (పేపర్ II): ఇంధన నిర్వహణ – స్థాపిత సామర్థ్యం, జాతీయ ఇంధన విధానం, జీవ ఇంధన విధానం, భారత్ స్టేజ్ ప్రమాణాలు, పునరుత్పాదక శక్తి"
     },
     {
-     "s": "prac",
-     "id": "prac-23",
-     "en": "Timed practice: 30 questions in APPSC pattern — Science and Environment (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — సైన్స్, పర్యావరణం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-86",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "sci",
+     "id": "g2m-sci-2",
+     "en": "Mains top-up: DRDO and IGMDP, radioisotopes, Digital India, e-governance, National Cyber Security Policy",
+     "te": "మెయిన్స్ టాప్-అప్: DRDO, IGMDP, రేడియో ఐసోటోపులు, డిజిటల్ ఇండియా, ఇ-గవర్నెన్స్, జాతీయ సైబర్ భద్రతా విధానం"
     }
    ],
    "n": 86,
@@ -2223,22 +2121,10 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-15",
-     "en": "Nationalist poetry, revolutionary literature, Nataka Samasthalu, women's participation",
-     "te": "జాతీయ కవిత్వం, విప్లవ సాహిత్యం, నాటక సమాజాలు, మహిళల భాగస్వామ్యం"
-    },
-    {
-     "s": "prac",
-     "id": "prac-17",
-     "en": "Timed practice: 30 questions in APPSC pattern — Science and Environment (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — సైన్స్, పర్యావరణం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-87",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g2f-2",
+     "en": "Group 2 Screening mock 2 (150 questions, 150 minutes) and analysis",
+     "te": "గ్రూప్ 2 స్క్రీనింగ్ మాక్ 2 (150 ప్రశ్నలు, 150 ని.), విశ్లేషణ"
     }
    ],
    "n": 87,
@@ -2248,22 +2134,10 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-16",
-     "en": "Origin and growth of the Andhra Movement; Andhra Mahasabhas",
-     "te": "ఆంధ్రోద్యమ ఆవిర్భావం, వృద్ధి; ఆంధ్ర మహాసభలు"
-    },
-    {
-     "s": "prac",
-     "id": "prac-24",
-     "en": "Timed practice: 30 questions in APPSC pattern — Indian Society (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — భారత సమాజం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-88",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "pol",
+     "id": "g2m-pol-1",
+     "en": "Mains top-up (Paper I): Constitution at Mains depth – Centre–State reform commissions, party system, electoral reforms, decentralisation, 73rd/74th Amendments in practice",
+     "te": "మెయిన్స్ టాప్-అప్ (పేపర్ I): మెయిన్స్ స్థాయి రాజ్యాంగం – కేంద్ర–రాష్ట్ర సంస్కరణ కమిషన్లు, పార్టీ వ్యవస్థ, ఎన్నికల సంస్కరణలు, వికేంద్రీకరణ, 73/74 సవరణల అమలు"
     }
    ],
    "n": 88,
@@ -2273,22 +2147,10 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-17",
-     "en": "Prominent leaders and events leading to Andhra State 1953",
-     "te": "ప్రముఖ నాయకులు; 1953 ఆంధ్ర రాష్ట్ర ఏర్పాటుకు దారితీసిన ఘటనలు"
-    },
-    {
-     "s": "prac",
-     "id": "prac-18",
-     "en": "Timed practice: 30 questions in APPSC pattern — Indian Society (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — భారత సమాజం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-89",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g2f-3",
+     "en": "Group 2 Screening mock 3 (150 questions, 150 minutes) and analysis",
+     "te": "గ్రూప్ 2 స్క్రీనింగ్ మాక్ 3 (150 ప్రశ్నలు, 150 ని.), విశ్లేషణ"
     }
    ],
    "n": 89,
@@ -2298,22 +2160,10 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-18",
-     "en": "Press, newspapers, library movement, folk and tribal culture",
-     "te": "పత్రికలు, గ్రంథాలయ ఉద్యమం, జానపద, గిరిజన సంస్కృతి"
-    },
-    {
-     "s": "prac",
-     "id": "prac-25",
-     "en": "Timed practice: 30 questions in APPSC pattern — Polity (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — పాలిటీ (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-90",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "eco",
+     "id": "g2m-eco-1",
+     "en": "Mains top-up (Paper II): AP Industrial Development Policy, AP IT policy, AP Budget and Socio-Economic Survey – latest figures",
+     "te": "మెయిన్స్ టాప్-అప్ (పేపర్ II): AP పారిశ్రామికాభివృద్ధి విధానం, AP IT విధానం, AP బడ్జెట్, సామాజిక-ఆర్థిక సర్వే – తాజా సంఖ్యలు"
     }
    ],
    "n": 90,
@@ -2328,22 +2178,10 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-19",
-     "en": "Visalandhra Mahasabha and the States Reorganisation Commission",
-     "te": "విశాలాంధ్ర మహాసభ, రాష్ట్రాల పునర్వ్యవస్థీకరణ సంఘం"
-    },
-    {
-     "s": "prac",
-     "id": "prac-19",
-     "en": "Timed practice: 30 questions in APPSC pattern — Polity (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — పాలిటీ (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-91",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g2f-4",
+     "en": "Group 2 Screening mock 4 (150 questions) and last-week revision sheets",
+     "te": "గ్రూప్ 2 స్క్రీనింగ్ మాక్ 4 (150 ప్రశ్నలు), చివరి వారం పునశ్చరణ షీట్లు"
     }
    ],
    "n": 91,
@@ -2353,22 +2191,10 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-20",
-     "en": "Formation of Andhra Pradesh 1956; Gentlemen's Agreement",
-     "te": "1956 ఆంధ్రప్రదేశ్ ఏర్పాటు; పెద్దమనుషుల ఒప్పందం"
-    },
-    {
-     "s": "prac",
-     "id": "prac-26",
-     "en": "Timed practice: 30 questions in APPSC pattern — History (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — చరిత్ర (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-92",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g2mm-1A",
+     "en": "Group 2 Mains Mock 1 – Paper I: AP Social and Cultural History + Indian Constitution (150 questions, 150 minutes)",
+     "te": "గ్రూప్ 2 మెయిన్స్ మాక్ 1 – పేపర్ I: AP సామాజిక, సాంస్కృతిక చరిత్ర + భారత రాజ్యాంగం (150 ప్రశ్నలు, 150 ని.)"
     }
    ],
    "n": 92,
@@ -2378,22 +2204,10 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-21",
-     "en": "Important social and cultural events 1956–1985",
-     "te": "ముఖ్య సామాజిక, సాంస్కృతిక సంఘటనలు 1956–1985"
-    },
-    {
-     "s": "prac",
-     "id": "prac-20",
-     "en": "Timed practice: 30 questions in APPSC pattern — History (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — చరిత్ర (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-93",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g2mm-1B",
+     "en": "Group 2 Mains Mock 1 – Paper II: Indian and AP Economy + Science and Technology (150 questions, 150 minutes)",
+     "te": "గ్రూప్ 2 మెయిన్స్ మాక్ 1 – పేపర్ II: భారత, AP ఆర్థిక వ్యవస్థ + సైన్స్ అండ్ టెక్నాలజీ (150 ప్రశ్నలు, 150 ని.)"
     }
    ],
    "n": 93,
@@ -2403,346 +2217,58 @@
    "ph": 3,
    "items": [
     {
-     "s": "aph",
-     "id": "aph-22",
-     "en": "Important social and cultural events 1985–2014",
-     "te": "ముఖ్య సామాజిక, సాంస్కృతిక సంఘటనలు 1985–2014"
-    },
-    {
-     "s": "prac",
-     "id": "prac-27",
-     "en": "Timed practice: 30 questions in APPSC pattern — Geography (60 min), then correct every wrong answer",
-     "te": "సమయ పరిమితితో సాధన: APPSC విధానంలో 30 ప్రశ్నలు — భౌగోళికం (60 ని.), తప్పులన్నీ సరిదిద్దండి"
-    },
-    {
-     "s": "ca",
-     "id": "ca-94",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "s": "mock",
+     "id": "g2mm-2A",
+     "en": "Group 2 Mains Mock 2 – Paper I: AP Social and Cultural History + Indian Constitution (150 questions, 150 minutes)",
+     "te": "గ్రూప్ 2 మెయిన్స్ మాక్ 2 – పేపర్ I: AP సామాజిక, సాంస్కృతిక చరిత్ర + భారత రాజ్యాంగం (150 ప్రశ్నలు, 150 ని.)"
     }
    ],
    "n": 94,
    "w": 16
   },
   {
-   "n": "R16",
-   "w": 16,
-   "rev": 1
-  },
-  {
-   "ph": 4,
+   "ph": 3,
    "items": [
     {
      "s": "mock",
-     "id": "g1m-4A",
-     "en": "Group 1 Mock 4 – Paper I: General Studies (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 4 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
-    },
-    {
-     "s": "ca",
-     "id": "ca-95",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "id": "g2mm-2B",
+     "en": "Group 2 Mains Mock 2 – Paper II: Indian and AP Economy + Science and Technology (150 questions, 150 minutes)",
+     "te": "గ్రూప్ 2 మెయిన్స్ మాక్ 2 – పేపర్ II: భారత, AP ఆర్థిక వ్యవస్థ + సైన్స్ అండ్ టెక్నాలజీ (150 ప్రశ్నలు, 150 ని.)"
     }
    ],
    "n": 95,
-   "w": 17
+   "w": 16
   },
   {
-   "ph": 4,
+   "ph": 3,
    "items": [
     {
      "s": "mock",
-     "id": "g1m-4B",
-     "en": "Group 1 Mock 4 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 4 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
-    },
-    {
-     "s": "ca",
-     "id": "ca-96",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "id": "g2mm-3A",
+     "en": "Group 2 Mains Mock 3 – Paper I: AP Social and Cultural History + Indian Constitution (150 questions, 150 minutes)",
+     "te": "గ్రూప్ 2 మెయిన్స్ మాక్ 3 – పేపర్ I: AP సామాజిక, సాంస్కృతిక చరిత్ర + భారత రాజ్యాంగం (150 ప్రశ్నలు, 150 ని.)"
     }
    ],
    "n": 96,
-   "w": 17
+   "w": 16
   },
   {
-   "ph": 4,
+   "ph": 3,
    "items": [
     {
      "s": "mock",
-     "id": "g1m-5A",
-     "en": "Group 1 Mock 5 – Paper I: General Studies (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 5 – పేపర్ I: జనరల్ స్టడీస్ (120 ప్రశ్నలు, 120 ని.)"
-    },
-    {
-     "s": "ca",
-     "id": "ca-97",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
+     "id": "g2mm-3B",
+     "en": "Group 2 Mains Mock 3 – Paper II: Indian and AP Economy + Science and Technology (150 questions, 150 minutes)",
+     "te": "గ్రూప్ 2 మెయిన్స్ మాక్ 3 – పేపర్ II: భారత, AP ఆర్థిక వ్యవస్థ + సైన్స్ అండ్ టెక్నాలజీ (150 ప్రశ్నలు, 150 ని.)"
     }
    ],
    "n": 97,
-   "w": 17
+   "w": 16
   },
   {
-   "ph": 4,
-   "items": [
-    {
-     "s": "mock",
-     "id": "g1m-5B",
-     "en": "Group 1 Mock 5 – Paper II: Aptitude, Science and Current Affairs (120 questions, 120 minutes)",
-     "te": "గ్రూప్ 1 మాక్ 5 – పేపర్ II: ఆప్టిట్యూడ్, సైన్స్, కరెంట్ అఫైర్స్ (120 ప్రశ్నలు, 120 ని.)"
-    },
-    {
-     "s": "ca",
-     "id": "ca-98",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 98,
-   "w": 17
-  },
-  {
-   "ph": 4,
-   "items": [
-    {
-     "s": "ca",
-     "id": "g1-ca-1",
-     "en": "12-month current affairs revision I (Jan–Jun 2026) with a 60-question test",
-     "te": "12 నెలల కరెంట్ అఫైర్స్ పునశ్చరణ I (జన–జూన్ 2026), 60 ప్రశ్నల టెస్ట్"
-    }
-   ],
-   "n": 99,
-   "w": 17
-  },
-  {
-   "ph": 4,
-   "items": [
-    {
-     "s": "ca",
-     "id": "g1-ca-2",
-     "en": "12-month current affairs revision II (Jul 2026–Jan 2027) and last-week one-page sheets for every subject",
-     "te": "12 నెలల కరెంట్ అఫైర్స్ పునశ్చరణ II (జూలై 2026–జన 2027), ప్రతి సబ్జెక్టుకు చివరి వారం ఒక పేజీ షీట్లు"
-    }
-   ],
-   "n": 100,
-   "w": 17
-  },
-  {
-   "n": "R17",
-   "w": 17,
+   "n": "R16",
+   "w": 16,
    "rev": 1
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "mock",
-     "id": "g2f-1",
-     "en": "Group 2 Screening final mock 1 (150 questions, 150 minutes) and analysis",
-     "te": "గ్రూప్ 2 స్క్రీనింగ్ తుది మాక్ 1 (150 ప్రశ్నలు, 150 ని.), విశ్లేషణ"
-    },
-    {
-     "s": "ca",
-     "id": "ca-101",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 101,
-   "w": 18
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "mock",
-     "id": "g2f-2",
-     "en": "Group 2 Screening final mock 2 (150 questions, 150 minutes) and analysis",
-     "te": "గ్రూప్ 2 స్క్రీనింగ్ తుది మాక్ 2 (150 ప్రశ్నలు, 150 ని.), విశ్లేషణ"
-    },
-    {
-     "s": "ca",
-     "id": "ca-102",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 102,
-   "w": 18
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "mock",
-     "id": "g2f-3",
-     "en": "Group 2 Screening final mock 3 (150 questions, 150 minutes) and analysis",
-     "te": "గ్రూప్ 2 స్క్రీనింగ్ తుది మాక్ 3 (150 ప్రశ్నలు, 150 ని.), విశ్లేషణ"
-    },
-    {
-     "s": "ca",
-     "id": "ca-103",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 103,
-   "w": 18
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "pol",
-     "id": "mw-pol-1",
-     "en": "Mains answer writing: Polity — Fundamental Rights, DPSP, Basic Structure (3 answers of 150 words)",
-     "te": "మెయిన్స్ సమాధాన రచన: పాలిటీ — ప్రాథమిక హక్కులు, DPSP, మౌలిక స్వరూపం"
-    },
-    {
-     "s": "ca",
-     "id": "ca-104",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 104,
-   "w": 18
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "pol",
-     "id": "mw-pol-2",
-     "en": "Mains answer writing: Polity — Centre–State relations, commissions, local government",
-     "te": "మెయిన్స్ సమాధాన రచన: పాలిటీ — కేంద్ర–రాష్ట్ర సంబంధాలు, కమిషన్లు, స్థానిక పాలన"
-    },
-    {
-     "s": "ca",
-     "id": "ca-105",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 105,
-   "w": 18
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "pol",
-     "id": "mw-pol-3",
-     "en": "Mains answer writing: Economy — planning, reforms, banking, fiscal policy, agriculture",
-     "te": "మెయిన్స్ సమాధాన రచన: ఆర్థికం — ప్రణాళిక, సంస్కరణలు, బ్యాంకింగ్, ఆర్థిక విధానం, వ్యవసాయం"
-    },
-    {
-     "s": "ca",
-     "id": "ca-106",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 106,
-   "w": 18
-  },
-  {
-   "n": "R18",
-   "w": 18,
-   "rev": 1
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "sci",
-     "id": "mw-sci-1",
-     "en": "Mains S&T and Environment: answer writing on space, defence, ICT, energy",
-     "te": "మెయిన్స్ సైన్స్ & టెక్నాలజీ, పర్యావరణం: అంతరిక్షం, రక్షణ, ICT, శక్తిపై సమాధాన రచన"
-    },
-    {
-     "s": "ca",
-     "id": "ca-107",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 107,
-   "w": 19
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "pol",
-     "id": "mw-pol-4",
-     "en": "Mains answer writing: AP economy — GSDP, finances, agriculture, industry",
-     "te": "మెయిన్స్ సమాధాన రచన: ఏపీ ఆర్థికం — GSDP, ఆర్థిక స్థితి, వ్యవసాయం, పరిశ్రమ"
-    },
-    {
-     "s": "ca",
-     "id": "ca-108",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 108,
-   "w": 19
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "sci",
-     "id": "mw-sci-2",
-     "en": "Mains S&T and Environment: biodiversity, pollution, climate, health answers",
-     "te": "మెయిన్స్: జీవవైవిధ్యం, కాలుష్యం, వాతావరణం, ఆరోగ్యంపై సమాధానాలు"
-    },
-    {
-     "s": "ca",
-     "id": "ca-109",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 109,
-   "w": 19
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "mock",
-     "id": "g2f-4",
-     "en": "Group 2 Screening final mock 4 (150 questions, 150 minutes) and analysis",
-     "te": "గ్రూప్ 2 స్క్రీనింగ్ తుది మాక్ 4 (150 ప్రశ్నలు, 150 ని.), విశ్లేషణ"
-    },
-    {
-     "s": "ca",
-     "id": "ca-110",
-     "en": "Current affairs: today's news and one month of revision",
-     "te": "కరెంట్ అఫైర్స్: నేటి వార్తలు, ఒక నెల పునశ్చరణ"
-    }
-   ],
-   "n": 110,
-   "w": 19
-  },
-  {
-   "ph": 5,
-   "items": [
-    {
-     "s": "ca",
-     "id": "g2-ca-1",
-     "en": "Group 2 last-week revision: Society, History, Geography one-page sheets and current affairs",
-     "te": "గ్రూప్ 2 చివరి వారం పునశ్చరణ: సమాజం, చరిత్ర, భౌగోళికం ఒక పేజీ షీట్లు, కరెంట్ అఫైర్స్"
-    }
-   ],
-   "n": 111,
-   "w": 19
   }
  ]
 }
