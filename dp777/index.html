@@ -2785,7 +2785,7 @@ async function runMarkedPairTest(){
    $('tableArea').innerHTML='<div class="empty">This separate test is intentionally limited to Milan Night. Select Milan Night to validate it.</div>';
    return;
   }
-  const valid=(v)=>/^\\d{2}$/.test(String(v??'').trim());
+  const valid=(v)=>/^\d{2}$/.test(String(v??'').trim());
   const anchors=[];
   rows.forEach((row,ri)=>{
    const j=String(row['Sat Jodi']??'').trim();
@@ -2806,7 +2806,6 @@ async function runMarkedPairTest(){
     });
     for(let qi=dayEvents.length-1;qi>=1;qi--){
      const q=dayEvents[qi];
-     if(q.ri>=a.ri)continue;
      for(let pi=qi-1;pi>=0;pi--){
       const p=dayEvents[pi];
       const weekGap=q.ri-p.ri;
