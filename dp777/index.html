@@ -2768,7 +2768,7 @@ async function runMonday00LinkSearch(){
  }
 }
 
-async async function runOppositeSingleGapSearch(){
+async function runOppositeSingleGapSearch(){
  const market=markets.find(m=>m.id===selected);
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Opposite Single + Same Gap';
