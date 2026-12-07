@@ -2819,6 +2819,7 @@ async function runMarkedPairTest(){
     for(const previous of pairs){
      const gap=newest.second-previous.second;
      if(gap<=0||gap>100)continue;
+     if(bySecond.has(newest.second+gap))continue;
      const chain=[newest];
      let next=newest.second-gap;
      while(bySecond.has(next)){chain.push(bySecond.get(next));next-=gap;}
