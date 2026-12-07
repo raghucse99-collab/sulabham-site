@@ -2816,7 +2816,7 @@ async function runOppositeSingleGapSearch(){
       cls=roles.includes('anchor')?'osg-cell-anchor':roles.includes('target1')?'osg-cell-target1':'osg-cell-target2';
       tag=ms.map(x=>x.role==='anchor'?'A'+x.num:x.role==='target1'?'T1':'T2').join('/');
      }
-     return '<td class="'+cls+'">'+(/^\\d{2}$/.test(j)?'<b>'+esc(j)+'</b>':'<span class="osg-empty">'+(j==='*'?'★':'—')+'</span>')+(tag?'<small>'+tag+'</small>':'')+'</td>';
+     return '<td class="'+cls+'">'+(/^\d{2}$/.test(j)?'<b>'+esc(j)+'</b>':'<span class="osg-empty">'+(j==='*'?'★':'—')+'</span>')+(tag?'<small>'+tag+'</small>':'')+'</td>';
     }).join('');
     return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
    }).join('');
