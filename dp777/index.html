@@ -2779,51 +2779,45 @@ async function runMarkedPairTest(){
  try{
   const parsed=await fetchData(selected),key=chartKeyFor(selected);
   const rows=sortOldestFirst(collapseChartWeeks(parsed.charts?.[key]?.rows||[]));
-  const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const days=['Mon','Tue','Wed','Thu','Fri'];
   if(selected!=='milan-night'){
    $('count').textContent='Milan Night test only';
    $('tableArea').innerHTML='<div class="empty">This separate test is intentionally limited to Milan Night. Select Milan Night to validate it.</div>';
    return;
   }
-  const valid=(v)=>/^\d{2}$/.test(String(v??'').trim());
+  const valid=v=>/^\d{2}$/.test(String(v??'').trim());
+  const recentStart=Math.max(0,rows.length-160);
   const anchors=[];
   rows.forEach((row,ri)=>{
    const j=String(row['Sat Jodi']??'').trim();
    if(valid(j))anchors.push({j,ri,date:String(row.date||''),expected:(Number(j[1])+5)%10});
   });
-  const matches=[], seen=new Set();
-  // Compare pairs from the SAME weekday column. The pair's four digits are
-  // added and reduced modulo 10; this must equal the opposite single of a
-  // published Saturday anchor. Holidays/blank cells are skipped, not treated
-  // as zero-valued results. Keep the two pair entries in chronological order.
-  const recentStart=Math.max(0,rows.length-160);
-  for(const a of anchors.slice(-120).reverse()){
-   for(const day of days.filter(d=>d!=='Sat')){
-    const dayEvents=[];
-    rows.forEach((row,ri)=>{
-     const j=String(row[day+' Jodi']??'').trim();
-     if(ri>=recentStart&&valid(j))dayEvents.push({j,ri,date:String(row.date||''),day});
-    });
-    for(let qi=dayEvents.length-1;qi>=1;qi--){
-     const q=dayEvents[qi];
-     for(let pi=qi-1;pi>=0;pi--){
-      const p=dayEvents[pi];
-      const weekGap=q.ri-p.ri;
-      if(weekGap>8)break;
-      const sum=(Number(p.j[0])+Number(p.j[1])+Number(q.j[0])+Number(q.j[1]))%10;
-      if(sum!==a.expected)continue;
-      const sig=a.ri+'|'+day+'|'+p.ri+'|'+q.ri;
-      if(seen.has(sig))continue;
-      seen.add(sig);
-      matches.push({a,p,q,day,weekGap,sum});
-     }
+  const pairs=[];
+  // Find two Jodis in the SAME weekday column. Skip blank/holiday weeks,
+  // but retain the actual row distance so a missing week is visible.
+  for(const day of days){
+   const events=[];
+   rows.forEach((row,ri)=>{
+    const j=String(row[day+' Jodi']??'').trim();
+    if(ri>=recentStart&&valid(j))events.push({j,ri,date:String(row.date||''),day});
+   });
+   for(let qi=events.length-1;qi>=1;qi--){
+    const q=events[qi];
+    for(let pi=qi-1;pi>=0;pi--){
+     const p=events[pi],weekGap=q.ri-p.ri;
+     if(weekGap>8)break;
+     const sum=(Number(p.j[0])+Number(p.j[1])+Number(q.j[0])+Number(q.j[1]))%10;
+     const candidates=anchors.filter(a=>a.expected===sum);
+     if(!candidates.length)continue;
+     const nearest=[...candidates].sort((a,b)=>Math.abs(a.ri-q.ri)-Math.abs(b.ri-q.ri)||b.ri-a.ri)[0];
+     pairs.push({p,q,day,weekGap,sum,anchors:candidates,anchor:nearest});
     }
    }
   }
-  matches.sort((x,y)=>y.a.ri-x.a.ri||y.q.ri-x.q.ri||x.weekGap-y.weekGap);
-  const displayed=matches.slice(0,80);
+  pairs.sort((a,b)=>b.q.ri-a.q.ri||b.p.ri-a.p.ri||a.day.localeCompare(b.day));
+  const displayed=pairs.slice(0,80);
   const cards=displayed.map((m,i)=>{
-   const lo=Math.min(m.a.ri,m.p.ri),hi=Math.max(m.a.ri,m.q.ri);
+   const lo=Math.min(m.anchor.ri,m.p.ri),hi=Math.max(m.anchor.ri,m.q.ri);
    const tableDays=['Mon','Tue','Wed','Thu','Fri','Sat'];
    const head='<tr><th class="osg-week-date">DATE</th>'+tableDays.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
    const body=rows.slice(lo,hi+1).map((row,k)=>{
@@ -2831,17 +2825,18 @@ async function runMarkedPairTest(){
     const cells=tableDays.map(day=>{
      const j=String(row[day+' Jodi']??'').trim();
      let cls='';
-     if(ri===m.a.ri&&day==='Sat')cls='osg-circle-anchor';
+     if(ri===m.anchor.ri&&day==='Sat')cls='osg-circle-anchor';
      if(ri===m.p.ri&&day===m.day)cls='osg-circle-target1';
      if(ri===m.q.ri&&day===m.day)cls='osg-circle-target2';
      return '<td><span class="osg-original-cell '+cls+'">'+(valid(j)?esc(j):'')+'</span></td>';
     }).join('');
     return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
    }).join('');
-   return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Match '+(i+1)+' · '+m.day+' pair</span><span class="repeat-pattern-status">Anchor '+esc(m.a.j)+' ('+esc(m.a.date)+') · opposite '+m.sum+' · pair '+esc(m.p.j)+' + '+esc(m.q.j)+' · '+m.weekGap+' chart weeks apart</span></div><div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Saturday anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi</span></div><div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="osg-gap-details"><b>Check:</b> ('+esc(m.p.j)+' digits + '+esc(m.q.j)+' digits) mod 10 = '+m.sum+'; Saturday '+esc(m.a.j)+' gives ('+m.a.j[1]+' + 5) mod 10 = '+m.a.expected+'.</div></section>';
+   const anchorList=m.anchors.slice(-8).map(a=>esc(a.j)+' ('+esc(a.date)+')').join(' · ');
+   return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Pair '+(i+1)+' · '+m.day+'</span><span class="repeat-pattern-status">'+esc(m.p.j)+' + '+esc(m.q.j)+' · digit sum '+m.sum+' · '+m.weekGap+' chart-week gap · '+m.anchors.length+' matching Saturday anchors</span></div><div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Matching Saturday anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi</span></div><div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="osg-gap-details"><b>Nearest anchor:</b> '+esc(m.anchor.j)+' ('+esc(m.anchor.date)+') · opposite '+m.anchor.expected+'<div class="osg-pattern-summary">Other matching Saturday anchors: '+anchorList+'</div><div>Check: ('+esc(m.p.j)+' digits + '+esc(m.q.j)+' digits) mod 10 = '+m.sum+'</div></div></section>';
   }).join('');
-  $('count').textContent=matches.length+' same-weekday pair matches · '+anchors.length+' Saturday anchors checked'+(matches.length>displayed.length?' · showing latest '+displayed.length:'');
-  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC TEST</div><div class="chart-hint">Separate test only. Pairs are taken from the same weekday column, in chronological order. Their four digits must total the opposite single of the Saturday anchor. Blank/holiday cells are skipped. This is historical chart matching, not a prediction.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No matching same-weekday pairs found in the checked window.</div>')+'</div>';
+  $('count').textContent=pairs.length+' same-weekday pair matches · '+anchors.length+' Saturday anchors checked'+(pairs.length>displayed.length?' · showing latest '+displayed.length:'');
+  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC TEST</div><div class="chart-hint">Separate test only. Each pair comes from the same weekday column. Add the four digits and reduce modulo 10; matching Saturday anchors have the opposite single (+5 modulo 10). Blank/holiday cells are skipped, not counted as results. This is historical chart matching, not a prediction.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No matching same-weekday pairs found in the checked window.</div>')+'</div>';
  }catch(e){
   $('count').textContent='Search failed';
   $('tableArea').innerHTML='<div class="empty">Could not run Marked Pair Logic test: '+esc(e.message||String(e))+'</div>';
