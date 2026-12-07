@@ -2773,9 +2773,9 @@ async function runMarkedPairTest(){
  const market=markets.find(m=>m.id===selected);
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic Test';
- $('chartDesc').textContent='Same-weekday pairs · Saturday opposite single · equal published-Jodi gap';
+ $('chartDesc').textContent='Same weekday pair · Saturday opposite single · equal week-gap sequence';
  $('count').textContent='Loading chart…';
- $('tableArea').innerHTML='<div class="empty">Checking equal-gap pair sequences against Saturday anchors…</div>';
+ $('tableArea').innerHTML='<div class="empty">Checking the marked Monday–Friday pair sequence…</div>';
  try{
   const parsed=await fetchData(selected),key=chartKeyFor(selected);
   const rows=sortOldestFirst(collapseChartWeeks(parsed.charts?.[key]?.rows||[]));
@@ -2786,64 +2786,56 @@ async function runMarkedPairTest(){
   }
   const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
-  const events=[];
-  rows.forEach((row,ri)=>{
-   days.forEach(day=>{
-    const j=String(row[day+' Jodi']??'').trim();
-    if(valid(j))events.push({j,day,ri,date:String(row.date||''),pos:events.length});
-   });
+  // Compress fully blank/holiday weeks. Partial weeks remain, with their
+  // published Jodis intact. This keeps the same-gap count from breaking
+  // across a fully unpublished holiday week.
+  const activeRows=rows.map((row,ri)=>({row,ri})).filter(x=>days.some(day=>valid(x.row[day+' Jodi']))).slice(-160).map((x,weekIndex)=>({...x,weekIndex}));
+  const anchors=[];
+  activeRows.forEach(x=>{
+   const j=String(x.row['Sat Jodi']??'').trim();
+   if(valid(j))anchors.push({j,ri:x.ri,weekIndex:x.weekIndex,date:String(x.row.date||''),opposite:(Number(j[1])+5)%10});
   });
-  const anchors=events.filter(e=>e.day==='Sat').map(a=>({...a,opposite:(Number(a.j[1])+5)%10}));
-  const recentStart=Math.max(0,rows.length-160);
-  const pairsBySum=new Map();
-  // Pair consecutive published results in the SAME weekday column. Missing
-  // market days are skipped; the gap is measured in the published Jodi stream.
+  const byWeekDay=new Map();
   for(const day of days.slice(0,5)){
-   const weekdayEvents=events.filter(e=>e.day===day&&e.ri>=recentStart);
+   const weekdayEvents=activeRows.map(x=>({
+    j:String(x.row[day+' Jodi']??'').trim(),
+    ri:x.ri,weekIndex:x.weekIndex,date:String(x.row.date||''),day
+   })).filter(x=>valid(x.j));
    for(let i=1;i<weekdayEvents.length;i++){
     const p=weekdayEvents[i-1],q=weekdayEvents[i];
-    if(q.ri-p.ri>8)continue;
+    if(q.weekIndex-p.weekIndex>8)continue;
     const sum=(Number(p.j[0])+Number(p.j[1])+Number(q.j[0])+Number(q.j[1]))%10;
-    const matchingAnchors=anchors.filter(a=>a.opposite===sum);
-    if(!matchingAnchors.length)continue;
-    const pair={p,q,day,sum,second:q.pos,matchingAnchors};
-    if(!pairsBySum.has(sum))pairsBySum.set(sum,[]);
-    pairsBySum.get(sum).push(pair);
+    const candidates=anchors.filter(a=>a.opposite===sum);
+    if(!candidates.length)continue;
+    const anchor=[...candidates].sort((a,b)=>Math.abs(a.weekIndex-q.weekIndex)-Math.abs(b.weekIndex-q.weekIndex)||b.weekIndex-a.weekIndex)[0];
+    const pair={p,q,day,sum,anchor,secondWeek:q.weekIndex};
+    byWeekDay.set(q.weekIndex+'|'+day,pair);
    }
   }
-  const sequences=[],seen=new Set();
-  for(const [sum,pairs] of pairsBySum){
-   pairs.sort((a,b)=>a.second-b.second);
-   const bySecond=new Map(pairs.map(p=>[p.second,p]));
-   for(const newest of pairs){
-    for(const previous of pairs){
-     const gap=newest.second-previous.second;
-     if(gap<=0||gap>100)continue;
-     if(bySecond.has(newest.second+gap))continue;
-     const chain=[newest];
-     let next=newest.second-gap;
-     while(bySecond.has(next)){chain.push(bySecond.get(next));next-=gap;}
-     if(chain.length<2)continue;
-     const ordered=chain.reverse();
-     const signature=sum+'|'+gap+'|'+ordered[0].second+'|'+ordered[ordered.length-1].second;
-     if(seen.has(signature))continue;
-     seen.add(signature);
-     const enriched=ordered.map(pair=>{
-      const anchor=[...pair.matchingAnchors].sort((a,b)=>Math.abs(a.pos-pair.q.pos)-Math.abs(b.pos-pair.q.pos)||b.pos-a.pos)[0];
-      return {...pair,anchor};
-     });
-     sequences.push({sum,gap,pairs:enriched,latest:enriched[enriched.length-1].second});
-    }
+  const latestWeek=activeRows.length-1;
+  const sequences=[];
+  // A five-step sequence runs Monday to Friday. The second Jodi of each
+  // weekday pair advances by one fixed number of active chart weeks.
+  for(let gap=1;gap<=6;gap++){
+   const sequence=[];
+   const orderedDays=['Mon','Tue','Wed','Thu','Fri'];
+   for(let i=0;i<orderedDays.length;i++){
+    const week=latestWeek-(orderedDays.length-1-i)*gap;
+    const pair=byWeekDay.get(week+'|'+orderedDays[i]);
+    if(!pair){sequence.length=0;break;}
+    sequence.push(pair);
    }
+   if(sequence.length===5)sequences.push({gap,pairs:sequence});
   }
-  sequences.sort((a,b)=>b.latest-a.latest||b.pairs.length-a.pairs.length||a.gap-b.gap);
-  const displayed=sequences.slice(0,60);
-  const cards=displayed.map((sequence,index)=>{
+  // Put the gap-2 reference sequence first so it can be checked directly
+  // against the user's marked Milan Night example.
+  sequences.sort((a,b)=>(a.gap===2?-1:b.gap===2?1:a.gap-b.gap));
+  const cards=sequences.map((sequence,index)=>{
    const markedRows=sequence.pairs.flatMap(pair=>[pair.p.ri,pair.q.ri,pair.anchor.ri]);
    const lo=Math.min(...markedRows),hi=Math.max(...markedRows);
    const head='<tr><th class="osg-week-date">DATE</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
-   const body=rows.slice(lo,hi+1).map((row,k)=>{
-    const ri=lo+k;
+   const body=rows.slice(lo,hi+1).map(row=>{
+    const ri=rows.indexOf(row);
     const cells=days.map(day=>{
      const j=String(row[day+' Jodi']??'').trim();
      const classes=[];
@@ -2856,11 +2848,11 @@ async function runMarkedPairTest(){
     }).join('');
     return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
    }).join('');
-   const pairSummary=sequence.pairs.map(pair=>'<div>'+pair.day+': <b>'+esc(pair.p.j)+' → '+esc(pair.q.j)+'</b> · anchor <b>'+esc(pair.anchor.j)+'</b> · '+esc(pair.p.date)+' → '+esc(pair.q.date)+'</div>').join('');
-   return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Sequence '+(index+1)+' · Gap '+sequence.gap+'</span><span class="repeat-pattern-status">'+sequence.pairs.length+' matching pairs · digit sum '+sequence.sum+' · same gap between second Jodis</span></div><div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Saturday anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi</span></div><div class="osg-gap-details">'+pairSummary+'</div><div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="osg-gap-details"><b>Rule:</b> the four digits in each same-weekday pair add to '+sequence.sum+' modulo 10; each linked Saturday anchor has (last digit + 5) modulo 10 = '+sequence.sum+'. The second Jodis are separated by exactly '+sequence.gap+' published Jodis.</div></section>';
+   const pairSummary=sequence.pairs.map(pair=>'<div>'+pair.day+': <b>'+esc(pair.p.j)+' → '+esc(pair.q.j)+'</b> · digit total '+pair.sum+' · Saturday anchor <b>'+esc(pair.anchor.j)+'</b> (opposite '+pair.anchor.opposite+')</div>').join('');
+   return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Sequence '+(index+1)+' · Gap '+sequence.gap+'</span><span class="repeat-pattern-status">5 weekday pairs · Monday to Friday · same gap</span></div><div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Saturday anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi</span></div><div class="osg-gap-details">'+pairSummary+'</div><div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="osg-gap-details"><b>Rule:</b> each same-weekday pair's four digits total '+sequence.pairs.map(p=>p.sum).join(', ')+' respectively (modulo 10). Each total matches its Saturday anchor's opposite single. The second Jodis advance by exactly '+sequence.gap+' active chart weeks each time.</div></section>';
   }).join('');
-  $('count').textContent=sequences.length+' equal-gap sequences found · '+pairsBySum.size+' opposite-single totals'+(sequences.length>displayed.length?' · showing latest '+displayed.length:'');
-  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC TEST</div><div class="chart-hint">Pairs are consecutive published results in the same weekday column. Their digit totals must match a Saturday anchor’s opposite single. Sequences are grouped only when the second Jodis have the same published-result gap. Blank/holiday cells are skipped. Historical chart matching only; not a prediction.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No equal-gap sequences with at least two matching pairs found.</div>')+'</div>';
+  $('count').textContent=sequences.length+' complete Monday–Friday sequences found · showing all equal-gap matches';
+  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC TEST</div><div class="chart-hint">Pairs are consecutive available results in each weekday column. Each pair is checked against a Saturday Jodi using (last digit + 5) modulo 10. Fully blank holiday weeks are skipped. The second Jodi in each weekday pair must follow the same active-week gap from Monday through Friday. Historical chart matching only; not a prediction.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No complete five-weekday equal-gap sequence found in the latest chart window.</div>')+'</div>';
  }catch(e){
   $('count').textContent='Search failed';
   $('tableArea').innerHTML='<div class="empty">Could not run Marked Pair Logic test: '+esc(e.message||String(e))+'</div>';
