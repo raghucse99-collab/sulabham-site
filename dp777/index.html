@@ -740,6 +740,22 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 
 /* One full chart for all matches, avoiding repeated full-history tables */
 .osg-all-patterns{padding:8px;display:grid;gap:8px}.osg-all-patterns h3{margin:8px 2px;color:#312e81;font-size:16px}.osg-pattern-summary{padding:9px;background:#f8fafc;border:1px solid #dbe2ea;border-radius:8px;font-size:12px;line-height:1.5;color:#334155}.osg-pattern-summary>div{padding-top:4px}.osg-week-card .osg-legend{display:flex!important}
+
+/* Final mobile sizing override for the Opposite Single full-history chart */
+.osg-week-card .osg-week-scroll{width:100%;overflow-x:auto!important;overflow-y:hidden!important}
+.osg-week-card table.osg-week-chart{width:100%!important;min-width:0!important;max-width:100%!important;table-layout:fixed!important;border-collapse:collapse!important}
+.osg-week-card table.osg-week-chart thead th:first-child,
+.osg-week-card table.osg-week-chart tbody th.osg-week-date{width:82px!important;min-width:82px!important;max-width:82px!important;box-sizing:border-box!important;white-space:normal!important;overflow:hidden!important;overflow-wrap:anywhere!important;text-overflow:clip!important;padding:3px 2px!important;font-size:7px!important;line-height:1.15!important}
+.osg-week-card table.osg-week-chart thead th:not(:first-child){width:auto!important;min-width:0!important;padding:5px 0!important;font-size:9px!important}
+.osg-week-card table.osg-week-chart tbody td{width:auto!important;min-width:0!important;max-width:none!important;box-sizing:border-box!important;overflow:hidden!important;padding:2px 0!important;height:42px!important}
+.osg-week-card .osg-original-cell{display:flex!important;width:calc(100% - 6px)!important;min-width:0!important;max-width:34px!important;height:32px!important;min-height:0!important;margin:0 auto!important;box-sizing:border-box!important;border-radius:0!important;font-size:12px!important;line-height:1!important}
+.osg-week-card .osg-circle-anchor,
+.osg-week-card .osg-circle-target1,
+.osg-week-card .osg-circle-target2{border:3px solid #2563eb!important;outline:none!important;outline-offset:0!important;border-radius:2px!important;box-shadow:none!important;background:rgba(219,234,254,.28)!important;color:#172554!important}
+@media(min-width:521px){
+ .osg-week-card table.osg-week-chart thead th:first-child,.osg-week-card table.osg-week-chart tbody th.osg-week-date{width:112px!important;min-width:112px!important;max-width:112px!important;font-size:9px!important}
+ .osg-week-card .osg-original-cell{max-width:42px!important;height:36px!important;font-size:14px!important}
+}
 </style>
 <style id="weekly-chart-readable-values">
 /* Make every గత నమూనాలు result number clearly readable on mobile. */
