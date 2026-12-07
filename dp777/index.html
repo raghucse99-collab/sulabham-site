@@ -2768,11 +2768,11 @@ async function runMonday00LinkSearch(){
  }
 }
 
-async function runOppositeSingleGapSearch(){
+async async function runOppositeSingleGapSearch(){
  const market=markets.find(m=>m.id===selected);
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Opposite Single + Same Gap';
- $('chartDesc').textContent='Rightmost-column anchor · same-gap historical check';
+ $('chartDesc').textContent='Consecutive published Jodi pairs · equal distance between second Jodis';
  $('count').textContent='Loading chart…';
  $('tableArea').innerHTML='<div class="empty">Scanning historical results…</div>';
  try{
@@ -2782,117 +2782,96 @@ async function runOppositeSingleGapSearch(){
   const events=[];
   rows.forEach((row,ri)=>days.forEach(day=>{
    const j=String(row[day+' Jodi']??'').trim();
-   if(/^\d{2}$/.test(j))events.push({j,day,row,ri,date:String(row.date||''),single:Number(j[1])});
+   if(/^\d{2}$/.test(j))events.push({j,day,ri,date:String(row.date||''),single:Number(j[1]),pos:events.length});
   }));
   if(events.length<5){
    $('count').textContent='Not enough published results';
-   $('tableArea').innerHTML='<div class="empty">This chart does not contain enough valid Jodi results to test the pattern.</div>';
+   $('tableArea').innerHTML='<div class="empty">Not enough published Jodis to check this pattern.</div>';
    return;
   }
-  const ank=j=>((Number(j[0])+Number(j[1]))%10);
+  const ank=j=>(Number(j[0])+Number(j[1]))%10;
   const opposite=n=>(n+5)%10;
-  // The anchor is ONLY the rightmost published market-day column,
-  // as in the user's hand-marked example. Target Jodis are counted in
-  // the full chronological stream of published Jodis.
   const anchorDay=days[days.length-1];
   const anchors=events.filter(ev=>ev.day===anchorDay);
-  const eventPosition=new Map(events.map((ev,index)=>[ev,index]));
-  const matches=[];
-  const maxGap=Math.min(80,events.length-3);
-  for(let gap=0;gap<=maxGap;gap++){
-   let chain=[];
-   const chains=[];
-   for(let ai=0;ai<anchors.length;ai++){
-    const a=anchors[ai];
-    const pos=eventPosition.get(a);
-    const p=events[pos+gap+1],q=events[pos+gap+2];
-    if(!p||!q){
-     if(chain.length>=3)chains.push(chain);
-     chain=[];
-     continue;
-    }
-    const total=(ank(p.j)+ank(q.j))%10;
-    const expected=opposite(a.single);
-    if(total===expected){
-     const item={i:ai,gap,a,p,q,expected,total};
-     chain.push(item);
-    }else{
-     if(chain.length>=3)chains.push(chain);
-     chain=[];
+  const matches=[],seen=new Set();
+  // Read newest-to-oldest. A qualifying pair is exactly two consecutive
+  // published Jodis in the complete stream, regardless of blank calendar cells.
+  // The second Jodi's published-stream position is the ONLY gap reference.
+  for(const a of anchors.slice(-120).reverse()){
+   const expected=opposite(a.single);
+   const first=Math.max(1,a.pos-240);
+   const hits=[];
+   for(let second=a.pos-1;second>=first;second--){
+    const p=events[second-1],q=events[second];
+    if((ank(p.j)+ank(q.j))%10===expected)hits.push({a,p,q,expected,total:expected,second});
+   }
+   if(hits.length<3)continue;
+   const bySecond=new Map(hits.map(hit=>[hit.second,hit]));
+   // Build maximal equal-gap runs; do not join separate runs merely because
+   // their gap value happens to be equal.
+   for(let hi=0;hi<hits.length;hi++){
+    const newest=hits[hi];
+    for(let hj=hi+1;hj<hits.length;hj++){
+     const gap=newest.second-hits[hj].second;
+     if(gap>80)break;
+     if(bySecond.has(newest.second+gap))continue;
+     const chain=[newest];
+     let next=newest.second-gap;
+     while(bySecond.has(next)){
+      chain.push(bySecond.get(next));
+      next-=gap;
+     }
+     if(chain.length<3)continue;
+     const signature=a.pos+':'+gap+':'+chain[0].second;
+     if(seen.has(signature))continue;
+     seen.add(signature);
+     matches.push({gap,chain:chain.reverse(),a,lastSecond:newest.second,
+      distanceFromAnchor:a.pos-newest.second-1});
     }
    }
-   if(chain.length>=3)chains.push(chain);
-   for(const c of chains)matches.push({gap,chain:c});
   }
-  matches.sort((a,b)=>a.gap-b.gap||b.chain.length-a.chain.length||a.chain[0].i-b.chain[0].i);
-  const unique=[],seen=new Set();
-  for(const m of matches){
-   const sig=m.gap+':'+m.chain.map(x=>x.i).join(',');
-   if(!seen.has(sig)){seen.add(sig);unique.push(m);}
-  }
-  // A sequence is marked running only when its last successful anchor
-  // is the newest anchor position that has been tested in this archive.
-  // Prioritize patterns whose latest successful anchor is closest to the
-  // newest published anchor. Upcoming windows are check windows, not predictions.
-  unique.forEach(m=>{
-   m.lastAnchorIndex=m.chain[m.chain.length-1]?.i??-1;
-   m.weeksSinceLastMatch=Math.max(0,anchors.length-1-m.lastAnchorIndex);
-   m.upcomingWindow=m.weeksSinceLastMatch<=3;
-   m.running=m.weeksSinceLastMatch===0;
-   m.windowLabel=m.weeksSinceLastMatch===0?'NEXT CHECK · THIS WEEK':
-    m.weeksSinceLastMatch===1?'RECENT · CHECK NEXT 1–2 WEEKS':
-    m.weeksSinceLastMatch<=3?'RECENT · CHECK NEXT 2–3 WEEKS':'OLDER HISTORICAL PATTERN';
-  });
-  const sequenceNumbers=new Map();
+  matches.sort((a,b)=>b.a.pos-a.a.pos||a.distanceFromAnchor-b.distanceFromAnchor||b.chain.length-a.chain.length||a.gap-b.gap);
+  // Display a bounded set of independently verified historical runs, nearest
+  // to the latest anchor first. This is a historical scan, not a forecast.
+  const displayed=matches.slice(0,60);
   const head='<tr><th class="osg-week-date">DATE</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
-  const cards=unique.slice().sort((a,b)=>
-   Number(b.upcomingWindow)-Number(a.upcomingWindow)||
-   a.weeksSinceLastMatch-b.weeksSinceLastMatch||
-   a.gap-b.gap||b.chain.length-a.chain.length||
-   a.chain[0].i-b.chain[0].i
-  ).map(m=>{
-   const gap=m.gap;
-   const sequenceIndex=(sequenceNumbers.get(gap)||0);
-   sequenceNumbers.set(gap,sequenceIndex+1);
-    const marks=new Map();
-    m.chain.forEach(x=>{
-     [[x.a,'anchor'],[x.p,'target1'],[x.q,'target2']].forEach(([ev,role])=>{
-      const key=ev.ri+'|'+ev.day;
-      const roles=marks.get(key)||[];
-      if(!roles.includes(role))roles.push(role);
-      marks.set(key,roles);
-     });
-    });
-    // One sequence per chart: never combine independent runs that happen
-    // to share the same gap value.
-    const relevantRows=new Set();
-    m.chain.forEach(x=>[x.a.ri,x.p.ri,x.q.ri].forEach(ri=>relevantRows.add(ri)));
-    // Show every published week between the first anchor and last target,
-    // not only rows that contain a highlighted match. Still omit fully empty weeks.
-    const relevantIndexes=[...relevantRows];
-    const firstRelevant=Math.min(...relevantIndexes);
-    const lastRelevant=Math.max(...relevantIndexes);
-    const displayRows=rows.map((_,ri)=>ri)
-     .filter(ri=>ri>=firstRelevant&&ri<=lastRelevant)
-     .filter(ri=>days.some(day=>/^\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim())));
-    const body=displayRows.map(ri=>{
-     const row=rows[ri];
-     const cells=days.map(day=>{
-      const j=String(row[day+' Jodi']??'').trim();
-      const roles=marks.get(ri+'|'+day)||[];
-      const cls=roles.length?'osg-circle-'+(roles.includes('anchor')?'anchor':roles.includes('target1')?'target1':'target2'):'';
-      const value=j.length===2&&j.charCodeAt(0)>=48&&j.charCodeAt(0)<=57&&j.charCodeAt(1)>=48&&j.charCodeAt(1)<=57?esc(j):(j==='*'?'★':'');
-      return '<td><span class="osg-original-cell '+cls+'">'+value+'</span></td>';
-     }).join('');
-     return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
+  const cards=displayed.map((m,idx)=>{
+   const marks=new Map();
+   const mark=(ev,role)=>{
+    const id=ev.ri+'|'+ev.day,roles=marks.get(id)||[];
+    if(!roles.includes(role))roles.push(role);
+    marks.set(id,roles);
+   };
+   mark(m.a,'anchor');
+   m.chain.forEach(x=>{mark(x.p,'target1');mark(x.q,'target2');});
+   const minRow=Math.min(m.a.ri,...m.chain.map(x=>x.p.ri));
+   const maxRow=Math.max(m.a.ri,...m.chain.map(x=>x.q.ri));
+   const displayRows=rows.map((_,ri)=>ri).filter(ri=>ri>=minRow&&ri<=maxRow)
+    .filter(ri=>days.some(day=>/^\d{2}$/.test(String(rows[ri]?.[day+' Jodi']??'').trim())));
+   const body=displayRows.map(ri=>{
+    const row=rows[ri];
+    const cells=days.map(day=>{
+     const j=String(row[day+' Jodi']??'').trim(),roles=marks.get(ri+'|'+day)||[];
+     const cls=roles.length?'osg-circle-'+(roles.includes('anchor')?'anchor':roles.includes('target2')?'target2':'target1'):'';
+     return '<td><span class="osg-original-cell '+cls+'">'+(/^\d{2}$/.test(j)?esc(j):'')+'</span></td>';
     }).join('');
-    const legend='<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Anchor Jodi</span><span><i class="osg-key osg-key-target1"></i>Target 1</span><span><i class="osg-key osg-key-target2"></i>Target 2</span></div>';
-    const details='<div class="osg-gap-details"><b>Verified matches · Gap '+gap+'</b><div class="osg-pattern-summary"><b>Sequence '+(sequenceIndex+1)+'</b> · '+m.chain.length+' consecutive matches'+m.chain.map((x,k)=>'<div>Match '+(k+1)+': Anchor '+esc(x.a.j)+' ('+x.a.day+') → opposite '+x.expected+'; targets '+esc(x.p.j)+' + '+esc(x.q.j)+' = '+x.total+' ✓</div>').join('')+'</div></div>';
-    return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">'+m.windowLabel+' · Gap '+gap+' — Sequence '+(sequenceIndex+1)+'</span><span class="repeat-pattern-status">'+m.chain.length+' consecutive matches · '+(m.weeksSinceLastMatch===0?'latest anchor week':m.weeksSinceLastMatch+' anchor week(s) ago')+' · '+displayRows.length+' relevant weeks</span></div>'+legend+'<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+details+'</section>';
+    return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
+   }).join('');
+   const details=m.chain.map((x,k)=>'<div>Pair '+(k+1)+': '+esc(x.p.j)+' + '+esc(x.q.j)+' → '+x.total+
+    ' ✓ · second Jodi '+esc(x.q.j)+' · published position '+(x.second+1)+'</div>').join('');
+   return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Sequence '+(idx+1)+' · Gap '+m.gap+'</span><span class="repeat-pattern-status">'+m.chain.length+
+    ' matching pairs · Anchor '+esc(m.a.j)+' ('+m.a.day+', '+esc(m.a.date)+') · Opposite '+m.chain[0].expected+
+    ' · '+m.distanceFromAnchor+' published Jodis from last second Jodi to anchor</span></div>'+
+    '<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi (gap)</span></div>'+
+    '<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+
+    '<div class="osg-gap-details"><b>Verified · '+m.chain.length+' consecutive equal-gap steps · Gap '+m.gap+
+    ' published Jodi positions</b><div class="osg-pattern-summary">'+details+'</div></div></section>';
   }).join('');
-  const cardsHtml=cards||'<div class="empty">No same-gap sequence of at least 3 consecutive matches was found.</div>';
-  $('count').textContent=unique.length+' repeated-gap patterns · '+events.length+' historical results checked';
-  $('tableArea').innerHTML='<div class="chart-title-band">'+esc(market.name.toUpperCase())+' — OPPOSITE SINGLE + SAME GAP</div><div class="chart-hint">Each anchor uses the last digit of its Jodi. Its opposite is +5 modulo 10. After the stated number of intervening published Jodi results, the next two Jodis are reduced individually by digit sum modulo 10; their anks are added modulo 10. Only weeks containing verified matches are shown, plus the latest partially published week when available for the next anchor. Gaps are discovered from the archive; no fixed gap is assumed. Upcoming positions are due for checking, not predictions.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No sequence of at least 3 consecutive matches was found in this chart.</div>')+'</div>';
+  $('count').textContent=matches.length+' verified historical sequences · '+events.length+' published Jodis checked'+
+   (matches.length>displayed.length?' · showing latest '+displayed.length:'');
+  $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+
+   ' — OPPOSITE SINGLE + SAME GAP</div><div class="chart-hint">The rightmost-day anchor’s last digit determines its opposite (+5 modulo 10). Each sum uses TWO CONSECUTIVE PUBLISHED JODIS. The sum of their four digits modulo 10 must equal that opposite. Equal gaps are measured ONLY from the second Jodi of one qualifying pair to the second Jodi of the next, counting published Jodi positions (not calendar blanks). Each chart shows one historical sequence; results do not predict future outcomes.</div>'+
+   '<div class="repeat-pattern-list">'+(cards||'<div class="empty">No three-pair equal-gap historical sequence found in the checked windows.</div>')+'</div>';
  }catch(e){
   $('count').textContent='Search failed';
   $('tableArea').innerHTML='<div class="empty">Could not run Opposite Single + Same Gap search: '+esc(e.message||String(e))+'</div>';
