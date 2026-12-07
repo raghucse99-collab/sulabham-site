@@ -2772,7 +2772,7 @@ async async function runOppositeSingleGapSearch(){
  const market=markets.find(m=>m.id===selected);
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Opposite Single + Same Gap';
- $('chartDesc').textContent='Consecutive published Jodi pairs · equal distance between second Jodis';
+ $('chartDesc').textContent='Regular rightmost-day anchor · consecutive published Jodi pairs · equal distance between second Jodis';
  $('count').textContent='Loading chart…';
  $('tableArea').innerHTML='<div class="empty">Scanning historical results…</div>';
  try{
@@ -2791,7 +2791,13 @@ async async function runOppositeSingleGapSearch(){
   }
   const ank=j=>(Number(j[0])+Number(j[1]))%10;
   const opposite=n=>(n+5)%10;
-  const anchorDay=days[days.length-1];
+  // Determine the market's actual rightmost regular result day from the archive.
+  // Some charts contain occasional Sunday records, but their normal schedule ends
+  // on Saturday. Choose the latest day whose published count is at least 80% of
+  // the busiest day's count, avoiding a sparse/occasional trailing column.
+  const dayCounts=Object.fromEntries(days.map(day=>[day,events.filter(ev=>ev.day===day).length]));
+  const busiestDayCount=Math.max(...Object.values(dayCounts));
+  const anchorDay=[...days].reverse().find(day=>dayCounts[day]>=busiestDayCount*0.8)||days[days.length-1];
   const anchors=events.filter(ev=>ev.day===anchorDay);
   const matches=[],seen=new Set();
   // Read newest-to-oldest. A qualifying pair is exactly two consecutive
@@ -2870,7 +2876,7 @@ async async function runOppositeSingleGapSearch(){
   $('count').textContent=matches.length+' verified historical sequences · '+events.length+' published Jodis checked'+
    (matches.length>displayed.length?' · showing latest '+displayed.length:'');
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+
-   ' — OPPOSITE SINGLE + SAME GAP</div><div class="chart-hint">The rightmost-day anchor’s last digit determines its opposite (+5 modulo 10). Each sum uses TWO CONSECUTIVE PUBLISHED JODIS. The sum of their four digits modulo 10 must equal that opposite. Equal gaps are measured ONLY from the second Jodi of one qualifying pair to the second Jodi of the next, counting published Jodi positions (not calendar blanks). Each chart shows one historical sequence; results do not predict future outcomes.</div>'+
+   ' — OPPOSITE SINGLE + SAME GAP</div><div class="chart-hint">The regular rightmost result-day anchor ('+anchorDay.toUpperCase()+')’s last digit determines its opposite (+5 modulo 10). Each sum uses TWO CONSECUTIVE PUBLISHED JODIS. The sum of their four digits modulo 10 must equal that opposite. Equal gaps are measured ONLY from the second Jodi of one qualifying pair to the second Jodi of the next, counting published Jodi positions (not calendar blanks). Each chart shows one historical sequence; results do not predict future outcomes.</div>'+
    '<div class="repeat-pattern-list">'+(cards||'<div class="empty">No three-pair equal-gap historical sequence found in the checked windows.</div>')+'</div>';
  }catch(e){
   $('count').textContent='Search failed';
