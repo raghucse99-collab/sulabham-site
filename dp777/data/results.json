@@ -38,19 +38,6 @@
       "source_label": "MILAN NIGHT",
       "result_changed_at": "2026-12-07T15:46:22+00:00"
     },
-    "kalyan-night": {
-      "name": "Kalyan Night",
-      "result": "239-40-190",
-      "source": "https://dpbossss.com/",
-      "source_label": "KALYAN NIGHT"
-    },
-    "rajdhani-night": {
-      "name": "Rajdhani Night",
-      "result": "159-59-900",
-      "source": "https://dpbossss.com/",
-      "source_label": "RAJDHANI NIGHT",
-      "result_changed_at": "2026-12-04T23:06:27+00:00"
-    },
     "main-bazar": {
       "name": "Main Bazar",
       "result": "147-27-449",
@@ -73,9 +60,9 @@
       "result_changed_at": "2026-12-07T15:46:22+00:00"
     }
   },
-  "live_fetched_at": "2026-12-07T15:58:33+00:00",
+  "live_fetched_at": "2026-12-07T16:00:04+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "ok",
+  "live_status": "partial",
   "charts": {
     "sridevi": {
       "title": "Sridevi Night historical records",
