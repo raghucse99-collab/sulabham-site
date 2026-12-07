@@ -864,7 +864,7 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
  <div class="open-digit-controls"><label for="openDigit">Open digit</label><select id="openDigit" class="field"><option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select><button type="button" id="runOpenDigitSearch" class="primary-btn">Search 10 Jodis</button></div>
  <div id="openDigitSummary" class="open-digit-summary" aria-live="polite">Choose an open digit to view its matching గత నమూనాలు Jodis.</div>
 </div>
-<div class="tabs"><button class="tab active" data-view="jodi">Jodi Chart</button><button class="tab" data-view="panel">Panel Chart</button><button class="tab" data-view="target-linked">Number+n Search</button><button class="tab" data-view="reverse-number">Reverse Number+n</button><button class="tab" data-view="reverse-chain">Reverse Number+n Chain</button><button class="tab" data-view="friday-monday">Friday–Monday Progression</button><button class="tab" data-view="repeat">Repeat Logic</button><button class="tab" data-view="linked">Linked Jodi Logic</button><button class="tab" data-view="monday-00">Monday 00 Search</button><button class="tab" data-view="monday-00-link">Monday 00 → Same / Reverse Next Row</button><button class="tab" data-view="saturday-chain">Saturday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="friday-chain">Friday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="opposite-single-gap">Opposite Single + Same Gap</button></div>
+<div class="tabs"><button class="tab active" data-view="jodi">Jodi Chart</button><button class="tab" data-view="panel">Panel Chart</button><button class="tab" data-view="target-linked">Number+n Search</button><button class="tab" data-view="reverse-number">Reverse Number+n</button><button class="tab" data-view="reverse-chain">Reverse Number+n Chain</button><button class="tab" data-view="friday-monday">Friday–Monday Progression</button><button class="tab" data-view="repeat">Repeat Logic</button><button class="tab" data-view="linked">Linked Jodi Logic</button><button class="tab" data-view="monday-00">Monday 00 Search</button><button class="tab" data-view="monday-00-link">Monday 00 → Same / Reverse Next Row</button><button class="tab" data-view="saturday-chain">Saturday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="friday-chain">Friday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="opposite-single-gap">Opposite Single + Same Gap</button><button class="tab" data-view="marked-pair-test">Marked Pair Logic · Milan Night Test</button></div>
 <div class="summary"><span class="pill" id="count">0 records</span><span class="pill" id="targetStats" hidden></span></div>
 <div id="tableArea" class="table-wrap"><div class="empty"><strong>Loading chart records…</strong>Please wait while the latest published data is loaded.</div></div>
 <div id="currentChartLabel" class="current-chart-label" aria-live="polite">Time Bazar</div>
@@ -2768,6 +2768,87 @@ async function runMonday00LinkSearch(){
  }
 }
 
+
+async function runMarkedPairTest(){
+ const market=markets.find(m=>m.id===selected);
+ $('targetStats').hidden=true;
+ $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic Test';
+ $('chartDesc').textContent='Same weekday column pairs · digit-sum opposite-single match · Saturday anchors';
+ $('count').textContent='Loading chart…';
+ $('tableArea').innerHTML='<div class="empty">Checking same-weekday pairs against Saturday anchors…</div>';
+ try{
+  const parsed=await fetchData(selected),key=chartKeyFor(selected);
+  const rows=sortOldestFirst(collapseChartWeeks(parsed.charts?.[key]?.rows||[]));
+  const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  if(selected!=='milan-night'){
+   $('count').textContent='Milan Night test only';
+   $('tableArea').innerHTML='<div class="empty">This separate test is intentionally limited to Milan Night. Select Milan Night to validate it.</div>';
+   return;
+  }
+  const valid=(v)=>/^\\d{2}$/.test(String(v??'').trim());
+  const anchors=[];
+  rows.forEach((row,ri)=>{
+   const j=String(row['Sat Jodi']??'').trim();
+   if(valid(j))anchors.push({j,ri,date:String(row.date||''),expected:(Number(j[1])+5)%10});
+  });
+  const matches=[], seen=new Set();
+  // Compare pairs from the SAME weekday column. The pair's four digits are
+  // added and reduced modulo 10; this must equal the opposite single of a
+  // published Saturday anchor. Holidays/blank cells are skipped, not treated
+  // as zero-valued results. Keep the two pair entries in chronological order.
+  const recentStart=Math.max(0,rows.length-160);
+  for(const a of anchors.slice(-120).reverse()){
+   for(const day of days.filter(d=>d!=='Sat')){
+    const dayEvents=[];
+    rows.forEach((row,ri)=>{
+     const j=String(row[day+' Jodi']??'').trim();
+     if(ri>=recentStart&&valid(j))dayEvents.push({j,ri,date:String(row.date||''),day});
+    });
+    for(let qi=dayEvents.length-1;qi>=1;qi--){
+     const q=dayEvents[qi];
+     if(q.ri>=a.ri)continue;
+     for(let pi=qi-1;pi>=0;pi--){
+      const p=dayEvents[pi];
+      const weekGap=q.ri-p.ri;
+      if(weekGap>8)break;
+      const sum=(Number(p.j[0])+Number(p.j[1])+Number(q.j[0])+Number(q.j[1]))%10;
+      if(sum!==a.expected)continue;
+      const sig=a.ri+'|'+day+'|'+p.ri+'|'+q.ri;
+      if(seen.has(sig))continue;
+      seen.add(sig);
+      matches.push({a,p,q,day,weekGap,sum});
+     }
+    }
+   }
+  }
+  matches.sort((x,y)=>y.a.ri-x.a.ri||y.q.ri-x.q.ri||x.weekGap-y.weekGap);
+  const displayed=matches.slice(0,80);
+  const cards=displayed.map((m,i)=>{
+   const lo=Math.min(m.a.ri,m.p.ri),hi=Math.max(m.a.ri,m.q.ri);
+   const tableDays=['Mon','Tue','Wed','Thu','Fri','Sat'];
+   const head='<tr><th class="osg-week-date">DATE</th>'+tableDays.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
+   const body=rows.slice(lo,hi+1).map((row,k)=>{
+    const ri=lo+k;
+    const cells=tableDays.map(day=>{
+     const j=String(row[day+' Jodi']??'').trim();
+     let cls='';
+     if(ri===m.a.ri&&day==='Sat')cls='osg-circle-anchor';
+     if(ri===m.p.ri&&day===m.day)cls='osg-circle-target1';
+     if(ri===m.q.ri&&day===m.day)cls='osg-circle-target2';
+     return '<td><span class="osg-original-cell '+cls+'">'+(valid(j)?esc(j):'')+'</span></td>';
+    }).join('');
+    return '<tr><th class="osg-week-date">'+esc(String(row.date||''))+'</th>'+cells+'</tr>';
+   }).join('');
+   return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Match '+(i+1)+' · '+m.day+' pair</span><span class="repeat-pattern-status">Anchor '+esc(m.a.j)+' ('+esc(m.a.date)+') · opposite '+m.sum+' · pair '+esc(m.p.j)+' + '+esc(m.q.j)+' · '+m.weekGap+' chart weeks apart</span></div><div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Saturday anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi</span></div><div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="osg-gap-details"><b>Check:</b> ('+esc(m.p.j)+' digits + '+esc(m.q.j)+' digits) mod 10 = '+m.sum+'; Saturday '+esc(m.a.j)+' gives ('+m.a.j[1]+' + 5) mod 10 = '+m.a.expected+'.</div></section>';
+  }).join('');
+  $('count').textContent=matches.length+' same-weekday pair matches · '+anchors.length+' Saturday anchors checked'+(matches.length>displayed.length?' · showing latest '+displayed.length:'');
+  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC TEST</div><div class="chart-hint">Separate test only. Pairs are taken from the same weekday column, in chronological order. Their four digits must total the opposite single of the Saturday anchor. Blank/holiday cells are skipped. This is historical chart matching, not a prediction.</div><div class="repeat-pattern-list">'+(cards||'<div class="empty">No matching same-weekday pairs found in the checked window.</div>')+'</div>';
+ }catch(e){
+  $('count').textContent='Search failed';
+  $('tableArea').innerHTML='<div class="empty">Could not run Marked Pair Logic test: '+esc(e.message||String(e))+'</div>';
+ }
+}
+
 async function runOppositeSingleGapSearch(){
  const market=markets.find(m=>m.id===selected);
  $('targetStats').hidden=true;
@@ -2905,6 +2986,13 @@ document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
   const openTool=$('openDigitTool');if(openTool)openTool.hidden=true;
   document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));
   runSaturdayChainAll();
+  document.querySelector('.panel').scrollIntoView({behavior:'smooth',block:'start'});
+  return;
+ }
+ if(view==='marked-pair-test'){
+  const openTool=$('openDigitTool');if(openTool)openTool.hidden=true;
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));
+  runMarkedPairTest();
   document.querySelector('.panel').scrollIntoView({behavior:'smooth',block:'start'});
   return;
  }
