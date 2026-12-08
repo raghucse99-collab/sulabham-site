@@ -2807,10 +2807,11 @@ async function runMarkedPairTest(){
   const add=(x,role)=>{const id=allRows.indexOf(x.row)+'|'+x.day;const list=roles.get(id)||[];if(!list.includes(role))list.push(role);roles.set(id,list);};
   pairSpecs.forEach(p=>{add(p.a,'pair-first');add(p.b,'pair-second');});
   anchors.forEach(x=>add(x,'anchor'));
-  const visibleRows=allRows.filter(r=>{
-   const i=allRows.indexOf(r);
-   return roles.size&&[...roles.keys()].some(k=>{const ri=Number(k.split('|')[0]);return ri===i;});
-  });
+  const markedIndexes=[...roles.keys()].map(k=>Number(k.split('|')[0]));
+  const firstMarked=Math.min(...markedIndexes),lastMarked=Math.max(...markedIndexes);
+  // Keep every chart week between the first and last marked week.
+  // This preserves all intervening Jodis, including ordinary unmarked rows.
+  const visibleRows=allRows.slice(firstMarked,lastMarked+1);
   const dateCell=r=>String(r.date||'').replace(/20(\\d{2})/g,'$1').replace(/\\s+to\\s+/i,' to ');
   const body=visibleRows.map(r=>{
    const ri=allRows.indexOf(r);
@@ -2825,7 +2826,7 @@ async function runMarkedPairTest(){
   const summary='<div class="chart-hint"><b>Marked pairs:</b> 99+54 = 27 → 7 · 06+22 = 10 → 0 · 25+89 = 24 → 4 · 48+06 = 18 → 8 · 89+02 = 19 → 9 · 63+74 = 20 → 0. Both Jodis in each pair are boxed; the Saturday anchor Jodis are circled. The chart below keeps the original weekday columns and date rows.</div>';
   const legend='<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Saturday anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi</span></div>';
   $('count').textContent='6 marked pairs · 6/6 sum checks · original chart cells highlighted';
-  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC</div>'+summary+'<section class="osg-week-card">'+legend+'<div class="osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="repeat-chart-note">Blue boxes identify both Jodis in each marked pair. Blue circles identify the corresponding Saturday anchor Jodis. Only the relevant original chart weeks are shown; the original Jodi values are not changed.</div></section>';
+  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC</div>'+summary+'<section class="osg-week-card">'+legend+'<div class="osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="repeat-chart-note">Blue boxes identify both Jodis in each marked pair. Blue circles identify the corresponding Saturday anchor Jodis. Every original chart week between the first and last marked week is shown; the original Jodi values are not changed.</div></section>';
  }catch(e){
   $('count').textContent='Chart verification failed';
   $('tableArea').innerHTML='<div class="empty"><strong>Could not verify the marked cells.</strong>'+esc(e.message||String(e))+'</div>';
