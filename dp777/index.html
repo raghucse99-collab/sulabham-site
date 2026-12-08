@@ -759,6 +759,13 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 
 /* Keep each discovered gap in its own complete chart; never merge gap highlights */
 .osg-gap-details{padding:8px;display:grid;gap:7px}.osg-gap-details> b{font-size:13px;color:#312e81}.osg-gap-details .osg-pattern-summary{margin:0}
+
+.osg-week-card .osg-pair-merged{padding:0!important;background:#eaf2ff!important;vertical-align:middle!important;border:1px solid #20b7d0!important}
+.osg-week-card .osg-pair-stack{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;margin:3px auto;width:calc(100% - 8px);max-width:42px;min-height:72px;border:3px solid #2563eb;border-radius:5px;background:rgba(219,234,254,.35);color:#172554;font-weight:950;font-size:13px;line-height:1.2;box-sizing:border-box}
+.osg-week-card .osg-pair-stack span{display:block;padding-top:3px;border-top:1px solid rgba(37,99,235,.35);width:100%;text-align:center}
+.osg-week-card .osg-anchor-digit{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:3px solid #db2777;border-radius:50%;background:#fce7f3;color:#9d174d;font-weight:950;font-size:13px;box-sizing:border-box}
+.osg-week-card .osg-key-pair{background:#dbeafe;border-color:#2563eb}
+@media(max-width:520px){.osg-week-card .osg-pair-stack{max-width:34px;min-height:66px;font-size:11px;border-width:2px}.osg-week-card .osg-anchor-digit{width:25px;height:25px;font-size:11px;border-width:2px}}
 </style>
 <style id="weekly-chart-readable-values">
 /* Make every గత నమూనాలు result number clearly readable on mobile. */
@@ -2772,8 +2779,8 @@ async function runMonday00LinkSearch(){
 async function runMarkedPairTest(){
  $('targetStats').hidden=true;
  $('chartTitle').textContent='Milan Night · Marked Pair Logic';
- $('chartDesc').textContent='Original weekly chart with marked Jodi pairs and Saturday anchor circles';
- $('count').textContent='Loading marked cells…';
+ $('chartDesc').textContent='Original weekly chart with combined pair boxes and six anchor-ending highlights';
+ $('count').textContent='Loading marked chart…';
  $('tableArea').innerHTML='<div class="empty">Loading the original Milan Night chart…</div>';
  try{
   const parsed=await fetchData('milan-night'),key=chartKeyFor('milan-night');
@@ -2786,47 +2793,64 @@ async function runMarkedPairTest(){
    if(!row||String(row[day+' Jodi']??'').trim()!==jodi)throw new Error('Expected '+day+' '+jodi+' was not found in '+week);
    return {row,day,jodi};
   };
-  // Each pair is marked in its original weekday column, exactly as in the
-  // user's annotated chart. First and second Jodis receive separate blue boxes.
   const pairSpecs=[
-   {a:cell('Sat','31/08/2026','99'),b:cell('Sat','07/09/2026','54'),sum:27,opposite:7},
-   {a:cell('Mon','21/09/2026','06'),b:cell('Mon','28/09/2026','22'),sum:10,opposite:0},
-   {a:cell('Tue','05/10/2026','25'),b:cell('Tue','12/10/2026','89'),sum:24,opposite:4},
-   {a:cell('Wed','19/10/2026','48'),b:cell('Wed','26/10/2026','06'),sum:18,opposite:8},
-   {a:cell('Thu','02/11/2026','89'),b:cell('Thu','16/11/2026','02'),sum:19,opposite:9},
-   {a:cell('Fri','23/11/2026','63'),b:cell('Fri','30/11/2026','74'),sum:20,opposite:0}
+   {a:cell('Sat','31/08/2026','99'),b:cell('Sat','07/09/2026','54')},
+   {a:cell('Mon','21/09/2026','06'),b:cell('Mon','28/09/2026','22')},
+   {a:cell('Tue','05/10/2026','25'),b:cell('Tue','12/10/2026','89')},
+   {a:cell('Wed','19/10/2026','48'),b:cell('Wed','26/10/2026','06')},
+   {a:cell('Thu','02/11/2026','89'),b:cell('Thu','16/11/2026','02')},
+   {a:cell('Fri','23/11/2026','63'),b:cell('Fri','30/11/2026','74')}
   ];
-  // Circle the Saturday anchor values visible in the supplied annotation.
+  // Six anchor endings, bottom-to-top: 2, 5, 9, 3, 4, 5.
   const anchorSpecs=[
-   ['31/08/2026','99'],['07/09/2026','54'],['21/09/2026','85'],
-   ['28/09/2026','24'],['05/10/2026','53'],['12/10/2026','79'],
-   ['19/10/2026','85'],['26/10/2026','22']
+   ['26/10/2026','22'],['19/10/2026','85'],['12/10/2026','79'],
+   ['05/10/2026','53'],['28/09/2026','24'],['21/09/2026','85']
   ];
   const anchors=anchorSpecs.map(([week,jodi])=>cell('Sat',week,jodi));
-  const roles=new Map();
-  const add=(x,role)=>{const id=allRows.indexOf(x.row)+'|'+x.day;const list=roles.get(id)||[];if(!list.includes(role))list.push(role);roles.set(id,list);};
-  pairSpecs.forEach(p=>{add(p.a,'pair-first');add(p.b,'pair-second');});
-  anchors.forEach(x=>add(x,'anchor'));
-  const markedIndexes=[...roles.keys()].map(k=>Number(k.split('|')[0]));
+  const roleMap=new Map();
+  const keyOf=(row,day)=>allRows.indexOf(row)+'|'+day;
+  pairSpecs.forEach((p,index)=>{
+   roleMap.set(keyOf(p.a.row,p.a.day),{type:'pair',pair:index,first:p.a.jodi,second:p.b.jodi,secondRow:p.b.row});
+   roleMap.set(keyOf(p.b.row,p.b.day),{type:'pair-end',pair:index});
+  });
+  anchors.forEach(x=>roleMap.set(keyOf(x.row,x.day),{type:'anchor',jodi:x.jodi}));
+  const markedIndexes=[...roleMap.keys()].map(k=>Number(k.split('|')[0]));
   const firstMarked=Math.min(...markedIndexes),lastMarked=Math.max(...markedIndexes);
-  // Keep every chart week between the first and last marked week.
-  // This preserves all intervening Jodis, including ordinary unmarked rows.
-  const visibleRows=allRows.slice(firstMarked,lastMarked+1);
-  const dateCell=r=>String(r.date||'').replace(/20(\\d{2})/g,'$1').replace(/\\s+to\\s+/i,' to ');
+  // Remove a whole week only when all six market weekdays are closed/unpublished.
+  const activeRows=allRows.filter(r=>!days.every(d=>{
+   const v=String(r[d+' Jodi']??'').trim();
+   return v==='***'||v==='* * *';
+  }));
+  const visibleRows=activeRows.filter(r=>{
+   const ri=allRows.indexOf(r);
+   return ri>=firstMarked&&ri<=lastMarked;
+  });
+  const dateCell=r=>String(r.date||'').replace(/20(\d{2})/g,'$1').replace(/\s+to\s+/i,' to ');
+  const emittedPairEnds=new Set();
   const body=visibleRows.map(r=>{
    const ri=allRows.indexOf(r);
-   return '<tr><th class="osg-week-date">'+esc(dateCell(r))+'</th>'+days.map(day=>{
-    const j=String(r[day+' Jodi']??'').trim(),list=roles.get(ri+'|'+day)||[];
-    const role=list.includes('anchor')?'anchor':list.includes('pair-second')?'target2':list.includes('pair-first')?'target1':'';
-    const cls=role?'osg-circle-'+role:'';
-    return '<td><span class="osg-original-cell '+cls+'">'+( /^\d{2}$/.test(j)?esc(j):j==='***'?'★':'')+'</span></td>';
-   }).join('')+'</tr>';
+   let cellsHtml='';
+   for(const day of days){
+    const j=String(r[day+' Jodi']??'').trim(),role=roleMap.get(ri+'|'+day);
+    if(role?.type==='pair-end')continue;
+    if(role?.type==='pair'){
+     const next=role.second;
+     cellsHtml+='<td rowspan="2" class="osg-pair-merged"><div class="osg-pair-stack"><b>'+esc(role.first)+'</b><span>'+esc(next)+'</span></div></td>';
+     emittedPairEnds.add(role.pair);
+     continue;
+    }
+    const isAnchor=role?.type==='anchor';
+    const value=/^\d{2}$/.test(j)?esc(j):'';
+    const cls=isAnchor?'osg-anchor-digit':'';
+    cellsHtml+='<td>'+(isAnchor?'<span class="'+cls+'">'+value+'</span>':value|| (j==='***'?'<span class="osg-empty">★</span>':''))+'</td>';
+   }
+   return '<tr><th class="osg-week-date">'+esc(dateCell(r))+'</th>'+cellsHtml+'</tr>';
   }).join('');
   const head='<tr><th>Date</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
-  const summary='<div class="chart-hint"><b>Marked pairs:</b> 99+54 = 27 → 7 · 06+22 = 10 → 0 · 25+89 = 24 → 4 · 48+06 = 18 → 8 · 89+02 = 19 → 9 · 63+74 = 20 → 0. Both Jodis in each pair are boxed; the Saturday anchor Jodis are circled. The chart below keeps the original weekday columns and date rows.</div>';
-  const legend='<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Saturday anchor</span><span><i class="osg-key osg-key-target1"></i>Pair first Jodi</span><span><i class="osg-key osg-key-target2"></i>Pair second Jodi</span></div>';
-  $('count').textContent='6 marked pairs · 6/6 sum checks · original chart cells highlighted';
-  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC</div>'+summary+'<section class="osg-week-card">'+legend+'<div class="osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="repeat-chart-note">Blue boxes identify both Jodis in each marked pair. Blue circles identify the corresponding Saturday anchor Jodis. Every original chart week between the first and last marked week is shown; the original Jodi values are not changed.</div></section>';
+  const summary='<div class="chart-hint"><b>Six anchor-ending digits (bottom to top):</b> 2 → 5 → 9 → 3 → 4 → 5. Each marked pair is shown together in one blue box. Fully closed weeks are removed; all other weeks and their Jodi values remain visible.</div>';
+  const legend='<div class="osg-legend"><span><i class="osg-key osg-key-pair"></i>Complete marked pair</span><span><i class="osg-key osg-key-anchor"></i>Six anchor Jodis</span></div>';
+  $('count').textContent='6 marked pairs · 6 anchor endings highlighted · closed weeks omitted';
+  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC</div>'+summary+'<section class="osg-week-card">'+legend+'<div class="osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div><div class="repeat-chart-note">Each blue pair box contains both Jodis together. Only the six Saturday anchor Jodis ending in 2, 5, 9, 3 and 4, 5 are highlighted. All intervening market weeks are retained; fully closed weeks are omitted.</div></section>';
  }catch(e){
   $('count').textContent='Chart verification failed';
   $('tableArea').innerHTML='<div class="empty"><strong>Could not verify the marked cells.</strong>'+esc(e.message||String(e))+'</div>';
