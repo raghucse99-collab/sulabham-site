@@ -3232,6 +3232,10 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
  const area=$('tableArea'),updated=$('updated'),count=$('count');
  if(!area)return;
  const stillWaiting=()=>/Loading chart records|Checking latest data|Loading chart|Checking published/i.test((area.textContent||'')+' '+(updated?.textContent||''));
+ const activeView=document.querySelector('.tab.active')?.dataset?.view||'jodi';
+ // Emergency archive rendering is only for the initial Jodi/Panel startup.
+ // It must never replace an analysis/search result or a chart the user opened.
+ if(!['jodi','panel'].includes(activeView))return;
  if(!stillWaiting()&&area.querySelector('table'))return;
  const sources=[
   'https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/charts/'+encodeURIComponent(key)+'.json',
@@ -3269,6 +3273,10 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
    }).join('')+'</tr>';
   }
   html+='</tbody></table></div>';
+  // The request may finish after the user has switched to a search view.
+  // Recheck immediately before touching the shared results panel.
+  const latestView=document.querySelector('.tab.active')?.dataset?.view||'jodi';
+  if(!['jodi','panel'].includes(latestView)||!stillWaiting())return;
   area.innerHTML=html;
   if(count)count.textContent=shown+' historical weeks · fallback display';
   if(updated)updated.textContent='Chart archive loaded · '+(payload.updated_at||'published data');
