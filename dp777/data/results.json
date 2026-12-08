@@ -15,7 +15,7 @@
       "result": "123-66-330",
       "source": "https://dpbossss.com/",
       "source_label": "MILAN DAY",
-      "result_changed_at": "2026-12-08T11:46:13+00:00"
+      "result_changed_at": "2026-12-08T11:46:56+00:00"
     },
     "rajdhani-day": {
       "name": "Rajdhani Day",
@@ -29,7 +29,7 @@
       "result": "150-6",
       "source": "https://dpbossss.com/",
       "source_label": "KALYAN",
-      "result_changed_at": "2026-12-08T11:46:13+00:00"
+      "result_changed_at": "2026-12-08T11:46:56+00:00"
     },
     "milan-night": {
       "name": "Milan Night",
@@ -74,7 +74,7 @@
       "result_changed_at": "2026-12-07T15:46:22+00:00"
     }
   },
-  "live_fetched_at": "2026-12-08T11:46:13+00:00",
+  "live_fetched_at": "2026-12-08T11:46:56+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
