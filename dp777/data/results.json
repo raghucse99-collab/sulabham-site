@@ -5,10 +5,10 @@
   "latest_results": {
     "time-bazar": {
       "name": "Time Bazar",
-      "result": "260-8",
+      "result": "260-89-568",
       "source": "https://dpbossss.com/",
       "source_label": "TIME BAZAR",
-      "result_changed_at": "2026-12-08T07:49:41+00:00"
+      "result_changed_at": "2026-12-08T09:26:07+00:00"
     },
     "milan-day": {
       "name": "Milan Day",
@@ -74,7 +74,7 @@
       "result_changed_at": "2026-12-07T15:46:22+00:00"
     }
   },
-  "live_fetched_at": "2026-12-08T07:57:18+00:00",
+  "live_fetched_at": "2026-12-08T09:26:07+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
