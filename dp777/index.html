@@ -2800,9 +2800,21 @@ async function runMarkedPairTest(){
   const dayCounts=Object.fromEntries(days.map(day=>[day,rows.filter(row=>valid(row[day+' Jodi'])).length]));
   const busiest=Math.max(...Object.values(dayCounts));
   const anchorDay=[...days].reverse().find(day=>dayCounts[day]>=busiest*.8)||days[days.length-1];
-  const anchors=rows.map((row,ri)=>({row,ri,day:anchorDay,j:String(row[anchorDay+' Jodi']??'').trim()}))
-   .filter(x=>valid(x.j)).slice(-6).reverse();
-  if(anchors.length<4)throw new Error('Fewer than four anchor Jodis are available on the regular '+anchorDay+' column');
+  // Start at the newest published anchor and walk backward only through
+  // uninterrupted active weeks. Never jump over a blank anchor cell to make six.
+  let newestAnchorIndex=-1;
+  for(let i=rows.length-1;i>=0;i--){
+   if(valid(rows[i][anchorDay+' Jodi'])){newestAnchorIndex=i;break;}
+  }
+  const anchors=[];
+  if(newestAnchorIndex>=0){
+   for(let i=newestAnchorIndex;i>=0&&anchors.length<6;i--){
+    const j=String(rows[i][anchorDay+' Jodi']??'').trim();
+    if(!valid(j))break;
+    anchors.push({row:rows[i],ri:i,day:anchorDay,j});
+   }
+  }
+  if(anchors.length<4)throw new Error('Only '+anchors.length+' uninterrupted anchor Jodis are available on '+anchorDay+'. A gap breaks the anchor sequence; at least four continuous anchors are required.');
   const opposite=n=>(n+5)%10;
   const targetSingles=[...new Set(anchors.map(x=>opposite(Number(x.j[1]))))];
   const targetSet=new Set(targetSingles);
@@ -2847,7 +2859,7 @@ async function runMarkedPairTest(){
   const head='<tr><th>Date</th>'+days.map(day=>'<th>'+day.toUpperCase()+'</th>').join('')+'</tr>';
   const dateLabel=row=>String(row.date||'').replace(/\s+to\s+/i,' to ');
   const cards=displayed.map((sequence,index)=>{
-   const chain=sequence.chain.slice().reverse();
+   const chain=sequence.chain.slice();
    const marked=new Map();
    const addMark=(cell,type)=>{
     const id=cell.ri+'|'+cell.day,existing=marked.get(id)||[];
@@ -2858,7 +2870,7 @@ async function runMarkedPairTest(){
    anchors.forEach(anchor=>addMark(anchor,'anchor'));
    const minRi=Math.min(...chain.flatMap(event=>[event.first.ri,event.second.ri]),...anchors.map(x=>x.ri));
    const maxRi=Math.max(...chain.flatMap(event=>[event.first.ri,event.second.ri]),...anchors.map(x=>x.ri));
-   const displayRows=rows.map((row,ri)=>({row,ri})).filter(x=>x.ri>=minRi&&x.ri<=maxRi).reverse();
+   const displayRows=rows.map((row,ri)=>({row,ri})).filter(x=>x.ri>=minRi&&x.ri<=maxRi);
    const body=displayRows.map(({row,ri})=>{
     const cells=days.map(day=>{
      const j=String(row[day+' Jodi']??'').trim(),roles=marked.get(ri+'|'+day)||[];
@@ -2874,7 +2886,7 @@ async function runMarkedPairTest(){
     ' · '+esc(event.day)+' · '+esc(dateLabel(event.first.row))+' → '+esc(dateLabel(event.second.row))+'</div>').join('');
    return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Sequence '+(index+1)+' · Gap '+sequence.gap+'</span><span class="repeat-pattern-status">'+chain.length+
     ' matching pairs · newest '+esc(chain[0].second.j)+' · '+esc(chain[0].day)+'</span></div>'+
-    '<div class="chart-hint"><b>Anchor-ending digits:</b> '+anchors.map(x=>esc(x.j)).join(' · ')+' &nbsp; <b>Opposite singles:</b> '+targetSingles.join(', ')+'</div>'+
+    '<div class="chart-hint"><b>Anchor-ending digits:</b> '+anchors.slice().reverse().map(x=>esc(x.j)+' → '+opposite(Number(x.j[1]))).join(' · ')+' &nbsp; <b>Opposite singles:</b> '+targetSingles.join(', ')+'</div>'+
     '<div class="osg-legend"><span><i class="osg-key osg-key-pair"></i>Complete marked pair</span><span><i class="osg-key osg-key-anchor"></i>Latest anchor Jodis</span></div>'+
     '<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+
     '<div class="osg-gap-details"><b>'+chain.length+' matching pairs · equal gap of '+sequence.gap+' weekday cells</b><div class="osg-pattern-summary">'+pairDetails+'</div></div></section>';
@@ -2882,7 +2894,7 @@ async function runMarkedPairTest(){
   $('count').textContent=sequences.length+' verified sequences · '+pairEvents.length+' qualifying pairs · '+anchors.length+' anchors · minimum 4 matches'+
    (sequences.length>displayed.length?' · showing latest '+displayed.length:'');
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   '<div class="chart-hint">Latest results first. The latest six Jodis from the chart’s regular final result-day column provide the anchor endings; each opposite single is the last digit +5 (modulo 10). Two consecutive published Jodis in the same weekday column form a pair when their four digits sum to one of those opposite singles. Equal gaps count every weekday cell, including blanks; fully closed weeks are omitted. Only sequences with at least four matching pairs are shown.</div>'+
+   '<div class="chart-hint">Oldest results first, latest at the bottom. The latest uninterrupted run of up to six Jodis in the chart’s regular final result-day column provides the anchors; any blank anchor cell breaks the run. Each anchor shows its opposite single (last digit +5 modulo 10). Two consecutive published Jodis in the same weekday column form a pair when their four digits sum to one of those opposite singles. Equal gaps count every weekday cell, including blanks; fully closed weeks are omitted. Only sequences with at least four matching pairs are shown.</div>'+
    '<div class="repeat-pattern-list">'+(cards||'<div class="empty">No equal-gap sequence with at least four matching pairs was found for this chart.</div>')+'</div>';
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
