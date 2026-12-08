@@ -760,7 +760,7 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 /* Keep each discovered gap in its own complete chart; never merge gap highlights */
 .osg-gap-details{padding:8px;display:grid;gap:7px}.osg-gap-details> b{font-size:13px;color:#312e81}.osg-gap-details .osg-pattern-summary{margin:0}
 
-.osg-week-card .osg-pair-merged{padding:0!important;background:#eaf2ff!important;vertical-align:middle!important;border:1px solid #20b7d0!important}
+ .osg-week-card .osg-pair-cell{display:inline-flex;align-items:center;justify-content:center;min-width:27px;min-height:27px;padding:2px 3px;border:2px solid #2563eb;border-radius:5px;background:#dbeafe;color:#172554;font-weight:950;box-sizing:border-box}\n@media(max-width:520px){.osg-week-card .osg-pair-cell{min-width:24px;min-height:24px;font-size:11px;border-width:2px}}\n.osg-week-card .osg-pair-merged{padding:0!important;background:#eaf2ff!important;vertical-align:middle!important;border:1px solid #20b7d0!important}
 .osg-week-card .osg-pair-stack{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;margin:3px auto;width:calc(100% - 8px);max-width:42px;min-height:72px;border:3px solid #2563eb;border-radius:5px;background:rgba(219,234,254,.35);color:#172554;font-weight:950;font-size:13px;line-height:1.2;box-sizing:border-box}
 .osg-week-card .osg-pair-stack span{display:block;padding-top:3px;border-top:1px solid rgba(37,99,235,.35);width:100%;text-align:center}
 .osg-week-card .osg-anchor-digit{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:3px solid #db2777;border-radius:50%;background:#fce7f3;color:#9d174d;font-weight:950;font-size:13px;box-sizing:border-box}
@@ -2827,7 +2827,7 @@ async function runMarkedPairTest(){
   const positions=[...byPos.keys()].sort((a,b)=>a-b);
   if(positions.length<4)throw new Error('Fewer than four matching pair events were found for the latest anchor endings');
   const gaps=new Set();
-  for(let i=0;i<positions.length;i++)for(let j=i+1;j<positions.length;j++)gaps.add(positions[j]-positions[i]);
+  for(let i=0;i<positions.length;i++)for(let j=i+1;j<positions.length&&positions[j]-positions[i]<=200;j++)gaps.add(positions[j]-positions[i]);
   const sequences=[],signatures=new Set();
   for(const gap of gaps){
    for(const pos of positions){
