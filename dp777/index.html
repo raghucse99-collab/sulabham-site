@@ -2826,7 +2826,8 @@ async function runMarkedPairTest(){
     const firstJ=String(rows[ri-1][day+' Jodi']??'').trim();
     const secondJ=String(rows[ri][day+' Jodi']??'').trim();
     if(!valid(firstJ)||!valid(secondJ))continue;
-    const total=Number(firstJ[0])+Number(firstJ[1])+Number(secondJ[0])+Number(secondJ[1]);\n    const sum=total%10;
+    const total=Number(firstJ[0])+Number(firstJ[1])+Number(secondJ[0])+Number(secondJ[1]);
+    const sum=total%10;
     allPairEvents.push({
      first:{row:rows[ri-1],ri:ri-1,day,j:firstJ,pos:gridPos(ri-1,di)},
      second:{row:rows[ri],ri,day,j:secondJ,pos:gridPos(ri,di)},
