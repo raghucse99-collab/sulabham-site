@@ -2820,11 +2820,11 @@ async async function runMarkedPairTest(){
     const firstJ=String(rows[ri-1][day+' Jodi']??'').trim();
     const secondJ=String(rows[ri][day+' Jodi']??'').trim();
     if(!valid(firstJ)||!valid(secondJ))continue;
-    const sum=(Number(firstJ[0])+Number(firstJ[1])+Number(secondJ[0])+Number(secondJ[1]))%10;
+    const total=Number(firstJ[0])+Number(firstJ[1])+Number(secondJ[0])+Number(secondJ[1]);\n    const sum=total%10;
     allPairEvents.push({
      first:{row:rows[ri-1],ri:ri-1,day,j:firstJ,pos:gridPos(ri-1,di)},
      second:{row:rows[ri],ri,day,j:secondJ,pos:gridPos(ri,di)},
-     sum,day,secondPos:gridPos(ri,di)
+     sum,total,day,secondPos:gridPos(ri,di)
     });
    }
   });
@@ -2882,7 +2882,7 @@ async async function runMarkedPairTest(){
     }).join('');
     return '<tr><th class="osg-week-date">'+esc(dateLabel(row))+'</th>'+cells+'</tr>';
    }).join('');
-   const details=chain.map((event,i)=>'<div>Pair '+(i+1)+': '+esc(event.first.j)+' + '+esc(event.second.j)+' → '+event.sum+' → '+event.sum+' · '+esc(event.day)+' · '+esc(dateLabel(event.first.row))+' → '+esc(dateLabel(event.second.row))+'</div>').join('');
+   const details=chain.map((event,i)=>'<div>Pair '+(i+1)+': '+esc(event.first.j)+' + '+esc(event.second.j)+' → '+event.total+' → '+event.sum+' · '+esc(event.day)+' · '+esc(dateLabel(event.first.row))+' → '+esc(dateLabel(event.second.row))+'</div>').join('');
    const anchorInfo=anchors.map(x=>esc(x.j)+' → '+opposite(Number(x.j[1]))).join(' · ');
    return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">Sequence '+(index+1)+' · Gap '+sequence.gap+'</span><span class="repeat-pattern-status">'+chain.length+' matching pairs · anchor run '+sequence.anchorRun+'</span></div>'+
     '<div class="chart-hint"><b>'+esc(anchorDay)+' anchors → opposite singles:</b> '+anchorInfo+'</div>'+
