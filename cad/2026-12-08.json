@@ -1,0 +1,1575 @@
+{
+ "date": "2026-12-08",
+ "day": {
+  "en": "Tuesday, 8 December 2026",
+  "te": "మంగళవారం, 8 డిసెంబర్ 2026"
+ },
+ "items": [
+  {
+   "id": "gandipochamma",
+   "cat": "ap",
+   "title": {
+    "en": "Polavaram: AP plans special measures to save tribal deity Gandipochamma's temple from submergence",
+    "te": "పోలవరం ముంపు నుంచి గిరిజన దేవత గండిపోచమ్మ ఆలయ పరిరక్షణకు ఏపీ ప్రత్యేక చర్యలు"
+   },
+   "pts": [
+    {
+     "en": "The Gandipochamma temple on the Godavari bank may be fully submerged once the Polavaram project is completed. Tribal communities worship the deity as self-manifested (swayambhu).",
+     "te": "పోలవరం ప్రాజెక్టు పూర్తయితే గోదావరి ఒడ్డున ఉన్న గండిపోచమ్మ ఆలయం పూర్తిగా మునిగిపోయే ప్రమాదం ఉంది. గిరిజనులు ఈ అమ్మవారిని స్వయంభూ దేవతగా కొలుస్తారు."
+    },
+    {
+     "en": "On 8 December, Water Resources Minister Nimmala Ramanaidu reviewed the issue at the Secretariat, Amaravati, following CM N. Chandrababu Naidu's instruction to protect the temple and its traditions.",
+     "te": "ఆలయాన్ని, సంప్రదాయాలను కాపాడాలన్న సీఎం ఎన్. చంద్రబాబు నాయుడు ఆదేశం మేరకు జలవనరుల మంత్రి నిమ్మల రామానాయుడు 8 డిసెంబర్‌న అమరావతి సచివాలయంలో సమీక్షించారు."
+    },
+    {
+     "en": "Officials will seek guidance from the Sringeri Peetham pontiff (as per Agama Shastra) and prepare a comprehensive report with Endowments officials, engineers and scholars. Protective structures and other options are being weighed.",
+     "te": "ఆగమ శాస్త్రం ప్రకారం శృంగేరి పీఠాధిపతి సలహా తీసుకుని, దేవాదాయ అధికారులు, ఇంజినీర్లు, పండితులతో కలిసి సమగ్ర నివేదిక తయారు చేయాలని ఆదేశించారు. రక్షణ కట్టడాలు వంటి ప్రత్యామ్నాయాలను పరిశీలిస్తున్నారు."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "River",
+      "te": "నది"
+     },
+     {
+      "en": "Godavari",
+      "te": "గోదావరి"
+     }
+    ],
+    [
+     {
+      "en": "Project",
+      "te": "ప్రాజెక్టు"
+     },
+     {
+      "en": "Polavaram (national project)",
+      "te": "పోలవరం (జాతీయ ప్రాజెక్టు)"
+     }
+    ],
+    [
+     {
+      "en": "Reviewed by",
+      "te": "సమీక్షించినది"
+     },
+     {
+      "en": "Minister Nimmala Ramanaidu, 8 Dec 2026",
+      "te": "మంత్రి నిమ్మల రామానాయుడు, 8 డిసెం 2026"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: Polavaram (Indira Sagar) on the Godavari was declared a national project under Section 90 of the AP Reorganisation Act, 2014. Displacement of tribals (R&R) is its biggest social issue.",
+    "te": "స్టాటిక్ లింక్: గోదావరిపై పోలవరం (ఇందిరా సాగర్)ను ఏపీ పునర్వ్యవస్థీకరణ చట్టం 2014 సెక్షన్ 90 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించారు. గిరిజనుల నిర్వాసితం (పునరావాసం) దీని ప్రధాన సామాజిక సమస్య."
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "Polavaram on the Godavari",
+      "te": "గోదావరిపై పోలవరం"
+     },
+     "view": "ap",
+     "hl": [
+      "Andhra Pradesh"
+     ],
+     "rivers": [
+      "Godavari"
+     ],
+     "regions": [
+      "Eastern Ghats"
+     ],
+     "pts": [
+      {
+       "ll": [
+        17.25,
+        81.65
+       ],
+       "t": {
+        "en": "Polavaram",
+        "te": "పోలవరం"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Backwaters of the dam spread upstream along the Godavari into tribal areas.",
+      "te": "డ్యామ్ వెనుక జలాలు గోదావరి వెంట ఎగువ గిరిజన ప్రాంతాల్లోకి విస్తరిస్తాయి."
+     },
+     "src": "cards/cad/2026-12-08/map-gandipochamma-1-{m}.svg"
+    }
+   ],
+   "refs": [
+    {
+     "t": "Telugu360 — Andhra govt to take special measures to protect Gandipochamma temple from Polavaram submergence, 8 Dec 2026",
+     "u": "https://www.telugu360.com/andhra-govt-to-take-special-measures-to-protect-gandipochamma-temple-from-polavaram-submergence/"
+    },
+    {
+     "t": "TeluguOne — పోలవరం ముంపు ముంగిట గండిపోచమ్మ ఆలయం, 8 Dec 2026",
+     "u": "https://www.teluguone.com/news/content/-polavaram-project-43-238875.html"
+    }
+   ]
+  },
+  {
+   "id": "apcnf",
+   "cat": "ap",
+   "title": {
+    "en": "APCNF wins 'Social Impact of the Year' at NDTV Indian of the Year Awards 2026",
+    "te": "ఏపీ ప్రకృతి వ్యవసాయం (APCNF)కు NDTV ఇండియన్ ఆఫ్ ది ఇయర్ 2026 'సోషల్ ఇంపాక్ట్ ఆఫ్ ది ఇయర్' అవార్డు"
+   },
+   "pts": [
+    {
+     "en": "Andhra Pradesh Community-managed Natural Farming (APCNF) received the award in New Delhi on 7 December 2026. RySS Executive Vice-Chairman T. Vijay Kumar received it with farmers.",
+     "te": "ఆంధ్రప్రదేశ్ సమాజ నిర్వహణ ప్రకృతి వ్యవసాయం (APCNF) 7 డిసెంబర్ 2026న న్యూఢిల్లీలో ఈ అవార్డు అందుకుంది. రైతు సాధికార సంస్థ (RySS) ఎగ్జిక్యూటివ్ వైస్ చైర్మన్ టి. విజయ్ కుమార్ రైతులతో కలిసి స్వీకరించారు."
+    },
+    {
+     "en": "What it is: chemical-free farming run by Rythu Sadhikara Samstha (RySS) under the AP Agriculture Department since 2016. It reaches 17.7 lakh mostly women smallholder farmers on 9.2 lakh hectares in all 28 districts.",
+     "te": "ఇది ఏమిటి: 2016 నుంచి ఏపీ వ్యవసాయ శాఖ కింద RySS నడుపుతున్న రసాయన రహిత వ్యవసాయం. అన్ని 28 జిల్లాల్లో 9.2 లక్షల హెక్టార్లలో 17.7 లక్షల మంది (ఎక్కువగా మహిళా) చిన్న రైతులు ఇందులో ఉన్నారు."
+    },
+    {
+     "en": "Why it matters: it is women-led through SHGs and community resource persons; earlier, in June 2026, it won Sweden's Food Planet Prize ($1.5 million).",
+     "te": "ఎందుకు ముఖ్యం: స్వయం సహాయక సంఘాలు, కమ్యూనిటీ రిసోర్స్ పర్సన్ల ద్వారా మహిళల నాయకత్వంలో నడుస్తుంది; జూన్ 2026లో స్వీడన్ ఫుడ్ ప్లానెట్ ప్రైజ్ (1.5 మిలియన్ డాలర్లు) కూడా గెలిచింది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Implementing agency",
+      "te": "అమలు సంస్థ"
+     },
+     {
+      "en": "Rythu Sadhikara Samstha (RySS)",
+      "te": "రైతు సాధికార సంస్థ (RySS)"
+     }
+    ],
+    [
+     {
+      "en": "Started",
+      "te": "ప్రారంభం"
+     },
+     {
+      "en": "2016",
+      "te": "2016"
+     }
+    ],
+    [
+     {
+      "en": "Farmers",
+      "te": "రైతులు"
+     },
+     {
+      "en": "17.7 lakh (about 60% of villages)",
+      "te": "17.7 లక్షలు (సుమారు 60% గ్రామాలు)"
+     }
+    ],
+    [
+     {
+      "en": "Target",
+      "te": "లక్ష్యం"
+     },
+     {
+      "en": "All 60 lakh farm households in 10 years",
+      "te": "10 ఏళ్లలో మొత్తం 60 లక్షల రైతు కుటుంబాలు"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Trap: APCNF is run by RySS, not by APMDC or NABARD. Two different 2026 honours — Food Planet Prize (Sweden, June) and NDTV Social Impact (Delhi, December).",
+    "te": "ట్రాప్: APCNFను నడిపేది RySS — APMDC లేదా నాబార్డ్ కాదు. 2026లో రెండు వేర్వేరు గౌరవాలు — ఫుడ్ ప్లానెట్ ప్రైజ్ (స్వీడన్, జూన్), NDTV సోషల్ ఇంపాక్ట్ (ఢిల్లీ, డిసెంబర్)."
+   },
+   "pics": [
+    {
+     "type": "timeline",
+     "h": {
+      "en": "APCNF journey",
+      "te": "APCNF ప్రయాణం"
+     },
+     "items": [
+      {
+       "y": "2016",
+       "t": {
+        "en": "RySS launches APCNF",
+        "te": "RySS ద్వారా APCNF ప్రారంభం"
+       }
+      },
+      {
+       "y": "Jun 2026",
+       "t": {
+        "en": "Food Planet Prize, Sweden ($1.5 mn)",
+        "te": "ఫుడ్ ప్లానెట్ ప్రైజ్, స్వీడన్ ($1.5 మి.)"
+       }
+      },
+      {
+       "y": "7 Dec 2026",
+       "t": {
+        "en": "NDTV Social Impact of the Year",
+        "te": "NDTV సోషల్ ఇంపాక్ట్ ఆఫ్ ది ఇయర్"
+       },
+       "hl": 1
+      }
+     ],
+     "cap": {
+      "en": "Natural farming = no chemical fertilisers or pesticides.",
+      "te": "ప్రకృతి వ్యవసాయం = రసాయన ఎరువులు, పురుగుమందులు లేకుండా."
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "Business Wire India via Business Upturn — APCNF wins Social Impact of the Year at NDTV Indian of the Year Awards 2026, 8 Dec 2026",
+     "u": "https://businessupturn.com/brand-post/a-women-led-movement-of-1-77-million-farmers-apcnf-wins-social-impact-of-the-year-at-the-ndtv-indian-of-the-year-awards-2026/"
+    },
+    {
+     "t": "Down To Earth — Andhra Pradesh natural farming programme wins 2026 Food Planet Prize, 3 Jun 2026",
+     "u": "https://www.downtoearth.org.in/food/andhra-pradesh-natural-farming-programme-wins-2026-food-planet-prize"
+    }
+   ]
+  },
+  {
+   "id": "apmdc",
+   "cat": "economy",
+   "title": {
+    "en": "16th coal auction round: AP's APMDC wins the biggest mine of Day 1 — Nuagaon Telisahi in Odisha",
+    "te": "16వ రౌండ్ బొగ్గు గనుల వేలం: తొలి రోజు అతిపెద్ద గని (ఒడిశాలోని నువాగావ్ తెలిసాహి) ఏపీకి చెందిన APMDCకి"
+   },
+   "pts": [
+    {
+     "en": "On 7 December, the Ministry of Coal auctioned 7 mines on the first day of e-auctions under the 16th round of commercial coal mine auctions.",
+     "te": "7 డిసెంబర్‌న వాణిజ్య బొగ్గు గనుల 16వ రౌండ్ ఈ-వేలంలో తొలి రోజు బొగ్గు మంత్రిత్వ శాఖ 7 గనులను వేలం వేసింది."
+    },
+    {
+     "en": "Andhra Pradesh Mineral Development Corporation (APMDC) won Nuagaon Telisahi (Odisha) — the largest of the seven, with 10 MTPA peak capacity and 904.59 MT reserves. Telangana's SCCL won Sravanapalli (Telangana).",
+     "te": "ఆంధ్రప్రదేశ్ ఖనిజాభివృద్ధి సంస్థ (APMDC) ఒడిశాలోని నువాగావ్ తెలిసాహి గనిని గెలిచింది — ఏడింటిలో అతిపెద్దది (గరిష్ఠ సామర్థ్యం 10 MTPA, నిల్వలు 904.59 MT). తెలంగాణ సింగరేణి (SCCL) శ్రావణపల్లి (తెలంగాణ) గనిని గెలిచింది."
+    },
+    {
+     "en": "Why it matters: the 7 mines hold 3,359.06 MT reserves and are expected to bring about ₹2,246 crore annual revenue, ₹2,463 crore investment and about 22,200 jobs.",
+     "te": "ఎందుకు ముఖ్యం: 7 గనుల్లో 3,359.06 MT నిల్వలు; ఏటా సుమారు ₹2,246 కోట్ల ఆదాయం, ₹2,463 కోట్ల పెట్టుబడి, సుమారు 22,200 ఉద్యోగాలు వస్తాయని అంచనా."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Round",
+      "te": "రౌండ్"
+     },
+     {
+      "en": "16th commercial coal mine auction",
+      "te": "16వ వాణిజ్య బొగ్గు గనుల వేలం"
+     }
+    ],
+    [
+     {
+      "en": "Day 1 mines",
+      "te": "తొలి రోజు గనులు"
+     },
+     {
+      "en": "7 (4 fully, 3 partially explored)",
+      "te": "7 (4 పూర్తిగా, 3 పాక్షికంగా అన్వేషించినవి)"
+     }
+    ],
+    [
+     {
+      "en": "Total reserves",
+      "te": "మొత్తం నిల్వలు"
+     },
+     {
+      "en": "3,359.06 MT",
+      "te": "3,359.06 MT"
+     }
+    ],
+    [
+     {
+      "en": "Total peak capacity",
+      "te": "మొత్తం గరిష్ఠ సామర్థ్యం"
+     },
+     {
+      "en": "16.42 MTPA",
+      "te": "16.42 MTPA"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: commercial coal mining (sale without end-use restriction) was opened to private players in 2020 through amendments to the MMDR and Coal Mines (Special Provisions) Acts. Trap: APMDC is an AP state PSU, but the mine is in Odisha.",
+    "te": "స్టాటిక్ లింక్: MMDR, బొగ్గు గనుల (ప్రత్యేక నిబంధనలు) చట్టాల సవరణలతో 2020 నుంచి వాణిజ్య బొగ్గు తవ్వకం ప్రైవేటుకు తెరిచారు. ట్రాప్: APMDC ఏపీ ప్రభుత్వ సంస్థ — కానీ గని ఒడిశాలో ఉంది."
+   },
+   "pics": [
+    {
+     "type": "bars",
+     "h": {
+      "en": "Fully explored mines won on Day 1 (peak capacity)",
+      "te": "తొలి రోజు గెలిచిన పూర్తి అన్వేషిత గనులు (గరిష్ఠ సామర్థ్యం)"
+     },
+     "items": [
+      {
+       "t": {
+        "en": "Nuagaon Telisahi, Odisha — APMDC",
+        "te": "నువాగావ్ తెలిసాహి, ఒడిశా — APMDC"
+       },
+       "v": 10,
+       "vl": "10 MTPA"
+      },
+      {
+       "t": {
+        "en": "Bandha North, MP — Jindal Power",
+        "te": "బంధా నార్త్, ఎంపీ — జిందాల్ పవర్"
+       },
+       "v": 4,
+       "vl": "4 MTPA"
+      },
+      {
+       "t": {
+        "en": "Sravanapalli, Telangana — SCCL",
+        "te": "శ్రావణపల్లి, తెలంగాణ — SCCL"
+       },
+       "v": 2.3,
+       "vl": "2.30 MTPA"
+      },
+      {
+       "t": {
+        "en": "Namchik East, Arunachal — Nuravi",
+        "te": "నామ్‌చిక్ ఈస్ట్, అరుణాచల్ — నురవి"
+       },
+       "v": 0.12,
+       "vl": "0.12 MTPA"
+      }
+     ]
+    },
+    {
+     "type": "map",
+     "h": {
+      "en": "States of the 7 mines",
+      "te": "7 గనులున్న రాష్ట్రాలు"
+     },
+     "view": "india",
+     "hl": [
+      "Odisha",
+      "Madhya Pradesh",
+      "Telangana",
+      "Chhattisgarh",
+      "Arunachal Pradesh"
+     ],
+     "hlc": "#4a4a4a",
+     "labels": [],
+     "cap": {
+      "en": "Odisha and MP have 2 mines each.",
+      "te": "ఒడిశా, ఎంపీల్లో చెరో 2 గనులు."
+     },
+     "src": "cards/cad/2026-12-08/map-apmdc-1-{m}.svg"
+    }
+   ],
+   "refs": [
+    {
+     "t": "PSU Watch — Jindal Power, SCCL, APMDC win coal mines on day one of 16th auction round, 7 Dec 2026",
+     "u": "https://psuwatch.com/newsupdates/jindal-power-sccl-apmdc-win-coal-mines-on-day-one-of-16th-auction-round"
+    },
+    {
+     "t": "Perivis (summary of PIB release) — Seven mines auctioned on Day 1 of 16th round, 7 Dec 2026",
+     "u": "https://blog.perivis.com/2026/12/07/seven-mines-auctioned-on-day-1-of-16th-round-of-commercial-coal-mine-auction/"
+    }
+   ]
+  },
+  {
+   "id": "smat",
+   "cat": "sports",
+   "title": {
+    "en": "Syed Mushtaq Ali Trophy: Andhra reach first-ever senior men's final; Baroda win third title",
+    "te": "సయ్యద్ ముస్తాక్ అలీ ట్రోఫీ: తొలిసారి సీనియర్ పురుషుల ఫైనల్ చేరిన ఆంధ్ర; బరోడాకు మూడో టైటిల్"
+   },
+   "pts": [
+    {
+     "en": "In the final at the VCA Stadium, Jamtha (Nagpur) on 6 December, Baroda beat Andhra by 7 wickets. Andhra made 150 all out; Baroda chased it in 17 overs (154/3).",
+     "te": "6 డిసెంబర్‌న నాగ్‌పూర్ జామ్‌తాలోని VCA స్టేడియంలో జరిగిన ఫైనల్‌లో బరోడా 7 వికెట్ల తేడాతో ఆంధ్రను ఓడించింది. ఆంధ్ర 150 ఆలౌట్; బరోడా 17 ఓవర్లలో 154/3 చేసింది."
+    },
+    {
+     "en": "It was Andhra's first appearance in the final of a senior men's national tournament. Captain Ricky Bhui top-scored (42); Satyanarayana Raju was the tournament's leading wicket-taker (23).",
+     "te": "సీనియర్ పురుషుల జాతీయ టోర్నీ ఫైనల్‌కు ఆంధ్ర చేరడం ఇదే తొలిసారి. కెప్టెన్ రికీ భుయ్ 42 పరుగులు; టోర్నీలో అత్యధిక వికెట్లు (23) సత్యనారాయణ రాజువి."
+    },
+    {
+     "en": "Rasikh Salam Dar made 67* for Baroda. Baroda (captain Krunal Pandya) now have 3 titles, level with Tamil Nadu as the most successful team.",
+     "te": "బరోడా తరఫున రసిఖ్ సలామ్ దార్ 67* పరుగులు. కృనాల్ పాండ్య నాయకత్వంలోని బరోడాకు ఇది మూడో టైటిల్ — అత్యధిక టైటిళ్లలో తమిళనాడుతో సమానం."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Format",
+      "te": "ఫార్మాట్"
+     },
+     {
+      "en": "Domestic T20 championship",
+      "te": "దేశవాళీ T20 చాంపియన్‌షిప్"
+     }
+    ],
+    [
+     {
+      "en": "Venue",
+      "te": "వేదిక"
+     },
+     {
+      "en": "VCA Stadium, Jamtha, Nagpur",
+      "te": "VCA స్టేడియం, జామ్‌తా, నాగ్‌పూర్"
+     }
+    ],
+    [
+     {
+      "en": "Winner / Runner-up",
+      "te": "విజేత / రన్నరప్"
+     },
+     {
+      "en": "Baroda / Andhra",
+      "te": "బరోడా / ఆంధ్ర"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Match the trophy: Syed Mushtaq Ali = T20; Vijay Hazare = one-day (50 overs); Ranji = first-class (multi-day). Trap: Baroda's 3 titles equal (not exceed) Tamil Nadu's.",
+    "te": "ట్రోఫీ జత: సయ్యద్ ముస్తాక్ అలీ = T20; విజయ్ హజారే = వన్డే (50 ఓవర్లు); రంజీ = ఫస్ట్ క్లాస్ (బహుళ రోజులు). ట్రాప్: బరోడా 3 టైటిళ్లు తమిళనాడుతో సమానం (ఎక్కువ కాదు)."
+   },
+   "pics": [
+    {
+     "type": "compare",
+     "h": {
+      "en": "Domestic cricket trophies",
+      "te": "దేశవాళీ క్రికెట్ ట్రోఫీలు"
+     },
+     "a": {
+      "h": {
+       "en": "Syed Mushtaq Ali",
+       "te": "సయ్యద్ ముస్తాక్ అలీ"
+      },
+      "l": [
+       {
+        "en": "T20 format",
+        "te": "T20 ఫార్మాట్"
+       },
+       {
+        "en": "2026: Baroda beat Andhra",
+        "te": "2026: ఆంధ్రపై బరోడా విజయం"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "Vijay Hazare / Ranji",
+       "te": "విజయ్ హజారే / రంజీ"
+      },
+      "l": [
+       {
+        "en": "Vijay Hazare: 50-over one-day",
+        "te": "విజయ్ హజారే: 50 ఓవర్ల వన్డే"
+       },
+       {
+        "en": "Ranji: first-class",
+        "te": "రంజీ: ఫస్ట్ క్లాస్"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "Telangana Today (IANS) — Baroda lift third Syed Mushtaq Ali Trophy title after seven-wicket win over Andhra, 6 Dec 2026",
+     "u": "https://telanganatoday.com/baroda-lift-third-syed-mushtaq-ali-trophy-title-after-seven-wicket-win-over-andhra"
+    },
+    {
+     "t": "Outlook India — Baroda beat Andhra to clinch third Syed Mushtaq Ali Trophy title, 6 Dec 2026",
+     "u": "https://www.outlookindia.com/sports/cricket/baroda-beat-andhra-syed-mushtaq-ali-trophy-2026-final-rasikh-salam-dar-krunal-pandya"
+    },
+    {
+     "t": "All India Radio — Baroda to take on Andhra Pradesh in final of Syed Mushtaq Ali Trophy 2026, 6 Dec 2026",
+     "u": "https://newsonair.gov.in/cricket-baroda-to-take-on-andhra-pradesh-in-final-of-syed-mushtaq-ali-trophy-2026-today/"
+    }
+   ]
+  },
+  {
+   "id": "swasthya",
+   "cat": "health",
+   "title": {
+    "en": "'Swasthya Sangam': one digital registration system for 40 lakh+ allied and healthcare professionals",
+    "te": "'స్వాస్థ్య సంగమ్': 40 లక్షల మందికి పైగా అనుబంధ, ఆరోగ్య సంరక్షణ నిపుణుల నమోదుకు ఒకే డిజిటల్ వ్యవస్థ"
+   },
+   "pts": [
+    {
+     "en": "Union Health Minister J.P. Nadda launched 'Swasthya Sangam' at Kartavya Bhavan, New Delhi on 7 December. It implements the Registration of Allied and Healthcare Professionals Regulations, 2026.",
+     "te": "కేంద్ర ఆరోగ్య మంత్రి జె.పి. నడ్డా 7 డిసెంబర్‌న న్యూఢిల్లీ కర్తవ్య భవన్‌లో 'స్వాస్థ్య సంగమ్' ప్రారంభించారు. ఇది అనుబంధ & ఆరోగ్య సంరక్షణ నిపుణుల నమోదు నిబంధనలు, 2026ను అమలు చేస్తుంది."
+    },
+    {
+     "en": "Who: allied professionals (lab technicians, physiotherapists, radiology and OT technologists, etc.) — 57 professions in 10 broad categories, under the NCAHP Act, 2021. Built with C-DAC; uses Aadhaar Vault, DigiLocker, e-Sign and QR-code certificates.",
+     "te": "ఎవరికి: అనుబంధ నిపుణులు (ల్యాబ్ టెక్నీషియన్లు, ఫిజియోథెరపిస్టులు, రేడియాలజీ & OT టెక్నాలజిస్టులు మొదలైనవారు) — NCAHP చట్టం 2021 కింద 10 విభాగాల్లో 57 వృత్తులు. C-DACతో కలిసి రూపొందించారు; ఆధార్ వాల్ట్, డిజిలాకర్, ఈ-సైన్, QR సర్టిఫికెట్లు."
+    },
+    {
+     "en": "First rollout in Gujarat, Karnataka and Himachal Pradesh, then other States/UTs. It is aligned with the Ayushman Bharat Digital Mission.",
+     "te": "తొలుత గుజరాత్, కర్ణాటక, హిమాచల్ ప్రదేశ్‌లో అమలు; తర్వాత ఇతర రాష్ట్రాలు/UTలు. ఆయుష్మాన్ భారత్ డిజిటల్ మిషన్‌కు అనుసంధానం."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Law",
+      "te": "చట్టం"
+     },
+     {
+      "en": "NCAHP Act, 2021",
+      "te": "NCAHP చట్టం, 2021"
+     }
+    ],
+    [
+     {
+      "en": "Coverage",
+      "te": "పరిధి"
+     },
+     {
+      "en": "57 professions, 10 categories",
+      "te": "57 వృత్తులు, 10 విభాగాలు"
+     }
+    ],
+    [
+     {
+      "en": "Expected users",
+      "te": "అంచనా వినియోగదారులు"
+     },
+     {
+      "en": "40 lakh+ professionals",
+      "te": "40 లక్షల+ నిపుణులు"
+     }
+    ],
+    [
+     {
+      "en": "Tech partner",
+      "te": "టెక్ భాగస్వామి"
+     },
+     {
+      "en": "C-DAC",
+      "te": "C-DAC"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Look-alike regulators: NMC (doctors, 2019 Act), NCAHP (allied & healthcare professionals, 2021 Act), Nursing and Midwifery Commission (nurses, 2023 Act). Trap: Swasthya Sangam is for allied professionals, not doctors.",
+    "te": "ఒకేలా ఉండే నియంత్రణ సంస్థలు: NMC (వైద్యులు, 2019 చట్టం), NCAHP (అనుబంధ & ఆరోగ్య నిపుణులు, 2021 చట్టం), జాతీయ నర్సింగ్ & మిడ్‌వైఫరీ కమిషన్ (నర్సులు, 2023 చట్టం). ట్రాప్: స్వాస్థ్య సంగమ్ అనుబంధ నిపుణులకు — వైద్యులకు కాదు."
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "First rollout States",
+      "te": "తొలి అమలు రాష్ట్రాలు"
+     },
+     "view": "india",
+     "hl": [
+      "Gujarat",
+      "Karnataka",
+      "Himachal Pradesh"
+     ],
+     "hlc": "#1f6f6a",
+     "cap": {
+      "en": "Gujarat, Karnataka, Himachal Pradesh first; then all States/UTs.",
+      "te": "మొదట గుజరాత్, కర్ణాటక, హిమాచల్; తర్వాత అన్ని రాష్ట్రాలు/UTలు."
+     },
+     "src": "cards/cad/2026-12-08/map-swasthya-1-{m}.svg"
+    }
+   ],
+   "refs": [
+    {
+     "t": "PIB — Union Health Minister J.P. Nadda launches 'Swasthya Sangam' digital system for registration of Allied and Healthcare Professionals, 7 Dec 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346613&reg=48&lang=1"
+    }
+   ]
+  },
+  {
+   "id": "rdi",
+   "cat": "science",
+   "title": {
+    "en": "RDI Fund: ₹3,000 crore released via TDB and BIRAC to pull industry into research",
+    "te": "RDI నిధి: పరిశోధనలో పరిశ్రమల భాగస్వామ్యం కోసం TDB, BIRAC ద్వారా ₹3,000 కోట్లు విడుదల"
+   },
+   "pts": [
+    {
+     "en": "On 7 December, at a CII summit in New Delhi, Union Minister Dr Jitendra Singh said ₹2,000 crore has been rolled out through the Technology Development Board (TDB) and ₹1,000 crore through BIRAC.",
+     "te": "7 డిసెంబర్‌న న్యూఢిల్లీలో CII సదస్సులో కేంద్ర మంత్రి డా. జితేంద్ర సింగ్ — సాంకేతిక అభివృద్ధి బోర్డు (TDB) ద్వారా ₹2,000 కోట్లు, BIRAC ద్వారా ₹1,000 కోట్లు విడుదల చేసినట్లు తెలిపారు."
+    },
+    {
+     "en": "Both come under the ₹1 lakh crore Research, Development and Innovation (RDI) Fund, meant to get private industry to invest in research.",
+     "te": "ఇవి రెండూ ₹1 లక్ష కోట్ల పరిశోధన, అభివృద్ధి, ఆవిష్కరణ (RDI) నిధి కిందే — ప్రైవేటు పరిశ్రమలు పరిశోధనలో పెట్టుబడి పెట్టేలా చేయడం దీని లక్ష్యం."
+    },
+    {
+     "en": "Priority areas: AI, quantum, biotechnology, semiconductors, space, clean energy and deep-ocean exploration.",
+     "te": "ప్రాధాన్య రంగాలు: AI, క్వాంటం, బయోటెక్నాలజీ, సెమీకండక్టర్లు, అంతరిక్షం, క్లీన్ ఎనర్జీ, లోతైన సముద్ర అన్వేషణ."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Fund size",
+      "te": "నిధి పరిమాణం"
+     },
+     {
+      "en": "₹1 lakh crore",
+      "te": "₹1 లక్ష కోట్లు"
+     }
+    ],
+    [
+     {
+      "en": "Via TDB",
+      "te": "TDB ద్వారా"
+     },
+     {
+      "en": "₹2,000 crore",
+      "te": "₹2,000 కోట్లు"
+     }
+    ],
+    [
+     {
+      "en": "Via BIRAC",
+      "te": "BIRAC ద్వారా"
+     },
+     {
+      "en": "₹1,000 crore",
+      "te": "₹1,000 కోట్లు"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Match the body: TDB — under Department of Science & Technology; BIRAC — under Department of Biotechnology. Trap: the ₹3,000 crore is a release UNDER the ₹1 lakh crore fund, not a new separate fund.",
+    "te": "సంస్థ జత: TDB — శాస్త్ర సాంకేతిక విభాగం (DST) కింద; BIRAC — బయోటెక్నాలజీ విభాగం (DBT) కింద. ట్రాప్: ₹3,000 కోట్లు ₹1 లక్ష కోట్ల నిధి కింద విడుదలే — కొత్త ప్రత్యేక నిధి కాదు."
+   },
+   "pics": [
+    {
+     "type": "flow",
+     "h": {
+      "en": "How RDI money reaches industry",
+      "te": "RDI నిధులు పరిశ్రమకు చేరే విధానం"
+     },
+     "items": [
+      {
+       "i": "🏦",
+       "t": {
+        "en": "₹1 lakh crore RDI Fund",
+        "te": "₹1 లక్ష కోట్ల RDI నిధి"
+       }
+      },
+      {
+       "i": "🔧",
+       "t": {
+        "en": "TDB ₹2,000 cr + BIRAC ₹1,000 cr",
+        "te": "TDB ₹2,000 కో + BIRAC ₹1,000 కో"
+       }
+      },
+      {
+       "i": "🏭",
+       "t": {
+        "en": "Industry & start-up R&D projects",
+        "te": "పరిశ్రమ & స్టార్టప్ పరిశోధన ప్రాజెక్టులు"
+       }
+      },
+      {
+       "i": "🚀",
+       "t": {
+        "en": "Deep-tech: AI, quantum, chips",
+        "te": "డీప్-టెక్: AI, క్వాంటం, చిప్స్"
+       }
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "The Hans India (IANS) — Govt rolls out Rs 3,000 crore via TDB to boost industry participation in research: Minister, 7 Dec 2026",
+     "u": "https://www.thehansindia.com/business/govt-rolls-out-rs-3000-crore-via-tdb-to-boost-industry-participation-in-research-minister-1149299"
+    },
+    {
+     "t": "Indian Masterminds — India mobilises ₹3,000 crore for deep-tech research, 8 Dec 2026",
+     "u": "https://indianmasterminds.com/news/india-rdi-fund-3000-crore-deep-tech-innovation-256389/"
+    }
+   ]
+  },
+  {
+   "id": "srijan",
+   "cat": "defence",
+   "title": {
+    "en": "Rajnath Singh opens 'SRIJAN' missile technology start-up village at DRDO's Hyderabad missile complex",
+    "te": "హైదరాబాద్ DRDO మిసైల్ కాంప్లెక్స్‌లో 'సృజన్' మిసైల్ టెక్నాలజీ స్టార్టప్ విలేజ్ ప్రారంభించిన రాజ్‌నాథ్ సింగ్"
+   },
+   "pts": [
+    {
+     "en": "Defence Minister Rajnath Singh inaugurated SRIJAN at DRDO's Dr APJ Abdul Kalam Missile Complex, Hyderabad on 7 December — a hub where start-ups work on missile technologies.",
+     "te": "రక్షణ మంత్రి రాజ్‌నాథ్ సింగ్ 7 డిసెంబర్‌న హైదరాబాద్‌లోని DRDO డా. ఏపీజే అబ్దుల్ కలాం మిసైల్ కాంప్లెక్స్‌లో 'సృజన్'ను ప్రారంభించారు — స్టార్టప్‌లు మిసైల్ టెక్నాలజీలపై పనిచేసే కేంద్రం."
+    },
+    {
+     "en": "Projects were given to 19 start-ups, and 67 Transfer of Technology (ToT) agreements were handed to more than 21 Indian industries.",
+     "te": "19 స్టార్టప్‌లకు ప్రాజెక్టులు ఇచ్చారు; 21కి పైగా భారతీయ పరిశ్రమలకు 67 సాంకేతిక బదిలీ (ToT) ఒప్పందాలు అందజేశారు."
+    },
+    {
+     "en": "At DRDL he opened a High-Dynamic Pressure Wind Tunnel (first of its kind in India) and a Subsonic Wind Tunnel; the event marked the Silver Jubilee (25 years) of the Advanced Systems Laboratory (ASL).",
+     "te": "DRDLలో హై-డైనమిక్ ప్రెజర్ విండ్ టన్నెల్ (దేశంలో తొలి రకం), సబ్‌సోనిక్ విండ్ టన్నెల్ ప్రారంభించారు; అడ్వాన్స్‌డ్ సిస్టమ్స్ లాబొరేటరీ (ASL) రజతోత్సవం (25 ఏళ్లు) కూడా జరిగింది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Place",
+      "te": "ప్రదేశం"
+     },
+     {
+      "en": "Dr APJ Abdul Kalam Missile Complex, Hyderabad",
+      "te": "డా. ఏపీజే అబ్దుల్ కలాం మిసైల్ కాంప్లెక్స్, హైదరాబాద్"
+     }
+    ],
+    [
+     {
+      "en": "Start-ups",
+      "te": "స్టార్టప్‌లు"
+     },
+     {
+      "en": "19",
+      "te": "19"
+     }
+    ],
+    [
+     {
+      "en": "ToT agreements",
+      "te": "ToT ఒప్పందాలు"
+     },
+     {
+      "en": "67 (to 21+ industries)",
+      "te": "67 (21+ పరిశ్రమలకు)"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: Hyderabad's missile complex has DRDL, RCI and ASL; ASL develops the Agni series. Trap: SRIJAN is in Hyderabad, not Bengaluru.",
+    "te": "స్టాటిక్ లింక్: హైదరాబాద్ మిసైల్ కాంప్లెక్స్‌లో DRDL, RCI, ASL ఉన్నాయి; అగ్ని సిరీస్‌ను ASL అభివృద్ధి చేస్తుంది. ట్రాప్: సృజన్ హైదరాబాద్‌లో — బెంగళూరులో కాదు."
+   },
+   "pics": [
+    {
+     "type": "mindmap",
+     "h": {
+      "en": "SRIJAN day at Hyderabad",
+      "te": "హైదరాబాద్‌లో సృజన్ రోజు"
+     },
+     "c": {
+      "en": "Missile complex, Hyderabad",
+      "te": "మిసైల్ కాంప్లెక్స్, హైదరాబాద్"
+     },
+     "br": [
+      {
+       "t": {
+        "en": "SRIJAN",
+        "te": "సృజన్"
+       },
+       "l": [
+        {
+         "en": "19 start-ups",
+         "te": "19 స్టార్టప్‌లు"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "ToT",
+        "te": "ToT"
+       },
+       "l": [
+        {
+         "en": "67 agreements",
+         "te": "67 ఒప్పందాలు"
+        },
+        {
+         "en": "21+ industries",
+         "te": "21+ పరిశ్రమలు"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "DRDL",
+        "te": "DRDL"
+       },
+       "l": [
+        {
+         "en": "High-dynamic pressure wind tunnel",
+         "te": "హై-డైనమిక్ ప్రెజర్ విండ్ టన్నెల్"
+        },
+        {
+         "en": "Subsonic wind tunnel",
+         "te": "సబ్‌సోనిక్ విండ్ టన్నెల్"
+        }
+       ]
+      },
+      {
+       "t": {
+        "en": "ASL",
+        "te": "ASL"
+       },
+       "l": [
+        {
+         "en": "Silver Jubilee — 25 years",
+         "te": "రజతోత్సవం — 25 ఏళ్లు"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "Bharat Shakti — Rajnath Singh inaugurates Missile Technology Start-up Village 'SRIJAN' in Hyderabad, 7 Dec 2026",
+     "u": "https://bharatshakti.in/rajnath-singh-inaugurates-missile-technology-start-up-village-srijan-in-hyderabad/"
+    },
+    {
+     "t": "Indian Defence News (citing PIB) — Defence Minister inaugurates Missile Technology Start-Up Village 'SRIJAN', 7 Dec 2026",
+     "u": "https://www.indiandefensenews.in/2026/12/defence-minister-inaugurates-missile.html"
+    }
+   ]
+  },
+  {
+   "id": "khushboo",
+   "cat": "defence",
+   "title": {
+    "en": "Wing Commander Khushboo Gupta becomes the first woman to command an IAF operational flying unit",
+    "te": "IAF ఆపరేషనల్ ఫ్లయింగ్ యూనిట్‌కు నాయకత్వం వహించిన తొలి మహిళగా వింగ్ కమాండర్ ఖుష్బూ గుప్తా"
+   },
+   "pts": [
+    {
+     "en": "On 7 December 2026, Wing Commander Khushboo Gupta took command of a frontline helicopter unit of the Indian Air Force — the first woman in IAF history to command an operational flying unit.",
+     "te": "7 డిసెంబర్ 2026న వింగ్ కమాండర్ ఖుష్బూ గుప్తా భారత వైమానిక దళానికి చెందిన ఫ్రంట్‌లైన్ హెలికాప్టర్ యూనిట్ బాధ్యతలు చేపట్టారు — IAF చరిత్రలో ఆపరేషనల్ ఫ్లయింగ్ యూనిట్‌కు నాయకత్వం వహించిన తొలి మహిళ."
+    },
+    {
+     "en": "She was commissioned in the helicopter stream in June 2007, has 4,200+ flying hours, is a Qualified Flying Instructor, and has flown in Operation Meghdoot (Siachen), Sikkim and the North-East.",
+     "te": "జూన్ 2007లో హెలికాప్టర్ విభాగంలో కమిషన్ అయ్యారు; 4,200+ గంటల ఫ్లయింగ్ అనుభవం; క్వాలిఫైడ్ ఫ్లయింగ్ ఇన్‌స్ట్రక్టర్; ఆపరేషన్ మేఘదూత్ (సియాచిన్), సిక్కిం, ఈశాన్యంలో విధులు."
+    },
+    {
+     "en": "Do not confuse: in March 2023, Group Captain Shaliza Dhami became the first woman to command a frontline combat unit — a missile squadron, not a flying unit.",
+     "te": "గందరగోళం వద్దు: మార్చి 2023లో గ్రూప్ కెప్టెన్ షాలిజా ధామి ఫ్రంట్‌లైన్ కంబాట్ యూనిట్‌కు (మిసైల్ స్క్వాడ్రన్ — ఫ్లయింగ్ యూనిట్ కాదు) నాయకత్వం వహించిన తొలి మహిళ."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Unit",
+      "te": "యూనిట్"
+     },
+     {
+      "en": "Frontline helicopter unit (not disclosed)",
+      "te": "ఫ్రంట్‌లైన్ హెలికాప్టర్ యూనిట్ (పేరు వెల్లడించలేదు)"
+     }
+    ],
+    [
+     {
+      "en": "Commissioned",
+      "te": "కమిషన్"
+     },
+     {
+      "en": "June 2007",
+      "te": "జూన్ 2007"
+     }
+    ],
+    [
+     {
+      "en": "Flying hours",
+      "te": "ఫ్లయింగ్ గంటలు"
+     },
+     {
+      "en": "4,200+",
+      "te": "4,200+"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Trap pair: Khushboo Gupta (2026) — operational FLYING unit (helicopters); Shaliza Dhami (2023) — MISSILE squadron. Women first joined the IAF as short-service officers in 1993.",
+    "te": "ట్రాప్ జంట: ఖుష్బూ గుప్తా (2026) — ఆపరేషనల్ ఫ్లయింగ్ యూనిట్ (హెలికాప్టర్లు); షాలిజా ధామి (2023) — మిసైల్ స్క్వాడ్రన్. మహిళలు 1993లో షార్ట్ సర్వీస్ ఆఫీసర్లుగా IAFలో చేరడం మొదలైంది."
+   },
+   "pics": [
+    {
+     "type": "timeline",
+     "h": {
+      "en": "Women in the IAF: milestones",
+      "te": "IAFలో మహిళలు: మైలురాళ్లు"
+     },
+     "items": [
+      {
+       "y": "1993",
+       "t": {
+        "en": "First women short-service officers",
+        "te": "తొలి మహిళా షార్ట్ సర్వీస్ ఆఫీసర్లు"
+       }
+      },
+      {
+       "y": "Mar 2023",
+       "t": {
+        "en": "Shaliza Dhami commands a missile squadron",
+        "te": "మిసైల్ స్క్వాడ్రన్‌కు షాలిజా ధామి నాయకత్వం"
+       }
+      },
+      {
+       "y": "7 Dec 2026",
+       "t": {
+        "en": "Khushboo Gupta commands a flying (helicopter) unit",
+        "te": "ఫ్లయింగ్ (హెలికాప్టర్) యూనిట్‌కు ఖుష్బూ గుప్తా"
+       },
+       "hl": 1
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "t": "Open Magazine — Who is Wing Commander Khushboo Gupta, the IAF's first woman to command an operational flying unit, 8 Dec 2026",
+     "u": "https://openthemagazine.com/india/quick-take-who-is-wing-commander-khushboo-gupta-the-iafs-first-woman-to-command-an-operational-flying-unit-seven-things-to-know"
+    },
+    {
+     "t": "NewsGram — First in history: IAF appoints a woman officer to lead an operational flying unit, 8 Dec 2026",
+     "u": "https://newsgram.com/defense/2026/12/08/wing-commander-khushboo-gupta-chief-of-flying-unit"
+    }
+   ]
+  },
+  {
+   "id": "amca",
+   "cat": "defence",
+   "title": {
+    "en": "AMCA stealth fighter: Bharat Forge–BEML–Data Patterns team picked to build five prototypes",
+    "te": "AMCA స్టెల్త్ యుద్ధ విమానం: ఐదు ప్రోటోటైప్‌ల తయారీకి భారత్ ఫోర్జ్–BEML–డేటా ప్యాటర్న్స్ బృందం ఎంపిక"
+   },
+   "pts": [
+    {
+     "en": "As reported on 7–8 December, a consortium led by Bharat Forge with BEML and Data Patterns has been selected to build five flying prototypes of the Advanced Medium Combat Aircraft (AMCA), plus a structural test specimen.",
+     "te": "7–8 డిసెంబర్ వార్తల ప్రకారం, భారత్ ఫోర్జ్ నాయకత్వంలో BEML, డేటా ప్యాటర్న్స్‌తో కూడిన కన్సార్టియం అడ్వాన్స్‌డ్ మీడియం కంబాట్ ఎయిర్‌క్రాఫ్ట్ (AMCA) ఐదు ఫ్లయింగ్ ప్రోటోటైప్‌లు, ఒక స్ట్రక్చరల్ టెస్ట్ నమూనా తయారీకి ఎంపికైంది."
+    },
+    {
+     "en": "They will work with the Aeronautical Development Agency (ADA) under DRDO. The project is estimated at about ₹15,000 crore; the contract is still to be signed.",
+     "te": "DRDO కింది ఏరోనాటికల్ డెవలప్‌మెంట్ ఏజెన్సీ (ADA)తో కలిసి పనిచేస్తారు. ప్రాజెక్టు అంచనా సుమారు ₹15,000 కోట్లు; ఒప్పందం ఇంకా సంతకం కావాలి."
+    },
+    {
+     "en": "Why it matters: AMCA is India's fifth-generation stealth fighter (internal weapon bays, supercruise); a private-led team building it is a first. Induction is expected around 2035.",
+     "te": "ఎందుకు ముఖ్యం: AMCA భారత ఐదో తరం స్టెల్త్ యుద్ధ విమానం (అంతర్గత ఆయుధ గదులు, సూపర్‌క్రూయిజ్); ప్రైవేటు నేతృత్వ బృందం దీన్ని తయారు చేయడం ఇదే తొలిసారి. సుమారు 2035 నాటికి సేవల్లోకి రావచ్చని అంచనా."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Design agency",
+      "te": "డిజైన్ సంస్థ"
+     },
+     {
+      "en": "ADA (under DRDO)",
+      "te": "ADA (DRDO కింద)"
+     }
+    ],
+    [
+     {
+      "en": "Prototypes",
+      "te": "ప్రోటోటైప్‌లు"
+     },
+     {
+      "en": "5 flying + 1 structural test",
+      "te": "5 ఫ్లయింగ్ + 1 స్ట్రక్చరల్ టెస్ట్"
+     }
+    ],
+    [
+     {
+      "en": "Estimated value",
+      "te": "అంచనా విలువ"
+     },
+     {
+      "en": "≈ ₹15,000 crore",
+      "te": "≈ ₹15,000 కోట్లు"
+     }
+    ],
+    [
+     {
+      "en": "Generation",
+      "te": "తరం"
+     },
+     {
+      "en": "5th (stealth)",
+      "te": "5వ (స్టెల్త్)"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Trap: AMCA is designed by ADA (DRDO), not HAL; Tejas is the 4.5-generation light combat aircraft. BEML is a Defence Ministry PSU (Bengaluru).",
+    "te": "ట్రాప్: AMCA డిజైన్ ADA (DRDO) — HAL కాదు; తేజస్ 4.5 తరం తేలికపాటి యుద్ధ విమానం. BEML రక్షణ మంత్రిత్వ శాఖ PSU (బెంగళూరు)."
+   },
+   "pics": [
+    {
+     "type": "compare",
+     "h": {
+      "en": "Tejas vs AMCA",
+      "te": "తేజస్ vs AMCA"
+     },
+     "a": {
+      "h": {
+       "en": "Tejas (LCA)",
+       "te": "తేజస్ (LCA)"
+      },
+      "l": [
+       {
+        "en": "Light combat aircraft",
+        "te": "తేలికపాటి యుద్ధ విమానం"
+       },
+       {
+        "en": "4.5 generation",
+        "te": "4.5 తరం"
+       },
+       {
+        "en": "Built by HAL",
+        "te": "HAL తయారీ"
+       }
+      ]
+     },
+     "b": {
+      "h": {
+       "en": "AMCA",
+       "te": "AMCA"
+      },
+      "l": [
+       {
+        "en": "Medium stealth fighter",
+        "te": "మీడియం స్టెల్త్ ఫైటర్"
+       },
+       {
+        "en": "5th generation",
+        "te": "5వ తరం"
+       },
+       {
+        "en": "Private-led consortium + ADA",
+        "te": "ప్రైవేటు కన్సార్టియం + ADA"
+       }
+      ]
+     }
+    }
+   ],
+   "refs": [
+    {
+     "t": "Business Today — Bharat Forge-led consortium's shares in focus on Rs 15,000 crore AMCA fighter jet project win, 8 Dec 2026",
+     "u": "https://www.businesstoday.in/markets/stocks/story/bharat-forge-led-consortiums-shares-in-focus-on-rs-15000-crore-amca-fighter-jet-project-win-571763-2026-12-08"
+    },
+    {
+     "t": "The Defence Matrix — Bharat Forge-led consortium selected for five AMCA prototypes (ANI), 7 Dec 2026",
+     "u": "https://www.thedefencematrix.in/amca-prototypes-bharat-forge-beml-data-patterns"
+    }
+   ]
+  },
+  {
+   "id": "kenya",
+   "cat": "ir",
+   "title": {
+    "en": "4th India–Kenya Joint Commission in New Delhi: maritime security, health and diaspora in focus",
+    "te": "న్యూఢిల్లీలో 4వ భారత్–కెన్యా జాయింట్ కమిషన్: సముద్ర భద్రత, ఆరోగ్యం, ప్రవాస భారతీయులపై దృష్టి"
+   },
+   "pts": [
+    {
+     "en": "On 8 December, EAM S. Jaishankar and Kenya's Prime Cabinet Secretary and Foreign Affairs CS Musalia Mudavadi co-chaired the 4th India–Kenya Joint Commission Meeting in New Delhi.",
+     "te": "8 డిసెంబర్‌న విదేశాంగ మంత్రి ఎస్. జైశంకర్, కెన్యా ప్రైమ్ కేబినెట్ సెక్రటరీ & విదేశాంగ CS ముసాలియా ముదావాడి న్యూఢిల్లీలో 4వ భారత్–కెన్యా జాయింట్ కమిషన్ సమావేశానికి సహ అధ్యక్షత వహించారు."
+    },
+    {
+     "en": "Areas: trade, investment, agriculture, health, defence, space, digital, and maritime cooperation (maritime domain awareness, hydrography, blue economy).",
+     "te": "రంగాలు: వాణిజ్యం, పెట్టుబడులు, వ్యవసాయం, ఆరోగ్యం, రక్షణ, అంతరిక్షం, డిజిటల్, సముద్ర సహకారం (మారిటైమ్ డొమైన్ అవేర్‌నెస్, హైడ్రోగ్రఫీ, బ్లూ ఎకానమీ)."
+    },
+    {
+     "en": "Framework: the joint maritime vision 'BAHARI' (Swahili for 'ocean'), adopted during President William Ruto's state visit in December 2023, links India's SAGAR vision with Kenya's Vision 2030.",
+     "te": "చట్రం: అధ్యక్షుడు విలియం రూటో డిసెంబర్ 2023 పర్యటనలో ఆమోదించిన ఉమ్మడి సముద్ర విజన్ 'బహారి' (స్వాహిలీలో 'సముద్రం') — భారత SAGAR విజన్‌ను కెన్యా విజన్ 2030తో అనుసంధానిస్తుంది."
+    }
+   ],
+   "facts": [
+    [
+     {
+      "en": "Meeting",
+      "te": "సమావేశం"
+     },
+     {
+      "en": "4th Joint Commission, New Delhi",
+      "te": "4వ జాయింట్ కమిషన్, న్యూఢిల్లీ"
+     }
+    ],
+    [
+     {
+      "en": "Kenya capital",
+      "te": "కెన్యా రాజధాని"
+     },
+     {
+      "en": "Nairobi",
+      "te": "నైరోబీ"
+     }
+    ],
+    [
+     {
+      "en": "Maritime vision",
+      "te": "సముద్ర విజన్"
+     },
+     {
+      "en": "BAHARI (Dec 2023)",
+      "te": "బహారి (డిసెం 2023)"
+     }
+    ]
+   ],
+   "exam": {
+    "en": "Static link: SAGAR = Security And Growth for All in the Region (2015). Kenya is on Africa's east coast, across the Indian Ocean. Trap: BAHARI is with Kenya, not Tanzania or Mozambique.",
+    "te": "స్టాటిక్ లింక్: SAGAR = Security And Growth for All in the Region (2015). కెన్యా ఆఫ్రికా తూర్పు తీరంలో, హిందూ మహాసముద్రానికి ఆవల ఉంది. ట్రాప్: బహారి కెన్యాతో — టాంజానియా, మొజాంబిక్‌తో కాదు."
+   },
+   "pics": [
+    {
+     "type": "map",
+     "h": {
+      "en": "Maritime neighbours across the Indian Ocean",
+      "te": "హిందూ మహాసముద్రంతో కలిసిన పొరుగు దేశాలు"
+     },
+     "view": "world",
+     "ctry": [
+      "Kenya"
+     ],
+     "pts": [
+      {
+       "ll": [
+        -1.29,
+        36.82
+       ],
+       "t": {
+        "en": "Nairobi",
+        "te": "నైరోబీ"
+       },
+       "a": "l"
+      },
+      {
+       "ll": [
+        28.61,
+        77.21
+       ],
+       "t": {
+        "en": "New Delhi",
+        "te": "న్యూఢిల్లీ"
+       }
+      }
+     ],
+     "lines": [
+      {
+       "ll": [
+        [
+         -4.05,
+         39.67
+        ],
+        [
+         18.95,
+         72.83
+        ]
+       ],
+       "dash": 1
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        5,
+        65
+       ],
+       "t": {
+        "en": "Indian Ocean",
+        "te": "హిందూ మహాసముద్రం"
+       }
+      }
+     ],
+     "cap": {
+      "en": "Mombasa (Kenya) to Mumbai across the Arabian Sea.",
+      "te": "మొంబాసా (కెన్యా) నుంచి అరేబియా సముద్రం మీదుగా ముంబై."
+     },
+     "src": "cards/cad/2026-12-08/map-kenya-1-{m}.svg"
+    }
+   ],
+   "refs": [
+    {
+     "t": "ANI via WebIndia123 — Healthcare, maritime security, Indian diaspora anchor India-Kenya ties: EAM Jaishankar during talks with Mudavadi, 8 Dec 2026",
+     "u": "https://news.webindia123.com/news/Articles/World/20261208/4529963.html"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "topic": "gandipochamma",
+   "q": {
+    "en": "Consider the following statements about the Gandipochamma temple issue:",
+    "te": "గండిపోచమ్మ ఆలయ అంశంపై కింది వాక్యాలు పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). III is wrong — guidance is to be sought from the Sringeri Peetham pontiff, not Kanchi.",
+    "te": "(b). III తప్పు — సలహా శృంగేరి పీఠాధిపతి నుంచి; కంచి నుంచి కాదు."
+   },
+   "st": [
+    {
+     "en": "I. The temple faces submergence on the Godavari once Polavaram is completed.",
+     "te": "I. పోలవరం పూర్తయితే గోదావరి ఒడ్డున ఈ ఆలయం మునిగిపోయే ప్రమాదం ఉంది."
+    },
+    {
+     "en": "II. Tribal communities worship Gandipochamma as a self-manifested deity.",
+     "te": "II. గిరిజనులు గండిపోచమ్మను స్వయంభూ దేవతగా కొలుస్తారు."
+    },
+    {
+     "en": "III. Officials were told to seek guidance from the Kanchi Kamakoti Peetham.",
+     "te": "III. కంచి కామకోటి పీఠం సలహా తీసుకోవాలని అధికారులను ఆదేశించారు."
+    }
+   ]
+  },
+  {
+   "topic": "apcnf",
+   "q": {
+    "en": "Which of the following statements about APCNF is/are correct?",
+    "te": "APCNF గురించి కింది వాటిలో సరైనవి ఏవి?"
+   },
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II only",
+     "te": "II మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). III is the trap — the Food Planet Prize is Swedish (Curt Bergfors Foundation), presented in Båstad, Sweden.",
+    "te": "(a). III ట్రాప్ — ఫుడ్ ప్లానెట్ ప్రైజ్ స్వీడన్‌ది (కర్ట్ బెర్గ్‌ఫోర్స్ ఫౌండేషన్), స్వీడన్‌లోని బాస్టాడ్‌లో ప్రదానం."
+   },
+   "st": [
+    {
+     "en": "I. It is implemented by Rythu Sadhikara Samstha (RySS).",
+     "te": "I. దీన్ని రైతు సాధికార సంస్థ (RySS) అమలు చేస్తోంది."
+    },
+    {
+     "en": "II. It won 'Social Impact of the Year' at the NDTV Indian of the Year Awards 2026.",
+     "te": "II. NDTV ఇండియన్ ఆఫ్ ది ఇయర్ 2026లో 'సోషల్ ఇంపాక్ట్ ఆఫ్ ది ఇయర్' గెలిచింది."
+    },
+    {
+     "en": "III. The Food Planet Prize it won in 2026 was awarded in Norway.",
+     "te": "III. 2026లో గెలిచిన ఫుడ్ ప్లానెట్ ప్రైజ్ నార్వేలో ఇచ్చారు."
+    }
+   ]
+  },
+  {
+   "topic": "apmdc",
+   "q": {
+    "en": "Match the coal mine (16th round, Day 1) with its winner:\nA. Nuagaon Telisahi (Odisha)\nB. Sravanapalli (Telangana)\nC. Bandha North (MP)\nD. Namchik East (Arunachal)\n1. Jindal Power  2. APMDC  3. Nuravi  4. SCCL",
+    "te": "బొగ్గు గని (16వ రౌండ్, తొలి రోజు) – విజేత జత చేయండి:\nA. నువాగావ్ తెలిసాహి (ఒడిశా)\nB. శ్రావణపల్లి (తెలంగాణ)\nC. బంధా నార్త్ (ఎంపీ)\nD. నామ్‌చిక్ ఈస్ట్ (అరుణాచల్)\n1. జిందాల్ పవర్  2. APMDC  3. నురవి  4. SCCL"
+   },
+   "o": [
+    {
+     "en": "A-4, B-2, C-1, D-3",
+     "te": "A-4, B-2, C-1, D-3"
+    },
+    {
+     "en": "A-2, B-1, C-4, D-3",
+     "te": "A-2, B-1, C-4, D-3"
+    },
+    {
+     "en": "A-2, B-4, C-1, D-3",
+     "te": "A-2, B-4, C-1, D-3"
+    },
+    {
+     "en": "A-1, B-4, C-2, D-3",
+     "te": "A-1, B-4, C-2, D-3"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c). AP's APMDC won the Odisha mine (largest, 10 MTPA); Telangana's SCCL won Sravanapalli. Option (a) swaps the two state PSUs — the usual trap.",
+    "te": "(c). ఏపీ APMDC ఒడిశా గని (అతిపెద్దది, 10 MTPA) గెలిచింది; తెలంగాణ SCCL శ్రావణపల్లి గెలిచింది. (a) రెండు రాష్ట్ర సంస్థలను తారుమారు చేస్తుంది — ఇదే ట్రాప్."
+   }
+  },
+  {
+   "topic": "smat",
+   "q": {
+    "en": "Consider the following about the Syed Mushtaq Ali Trophy 2026:",
+    "te": "సయ్యద్ ముస్తాక్ అలీ ట్రోఫీ 2026 గురించి పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and IV only",
+     "te": "I, II, IV మాత్రమే"
+    },
+    {
+     "en": "II and IV only",
+     "te": "II, IV మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). I is wrong — SMAT is T20 (Vijay Hazare is 50-over). III is wrong — Baroda's 3 titles equal Tamil Nadu's.",
+    "te": "(d). I తప్పు — SMAT T20 (50 ఓవర్లది విజయ్ హజారే). III తప్పు — బరోడా 3 టైటిళ్లు తమిళనాడుతో సమానం."
+   },
+   "st": [
+    {
+     "en": "I. It is India's domestic one-day (50-over) championship.",
+     "te": "I. ఇది భారత దేశవాళీ వన్డే (50 ఓవర్ల) చాంపియన్‌షిప్."
+    },
+    {
+     "en": "II. Andhra reached the final of a senior men's national tournament for the first time.",
+     "te": "II. సీనియర్ పురుషుల జాతీయ టోర్నీ ఫైనల్‌కు ఆంధ్ర తొలిసారి చేరింది."
+    },
+    {
+     "en": "III. Baroda's win made them the only team with three titles.",
+     "te": "III. ఈ విజయంతో మూడు టైటిళ్లున్న ఏకైక జట్టు బరోడా."
+    },
+    {
+     "en": "IV. The final was played in Nagpur.",
+     "te": "IV. ఫైనల్ నాగ్‌పూర్‌లో జరిగింది."
+    }
+   ]
+  },
+  {
+   "topic": "swasthya",
+   "q": {
+    "en": "Which of the following statements about 'Swasthya Sangam' is NOT correct?",
+    "te": "'స్వాస్థ్య సంగమ్' గురించి కింది వాటిలో సరైనది కానిది ఏది?"
+   },
+   "o": [
+    {
+     "en": "It registers allied and healthcare professionals under the NCAHP Act, 2021",
+     "te": "NCAHP చట్టం 2021 కింద అనుబంధ, ఆరోగ్య నిపుణులను నమోదు చేస్తుంది"
+    },
+    {
+     "en": "It is the new registration system for MBBS doctors under the NMC",
+     "te": "NMC కింద MBBS వైద్యుల కొత్త నమోదు వ్యవస్థ ఇది"
+    },
+    {
+     "en": "It covers 57 professions in 10 broad categories",
+     "te": "10 విభాగాల్లో 57 వృత్తులను కవర్ చేస్తుంది"
+    },
+    {
+     "en": "It will roll out first in Gujarat, Karnataka and Himachal Pradesh",
+     "te": "తొలుత గుజరాత్, కర్ణాటక, హిమాచల్ ప్రదేశ్‌లో అమలు"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). Doctors are regulated by the NMC (2019 Act); Swasthya Sangam is for allied professionals like lab technicians and physiotherapists.",
+    "te": "(b). వైద్యులను NMC (2019 చట్టం) నియంత్రిస్తుంది; స్వాస్థ్య సంగమ్ ల్యాబ్ టెక్నీషియన్లు, ఫిజియోథెరపిస్టుల వంటి అనుబంధ నిపుణులకు."
+   }
+  },
+  {
+   "topic": "rdi",
+   "q": {
+    "en": "Assertion (A): ₹3,000 crore was recently released through TDB and BIRAC.\nReason (R): Under the ₹1 lakh crore RDI Fund, the government wants private industry to invest more in research.",
+    "te": "నిశ్చితాభిప్రాయం (A): ఇటీవల TDB, BIRAC ద్వారా ₹3,000 కోట్లు విడుదల చేశారు.\nకారణం (R): ₹1 లక్ష కోట్ల RDI నిధి కింద ప్రైవేటు పరిశ్రమలు పరిశోధనలో ఎక్కువ పెట్టుబడి పెట్టాలని ప్రభుత్వం కోరుకుంటోంది."
+   },
+   "o": [
+    {
+     "en": "Both A and R are true, and R explains A",
+     "te": "A, R రెండూ నిజం; R, Aను వివరిస్తుంది"
+    },
+    {
+     "en": "Both A and R are true, but R does not explain A",
+     "te": "A, R రెండూ నిజం; కానీ R, Aను వివరించదు"
+    },
+    {
+     "en": "A is true, R is false",
+     "te": "A నిజం, R తప్పు"
+    },
+    {
+     "en": "A is false, R is true",
+     "te": "A తప్పు, R నిజం"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). The ₹2,000 cr (TDB) + ₹1,000 cr (BIRAC) are releases under the RDI Fund, whose purpose is to draw industry into R&D — so R explains A.",
+    "te": "(a). ₹2,000 కో (TDB) + ₹1,000 కో (BIRAC) RDI నిధి కింద విడుదలలు; పరిశ్రమను పరిశోధనలోకి తేవడమే ఆ నిధి లక్ష్యం — కాబట్టి R, Aను వివరిస్తుంది."
+   }
+  },
+  {
+   "topic": "srijan",
+   "q": {
+    "en": "Consider the following about the 'SRIJAN' start-up village:",
+    "te": "'సృజన్' స్టార్టప్ విలేజ్ గురించి పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    }
+   ],
+   "a": 3,
+   "why": {
+    "en": "(d). III is the trap — it was the Silver Jubilee of the Advanced Systems Laboratory (ASL); the wind tunnels were opened at DRDL.",
+    "te": "(d). III ట్రాప్ — రజతోత్సవం అడ్వాన్స్‌డ్ సిస్టమ్స్ లాబొరేటరీ (ASL)ది; విండ్ టన్నెళ్లు DRDLలో ప్రారంభించారు."
+   },
+   "st": [
+    {
+     "en": "I. It is located at DRDO's Dr APJ Abdul Kalam Missile Complex, Hyderabad.",
+     "te": "I. ఇది హైదరాబాద్‌లోని DRDO డా. ఏపీజే అబ్దుల్ కలాం మిసైల్ కాంప్లెక్స్‌లో ఉంది."
+    },
+    {
+     "en": "II. 67 Transfer of Technology agreements were handed to Indian industries.",
+     "te": "II. భారతీయ పరిశ్రమలకు 67 సాంకేతిక బదిలీ ఒప్పందాలు అందజేశారు."
+    },
+    {
+     "en": "III. The event marked the Silver Jubilee of DRDL.",
+     "te": "III. ఈ కార్యక్రమం DRDL రజతోత్సవం సందర్భంగా జరిగింది."
+    }
+   ]
+  },
+  {
+   "topic": "khushboo",
+   "q": {
+    "en": "Arrange these milestones of women in the Indian Air Force in chronological order:\nI. Women first inducted as short-service officers\nII. Shaliza Dhami commands a missile squadron\nIII. Khushboo Gupta commands an operational flying unit",
+    "te": "భారత వైమానిక దళంలో మహిళల మైలురాళ్లను కాలక్రమంలో అమర్చండి:\nI. మహిళలు తొలిసారి షార్ట్ సర్వీస్ ఆఫీసర్లుగా చేరిక\nII. మిసైల్ స్క్వాడ్రన్‌కు షాలిజా ధామి నాయకత్వం\nIII. ఆపరేషనల్ ఫ్లయింగ్ యూనిట్‌కు ఖుష్బూ గుప్తా నాయకత్వం"
+   },
+   "o": [
+    {
+     "en": "I → II → III",
+     "te": "I → II → III"
+    },
+    {
+     "en": "II → I → III",
+     "te": "II → I → III"
+    },
+    {
+     "en": "I → III → II",
+     "te": "I → III → II"
+    },
+    {
+     "en": "III → I → II",
+     "te": "III → I → II"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "(a). 1993 → March 2023 → 7 Dec 2026. Trap: Dhami's 2023 command was a missile squadron, so Gupta is the first for a flying unit.",
+    "te": "(a). 1993 → మార్చి 2023 → 7 డిసెం 2026. ట్రాప్: ధామి 2023లో నడిపింది మిసైల్ స్క్వాడ్రన్ — కాబట్టి ఫ్లయింగ్ యూనిట్‌కు తొలి మహిళ గుప్తా."
+   }
+  },
+  {
+   "topic": "amca",
+   "q": {
+    "en": "Consider the following statements about the AMCA programme:",
+    "te": "AMCA కార్యక్రమం గురించి కింది వాక్యాలు పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I and II only",
+     "te": "I, II మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "(c). II is wrong — AMCA is designed by the Aeronautical Development Agency (ADA) under DRDO, not HAL.",
+    "te": "(c). II తప్పు — AMCA డిజైన్ DRDO కింది ఏరోనాటికల్ డెవలప్‌మెంట్ ఏజెన్సీ (ADA)ది; HAL కాదు."
+   },
+   "st": [
+    {
+     "en": "I. AMCA is a fifth-generation stealth fighter.",
+     "te": "I. AMCA ఐదో తరం స్టెల్త్ యుద్ధ విమానం."
+    },
+    {
+     "en": "II. It is designed by Hindustan Aeronautics Limited (HAL).",
+     "te": "II. దీన్ని హిందుస్థాన్ ఏరోనాటిక్స్ లిమిటెడ్ (HAL) డిజైన్ చేస్తోంది."
+    },
+    {
+     "en": "III. A Bharat Forge–BEML–Data Patterns consortium was picked to build five prototypes.",
+     "te": "III. ఐదు ప్రోటోటైప్‌ల తయారీకి భారత్ ఫోర్జ్–BEML–డేటా ప్యాటర్న్స్ కన్సార్టియం ఎంపికైంది."
+    }
+   ]
+  },
+  {
+   "topic": "kenya",
+   "q": {
+    "en": "Consider the following about India–Kenya relations:",
+    "te": "భారత్–కెన్యా సంబంధాలపై పరిశీలించండి:"
+   },
+   "o": [
+    {
+     "en": "I only",
+     "te": "I మాత్రమే"
+    },
+    {
+     "en": "I and III only",
+     "te": "I, III మాత్రమే"
+    },
+    {
+     "en": "II and III only",
+     "te": "II, III మాత్రమే"
+    },
+    {
+     "en": "I, II and III",
+     "te": "I, II, III"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "(b). II is wrong — the 4th JCM was held in New Delhi (Mudavadi was on a working visit to India).",
+    "te": "(b). II తప్పు — 4వ JCM న్యూఢిల్లీలో జరిగింది (ముదావాడి భారత పర్యటనలో ఉన్నారు)."
+   },
+   "st": [
+    {
+     "en": "I. 'BAHARI' is the India–Kenya joint maritime vision; the word means 'ocean' in Swahili.",
+     "te": "I. 'బహారి' భారత్–కెన్యా ఉమ్మడి సముద్ర విజన్; స్వాహిలీలో దీని అర్థం 'సముద్రం'."
+    },
+    {
+     "en": "II. The 4th Joint Commission Meeting was held in Nairobi.",
+     "te": "II. 4వ జాయింట్ కమిషన్ సమావేశం నైరోబీలో జరిగింది."
+    },
+    {
+     "en": "III. BAHARI links India's SAGAR vision with Kenya's Vision 2030.",
+     "te": "III. బహారి భారత SAGAR విజన్‌ను కెన్యా విజన్ 2030తో అనుసంధానిస్తుంది."
+    }
+   ]
+  }
+ ]
+}
