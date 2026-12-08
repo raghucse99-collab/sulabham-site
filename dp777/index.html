@@ -3191,9 +3191,13 @@ async function load(){
   dataLoadFailed=true;
   $('updated').textContent='Could not load '+requestedMarket+' chart data: '+(e&&e.message?e.message:'network error');
  }
- renderMarkets();renderChart();renderLatestResults();
-  if(view==='marked-pair-test')runMarkedPairTest();
-  else if(view==='opposite-single-gap')runOppositeSingleGapSearch();
+ renderMarkets();
+ // Do not let the initial archive request overwrite a search view the user
+ // opened while that request was still in flight.
+ if(view==='marked-pair-test')runMarkedPairTest();
+ else if(view==='opposite-single-gap')runOppositeSingleGapSearch();
+ else renderChart();
+ renderLatestResults();
 }
 // Load the currently selected గత నమూనాలు chart immediately; do not wait for the 30-second refresh.
 load();
