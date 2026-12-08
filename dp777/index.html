@@ -2833,10 +2833,10 @@ async function runMarkedPairTest(){
    const anchors=run.slice(-6);
    const targets=[...new Set(anchors.map(x=>opposite(Number(x.j[1]))))];
    const targetSet=new Set(targets);
-   // Only inspect pair cells at or before the final anchor in this run.
-   // This prevents a 2020 anchor run from being matched to unrelated 2026 pairs.
+   // Match this anchor run against the full chart history. The anchor may be
+   // older than its matching pair sequence; keep the chronological pair cells.
    const anchorEnd=anchors[anchors.length-1].pos;
-   const events=allPairEvents.filter(event=>event.secondPos<=anchorEnd&&targetSet.has(event.sum));
+   const events=allPairEvents.filter(event=>targetSet.has(event.sum));
    const byPos=new Map(events.map(event=>[event.secondPos,event]));
    const positions=[...byPos.keys()].sort((a,b)=>a-b),gaps=new Set();
    for(let i=0;i<positions.length;i++)for(let j=i+1;j<positions.length&&positions[j]-positions[i]<=240;j++)gaps.add(positions[j]-positions[i]);
@@ -2854,8 +2854,8 @@ async function runMarkedPairTest(){
    }
   });
   // Prioritize the most recent anchor run, then show its pairs oldest-to-newest.
-  sequences.sort((x,y)=>y.anchorEnd-x.anchorEnd||
-   y.chain[y.chain.length-1].secondPos-x.chain[x.chain.length-1].secondPos||
+  sequences.sort((x,y)=>y.chain[y.chain.length-1].secondPos-x.chain[x.chain.length-1].secondPos||
+   y.anchorEnd-x.anchorEnd||
    y.chain.length-x.chain.length||x.gap-y.gap);
   const displayed=sequences.slice(0,60);
   const head='<tr><th>Date</th>'+days.map(day=>'<th>'+day.toUpperCase()+'</th>').join('')+'</tr>';
