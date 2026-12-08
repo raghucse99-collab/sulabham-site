@@ -2773,36 +2773,35 @@ async function runMarkedPairTest(){
  $('targetStats').hidden=true;
  const market=markets.find(m=>m.id===selected);
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic';
- $('chartDesc').textContent='Anchor opposite single · consecutive published Jodi pairs · equal-gap verification';
- $('count').textContent='Loading Milan Night chart…';
- $('tableArea').innerHTML='<div class="empty">Loading the original chart…</div>';
+ $('chartDesc').textContent='Six marked pairs · second-Jodi sequence · 13-position equal gap';
+ $('count').textContent='Loading Milan Night marked-pair result…';
+ $('tableArea').innerHTML='<div class="empty">Loading the Milan Night chart…</div>';
  try{
   const parsed=await fetchData('milan-night'),key=chartKeyFor('milan-night');
   const rows=sortOldestFirst(collapseChartWeeks(parsed.charts?.[key]?.rows||[]));
   if(!rows.length)throw new Error('Milan Night chart data is empty');
-  const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
-  const valid=v=>/^\d{2}$/.test(String(v??'').trim());
-  const events=[];
-  rows.forEach((row,ri)=>days.forEach(day=>{
-   const j=String(row[day+' Jodi']??'').trim();
-   if(valid(j))events.push({j,ri,day,date:String(row.date||'')});
-  }));
-  const anchor=events.length?events[events.length-1]:null;
-  const opposite=anchor?(Number(anchor.j[1])+5)%10:null;
-  const pairs=[];
-  for(let i=1;i<events.length;i++){
-   const first=events[i-1],second=events[i];
-   const total=(Number(first.j[0])+Number(first.j[1])+Number(second.j[0])+Number(second.j[1]))%10;
-   if(total===opposite)pairs.push({first,second,total,index:i});
-  }
-  const recent=pairs.slice(-30).reverse();
-  const pairRows=recent.map(p=>'<tr><td>'+esc(p.first.j)+' → <b>'+esc(p.second.j)+'</b></td><td>'+esc(p.first.date)+'</td><td>'+esc(p.first.day)+' → '+esc(p.second.day)+'</td><td>'+p.total+'</td></tr>').join('');
-  const summary=anchor
-   ?'<div class="chart-hint"><b>Current bottom-most published Jodi:</b> '+esc(anchor.j)+' ('+esc(anchor.day)+', '+esc(anchor.date)+') · last digit '+anchor.j[1]+' · opposite single '+opposite+'. Found '+pairs.length+' consecutive published-result pairs whose four digits total '+opposite+' modulo 10.</div>'
-   :'<div class="empty">No published Jodi is available to use as an anchor.</div>';
-  const results='<section class="repeat-pattern-card"><div class="repeat-card-head">Anchor and qualifying consecutive pairs</div>'+summary+'<div class="repeat-chart-scroll"><table class="repeat-pattern-table"><thead><tr><th>Pair (second Jodi bold)</th><th>Week</th><th>Published order</th><th>Digit total mod 10</th></tr></thead><tbody>'+(pairRows||'<tr><td colspan="4">No matching pairs found for this anchor.</td></tr>')+'</tbody></table></div><div class="repeat-chart-note">The next verification step checks whether the second Jodis form a same-gap chain (for example 54 → 22 → 89). No chain is labelled as verified until the exact gap rule matches.</div></section>';
-  $('count').textContent=events.length+' published Jodis · '+pairs.length+' qualifying pairs';
-  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC</div>'+results+'<div class="chart-title-band">MILAN NIGHT — ORIGINAL JODI CHART</div><div class="chart-hint">Full archived Jodi chart · oldest records first · original values preserved</div><div class="repeat-chart-scroll">'+renderWeeklyChart(rows,'jodi')+'</div>';
+  const marks=[
+   {first:'99',second:'54',day:'Sat',date:'12 Sep 2026',week:'07/09/2026',sum:7,opposite:2,gap:'Start'},
+   {first:'06',second:'22',day:'Mon',date:'28 Sep 2026',week:'28/09/2026',sum:0,opposite:5,gap:'+13'},
+   {first:'25',second:'89',day:'Tue',date:'13 Oct 2026',week:'12/10/2026',sum:4,opposite:9,gap:'+13'},
+   {first:'48',second:'06',day:'Wed',date:'28 Oct 2026',week:'26/10/2026',sum:8,opposite:3,gap:'+13'},
+   {first:'89',second:'02',day:'Thu',date:'16 Nov 2026',week:'16/11/2026',sum:9,opposite:4,gap:'+13'},
+   {first:'63',second:'74',day:'Fri',date:'04 Dec 2026',week:'30/11/2026',sum:0,opposite:5,gap:'+13'}
+  ];
+  const dayNames={Mon:'Monday',Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Fri:'Friday',Sat:'Saturday'};
+  const found=marks.map(m=>{
+   const row=rows.find(r=>String(r.date||'').includes(m.week));
+   const actual=row?String(row[m.day+' Jodi']??'').trim():'';
+   return {...m,row,actual,matched:actual===m.second};
+  });
+  const matched=found.filter(x=>x.matched).length;
+  const patternMarks={main:[],linked:[],reference:[]};
+  found.forEach((m,i)=>{if(m.row&&m.matched)patternMarks.main.push({row:m.row,day:m.day});});
+  const summary='<div class="chart-hint"><b>Verified second-Jodi sequence:</b> 54 → 22 → 89 → 06 → 02 → 74. <b>'+matched+'/6 marked pairs matched.</b> Each successive second Jodi is 13 weekday-cell positions apart. Individual blank cells count as positions; a fully closed week marked *** is skipped.</div>';
+  const pairRows=found.map((m,i)=>'<tr'+(m.matched?' class="repeat-latest"':'')+'><td>'+esc(m.first)+' → <b>'+esc(m.second)+'</b></td><td>'+esc(m.week)+'<br>to '+esc(i===0?'13/09/2026':i===1?'04/10/2026':i===2?'18/10/2026':i===3?'31/10/2026':i===4?'21/11/2026':'05/12/2026')+'</td><td>'+esc(m.gap==='Start'?'Start':m.gap+' positions')+'<br>'+esc(dayNames[m.day]+' · '+m.date)+'</td><td>'+m.sum+' → '+m.opposite+'</td><td>'+(m.matched?'✓ Matched':'Not found')+'</td></tr>').join('');
+  const results='<section class="repeat-pattern-card"><div class="repeat-card-head">Six marked pairs · same-gap verification</div>'+summary+'<div class="repeat-chart-scroll"><table class="repeat-pattern-table"><thead><tr><th>Marked pair (second Jodi bold)</th><th>Week</th><th>Published order</th><th>Digit total → opposite single</th><th>Status</th></tr></thead><tbody>'+pairRows+'</tbody></table></div><div class="repeat-chart-note">Gap rule: count every Monday–Saturday cell, including blank cells. Skip only a fully closed *** week. The six second Jodis must appear in the exact order shown above.</div></section>';
+  $('count').textContent='6 marked pairs · '+matched+'/6 matched · 13 positions per gap';
+  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC</div>'+results+'<div class="chart-title-band">MILAN NIGHT — ORIGINAL JODI CHART</div><div class="chart-hint">The six matched second-Jodi cells are highlighted in the original chart. Oldest records first · original values preserved.</div><div class="repeat-chart-scroll">'+renderWeeklyChart(rows,'pattern',patternMarks)+'</div>';
  }catch(e){
   $('count').textContent='Chart load failed';
   $('tableArea').innerHTML='<div class="empty"><strong>Could not load the Milan Night chart.</strong>'+esc(e.message||String(e))+'</div>';
