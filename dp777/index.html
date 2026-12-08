@@ -2849,7 +2849,7 @@ async function runMarkedPairTest(){
      const signature=runIndex+':'+gap+':'+chain.map(x=>x.secondPos).join(',');
      if(signatures.has(signature))continue;
      signatures.add(signature);
-     sequences.push({gap,chain:chain.reverse(),anchors,targets,anchorRun:runIndex+1,anchorDay,anchorEnd});
+     sequences.push({gap,chain,anchors,targets,anchorRun:runIndex+1,anchorDay,anchorEnd});
     }
    }
   });
