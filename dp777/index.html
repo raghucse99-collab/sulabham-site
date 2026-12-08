@@ -2819,7 +2819,7 @@ async function runMarkedPairTest(){
     const j=String(r[day+' Jodi']??'').trim(),list=roles.get(ri+'|'+day)||[];
     const role=list.includes('anchor')?'anchor':list.includes('pair-second')?'target2':list.includes('pair-first')?'target1':'';
     const cls=role?'osg-circle-'+role:'';
-    return '<td><span class="osg-original-cell '+cls+'">'+( /^\\d{2}$/.test(j)?esc(j):j==='***'?'★':'')+'</span></td>';
+    return '<td><span class="osg-original-cell '+cls+'">'+( /^\d{2}$/.test(j)?esc(j):j==='***'?'★':'')+'</span></td>';
    }).join('')+'</tr>';
   }).join('');
   const head='<tr><th>Date</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr>';
