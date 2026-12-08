@@ -2776,7 +2776,7 @@ async function runMonday00LinkSearch(){
 }
 
 
-async async function runMarkedPairTest(){
+async function runMarkedPairTest(){
  const market=markets.find(m=>m.id===selected)||markets[0];
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic';
