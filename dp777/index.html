@@ -907,7 +907,13 @@ const markets=[
  {id:'main-bazar',name:'Main Bazar',url:'https://khabar.bet/main-bazar-matka-chart',open:'21:50',close:'23:58'},
  {id:'radha-night',name:'Radha Night',url:'https://sara777.com/radha-night/pana.html',open:'',close:'',showLive:false},
 ];
-let data={charts:{},updated_at:null},selected=markets[0].id,view='jodi',dataLoadFailed=false;
+const pageParams=new URLSearchParams(window.location.search);
+const requestedMarket=pageParams.get('market');
+const requestedView=pageParams.get('view');
+let data={charts:{},updated_at:null},
+ selected=markets.some(m=>m.id===requestedMarket)?requestedMarket:markets[0].id,
+ view=['marked-pair-test','opposite-single-gap'].includes(requestedView)?requestedView:'jodi',
+ dataLoadFailed=false;
 // Preserve the last valid Number+n query while switching between its analysis tabs.
 let lastNumberNQuery='';
 const repeatOpenCharts=new Set();
@@ -3178,6 +3184,8 @@ async function load(){
   $('updated').textContent='Could not load '+requestedMarket+' chart data: '+(e&&e.message?e.message:'network error');
  }
  renderMarkets();renderChart();renderLatestResults();
+  if(view==='marked-pair-test')runMarkedPairTest();
+  else if(view==='opposite-single-gap')runOppositeSingleGapSearch();
 }
 // Load the currently selected గత నమూనాలు chart immediately; do not wait for the 30-second refresh.
 load();
