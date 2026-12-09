@@ -5,31 +5,24 @@
   "latest_results": {
     "time-bazar": {
       "name": "Time Bazar",
-      "result": "125-8",
+      "result": "125-84-400",
       "source": "https://dpbossss.com/",
       "source_label": "TIME BAZAR",
-      "result_changed_at": "2026-12-09T07:55:00+00:00"
+      "result_changed_at": "2026-12-09T10:12:27+00:00"
     },
     "milan-day": {
       "name": "Milan Day",
-      "result": "123-66-330",
+      "result": "157-3",
       "source": "https://dpbossss.com/",
       "source_label": "MILAN DAY",
-      "result_changed_at": "2026-12-08T11:46:56+00:00"
+      "result_changed_at": "2026-12-09T10:12:27+00:00"
     },
     "rajdhani-day": {
       "name": "Rajdhani Day",
-      "result": "458-72-570",
+      "result": "460-0",
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI DAY",
-      "result_changed_at": "2026-12-08T12:28:42+00:00"
-    },
-    "kalyan": {
-      "name": "Kalyan",
-      "result": "150-67-377",
-      "source": "https://dpbossss.com/",
-      "source_label": "KALYAN",
-      "result_changed_at": "2026-12-08T12:28:42+00:00"
+      "result_changed_at": "2026-12-09T10:12:27+00:00"
     },
     "milan-night": {
       "name": "Milan Night",
@@ -74,9 +67,9 @@
       "result_changed_at": "2026-12-08T16:06:14+00:00"
     }
   },
-  "live_fetched_at": "2026-12-09T08:13:17+00:00",
+  "live_fetched_at": "2026-12-09T10:12:27+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "ok",
+  "live_status": "partial",
   "charts": {
     "kalyan": {
       "title": "Kalyan historical records",
