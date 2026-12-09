@@ -814,6 +814,28 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 .marked-step span b{color:#172554}
 .marked-note{margin-top:8px;padding:9px;background:#fff7df;border-left:4px solid #d69e16;border-radius:5px;font-size:12px;line-height:1.45}
 @media(max-width:430px){.marked-step{grid-template-columns:1fr;gap:2px}.marked-howto{padding:10px}}
+
+/* Equal-gap Marked Pair Logic: concise explanation, series list and cropped source-chart excerpts. */
+.marked-anchor-strip{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.marked-anchor-chip{display:inline-flex;gap:5px;align-items:center;padding:5px 8px;border:1px solid #cbd5e1;border-radius:7px;background:#f8fafc;font-size:12px}
+.marked-anchor-chip b{font-size:15px;color:#1e3a8a}
+.marked-small-note{margin:4px 0 9px;font-size:12px;line-height:1.45;color:#475569}
+.marked-run-table-wrap{width:100%;overflow-x:auto}
+.marked-run-table{width:100%;border-collapse:collapse;font-size:11px;line-height:1.35}
+.marked-run-table th,.marked-run-table td{padding:7px 5px;border:1px solid #dbe2ea;text-align:left;vertical-align:top}
+.marked-run-table th{background:#eef2ff;color:#263b7a}
+.marked-run-table td b{color:#172554}
+.marked-example-sequence{display:grid;gap:5px;margin:8px 0}
+.marked-example-item{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:5px;align-items:center;padding:7px;border:1px solid #e2e8f0;border-radius:6px;font-size:12px}
+.marked-example-item small{grid-column:2/4;color:#64748b}
+.marked-example-item .good{color:#15803d;font-weight:800}
+.marked-example-item .bad{color:#b91c1c;font-weight:800}
+.marked-example-item .muted{color:#64748b;font-weight:700}
+.marked-pair-chart{margin:8px 0 12px!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+.marked-pair-chart .weekly-chart{min-width:372px!important;width:100%!important;table-layout:fixed!important}
+.marked-pair-chart .weekly-chart .marked-pair-hit{background:#bfdbfe!important;box-shadow:inset 0 0 0 3px #2563eb!important;color:#172554!important}
+.marked-pair-chart .weekly-chart .marked-pair-hit strong{font-size:18px!important;font-weight:1000!important;color:#172554!important}
+@media(max-width:430px){.marked-run-table{font-size:10px}.marked-run-table th,.marked-run-table td{padding:6px 3px}.marked-example-item{grid-template-columns:18px minmax(0,1fr)}.marked-example-item .good,.marked-example-item .bad,.marked-example-item .muted{grid-column:2}.marked-example-item small{grid-column:2}}
 </style>
 <style id="weekly-chart-readable-values">
 /* Make every గత నమూనాలు result number clearly readable on mobile. */
@@ -3004,35 +3026,47 @@ async function runMarkedPairTest(){
   }
   // Mark Saturday anchors and both Jodis of every tested vertical pair
   // directly on the original Monday–Saturday chart grid.
-  const markedPair=[];
-  const markedKeys=new Set();
-  const addMark=(row,day)=>{
-   if(!row)return;
-   const key=rows.indexOf(row)+'|'+day;
-   if(markedKeys.has(key))return;
-   markedKeys.add(key);
-   markedPair.push({row,day});
+  const makeExcerpt=slots=>{
+   const validSlots=slots.filter(slot=>slot.e);
+   if(!validSlots.length)return '<div class="empty">No valid vertical pairs in this sequence.</div>';
+   const first=validSlots[0].e,last=validSlots[validSlots.length-1].e;
+   const excerptRows=rows.slice(first.upperRi,last.ri+1);
+   const markedPair=[],used=new Set();
+   validSlots.forEach(slot=>{
+    [[rows[slot.e.upperRi],slot.e.day],[rows[slot.e.ri],slot.e.day]].forEach(([row,day])=>{
+     const k=rows.indexOf(row)+'|'+day;
+     if(!used.has(k)){used.add(k);markedPair.push({row,day});}
+    });
+   });
+   return renderWeeklyChart(excerptRows,'pattern',{markedPair});
   };
-  anchors.forEach(anchor=>addMark(anchor.row,'Sat'));
-  best.slots.forEach(slot=>{
-   if(!slot.e)return;
-   addMark(rows[slot.e.upperRi],slot.e.day);
-   addMark(rows[slot.e.ri],slot.e.day);
-  });
-  const markedChart=renderWeeklyChart(rows,'pattern',{markedPair});
+  const anchorText=anchors.map(a=>'<span class="marked-anchor-chip"><b>'+esc(a.j)+'</b> → '+a.target+'</span>').join('');
+  const runRows=fullRuns.map((run,i)=>{
+   const first=run.slots[0].e,last=run.slots[5].e;
+   return '<tr><td>'+(i+1)+'</td><td><b>'+run.gap+'</b></td><td>'+esc(first.upper)+' + '+esc(first.lower)+'</td><td>'+esc(rows[first.upperRi].date||'')+' → '+esc(rows[last.ri].date||'')+'</td><td>6/6</td></tr>';
+  }).join('');
   const status=best.matched===6?'Found '+fullRuns.length+' complete equal-gap series':'No complete six-pair equal-gap series found';
   $('count').textContent=status+(best.gap?' · repeated gap '+best.gap+' cells':'');
-  $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   '<section class="marked-howto"><h3>How to read this logic</h3>'+
-   '<div class="marked-step"><b>1. Saturday anchors</b><span>Look only at Saturday Jodis in the last six published Saturday weeks. Start at the bottom (newest) and move upwards (older).</span></div>'+
-   '<div class="marked-step"><b>2. Opposite single</b><span>Take the anchor Jodi’s last digit and add 5. If the answer is 10 or more, keep only the last digit. Example: <b>67 → 7 + 5 = 12 → 2</b>.</span></div>'+
-   '<div class="marked-step"><b>3. Make a vertical pair</b><span>Find two real two-digit Jodis directly one above the other in the same weekday column. Example: <b>09</b> above <b>76</b>.</span></div>'+
-   '<div class="marked-step"><b>4. Check the pair</b><span>Add all four digits: <b>0 + 9 + 7 + 6 = 22</b>. Keep the last digit: <b>2</b>. It matches the opposite single <b>2</b> from anchor 67, so this pair is a MATCH.</span></div>'+
-   '<div class="marked-step"><b>5. Check the next pair</b><span>Move to the next pair exactly <b>13 chart cells</b> later, then compare it with the next Saturday anchor. Repeat in order for all six anchors.</span></div>'+
-   '<div class="marked-note"><b>Important:</b> A star (★) or blank is not a Jodi and is never added. It breaks a vertical pair. But its Monday–Saturday cell position still counts when measuring the 13-cell gap. Fully closed weeks are left out.</div></section>'+
-   '<div class="marked-pair-summary"><b>'+status+'</b><span>Blue boxes mark the six Saturday anchors and the Jodis used in the checked vertical pairs. Read pair checks from top to bottom.</span></div>'+
-   '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+markedChart+'</div></div>'+
-   '<div class="chart-hint">Blue box = included in the marked-pair check. Unboxed Jodis are not part of this selected six-pair run. The original Monday–Saturday chart and published results are preserved.</div>';
+  let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
+   '<section class="marked-howto"><h3>1. Saturday anchors → opposite singles</h3>'+
+   '<p class="marked-small-note">Read the latest six published Saturday Jodis from bottom to top. Add 5 to each last digit; keep only the last digit.</p>'+
+   '<div class="marked-anchor-strip">'+anchorText+'</div>'+
+   '<h3>2. Make and check a vertical pair</h3><p class="marked-small-note">Two real two-digit Jodis directly above/below each other in the same weekday column form one pair. Add all four digits and keep the final digit. That digit must match the anchor target in order.</p>'+
+   '<h3>3. Find one repeated distance</h3><p class="marked-small-note">The gap is not fixed at 13. The program discovers it from the chart. If the first gap is 5, all five transitions must be 5; if it is 10, all five must be 10. The same gap must repeat across all six pairs.</p>'+
+   '<div class="marked-note"><b>Stars and blanks:</b> ★ and blank cells are never Jodis and cannot form a pair. They still occupy their chart positions and count in the gap; do not skip them. Fully closed weeks are omitted.</div></section>'+
+   '<section class="marked-howto"><h3>Complete six-pair series found</h3><p class="marked-small-note">'+status+'. Each listed series has six matches and the same gap repeated five times.</p>'+
+   (runRows?'<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Same gap (cells)</th><th>First pair</th><th>Series dates</th><th>Match</th></tr></thead><tbody>'+runRows+'</tbody></table></div>':'<div class="marked-note">No complete six-pair series found. Partial sequences are not labelled as complete.</div>')+'</section>';
+  if(best.matched===6){
+   html+='<section class="marked-howto"><h3>Main chart excerpt · repeated gap '+best.gap+' cells</h3><p class="marked-small-note">Blue boxes mark only the two Jodis in each of the six matching vertical pairs. This excerpt keeps the intervening weeks and all ★ / blank positions visible; it does not show the whole archive.</p><div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+makeExcerpt(best.slots)+'</div></div></section>';
+  }
+  if(example){
+   html+='<section class="marked-howto"><h3>Worked example from Milan Night · 09 + 76</h3><p class="marked-small-note">09 + 76 = 22 → 2. This pair is real in the archive. At a repeated 13-cell distance, the sequence matches '+example.matched+' of 6 targets, so it is shown as a partial example — not a full six-pair run.</p><div class="marked-example-sequence">'+example.slots.map(slot=>{
+    const e=slot.e,ok=!!e&&e.sum===slot.expected;
+    return '<div class="marked-example-item"><b>'+(slot.index+1)+'.</b> '+(e?esc(e.upper)+' + '+esc(e.lower)+' = '+e.total+' → '+e.sum:'No valid vertical pair at this position')+' <span class="'+(ok?'good':e?'bad':'muted')+'">'+(ok?'MATCH':e?'MISMATCH':'BLANK / STAR')+'</span><small>Required '+slot.expected+'</small></div>';
+   }).join('')+'</div><div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+makeExcerpt(example.slots)+'</div></div></section>';
+  }
+  html+='<div class="chart-hint">A match confirms only that the historical digit rule fits the archive; it does not predict or guarantee a future result.</div>';
+  $('tableArea').innerHTML=html;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
   $('tableArea').innerHTML='<div class="empty">'+esc(e.message||String(e))+'</div>';
