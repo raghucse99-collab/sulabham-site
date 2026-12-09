@@ -3377,4 +3377,33 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
  });
 })();
 </script>
+
+<style id="dp777-six-day-mobile-fit">
+/* Milan Night has six weekday columns: keep all six visible on phone screens. */
+.weekly-chart.six-day-chart,
+.pattern-full-chart .weekly-chart.six-day-chart,
+.marked-pair-chart .weekly-chart.six-day-chart{
+ display:table!important;width:100%!important;min-width:0!important;max-width:100%!important;
+ table-layout:fixed!important;border-collapse:collapse!important;border-spacing:0!important;
+}
+.weekly-chart.six-day-chart col.date-col{width:16%!important}
+.weekly-chart.six-day-chart colgroup col:not(.date-col){width:14%!important}
+.weekly-chart.six-day-chart thead th:first-child,
+.weekly-chart.six-day-chart tbody td.week-date{
+ width:16%!important;min-width:0!important;max-width:16%!important;
+ white-space:normal!important;overflow-wrap:anywhere!important;box-sizing:border-box!important;
+}
+.weekly-chart.six-day-chart thead th:not(:first-child),
+.weekly-chart.six-day-chart tbody td:not(.week-date){
+ width:14%!important;min-width:0!important;max-width:14%!important;
+ padding-left:0!important;padding-right:0!important;box-sizing:border-box!important;
+}
+.pattern-full-chart,.marked-pair-chart,.osg-week-scroll{width:100%!important;max-width:100%!important;overflow-x:hidden!important}
+@media(max-width:520px){
+ .weekly-chart.six-day-chart th:not(:first-child),
+ .weekly-chart.six-day-chart td:not(.week-date){font-size:10px!important}
+ .weekly-chart.six-day-chart .jodi-only{font-size:13px!important;white-space:nowrap!important}
+ .weekly-chart.six-day-chart .week-date{font-size:7px!important;line-height:1.1!important}
+}
+</style>
 </body></html>
