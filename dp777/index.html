@@ -3047,7 +3047,7 @@ async function runMarkedPairTest(){
     addRunsFor(anchors,day,'increasing');
    });
   });
-  runs.sort((a,b)=>b.matched-a.matched||b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos||(a.mode==='equal'?-1:1));
+  runs.sort((a,b)=>b.matched-a.matched||b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos||(a.mode===b.mode?0:a.mode==='equal'?-1:1));
   const best=runs[0]||null;
   if(!best){
    const available=days.map(d=>d+': '+anchorsByDay[d].length).join(' · ');
