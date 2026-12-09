@@ -2891,11 +2891,11 @@ async function runMarkedPairTest(){
  $('tableArea').innerHTML='<div class="empty">Checking chart records…</div>';
  try{
   const key=chartKeyFor(selected);
-  let chart=data.charts?.[key];
-  if(!Array.isArray(chart?.rows)||!chart.rows.length){
-   const parsed=await Promise.race([fetchData(selected),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Chart request timed out.')),22000))]);
-   chart=parsed.charts?.[key];
-  }
+  // Always fetch the selected market's own archive. Never trust a possibly
+  // stale partial chart already present in the page's shared data cache.
+  const parsed=await Promise.race([fetchData(selected),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Chart request timed out.')),22000))]);
+  const chart=parsed?.charts?.[key];
+  if(!Array.isArray(chart?.rows)||!chart.rows.length)throw new Error('Selected archive '+key+' returned no chart rows.');
   const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
   const closed=row=>days.every(day=>['***','* * *','★'].includes(String(row[day+' Jodi']??'').trim()));
@@ -2904,7 +2904,7 @@ async function runMarkedPairTest(){
   const cellPos=(ri,di)=>ri*6+di;
   const saturday=[];
   rows.forEach((row,ri)=>{const j=String(row['Sat Jodi']??'').trim();if(valid(j))saturday.push({j,ri,row,pos:cellPos(ri,5),target:(Number(j[1])+5)%10});});
-  if(saturday.length<6)throw new Error('Fewer than six published Saturday anchors');
+  if(saturday.length<6)throw new Error('Archive diagnostic — '+key+': '+rows.length+' active weeks, '+saturday.length+' valid Saturday anchors. Latest Saturday values: '+rows.slice(-12).map(r=>String(r['Sat Jodi']??'').trim()||'blank').join(', '));
   // Anchor sequence is newest-to-oldest (bottom-to-top in the chart).
   const anchors=saturday.slice(-6).reverse();
   const events=[];
