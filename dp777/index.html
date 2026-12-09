@@ -3061,6 +3061,18 @@ async function runMarkedPairTest(){
   const pairRows=best.slots.map((e,i)=>'<tr><td>'+(i+1)+'</td><td>'+esc(e.day)+'</td><td>'+esc(rows[e.upperRi].date||'')+' → '+esc(rows[e.ri].date||'')+'</td><td><b>'+esc(e.upper)+' + '+esc(e.lower)+'</b></td><td>'+e.total+' → <b>'+e.sum+'</b></td><td>'+best.targets[i]+'</td><td>'+(i===0?'—':best.gaps[i-1])+'</td></tr>').join('');
   const gapText=best.gaps.join(' → ');
   const gapLabel=best.mode==='equal'?'Same gap throughout: '+best.gaps[0]+' cells':'Strictly increasing gaps: '+gapText+' cells';
+  // Experimental expected-pair view: show historical frequency of each
+  // anchor target among all valid vertical pairs in this selected archive.
+  // This is descriptive archive frequency, not a forecast or true probability.
+  const expColors=['#1976d2','#16834a','#c77700','#8e44ad','#c0392b','#008b8b'];
+  const expectedTargets=[...new Set(best.targets)];
+  const expectedRows=expectedTargets.map((digit,i)=>{
+   const matches=events.filter(e=>e.sum===digit);
+   const pct=events.length?(matches.length/events.length*100):0;
+   const samples=matches.slice(0,3).map(e=>esc(e.upper)+' + '+esc(e.lower)).join(' · ')||'No historical pair found';
+   return '<tr><td><span class="marked-expected-dot" style="background:'+expColors[i%expColors.length]+'"></span><b>'+digit+'</b></td><td>'+matches.length+' / '+events.length+'</td><td>'+pct.toFixed(1)+'%</td><td>'+samples+'</td></tr>';
+  }).join('');
+  const expectedSection='<section class="marked-howto marked-expected-section"><h3>Experimental expected pairs · historical frequency</h3><p class="marked-small-note">These coloured rows show how often a vertical pair in this chart archive produced each opposite-single target digit. Examples are historical pairs, not confirmed upcoming results.</p><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Target</th><th>Archive matches</th><th>Historical share</th><th>Example vertical pairs</th></tr></thead><tbody>'+expectedRows+'</tbody></table></div><div class="marked-note"><b>Not a prediction:</b> The percentage is the share of valid historical vertical pairs in this archive that ended in the target digit. It is not a probability that the digit or pair will occur next.</div></section>';
   const status='Found '+best.matched+' running-order anchors and '+best.matched+' vertical pairs';
   $('count').textContent=status+' · '+(best.mode==='equal'?'same gap '+best.gaps[0]:'increasing gaps '+gapText);
   let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
@@ -3071,7 +3083,7 @@ async function runMarkedPairTest(){
    '<div class="marked-note"><b>Accepted gap rule:</b> '+esc(gapLabel)+'. The full sequence must follow one rule only. Mixed patterns such as 3 → 3 → 4 → 4 are rejected.</div>'+
    '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
-   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>';
+   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+expectedSection;
   $('tableArea').innerHTML=html;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
