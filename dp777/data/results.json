@@ -53,10 +53,10 @@
     },
     "main-bazar": {
       "name": "Main Bazar",
-      "result": "880-67-340",
+      "result": "480-2",
       "source": "https://dpbossss.com/",
       "source_label": "MAIN BAZAR",
-      "result_changed_at": "2026-12-08T19:39:46+00:00"
+      "result_changed_at": "2026-12-09T16:33:18+00:00"
     },
     "sridevi": {
       "name": "Sridevi",
@@ -73,7 +73,7 @@
       "result_changed_at": "2026-12-09T15:12:14+00:00"
     }
   },
-  "live_fetched_at": "2026-12-09T16:24:44+00:00",
+  "live_fetched_at": "2026-12-09T16:33:18+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
