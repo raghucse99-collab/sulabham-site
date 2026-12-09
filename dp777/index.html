@@ -2971,8 +2971,8 @@ async function runMarkedPairTest(){
  const market=markets.find(m=>m.id===selected)||markets[0];
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic';
- $('chartDesc').textContent='Weekday anchors, opposite singles, vertical pairs and strictly valid gap sequences';
- $('count').textContent='Checking all weekday anchors and pair sequences…';
+ $('chartDesc').textContent='Rolling published anchors from any weekday, checked in chart order against vertical pairs';
+ $('count').textContent='Checking the latest running-week anchors…';
  $('tableArea').innerHTML='<div class="empty">Checking chart records…</div>';
  try{
   const key=chartKeyFor(selected);
@@ -2985,15 +2985,14 @@ async function runMarkedPairTest(){
   const rows=sortOldestFirst(collapseChartWeeks(chart.rows)).filter(row=>!closed(row));
   if(rows.length<8)throw new Error('Insufficient chart history.');
   const cellPos=(ri,di)=>ri*6+di;
-  const anchorsByDay={};
-  days.forEach((day,di)=>{
-   const list=[];
-   rows.forEach((row,ri)=>{
-    const j=String(row[day+' Jodi']??'').trim();
-    if(valid(j))list.push({j,ri,row,day,di,pos:cellPos(ri,di),target:(Number(j[1])+5)%10});
-   });
-   anchorsByDay[day]=list;
-  });
+  // Anchors are the latest published Jodis across ALL six weekdays,
+  // in actual chart order. Do not split into Saturday/Friday/etc groups.
+  const allAnchors=[];
+  rows.forEach((row,ri)=>days.forEach((day,di)=>{
+   const j=String(row[day+' Jodi']??'').trim();
+   if(valid(j))allAnchors.push({j,ri,row,day,di,pos:cellPos(ri,di),target:(Number(j[1])+5)%10});
+  }));
+  allAnchors.sort((a,b)=>b.pos-a.pos);
   const events=[];
   days.forEach((day,di)=>{
    for(let ri=1;ri<rows.length;ri++){
@@ -3004,21 +3003,22 @@ async function runMarkedPairTest(){
     events.push({upper,lower,total,sum:total%10,ri,di,day,pos:cellPos(ri,di),upperRi:ri-1});
    }
   });
-  events.sort((a,b)=>a.pos-b.pos);
+  // Scan pair events newest-to-oldest, matching the anchor sequence order.
+  events.sort((a,b)=>b.pos-a.pos);
   const byPos=new Map(events.map(e=>[e.pos,e]));
   const bySum=Array.from({length:10},()=>[]);
   events.forEach(e=>bySum[e.sum].push(e));
   const runs=[];
-  const addRunsFor=(anchors,anchorDay,mode)=>{
+  const addRunsFor=(anchors,mode)=>{
    const targets=anchors.map(a=>a.target);
    const firstList=bySum[targets[0]],secondList=bySum[targets[1]];
    for(const first of firstList){
     for(const second of secondList){
-     if(second.pos<=first.pos)continue;
-     const firstGap=second.pos-first.pos;
+     if(second.pos>=first.pos)continue;
+     const firstGap=first.pos-second.pos;
      const slots=[first,second],gaps=[firstGap];
      let nextGap=mode==='equal'?firstGap:firstGap+1;
-     let pos=second.pos+nextGap;
+     let pos=second.pos-nextGap;
      let depth=2;
      while(depth<targets.length){
       const e=byPos.get(pos);
@@ -3026,42 +3026,34 @@ async function runMarkedPairTest(){
       slots.push(e);
       gaps.push(nextGap);
       if(mode==='increasing')nextGap++;
-      pos+=nextGap;
+      pos-=nextGap;
       depth++;
      }
-     if(slots.length===targets.length){
-      runs.push({anchors:anchors.slice(),anchorDay,targets,slots,gaps,mode,matched:slots.length});
-     }
+     if(slots.length===targets.length)runs.push({anchors:anchors.slice(),targets,slots,gaps,mode,matched:slots.length});
     }
    }
   };
-  // Test each weekday's latest 6, 5 and 4 published anchors independently.
-  // A series is either constant-gap throughout OR +1 increasing throughout.
-  // Never allow a sequence to switch from equal gaps to increasing gaps.
-  days.forEach(day=>{
-   const latest=anchorsByDay[day].slice(-6).reverse();
-   [6,5,4].forEach(n=>{
-    if(latest.length<n)return;
-    const anchors=latest.slice(0,n);
-    addRunsFor(anchors,day,'equal');
-    addRunsFor(anchors,day,'increasing');
-   });
+  // Try 6, then 5, then 4 most recent published anchors.
+  // Each candidate must be entirely equal-gap OR strictly +1 increasing-gap.
+  [6,5,4].forEach(n=>{
+   if(allAnchors.length<n)return;
+   const anchors=allAnchors.slice(0,n);
+   addRunsFor(anchors,'equal');
+   addRunsFor(anchors,'increasing');
   });
   runs.sort((a,b)=>b.matched-a.matched||b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos||(a.mode===b.mode?0:a.mode==='equal'?-1:1));
   const best=runs[0]||null;
   if(!best){
-   const available=days.map(d=>d+': '+anchorsByDay[d].length).join(' · ');
-   $('count').textContent='No valid 4-pair or longer series found';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div><section class="marked-howto"><h3>No qualifying series found</h3><p class="marked-small-note">Checked Monday through Saturday anchors independently. A valid result needs at least four anchors and four vertical pairs, with either one identical gap throughout or gaps increasing by exactly one cell each time. Mixed gap patterns are rejected.</p><p class="marked-small-note">'+esc(available)+'</p><div class="marked-note">Stars and blank cells remain in their original positions and count toward distance. They cannot form a pair.</div></section>';
+   $('count').textContent='No valid 4-anchor or longer series found';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div><section class="marked-howto"><h3>No qualifying series found</h3><p class="marked-small-note">The latest published Jodis from Monday through Saturday are taken together, newest to oldest, even when consecutive anchors come from different weekdays or different running weeks. At least four anchors and four vertical pairs must match in order.</p><p class="marked-small-note">Accepted patterns: one identical gap throughout (for example 5, 5, 5, 5, 5), OR strictly increasing gaps by one each time (1, 2, 3, 4, 5). Mixed patterns are rejected.</p><div class="marked-note">Stars and blanks are never Jodis. They remain in their positions and count toward the gap; they are not skipped. Fully closed weeks are omitted.</div></section>';
    return;
   }
   const pairMarks=[];
   best.slots.forEach(slot=>{
    [[rows[slot.upperRi],slot.day],[rows[slot.ri],slot.day]].forEach(([row,day])=>pairMarks.push({row,day}));
   });
-  const anchorChronological=best.anchors.slice().sort((a,b)=>a.ri-b.ri);
-  const firstRelevant=Math.min(anchorChronological[0].ri,best.slots[0].upperRi);
-  const lastRelevant=Math.max(anchorChronological[anchorChronological.length-1].ri,best.slots[best.slots.length-1].ri);
+  const firstRelevant=Math.min(...best.anchors.map(a=>a.ri),...best.slots.map(e=>e.upperRi));
+  const lastRelevant=Math.max(...best.anchors.map(a=>a.ri),...best.slots.map(e=>e.ri));
   const chartRows=rows.slice(firstRelevant,lastRelevant+1);
   const anchorMarks=best.anchors.map(a=>({row:a.row,day:a.day}));
   const singleChart=renderWeeklyChart(chartRows,'pattern',{markedPair:pairMarks,markedAnchor:anchorMarks});
@@ -3069,15 +3061,15 @@ async function runMarkedPairTest(){
   const pairRows=best.slots.map((e,i)=>'<tr><td>'+(i+1)+'</td><td>'+esc(e.day)+'</td><td>'+esc(rows[e.upperRi].date||'')+' → '+esc(rows[e.ri].date||'')+'</td><td><b>'+esc(e.upper)+' + '+esc(e.lower)+'</b></td><td>'+e.total+' → <b>'+e.sum+'</b></td><td>'+best.targets[i]+'</td><td>'+(i===0?'—':best.gaps[i-1])+'</td></tr>').join('');
   const gapText=best.gaps.join(' → ');
   const gapLabel=best.mode==='equal'?'Same gap throughout: '+best.gaps[0]+' cells':'Strictly increasing gaps: '+gapText+' cells';
-  const status='Found '+best.matched+' matching anchors and '+best.matched+' vertical pairs';
+  const status='Found '+best.matched+' running-order anchors and '+best.matched+' vertical pairs';
   $('count').textContent=status+' · '+(best.mode==='equal'?'same gap '+best.gaps[0]:'increasing gaps '+gapText);
   let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   '<section class="marked-howto"><h3>'+esc(best.anchorDay)+' anchors and matching pairs — one chart</h3>'+
-   '<p class="marked-small-note">This result uses '+best.matched+' latest published '+esc(best.anchorDay)+' anchors. Circle = anchor Jodi. Blue box = one of the matching vertical-pair Jodis. Both marker types are shown together in the same original chart.</p>'+
-   '<div class="marked-run-table-wrap"><table class="marked-run-table marked-anchor-table"><thead><tr><th>#</th><th>Anchor day</th><th>Week</th><th>Anchor Jodi</th><th>Opposite single</th></tr></thead><tbody>'+anchorRows+'</tbody></table></div>'+
+   '<section class="marked-howto"><h3>Running-order anchors and matching pairs — one chart</h3>'+
+   '<p class="marked-small-note">Anchors are the latest published Jodis across all weekdays, newest to oldest. They can come from different weekdays and running weeks. Circle = anchor Jodi. Blue box = matching vertical-pair Jodi.</p>'+
+   '<div class="marked-run-table-wrap"><table class="marked-run-table marked-anchor-table"><thead><tr><th>#</th><th>Weekday</th><th>Running week</th><th>Anchor Jodi</th><th>Opposite single</th></tr></thead><tbody>'+anchorRows+'</tbody></table></div>'+
    '<h3>Vertical-pair checks</h3><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Pair day</th><th>Pair weeks</th><th>Two Jodis</th><th>Digit sum</th><th>Required</th><th>Gap</th></tr></thead><tbody>'+pairRows+'</tbody></table></div>'+
    '<div class="marked-note"><b>Accepted gap rule:</b> '+esc(gapLabel)+'. The full sequence must follow one rule only. Mixed patterns such as 3 → 3 → 4 → 4 are rejected.</div>'+
-   '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. ★ and blank cells cannot form pairs, but their positions count in the gap.</div>'+
+   '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
    '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>';
   $('tableArea').innerHTML=html;
