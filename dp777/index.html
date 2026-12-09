@@ -2967,20 +2967,41 @@ async function runMarkedPairTest(){
    }
   });
   const byPos=new Map(events.map(e=>[e.pos,e]));
-  // The newest Saturday anchor maps to the earliest boxed pair; each next
-  // pair is exactly 13 chart cells later. Keep all six positions visible,
-  // including a non-matching or incomplete position, for transparent checking.
-  const candidates=events.filter(e=>e.sum===anchors[0].target);
-  const chains=candidates.map(first=>{
+  // Discover the gap from the archive. A candidate gap is accepted only
+  // when that exact same distance repeats across all six anchor targets.
+  const fullRuns=[];
+  const secondEvents=events.filter(e=>e.sum===anchors[1].target);
+  const seenRuns=new Set();
+  for(const first of events.filter(e=>e.sum===anchors[0].target)){
+   for(const second of secondEvents){
+    const gap=second.pos-first.pos;
+    if(gap<=0)continue;
+    const runKey=first.pos+'|'+gap;
+    if(seenRuns.has(runKey))continue;
+    seenRuns.add(runKey);
+    const slots=Array.from({length:6},(_,i)=>{
+     const pos=first.pos+gap*i,e=byPos.get(pos);
+     return {pos,e,expected:anchors[i].target,index:i};
+    });
+    if(slots.every(slot=>slot.e&&slot.e.sum===slot.expected))fullRuns.push({first,gap,slots,matched:6});
+   }
+  }
+  // Prefer the most recent complete six-pair run; retain every full run for reporting.
+  fullRuns.sort((a,b)=>b.slots[5].pos-a.slots[5].pos||a.gap-b.gap);
+  const best=fullRuns[0]||{first:null,gap:null,slots:[],matched:0};
+  // Keep the earlier 09+76 example visible as a partial example if it is not 6/6.
+  const exampleFirst=events.find(e=>e.upper==='09'&&e.lower==='76');
+  let example=null;
+  if(exampleFirst){
+   const gap=13;
    const slots=Array.from({length:6},(_,i)=>{
-    const pos=first.pos+13*i,e=byPos.get(pos);
+    const pos=exampleFirst.pos+gap*i,e=byPos.get(pos);
     return {pos,e,expected:anchors[i].target,index:i};
    });
    let matched=0;
    for(const slot of slots){if(slot.e&&slot.e.sum===slot.expected)matched++;else break;}
-   return {first,slots,matched};
-  }).filter(x=>x.matched>0).sort((a,b)=>b.matched-a.matched||a.first.pos-b.first.pos);
-  const best=chains[0]||{first:null,slots:[],matched:0};
+   example={first:exampleFirst,gap,slots,matched};
+  }
   // Mark Saturday anchors and both Jodis of every tested vertical pair
   // directly on the original Monday–Saturday chart grid.
   const markedPair=[];
@@ -2999,8 +3020,8 @@ async function runMarkedPairTest(){
    addMark(rows[slot.e.ri],slot.e.day);
   });
   const markedChart=renderWeeklyChart(rows,'pattern',{markedPair});
-  const status='Matching run: '+best.matched+' of 6 pairs';
-  $('count').textContent=status+' · exact 13-cell gap';
+  const status=best.matched===6?'Found '+fullRuns.length+' complete equal-gap series':'No complete six-pair equal-gap series found';
+  $('count').textContent=status+(best.gap?' · repeated gap '+best.gap+' cells':'');
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
    '<section class="marked-howto"><h3>How to read this logic</h3>'+
    '<div class="marked-step"><b>1. Saturday anchors</b><span>Look only at Saturday Jodis in the last six published Saturday weeks. Start at the bottom (newest) and move upwards (older).</span></div>'+
