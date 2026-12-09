@@ -2801,7 +2801,7 @@ async function runMarkedPairTest(){
   const allRows=sortOldestFirst(collapseChartWeeks(chart?.rows||[]));
   if(!allRows.length)throw new Error('No chart rows are available for '+(market?.name||selected));
   const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
-  const valid=v=>/^\\d{2}$/.test(String(v??'').trim());
+  const valid=v=>/^\d{2}$/.test(String(v??'').trim());
   const closed=row=>days.every(day=>['***','* * *','★'].includes(String(row[day+' Jodi']??'').trim()));
   // Keep active weeks in chronological order. A blank cell keeps its grid
   // position; it is not compressed out of the six-day calendar.
@@ -2860,7 +2860,7 @@ async function runMarkedPairTest(){
      const signature=runIndex+':'+gap+':'+chain.map(event=>event.secondPos).join(',');
      if(signatures.has(signature))continue;
      signatures.add(signature);
-     sequences.push({gap,chain,anchors,targets,anchorRun:runIndex+1,anchorDay,anchorEnd:anchors[5].pos});
+     sequences.push({gap,chain,anchors,targets,anchorRun:runIndex+1,anchorDay:'All weekdays',anchorEnd:anchors[5].pos});
     }
    }
   });
