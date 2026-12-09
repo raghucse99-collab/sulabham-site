@@ -972,7 +972,7 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 var lastIndex = 0;
 
 const DATA_URLS=['data/results.json','https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/results.json','https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/results.json'];
-const LIVE_DATA_URLS=['data/latest_results.json','https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/latest_results.json','https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/latest_results.json'];
+const LIVE_DATA_URLS=['/dp777/data/latest_results.json','data/latest_results.json','https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/latest_results.json','https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/latest_results.json'];
 let liveData={latest_results:{},live_fetched_at:null,live_source:'https://dpbossg.mobi/',live_status:'loading'};
 function chartKeyFor(id){return id==='sridevi'?'sridevi-day':id==='sridevi-night'?'sridevi':id;}
 const markets=[
@@ -3471,8 +3471,8 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
   area.innerHTML=html;
   if(count)count.textContent=shown+' historical weeks · fallback display';
   if(updated)updated.textContent='Chart archive loaded · '+(payload.updated_at||'published data');
-  const today=$('todayResults');
-  if(today&&/Checking published results/i.test(today.textContent))today.innerHTML='<div class="today-loading">Live results feed is unavailable; historical chart is displayed below.</div>';
+  // Do not overwrite the live-results panel from the historical-chart fallback.
+  // The dedicated live feed loader owns that panel and may still be completing.
  }
  run().catch(error=>{
   if(updated)updated.textContent='Chart loading failed: '+(error?.message||String(error));
