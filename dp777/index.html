@@ -2807,9 +2807,9 @@ async function runMarkedPairTest(){
   // weekday cell from an active week. Every retained weekday cell has a grid position.
   const rows=allRows.filter(row=>!closed(row));
   if(!rows.length)throw new Error('No active market weeks are available');
-  const dayCounts=Object.fromEntries(days.map(day=>[day,rows.filter(row=>valid(row[day+' Jodi'])).length]));
-  const busiest=Math.max(...Object.values(dayCounts));
-  const anchorDay=[...days].reverse().find(day=>dayCounts[day]>=busiest*.8)||'Sat';
+  // The anchor column is fixed for every market: Saturday.
+  // Never infer a different anchor weekday from each chart's data density.
+  const anchorDay='Sat';
   const anchorDi=days.indexOf(anchorDay);
   const gridPos=(ri,di)=>ri*days.length+di;
   // Anchor runs are independent. A missing anchor ends a run; later history is
