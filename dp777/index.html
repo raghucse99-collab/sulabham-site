@@ -2897,7 +2897,7 @@ async function runMarkedPairTest(){
    chart=parsed.charts?.[key];
   }
   const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
-  const valid=v=>/^\\d{2}$/.test(String(v??'').trim());
+  const valid=v=>/^\d{2}$/.test(String(v??'').trim());
   const closed=row=>days.every(day=>['***','* * *','★'].includes(String(row[day+' Jodi']??'').trim()));
   const rows=sortOldestFirst(collapseChartWeeks(chart?.rows||[])).filter(row=>!closed(row));
   if(rows.length<14)throw new Error('Insufficient chart history');
