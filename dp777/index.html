@@ -3509,4 +3509,71 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
  .weekly-chart.six-day-chart .week-date{font-size:7px!important;line-height:1.1!important}
 }
 </style>
+
+<script id="DP777_INDEPENDENT_LIVE_FEED_FIX">
+/* Independent live-results renderer.
+   This is deliberately isolated from the historical chart/search application:
+   even if that application has a startup error, the published-results panel updates. */
+(function(){
+ 'use strict';
+ const markets=[
+  ['time-bazar','Time Bazar'],['milan-day','Milan Day'],['rajdhani-day','Rajdhani Day'],
+  ['kalyan','Kalyan'],['sridevi','Sridevi'],['sridevi-night','Sridevi Night'],
+  ['milan-night','Milan Night'],['kalyan-night','Kalyan Night'],
+  ['rajdhani-night','Rajdhani Night'],['main-bazar','Main Bazar']
+ ];
+ const urls=[
+  '/dp777/data/latest_results.json',
+  'data/latest_results.json',
+  'https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/latest_results.json',
+  'https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/latest_results.json'
+ ];
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function dateLabel(value){
+  if(!value)return 'Date not supplied';
+  const d=new Date(value);
+  if(!Number.isFinite(d.getTime()))return 'Date not supplied';
+  return new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(d)+' IST';
+ }
+ function draw(payload){
+  const entries=payload.latest_results||{};
+  const stamp=dateLabel(payload.live_fetched_at||payload.updated_at);
+  const html=markets.map(([id,name])=>{
+   const item=entries[id]||{},value=String(item.result||'').trim();
+   const valid=/^(?:OPEN:\\d{3}|\\d{3}-\\d{1,2}(?:-\\d{3})?|\\d{3})$/.test(value);
+   const changed=item.result_changed_at||payload.live_fetched_at||payload.updated_at;
+   const shown=valid?esc(value.replace(/-/g,' – ')):'Not published yet';
+   return '<article class="today-item"><div class="today-name">'+name+'</div><div class="'+(valid?'today-number':'today-number today-wait')+'">'+shown+'</div><div class="today-date">Published: '+esc(dateLabel(changed))+'</div><div class="today-timing">'+(valid?'Latest feed entry':'Waiting for a published result')+'</div></article>';
+  }).join('');
+  ['todayResults','todayResultsBottom'].forEach(id=>{
+   const node=document.getElementById(id);
+   if(node)node.innerHTML=html;
+  });
+  const heading=document.querySelector('.today-heading');
+  if(heading)heading.title='Live feed checked '+stamp;
+ }
+ async function refresh(){
+  let lastError='No live feed response';
+  for(const url of urls){
+   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),7000);
+   try{
+    const response=await fetch(url+(url.includes('?')?'&':'?')+'dp777live='+Date.now(),{cache:'no-store',signal:controller.signal});
+    if(!response.ok)throw new Error('HTTP '+response.status);
+    const payload=await response.json();
+    if(!payload||!payload.latest_results||typeof payload.latest_results!=='object')throw new Error('Invalid live feed format');
+    draw(payload);
+    return;
+   }catch(error){lastError=error&&error.message?error.message:String(error);}
+   finally{clearTimeout(timer);}
+  }
+  ['todayResults','todayResultsBottom'].forEach(id=>{
+   const node=document.getElementById(id);
+   if(node)node.innerHTML='<div class="today-wait">Live results could not be loaded. '+esc(lastError)+'</div>';
+  });
+ }
+ refresh();
+ setInterval(refresh,30000);
+})();
+</script>
+
 </body></html>
