@@ -3044,7 +3044,21 @@ async function runMarkedPairTest(){
   runs.sort((a,b)=>b.matched-a.matched||b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos||(a.mode===b.mode?0:a.mode==='equal'?-1:1));
   const best=runs[0]||null;
   if(!best){
-   $('count').textContent='No valid 4-anchor or longer series found';
+   const previewAnchors=allAnchors.slice(0,Math.min(6,allAnchors.length));
+   const previewTargets=[...new Set(previewAnchors.map(a=>a.target))];
+   const previewColors=['#1976d2','#16834a','#c77700','#8e44ad','#c0392b','#008b8b'];
+   const previewRows=previewTargets.map((digit,i)=>{
+    const matches=events.filter(e=>e.sum===digit);
+    const pct=events.length?(matches.length/events.length*100):0;
+    const samples=matches.slice(0,3).map(e=>esc(e.upper)+' + '+esc(e.lower)).join(' · ')||'No historical pair found';
+    return '<tr><td><span class="marked-expected-dot" style="background:'+previewColors[i%previewColors.length]+'"></span><b>'+digit+'</b></td><td>'+matches.length+' / '+events.length+'</td><td>'+pct.toFixed(1)+'%</td><td>'+samples+'</td></tr>';
+   }).join('');
+   const previewSection='<section class="marked-howto marked-expected-section"><h3>Experimental expected pairs · historical frequency</h3><p class="marked-small-note">Based on the latest published rolling anchors from all weekdays. These coloured rows show historical vertical-pair frequencies for their opposite-single target digits.</p><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Target</th><th>Archive matches</th><th>Historical share</th><th>Example vertical pairs</th></tr></thead><tbody>'+previewRows+'</tbody></table></div><div class="marked-note"><b>Not a prediction:</b> Historical share is not the probability of a future result.</div></section>';
+   $('count').textContent='No valid 4-anchor or longer series found · experimental frequency shown';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div><section class="marked-howto"><h3>No qualifying series found</h3><p class="marked-small-note">The latest published Jodis from Monday through Saturday are taken together, newest to oldest, even when consecutive anchors come from different weekdays or different running weeks. At least four anchors and four vertical pairs must match in order.</p><p class="marked-small-note">Accepted patterns: one identical gap throughout (for example 5, 5, 5, 5, 5), OR strictly increasing gaps by one each time (1, 2, 3, 4, 5). Mixed patterns are rejected.</p><div class="marked-note">Stars and blanks are never Jodis. They remain in their positions and count toward the gap; they are not skipped. Fully closed weeks are omitted.</div></section>'+previewSection;
+   return;
+  }
+  const pairMarks=[];
    $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div><section class="marked-howto"><h3>No qualifying series found</h3><p class="marked-small-note">The latest published Jodis from Monday through Saturday are taken together, newest to oldest, even when consecutive anchors come from different weekdays or different running weeks. At least four anchors and four vertical pairs must match in order.</p><p class="marked-small-note">Accepted patterns: one identical gap throughout (for example 5, 5, 5, 5, 5), OR strictly increasing gaps by one each time (1, 2, 3, 4, 5). Mixed patterns are rejected.</p><div class="marked-note">Stars and blanks are never Jodis. They remain in their positions and count toward the gap; they are not skipped. Fully closed weeks are omitted.</div></section>';
    return;
   }
