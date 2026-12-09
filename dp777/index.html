@@ -2782,7 +2782,108 @@ async function runMonday00LinkSearch(){
 }
 
 
+async function runMilanNightMarkedPairs(){
+ const market=markets.find(m=>m.id===selected)||markets[0];
+ $('targetStats').hidden=true;
+ $('chartTitle').textContent='Milan Night · Saturday Anchor + Marked Pair';
+ $('chartDesc').textContent='Six Saturday anchors in reverse order · vertical pairs · exactly 13 chart cells apart';
+ $('count').textContent='Checking Milan Night historical pairs…';
+ $('tableArea').innerHTML='<div class="empty">Checking the screenshot-confirmed six-pair sequence…</div>';
+ try{
+  let chart=data.charts?.['milan-night'];
+  if(!Array.isArray(chart?.rows)||!chart.rows.length){
+   const parsed=await fetchData(selected);
+   chart=parsed.charts?.['milan-night'];
+  }
+  const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
+  const valid=v=>/^\d{2}$/.test(String(v??'').trim());
+  const parseStartDate=value=>{
+   const m=String(value||'').match(/^(\d{1,2})[/-](\d{1,2}|[A-Za-z]{3})[/-](\d{4})/);
+   if(!m)return NaN;
+   const months={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
+   const month=/^\d+$/.test(m[2])?Number(m[2])-1:months[m[2].slice(0,3)];
+   return Date.UTC(Number(m[3]),month,Number(m[1]));
+  };
+  const closed=row=>days.every(day=>['***','* * *','★'].includes(String(row[day+' Jodi']??'').trim()));
+  const rows=(chart?.rows||[]).slice().sort((a,b)=>parseStartDate(a.date)-parseStartDate(b.date)).filter(row=>!closed(row));
+  if(rows.length<7)throw new Error('Not enough historical weeks to check.');
+  const events=new Map(),byDigit=Array.from({length:10},()=>[]);
+  for(let ri=1;ri<rows.length;ri++)for(let di=0;di<days.length;di++){
+   const day=days[di],a=String(rows[ri-1][day+' Jodi']??'').trim(),b=String(rows[ri][day+' Jodi']??'').trim();
+   if(!valid(a)||!valid(b))continue;
+   const total=[...a,...b].reduce((n,d)=>n+Number(d),0),pos=ri*6+di;
+   const event={a,b,day,ri,pos,total,sum:total%10};
+   events.set(pos,event);
+   byDigit[event.sum].push(event);
+  }
+  const opposite=j=>(Number(j[1])+5)%10;
+  const results=[];
+  // Anchor weeks must be consecutive, with a published Saturday Jodi in
+  // each of the six weeks. Pair order is the REVERSE of anchor order, as
+  // demonstrated by the 2026-09 to 2026-12 marked screenshot.
+  for(let end=5;end<rows.length;end++){
+   const anchors=rows.slice(end-5,end+1).map((row,index)=>({
+    j:String(row['Sat Jodi']??'').trim(),ri:end-5+index
+   }));
+   if(anchors.some(anchor=>!valid(anchor.j)))continue;
+   const targets=anchors.slice().reverse().map(anchor=>opposite(anchor.j));
+   for(const first of byDigit[targets[0]]){
+    const chain=[first];
+    for(let k=1;k<6;k++){
+     const next=events.get(first.pos+k*13);
+     if(!next||next.sum!==targets[k])break;
+     chain.push(next);
+    }
+    if(chain.length===6)results.push({anchors,targets,chain,end});
+   }
+  }
+  results.sort((a,b)=>b.end-a.end||b.chain[5].pos-a.chain[5].pos);
+  const matches=results.slice(0,25);
+  const head='<tr><th>Week</th>'+days.map(day=>'<th>'+day+'</th>').join('')+'</tr>';
+  const cards=matches.map((result,index)=>{
+   const marks=new Map();
+   result.anchors.forEach(anchor=>marks.set(anchor.ri+'|Sat','anchor'));
+   result.chain.forEach(event=>{
+    marks.set((event.ri-1)+'|'+event.day,'pair');
+    marks.set(event.ri+'|'+event.day,'pair');
+   });
+   const nearby=new Set();
+   [...result.anchors.map(x=>x.ri),...result.chain.flatMap(x=>[x.ri-1,x.ri])].forEach(ri=>{
+    for(let i=Math.max(0,ri-1);i<=Math.min(rows.length-1,ri+1);i++)nearby.add(i);
+   });
+   const body=[...nearby].sort((a,b)=>a-b).map(ri=>{
+    const cells=days.map(day=>{
+     const j=String(rows[ri][day+' Jodi']??'').trim();
+     const content=valid(j)?esc(j):(j==='***'?'★':'');
+     const role=marks.get(ri+'|'+day);
+     if(role==='anchor')return '<td><span class="osg-anchor-digit">'+content+'</span></td>';
+     if(role==='pair')return '<td class="osg-pair-merged"><span class="osg-pair-cell">'+content+'</span></td>';
+     return '<td>'+content+'</td>';
+    }).join('');
+    return '<tr><th class="osg-week-date">'+esc(rows[ri].date||'')+'</th>'+cells+'</tr>';
+   }).join('');
+   const detail=result.chain.map((event,i)=>{
+    const anchor=result.anchors[5-i];
+    return '<tr><td>'+(i+1)+'</td><td>'+esc(anchor.j)+'</td><td>'+result.targets[i]+'</td><td>'+esc(event.a)+' + '+esc(event.b)+'</td><td>'+event.total+' → '+event.sum+'</td><td>'+esc(event.day)+' · '+esc(rows[event.ri].date||'')+'</td></tr>';
+   }).join('');
+   return '<section class="repeat-pattern-card osg-week-card"><div class="repeat-card-head"><span class="repeat-pattern-name">MATCH '+(index+1)+' · Milan Night</span><span class="repeat-pattern-status">6 pairs · 13-cell step</span></div>'+
+    '<div class="chart-hint"><b>Saturday anchors (oldest → newest):</b> '+result.anchors.map(a=>esc(a.j)).join(' → ')+'<div><b>Pair sum targets (reverse anchor order):</b> '+result.targets.join(' → ')+'</div></div>'+
+    '<div class="osg-legend"><span><i class="osg-key osg-key-anchor"></i>Saturday anchors</span><span><i class="osg-key osg-key-pair"></i>Vertical matched pairs</span></div>'+
+    '<div class="repeat-chart-scroll osg-week-scroll"><table class="osg-week-chart"><thead>'+head+'</thead><tbody>'+body+'</tbody></table></div>'+
+    '<div class="osg-gap-details"><table class="osg-gap-map"><thead><tr><th>#</th><th>Saturday anchor</th><th>Opposite</th><th>Vertical pair</th><th>Sum → digit</th><th>Pair date</th></tr></thead><tbody>'+detail+'</tbody></table></div></section>';
+  }).join('');
+  $('count').textContent=results.length+' verified six-pair historical match(es) · 13 chart-cell steps';
+  $('tableArea').innerHTML='<div class="chart-title-band">MILAN NIGHT — MARKED PAIR LOGIC</div>'+
+   '<div class="chart-hint">Screenshot rule: six consecutive published Saturday anchors are read newest to oldest; their opposite singles must match six vertical pairs from oldest to newest. Each next pair is exactly 13 individual Monday–Saturday chart positions later. Blank positions count, while fully closed weeks are skipped. Historical matches are not predictions.</div>'+
+   '<div class="repeat-pattern-list">'+(cards||'<div class="empty">No complete six-pair match in the available historical data.</div>')+'</div>';
+ }catch(e){
+  $('count').textContent='Milan Night marked-pair scan failed';
+  $('tableArea').innerHTML='<div class="empty">Could not check Milan Night pairs: '+esc(e.message||String(e))+'</div>';
+ }
+}
+
 async function runMarkedPairTest(){
+ if(selected==='milan-night')return runMilanNightMarkedPairs();
  const market=markets.find(m=>m.id===selected)||markets[0];
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic';
