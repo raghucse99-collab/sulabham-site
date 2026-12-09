@@ -804,6 +804,16 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 .marked-pair-chart .weekly-chart .marked-pair-hit{background:#bfdbfe!important;box-shadow:inset 0 0 0 3px #2563eb!important;color:#172554!important}
 .marked-pair-chart .weekly-chart .marked-pair-hit strong{font-size:18px!important;font-weight:1000!important;color:#172554!important}
 @media(max-width:520px){.marked-pair-chart .weekly-chart{min-width:372px!important}.marked-pair-chart .weekly-chart td{height:42px!important}}
+
+/* Plain-language guide for Marked Pair Logic. */
+.marked-howto{margin:10px 0;padding:12px;background:#fff;border:1px solid #d8dee9;border-radius:10px;color:#334155}
+.marked-howto h3{margin:0 0 9px;font-size:17px;color:#263b7a}
+.marked-step{display:grid;grid-template-columns:minmax(105px, .34fr) minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid #e5e7eb;font-size:13px;line-height:1.45}
+.marked-step>b{color:#263b7a}
+.marked-step span{min-width:0}
+.marked-step span b{color:#172554}
+.marked-note{margin-top:8px;padding:9px;background:#fff7df;border-left:4px solid #d69e16;border-radius:5px;font-size:12px;line-height:1.45}
+@media(max-width:430px){.marked-step{grid-template-columns:1fr;gap:2px}.marked-howto{padding:10px}}
 </style>
 <style id="weekly-chart-readable-values">
 /* Make every గత నమూనాలు result number clearly readable on mobile. */
@@ -2925,7 +2935,7 @@ async function runMarkedPairTest(){
  const market=markets.find(m=>m.id===selected)||markets[0];
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic';
- $('chartDesc').textContent='Saturday anchors bottom-to-top · vertical pairs top-to-bottom · exact 13-cell spacing';
+ $('chartDesc').textContent='A simple step-by-step explanation of Saturday anchors, opposite singles, vertical pairs and the 13-cell gap';
  $('count').textContent='Checking Saturday anchors and marked pairs…';
  $('tableArea').innerHTML='<div class="empty">Checking chart records…</div>';
  try{
@@ -2992,10 +3002,16 @@ async function runMarkedPairTest(){
   const status='Matching run: '+best.matched+' of 6 pairs';
   $('count').textContent=status+' · exact 13-cell gap';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   '<div class="chart-hint">Only Saturday Jodis are anchors, read <b>bottom to top</b>. Each anchor’s last digit +5 (mod 10) is its opposite single. Blue rectangles mark the six Saturday anchors and both Jodis in each checked vertical pair. Read the original chart from top to bottom; checked pair positions are exactly <b>13 Monday–Saturday cells apart</b>. Blank cells retain their positions and break vertical pairs; fully closed weeks are omitted.</div>'+
-   '<div class="marked-pair-summary"><b>'+status+'</b><span>Blue boxes = Saturday anchors and checked vertical-pair Jodis. Original chart dates and results are preserved.</span></div>'+
+   '<section class="marked-howto"><h3>How to read this logic</h3>'+
+   '<div class="marked-step"><b>1. Saturday anchors</b><span>Look only at Saturday Jodis in the last six published Saturday weeks. Start at the bottom (newest) and move upwards (older).</span></div>'+
+   '<div class="marked-step"><b>2. Opposite single</b><span>Take the anchor Jodi’s last digit and add 5. If the answer is 10 or more, keep only the last digit. Example: <b>67 → 7 + 5 = 12 → 2</b>.</span></div>'+
+   '<div class="marked-step"><b>3. Make a vertical pair</b><span>Find two real two-digit Jodis directly one above the other in the same weekday column. Example: <b>09</b> above <b>76</b>.</span></div>'+
+   '<div class="marked-step"><b>4. Check the pair</b><span>Add all four digits: <b>0 + 9 + 7 + 6 = 22</b>. Keep the last digit: <b>2</b>. It matches the opposite single <b>2</b> from anchor 67, so this pair is a MATCH.</span></div>'+
+   '<div class="marked-step"><b>5. Check the next pair</b><span>Move to the next pair exactly <b>13 chart cells</b> later, then compare it with the next Saturday anchor. Repeat in order for all six anchors.</span></div>'+
+   '<div class="marked-note"><b>Important:</b> A star (★) or blank is not a Jodi and is never added. It breaks a vertical pair. But its Monday–Saturday cell position still counts when measuring the 13-cell gap. Fully closed weeks are left out.</div></section>'+
+   '<div class="marked-pair-summary"><b>'+status+'</b><span>Blue boxes mark the six Saturday anchors and the Jodis used in the checked vertical pairs. Read pair checks from top to bottom.</span></div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+markedChart+'</div></div>'+
-   '<div class="chart-hint">The original Monday–Saturday Jodi chart is displayed with markers in place. No separate anchor or pair tables are used. Historical pattern analysis only, not a prediction.</div>';
+   '<div class="chart-hint">Blue box = included in the marked-pair check. Unboxed Jodis are not part of this selected six-pair run. The original Monday–Saturday chart and published results are preserved.</div>';
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
   $('tableArea').innerHTML='<div class="empty">'+esc(e.message||String(e))+'</div>';
