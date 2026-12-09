@@ -37,19 +37,12 @@
       "source_label": "MILAN NIGHT",
       "result_changed_at": "2026-12-09T15:47:27+00:00"
     },
-    "kalyan-night": {
-      "name": "Kalyan Night",
-      "result": "349-68-279",
-      "source": "https://dpbossss.com/",
-      "source_label": "KALYAN NIGHT",
-      "result_changed_at": "2026-12-08T19:39:46+00:00"
-    },
     "rajdhani-night": {
       "name": "Rajdhani Night",
-      "result": "135-94-257",
+      "result": "290-1",
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI NIGHT",
-      "result_changed_at": "2026-12-08T19:39:46+00:00"
+      "result_changed_at": "2026-12-09T16:14:04+00:00"
     },
     "main-bazar": {
       "name": "Main Bazar",
@@ -73,9 +66,9 @@
       "result_changed_at": "2026-12-09T15:12:14+00:00"
     }
   },
-  "live_fetched_at": "2026-12-09T15:57:23+00:00",
+  "live_fetched_at": "2026-12-09T16:14:04+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "ok",
+  "live_status": "partial",
   "charts": {
     "kalyan": {
       "title": "Kalyan historical records",
