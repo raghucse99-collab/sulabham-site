@@ -30,13 +30,6 @@
       "source": "https://dpbossss.com/",
       "source_label": "KALYAN"
     },
-    "milan-night": {
-      "name": "Milan Night",
-      "result": "359-79-379",
-      "source": "https://dpbossss.com/",
-      "source_label": "MILAN NIGHT",
-      "result_changed_at": "2026-12-08T19:39:46+00:00"
-    },
     "kalyan-night": {
       "name": "Kalyan Night",
       "result": "349-68-279",
@@ -73,9 +66,9 @@
       "result_changed_at": "2026-12-09T15:12:14+00:00"
     }
   },
-  "live_fetched_at": "2026-12-09T15:12:14+00:00",
+  "live_fetched_at": "2026-12-09T15:33:41+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "ok",
+  "live_status": "partial",
   "charts": {
     "kalyan": {
       "title": "Kalyan historical records",
