@@ -2897,7 +2897,7 @@ async function runMarkedPairTest(){
    chart=parsed.charts?.[key];
   }
   const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
-  const valid=v=>/^\d{2}$/.test(String(v??'').trim());
+  const valid=v=>/^\\d{2}$/.test(String(v??'').trim());
   const closed=row=>days.every(day=>['***','* * *','★'].includes(String(row[day+' Jodi']??'').trim()));
   const rows=sortOldestFirst(collapseChartWeeks(chart?.rows||[])).filter(row=>!closed(row));
   if(rows.length<14)throw new Error('Insufficient chart history');
@@ -2919,32 +2919,36 @@ async function runMarkedPairTest(){
   });
   const byPos=new Map(events.map(e=>[e.pos,e]));
   // The newest Saturday anchor maps to the earliest boxed pair; each next
-  // pair is exactly 13 chart cells later. This mirrors the marked example.
+  // pair is exactly 13 chart cells later. Keep all six positions visible,
+  // including a non-matching or incomplete position, for transparent checking.
   const candidates=events.filter(e=>e.sum===anchors[0].target);
   const chains=candidates.map(first=>{
-   const steps=[];
-   for(let i=0;i<6;i++){
-    const e=byPos.get(first.pos+13*i);
-    if(!e||e.sum!==anchors[i].target)break;
-    steps.push(e);
-   }
-   return {first,steps};
-  }).filter(x=>x.steps.length>0).sort((a,b)=>b.steps.length-a.steps.length||a.first.pos-b.first.pos);
-  const best=chains[0]||{first:null,steps:[]};
+   const slots=Array.from({length:6},(_,i)=>{
+    const pos=first.pos+13*i,e=byPos.get(pos);
+    return {pos,e,expected:anchors[i].target,index:i};
+   });
+   let matched=0;
+   for(const slot of slots){if(slot.e&&slot.e.sum===slot.expected)matched++;else break;}
+   return {first,slots,matched};
+  }).filter(x=>x.matched>0).sort((a,b)=>b.matched-a.matched||a.first.pos-b.first.pos);
+  const best=chains[0]||{first:null,slots:[],matched:0};
   const anchorRows=anchors.map((a,i)=>'<tr><td>'+(i+1)+'</td><td>'+esc(a.row.date||'')+'</td><td><b>'+esc(a.j)+'</b></td><td>'+a.target+'</td></tr>').join('');
-  const pairRows=best.steps.map((e,i)=>'<tr><td>'+(i+1)+'</td><td>'+esc(rows[e.upperRi].date||'')+' → '+esc(rows[e.ri].date||'')+'</td><td>'+e.day+'</td><td><b>'+esc(e.upper)+' + '+esc(e.lower)+'</b></td><td>'+e.total+' → '+e.sum+'</td><td>'+(i?'13':'Start')+'</td></tr>').join('');
-  const missingIndex=best.steps.length;
-  const nextPos=best.first?best.first.pos+13*missingIndex:null;
-  const nextRow=nextPos===null?null:rows[Math.floor(nextPos/6)];
-  const nextDay=nextPos===null?null:days[nextPos%6];
-  const status=best.steps.length===6?'Six matching pairs found':'Matching run: '+best.steps.length+' of 6 pairs';
+  const pairRows=best.slots.map((slot)=>{
+   const i=slot.index,e=slot.e;
+   const status=e?(e.sum===slot.expected?'✓ Match':'✕ Mismatch'):'— Incomplete / blank';
+   const weeks=e?esc(rows[e.upperRi].date||'')+' → '+esc(rows[e.ri].date||''):(
+    esc(rows[Math.max(0,Math.floor(slot.pos/6)-1)]?.date||'')+' → '+esc(rows[Math.floor(slot.pos/6)]?.date||''));
+   const pair=e?'<b>'+esc(e.upper)+' + '+esc(e.lower)+'</b>':'No complete vertical pair';
+   const sum=e?e.total+' → '+e.sum:'—';
+   return '<tr><td>'+(i+1)+'</td><td>'+weeks+'</td><td>'+days[slot.pos%6]+'</td><td>'+pair+'</td><td>'+sum+'</td><td>Target '+slot.expected+'</td><td>'+status+'</td></tr>';
+  }).join('');
+  const status='Matching run: '+best.matched+' of 6 pairs';
   $('count').textContent=status+' · exact 13-cell gap';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
    '<div class="chart-hint">Only Saturday Jodis are anchors, read <b>bottom to top</b>. Each anchor’s last digit +5 (mod 10) is its opposite single. Two vertically adjacent Jodis in one weekday column form a pair; add all four digits and compare the last digit. Pairs are checked <b>top to bottom</b>, exactly <b>13 Monday–Saturday cells apart</b>. Blank cells count as positions and break vertical pairs; fully closed weeks are omitted.</div>'+
    '<div class="osg-pattern-summary"><b>Saturday anchors · bottom to top</b><table class="osg-gap-map"><thead><tr><th>#</th><th>Week</th><th>Anchor</th><th>Opposite</th></tr></thead><tbody>'+anchorRows+'</tbody></table></div>'+
-   '<div class="osg-pattern-summary"><b>'+status+'</b><table class="osg-gap-map"><thead><tr><th>#</th><th>Pair weeks</th><th>Day</th><th>Vertical pair</th><th>Digit sum</th><th>Gap</th></tr></thead><tbody>'+(pairRows||'<tr><td colspan="6">No matching first pair was found for the latest Saturday anchor.</td></tr>')+'</tbody></table></div>'+
-   (nextRow&&best.steps.length<6?'<div class="chart-hint">Next sequence position: '+esc(nextRow.date||'')+' · '+nextDay+'. Required last digit: '+anchors[missingIndex].target+'. Only a completed adjacent pair at this exact position can continue the sequence.</div>':'')+
-   '<div class="chart-hint">Historical pattern analysis only; this does not predict an unpublished result. No other search logic or chart data is changed.</div>';
+   '<div class="osg-pattern-summary"><b>'+status+' · all six checked positions</b><table class="osg-gap-map"><thead><tr><th>#</th><th>Pair weeks</th><th>Day</th><th>Vertical pair</th><th>Digit sum</th><th>Required</th><th>Check</th></tr></thead><tbody>'+(pairRows||'<tr><td colspan="7">No matching first pair was found for the latest Saturday anchor.</td></tr>')+'</tbody></table></div>'+
+   '<div class="chart-hint">Every listed position is exactly 13 chart cells after the previous one. A mismatch is shown as it appears in the archive; it is not changed or skipped. Historical pattern analysis only, not a prediction. No other search logic or chart data is changed.</div>';
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
   $('tableArea').innerHTML='<div class="empty">'+esc(e.message||String(e))+'</div>';
