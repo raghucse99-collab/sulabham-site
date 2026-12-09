@@ -2800,7 +2800,7 @@ async function runMarkedPairTest(){
   }
   const allRows=sortOldestFirst(collapseChartWeeks(chart?.rows||[]));
   if(!allRows.length)throw new Error('No chart rows are available for '+(market?.name||selected));
-  const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
+  const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
   const closed=row=>days.every(day=>['***','* * *','★'].includes(String(row[day+' Jodi']??'').trim()));
   // Keep active weeks in chronological order. A blank cell keeps its grid
@@ -2808,7 +2808,7 @@ async function runMarkedPairTest(){
   const rows=allRows.filter(row=>!closed(row));
   if(!rows.length)throw new Error('No active market weeks are available');
   const gridPos=(ri,di)=>ri*days.length+di;
-  // Anchors are collected across ALL six weekday columns in chronological
+  // Anchors are collected across ALL seven weekday columns in chronological
   // row-major order, not from a fixed weekday. Each published Jodi is a
   // candidate anchor; blank cells remain positions in the grid.
   const anchorRuns=[];
@@ -2823,7 +2823,7 @@ async function runMarkedPairTest(){
   const opposite=n=>(n+5)%10;
   // A marked pair is exactly two vertically adjacent chart cells in the SAME
   // weekday column. Do not filter a column before pairing: a blank cell breaks
-  // adjacency and still occupies its place in the six-column chart grid.
+  // adjacency and still occupies its place in the seven-column chart grid.
   const allPairEvents=[];
   days.forEach((day,di)=>{
    for(let ri=1;ri<rows.length;ri++){
@@ -2912,7 +2912,7 @@ async function runMarkedPairTest(){
   }).join('');
   $('count').textContent=sequences.length+' present-running sequences in latest anchor run · strongest equal-gap sequence shown first';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   '<div class="chart-hint"><b>Present-running view:</b> anchors are scanned chronologically across Monday through Saturday, not from one fixed weekday. The latest six published anchor Jodis are linked oldest to newest with matching adjacent Jodi pairs at the same gap. Each anchor uses its own opposite-single digit; targets are never pooled. Nearby weeks around every anchor and pair are included. Blank weekday cells count as positions and break vertical pairs; fully closed weeks are omitted. This is historical pattern analysis, not a prediction.</div>'+
+   '<div class="chart-hint"><b>Present-running view:</b> anchors are scanned chronologically across Monday through Sunday, not from one fixed weekday. The latest six published anchor Jodis are linked oldest to newest with matching adjacent Jodi pairs at the same gap. Each anchor uses its own opposite-single digit; targets are never pooled. Nearby weeks around every anchor and pair are included. Blank weekday cells count as positions and break vertical pairs; fully closed weeks are omitted. This is historical pattern analysis, not a prediction.</div>'+
    '<div class="repeat-pattern-list">'+(cards||'<div class="empty">No equal-gap sequence with six one-to-one matching pairs was found.</div>')+'</div>';
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
