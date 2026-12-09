@@ -794,6 +794,16 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 .marked-pair-card.is-incomplete .marked-pair-status{color:#64748b}
 .marked-empty{padding:12px;text-align:center;color:#64748b;font-size:13px}
 @media(min-width:700px){.marked-anchor-list{grid-template-columns:repeat(2,minmax(0,1fr))}.marked-pair-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Marked Pair Logic: highlights live on the original weekly Jodi grid. */
+.marked-pair-summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:9px 0;padding:9px 11px;border:1px solid #dbe2ea;border-radius:8px;background:#f8fafc;color:#334155;font-size:12px}
+.marked-pair-summary b{font-size:14px;color:#312e81}
+.marked-pair-summary span{font-size:11px;color:#475569}
+.marked-pair-chart{margin:8px 0 16px!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+.marked-pair-chart .weekly-chart{min-width:372px!important;width:100%!important;table-layout:fixed!important}
+.marked-pair-chart .weekly-chart .marked-pair-hit{background:#bfdbfe!important;box-shadow:inset 0 0 0 3px #2563eb!important;color:#172554!important}
+.marked-pair-chart .weekly-chart .marked-pair-hit strong{font-size:18px!important;font-weight:1000!important;color:#172554!important}
+@media(max-width:520px){.marked-pair-chart .weekly-chart{min-width:372px!important}.marked-pair-chart .weekly-chart td{height:42px!important}}
 </style>
 <style id="weekly-chart-readable-values">
 /* Make every గత నమూనాలు result number clearly readable on mobile. */
@@ -2699,7 +2709,8 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const mainHit=mode==='pattern'&&patternMarks?.main?.some(x=>x.row===r&&x.day===d);
     const linkedHit=mode==='pattern'&&patternMarks?.linked?.some(x=>x.row===r&&x.day===d);
     const referenceHit=mode==='pattern'&&patternMarks?.reference?.some(x=>x.row===r&&x.day===d);
-    const hitClass=linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
+    const markedPairHit=mode==='pattern'&&patternMarks?.markedPair?.some(x=>x.row===r&&x.day===d);
+    const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
     html+='<td class="day-cell jodi-only'+hitClass+'">'+(jodi==='★'?'<span class="pending">★</span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>')+'</td>';
    }
    else {
@@ -2960,24 +2971,31 @@ async function runMarkedPairTest(){
    return {first,slots,matched};
   }).filter(x=>x.matched>0).sort((a,b)=>b.matched-a.matched||a.first.pos-b.first.pos);
   const best=chains[0]||{first:null,slots:[],matched:0};
-  const anchorRows=anchors.map((a,i)=>'<article class="marked-anchor-card"><span class="marked-card-index">'+(i+1)+'</span><div class="marked-card-main"><div class="marked-card-date">'+esc(a.row.date||'')+'</div><div class="marked-card-values"><span>Saturday Jodi <b>'+esc(a.j)+'</b></span><span>Opposite single <b>'+a.target+'</b></span></div></div></article>').join('');
-  const pairRows=best.slots.map((slot)=>{
-   const i=slot.index,e=slot.e;
-   const matched=!!e&&e.sum===slot.expected;
-   const status=e?(matched?'MATCH':'MISMATCH'):'INCOMPLETE';
-   const upperDate=e?rows[e.upperRi].date||'':rows[Math.max(0,Math.floor(slot.pos/6)-1)]?.date||'';
-   const lowerDate=e?rows[e.ri].date||'':rows[Math.floor(slot.pos/6)]?.date||'';
-   const pair=e?'<b>'+esc(e.upper)+' + '+esc(e.lower)+'</b>':'No complete vertical pair';
-   const sum=e?e.total+' → '+e.sum:'—';
-   return '<article class="marked-pair-card '+(matched?'is-match':e?'is-mismatch':'is-incomplete')+'"><div class="marked-pair-top"><span class="marked-card-index">'+(i+1)+'</span><span class="marked-pair-status">'+status+'</span><span class="marked-pair-day">'+days[slot.pos%6]+'</span></div><div class="marked-pair-dates"><span>'+esc(upperDate)+'</span><span class="marked-arrow">↓</span><span>'+esc(lowerDate)+'</span></div><div class="marked-pair-details"><span class="marked-pair-jodis">'+pair+'</span><span class="marked-pair-sum">Sum <b>'+sum+'</b></span><span class="marked-pair-target">Required <b>'+slot.expected+'</b></span></div></article>';
-  }).join('');
+  // Mark Saturday anchors and both Jodis of every tested vertical pair
+  // directly on the original Monday–Saturday chart grid.
+  const markedPair=[];
+  const markedKeys=new Set();
+  const addMark=(row,day)=>{
+   if(!row)return;
+   const key=rows.indexOf(row)+'|'+day;
+   if(markedKeys.has(key))return;
+   markedKeys.add(key);
+   markedPair.push({row,day});
+  };
+  anchors.forEach(anchor=>addMark(anchor.row,'Sat'));
+  best.slots.forEach(slot=>{
+   if(!slot.e)return;
+   addMark(rows[slot.e.upperRi],slot.e.day);
+   addMark(rows[slot.e.ri],slot.e.day);
+  });
+  const markedChart=renderWeeklyChart(rows,'pattern',{markedPair});
   const status='Matching run: '+best.matched+' of 6 pairs';
   $('count').textContent=status+' · exact 13-cell gap';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   '<div class="chart-hint">Only Saturday Jodis are anchors, read <b>bottom to top</b>. Each anchor’s last digit +5 (mod 10) is its opposite single. Two vertically adjacent Jodis in one weekday column form a pair; add all four digits and compare the last digit. Pairs are checked <b>top to bottom</b>, exactly <b>13 Monday–Saturday cells apart</b>. Blank cells count as positions and break vertical pairs; fully closed weeks are omitted.</div>'+
-   '<section class="marked-pair-section"><h3>Saturday anchors · bottom to top</h3><div class="marked-anchor-list">'+anchorRows+'</div></section>'+
-   '<section class="marked-pair-section"><h3>'+status+' · all six checked positions</h3><div class="marked-pair-list">'+(pairRows||'<div class="marked-empty">No matching first pair was found for the latest Saturday anchor.</div>')+'</div></section>'+
-   '<div class="chart-hint">Every listed position is exactly 13 chart cells after the previous one. A mismatch is shown as it appears in the archive; it is not changed or skipped. Historical pattern analysis only, not a prediction. No other search logic or chart data is changed.</div>';
+   '<div class="chart-hint">Only Saturday Jodis are anchors, read <b>bottom to top</b>. Each anchor’s last digit +5 (mod 10) is its opposite single. Blue rectangles mark the six Saturday anchors and both Jodis in each checked vertical pair. Read the original chart from top to bottom; checked pair positions are exactly <b>13 Monday–Saturday cells apart</b>. Blank cells retain their positions and break vertical pairs; fully closed weeks are omitted.</div>'+
+   '<div class="marked-pair-summary"><b>'+status+'</b><span>Blue boxes = Saturday anchors and checked vertical-pair Jodis. Original chart dates and results are preserved.</span></div>'+
+   '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+markedChart+'</div></div>'+
+   '<div class="chart-hint">The original Monday–Saturday Jodi chart is displayed with markers in place. No separate anchor or pair tables are used. Historical pattern analysis only, not a prediction.</div>';
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
   $('tableArea').innerHTML='<div class="empty">'+esc(e.message||String(e))+'</div>';
