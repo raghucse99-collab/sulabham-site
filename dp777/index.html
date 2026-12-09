@@ -3543,7 +3543,7 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
    const valid=/^(?:OPEN:\\d{3}|\\d{3}-\\d{1,2}(?:-\\d{3})?|\\d{3})$/.test(value);
    const changed=item.result_changed_at||payload.live_fetched_at||payload.updated_at;
    const shown=valid?esc(value.replace(/-/g,' – ')):'Not published yet';
-   return '<article class="today-item"><div class="today-name">'+name+'</div><div class="'+(valid?'today-number':'today-number today-wait')+'">'+shown+'</div><div class="today-date">Published: '+esc(dateLabel(changed))+'</div><div class="today-timing">'+(valid?'Latest feed entry':'Waiting for a published result')+'</div></article>';
+   return '<div class="today-item" style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid #e8e8e8;text-align:left"><strong class="today-name" style="min-width:105px">'+name+'</strong><span class="'+(valid?'today-number':'today-number today-wait')+'" style="font-size:clamp(16px,4vw,22px)">'+shown+'</span><span class="today-date" style="font-size:11px;text-align:right">'+esc(dateLabel(changed))+'</span></div>';
   }).join('');
   ['todayResults','todayResultsBottom'].forEach(id=>{
    const node=document.getElementById(id);
