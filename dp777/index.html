@@ -963,7 +963,7 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
 <div class="cards" id="markets"></div>
 <div class="go-top-wrap quick-links-go-top"><a class="go-top" href="#top">↑ Go to Top</a></div>
 <section class="quick-links" aria-label="Quick chart links"><h2>QUICK LINKS</h2><div class="quick-links-list"><div class="quick-link-item"><div class="quick-link-name">Sridevi Night Chart</div><div class="quick-link-time">7:30 PM – 8:30 PM</div><div class="quick-link-actions"><button type="button" data-market="sridevi-night" data-view="jodi">Jodi</button><button type="button" data-market="sridevi-night" data-view="panel">Panel</button></div></div><div class="quick-link-item"><div class="quick-link-name">Sridevi Chart</div><div class="quick-link-time">11:25 AM – 12:25 PM</div><div class="quick-link-actions"><button type="button" data-market="sridevi" data-view="jodi">Jodi</button><button type="button" data-market="sridevi" data-view="panel">Panel</button></div></div><div class="quick-link-item"><div class="quick-link-name">Time Bazar Panel Chart</div><div class="quick-link-time">1:00 PM – 2:00 PM</div><div class="quick-link-actions"><button type="button" data-market="time-bazar" data-view="jodi">Jodi</button><button type="button" data-market="time-bazar" data-view="panel">Panel</button></div></div><div class="quick-link-item"><div class="quick-link-name">Milan Day Panel Chart</div><div class="quick-link-time">3:00 PM – 5:00 PM</div><div class="quick-link-actions"><button type="button" data-market="milan-day" data-view="jodi">Jodi</button><button type="button" data-market="milan-day" data-view="panel">Panel</button></div></div><div class="quick-link-item"><div class="quick-link-name">Kalyan Panel Chart</div><div class="quick-link-time">3:45 PM – 5:45 PM</div><div class="quick-link-actions"><button type="button" data-market="kalyan" data-view="jodi">Jodi</button><button type="button" data-market="kalyan" data-view="panel">Panel</button></div></div><div class="quick-link-item"><div class="quick-link-name">Milan Night Panel Chart</div><div class="quick-link-time">8:55 PM – 10:55 PM</div><div class="quick-link-actions"><button type="button" data-market="milan-night" data-view="jodi">Jodi</button><button type="button" data-market="milan-night" data-view="panel">Panel</button></div></div><div class="quick-link-item"><div class="quick-link-name">Rajdhani Night Panel Chart</div><div class="quick-link-time">9:20 PM – 11:30 PM</div><div class="quick-link-actions"><button type="button" data-market="rajdhani-night" data-view="jodi">Jodi</button><button type="button" data-market="rajdhani-night" data-view="panel">Panel</button></div></div><div class="quick-link-item"><div class="quick-link-name">Main Bazar Panel Chart</div><div class="quick-link-time">9:50 PM – 11:58 PM</div><div class="quick-link-actions"><button type="button" data-market="main-bazar" data-view="jodi">Jodi</button><button type="button" data-market="main-bazar" data-view="panel">Panel</button></div></div></div></section>
-<section class="today-panel bottom-results" aria-label="Latest published results below chart"><div class="today-heading">◔ UPDATED RESULTS</div><div id="todayResultsBottom" class="today-results"><div class="today-loading">Checking published results…</div></div></section>
+
 <div class="notice"><strong>Important:</strong> DP 777 displays గత నమూనాలు/publicly published results for reference only. Past results do not predict future outcomes. This site does not accept bets or provide winning-number predictions. Follow applicable local laws.</div>
 <footer class="foot"><span>DP 777 · Historical chart archive</span><span id="sourceNote">Data source and last update shown when available.</span></footer>
 </main>
@@ -1040,23 +1040,11 @@ function marketWindowActive(m,today){
  return minutes>=toMin(m.open)&&minutes<=toMin(m.close)+120;
 }
 function liveResultFor(m){
- const today=currentWeekDayKey();
+ // Always show the latest verified feed value, even when it was published
+ // yesterday. Its publication timestamp is displayed beside the result.
  if(!liveData?.latest_results)return null;
- const item=liveData.latest_results[m.id],stamp=item?.result_changed_at,value=String(item?.result||'').trim();
- if(!/^(?:OPEN:\d{3}|\d{3}-\d{1,2}(?:-\d{3})?|\d{3})$/.test(value))return null;
- const changedDate=stamp?new Date(stamp):null;
- const changed=changedDate?indiaDateParts(changedDate):null;
- const changedHour=changedDate?Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',hourCycle:'h23'}).format(changedDate)):null;
- const overnightMarket=['milan-night','kalyan-night','rajdhani-night','main-bazar','sridevi-night'].includes(m.id);
- // Results posted before 06:00 IST belong to the previous night's market session.
- if(changed&&overnightMarket&&changedHour<6){const previous=new Date(Date.UTC(changed.year,changed.month-1,changed.day-1));changed.year=previous.getUTCFullYear();changed.month=previous.getUTCMonth()+1;changed.day=previous.getUTCDate();}
- const changedToday=changed&&changed.year===today.parts.year&&changed.month===today.parts.month&&changed.day===today.parts.day;
- const partial=/^(?:OPEN:\d{3}|\d{3}-\d{1,2}|\d{3})$/.test(value);
- // Show Open/partial values during the scheduled session. Full results require
- // a change timestamp from today so yesterday's completed result is not reused.
- if(partial&&marketWindowActive(m,today))return value;
- if(changedToday)return value;
- return null;
+ const value=String(liveData.latest_results[m.id]?.result||'').trim();
+ return /^(?:OPEN:\d{3}|\d{3}-\d{1,2}(?:-\d{3})?|\d{3})$/.test(value)?value:null;
 }
 function collapseChartWeeks(rows){
  const out=[],positions=new Map(),placeholder=v=>!String(v??'').trim()||/^[★☆*\s—-]+$/.test(String(v).trim());
@@ -1112,14 +1100,19 @@ function resultForCurrentWeek(m){
  return null;
 }
 function renderLatestResults(){
- const targets=[$('todayResults'),$('todayResultsBottom')].filter(Boolean),today=currentWeekDayKey(),p=today.parts;
+ const target=$('todayResults');
+ if(!target)return;
+ const today=currentWeekDayKey();
  const resultMarkup=markets.filter(m=>m.showLive!==false).map(m=>{
   const noGameSunday=today.day==='Sun'&&!['sridevi','sridevi-night'].includes(m.id),result=resultForCurrentWeek(m);
-  const value=noGameSunday?'No Game Today':(result?formatLatestResult(result):'Not published yet');
-  const cls=result&&!noGameSunday?'today-number':'today-number today-wait',timing=m.open&&m.close?m.open+' – '+m.close:'Timing not listed';
-  return '<div class="today-item"><div class="today-name">'+esc(m.name)+'</div><div class="'+cls+'">'+value+'</div><div class="today-date">Date: '+String(p.day).padStart(2,'0')+'/'+String(p.month).padStart(2,'0')+'/'+p.year+'</div><div class="today-timing">'+esc(timing)+'</div><div class="today-actions"><button type="button" data-market="'+m.id+'" data-view="jodi">Jodi</button><button type="button" data-market="'+m.id+'" data-view="panel">Panel</button></div></div>';
+  const value=result?formatLatestResult(result):(noGameSunday?'No Game Today':'Not published yet');
+  const cls=result?'today-number':'today-number today-wait',timing=m.open&&m.close?m.open+' – '+m.close:'Timing not listed';
+  const item=liveData?.latest_results?.[m.id],stamp=item?.result_changed_at||liveData?.live_fetched_at;
+  const published=stamp?new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date(stamp))+' IST':'No publication timestamp';
+  return '<div class="today-item"><div class="today-name">'+esc(m.name)+'</div><div class="'+cls+'">'+value+'</div><div class="today-date">Published: '+esc(published)+'</div><div class="today-timing">'+esc(timing)+'</div><div class="today-actions"><button type="button" data-market="'+m.id+'" data-view="jodi">Jodi</button><button type="button" data-market="'+m.id+'" data-view="panel">Panel</button></div></div>';
  }).join('');
- targets.forEach(target=>{target.innerHTML=resultMarkup;target.querySelectorAll('.today-actions button').forEach(b=>b.addEventListener('click',()=>openMarketChart(b.dataset.market,b.dataset.view)));});
+ target.innerHTML=resultMarkup;
+ target.querySelectorAll('.today-actions button').forEach(b=>b.addEventListener('click',()=>openMarketChart(b.dataset.market,b.dataset.view)));
 }
 function renderMarkets(){
  $('markets').innerHTML=markets.map(m=>{
@@ -3059,10 +3052,7 @@ async function runMarkedPairTest(){
    return;
   }
   const pairMarks=[];
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div><section class="marked-howto"><h3>No qualifying series found</h3><p class="marked-small-note">The latest published Jodis from Monday through Saturday are taken together, newest to oldest, even when consecutive anchors come from different weekdays or different running weeks. At least four anchors and four vertical pairs must match in order.</p><p class="marked-small-note">Accepted patterns: one identical gap throughout (for example 5, 5, 5, 5, 5), OR strictly increasing gaps by one each time (1, 2, 3, 4, 5). Mixed patterns are rejected.</p><div class="marked-note">Stars and blanks are never Jodis. They remain in their positions and count toward the gap; they are not skipped. Fully closed weeks are omitted.</div></section>';
-   return;
-  }
-  const pairMarks=[];
+  
   best.slots.forEach(slot=>{
    [[rows[slot.upperRi],slot.day],[rows[slot.ri],slot.day]].forEach(([row,day])=>pairMarks.push({row,day}));
   });
@@ -3409,77 +3399,7 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 // Do not periodically reload and re-render the selected గత నమూనాలు chart. User-initiated market changes still call load().
 
 </script>
-<script>
-/* Independent emergency chart renderer.
-   If an earlier application script fails during startup, this still loads the
-   published JSON archive and replaces the permanent loading placeholders. */
-(function(){
- const $=id=>document.getElementById(id);
- const names={'Time Bazar':'time-bazar','Sridevi':'sridevi-day','Milan Day':'milan-day','Rajdhani Day':'rajdhani-day','Kalyan':'kalyan','Milan Night':'milan-night','Sridevi Night':'sridevi','Rajdhani Night':'rajdhani-night','Main Bazar':'main-bazar'};
- const label=$('chartTitle')?.textContent?.trim()||'Time Bazar';
- const active=document.querySelector('.market.active')?.dataset?.id;
- const market=active||names[label]||'time-bazar';
- const key=market==='sridevi'?'sridevi':market;
- const area=$('tableArea'),updated=$('updated'),count=$('count');
- if(!area)return;
- const stillWaiting=()=>/Loading chart records|Checking latest data|Loading chart|Checking published/i.test((area.textContent||'')+' '+(updated?.textContent||''));
- const activeView=document.querySelector('.tab.active')?.dataset?.view||'jodi';
- // Emergency archive rendering is only for the initial Jodi/Panel startup.
- // It must never replace an analysis/search result or a chart the user opened.
- if(!['jodi','panel'].includes(activeView))return;
- if(!stillWaiting()&&area.querySelector('table'))return;
- const sources=[
-  'https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/charts/'+encodeURIComponent(key)+'.json',
-  'https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/charts/'+encodeURIComponent(key)+'.json',
-  '/dp777/data/charts/'+encodeURIComponent(key)+'.json'
- ];
- const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- async function run(){
-  if(updated)updated.textContent='Loading chart archive…';
-  let payload=null,errors=[];
-  for(const url of sources){
-   try{
-    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),10000);
-    const response=await fetch(url+'?fallback='+Date.now(),{cache:'no-store',signal:controller.signal});
-    clearTimeout(timer);
-    if(!response.ok)throw new Error('HTTP '+response.status);
-    const parsed=await response.json();
-    payload=Array.isArray(parsed?.rows)?parsed:parsed?.charts?.[key];
-    if(!Array.isArray(payload?.rows))throw new Error('Chart JSON has no rows');
-    break;
-   }catch(error){errors.push(url+': '+(error?.message||error));}
-  }
-  if(!payload)throw new Error(errors.join(' | '));
-  const days=key==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
-  const rows=payload.rows;
-  const valid=v=>String(v??'').trim()!==''&&!/^\*+$/.test(String(v??'').trim());
-  let html='<div class="chart-title-band">'+esc(payload.title||label)+' — HISTORICAL CHART</div><div class="chart-hint">Emergency display of the published archive. Original values are preserved.</div><div class="repeat-chart-scroll"><table class="weekly-chart"><thead><tr><th>Date</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr></thead><tbody>';
-  let shown=0;
-  for(const row of rows){
-   if(!days.some(d=>['Open','Jodi','Close'].some(p=>valid(row[d+' '+p]))))continue;
-   shown++;
-   html+='<tr><td class="week-date">'+esc(row.date||'')+'</td>'+days.map(d=>{
-    const j=String(row[d+' Jodi']??'').trim();
-    return '<td class="day-cell"><span class="jodi-value">'+(valid(j)?esc(j):'—')+'</span></td>';
-   }).join('')+'</tr>';
-  }
-  html+='</tbody></table></div>';
-  // The request may finish after the user has switched to a search view.
-  // Recheck immediately before touching the shared results panel.
-  const latestView=document.querySelector('.tab.active')?.dataset?.view||'jodi';
-  if(!['jodi','panel'].includes(latestView)||!stillWaiting())return;
-  area.innerHTML=html;
-  if(count)count.textContent=shown+' historical weeks · fallback display';
-  if(updated)updated.textContent='Chart archive loaded · '+(payload.updated_at||'published data');
-  // Do not overwrite the live-results panel from the historical-chart fallback.
-  // The dedicated live feed loader owns that panel and may still be completing.
- }
- run().catch(error=>{
-  if(updated)updated.textContent='Chart loading failed: '+(error?.message||String(error));
-  if(area&&!area.querySelector('table'))area.innerHTML='<div class="empty"><strong>Chart could not be loaded.</strong><p>'+esc(error?.message||String(error))+'</p><a href="https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/charts/time-bazar.json" target="_blank" rel="noopener">Open published Time Bazar data directly</a></div>';
- });
-})();
-</script>
+
 
 <style id="dp777-six-day-mobile-fit">
 /* Milan Night has six weekday columns: keep all six visible on phone screens. */
@@ -3510,70 +3430,6 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 }
 </style>
 
-<script id="DP777_INDEPENDENT_LIVE_FEED_FIX">
-/* Independent live-results renderer.
-   This is deliberately isolated from the historical chart/search application:
-   even if that application has a startup error, the published-results panel updates. */
-(function(){
- 'use strict';
- const markets=[
-  ['time-bazar','Time Bazar'],['milan-day','Milan Day'],['rajdhani-day','Rajdhani Day'],
-  ['kalyan','Kalyan'],['sridevi','Sridevi'],['sridevi-night','Sridevi Night'],
-  ['milan-night','Milan Night'],['kalyan-night','Kalyan Night'],
-  ['rajdhani-night','Rajdhani Night'],['main-bazar','Main Bazar']
- ];
- const urls=[
-  '/dp777/data/latest_results.json',
-  'data/latest_results.json',
-  'https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/latest_results.json',
-  'https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/latest_results.json'
- ];
- const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- function dateLabel(value){
-  if(!value)return 'Date not supplied';
-  const d=new Date(value);
-  if(!Number.isFinite(d.getTime()))return 'Date not supplied';
-  return new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(d)+' IST';
- }
- function draw(payload){
-  const entries=payload.latest_results||{};
-  const stamp=dateLabel(payload.live_fetched_at||payload.updated_at);
-  const html=markets.map(([id,name])=>{
-   const item=entries[id]||{},value=String(item.result||'').trim();
-      const valid=/^(?:OPEN:\d{3}|\d{3}-\d{1,2}(?:-\d{3})?|\d{3})$/.test(value);
-   const changed=item.result_changed_at||payload.live_fetched_at||payload.updated_at;
-   const shown=valid?esc(value.replace(/-/g,' – ')):'Not published yet';
-   return '<div class="today-item" style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid #e8e8e8;text-align:left"><strong class="today-name" style="min-width:105px">'+name+'</strong><span class="'+(valid?'today-number':'today-number today-wait')+'" style="font-size:clamp(16px,4vw,22px)">'+shown+'</span><span class="today-date" style="font-size:11px;text-align:right">'+esc(dateLabel(changed))+'</span></div>';
-  }).join('');
-  ['todayResults','todayResultsBottom'].forEach(id=>{
-   const node=document.getElementById(id);
-   if(node)node.innerHTML=html;
-  });
-  const heading=document.querySelector('.today-heading');
-  if(heading)heading.title='Live feed checked '+stamp;
- }
- async function refresh(){
-  let lastError='No live feed response';
-  for(const url of urls){
-   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),7000);
-   try{
-    const response=await fetch(url+(url.includes('?')?'&':'?')+'dp777live='+Date.now(),{cache:'no-store',signal:controller.signal});
-    if(!response.ok)throw new Error('HTTP '+response.status);
-    const payload=await response.json();
-    if(!payload||!payload.latest_results||typeof payload.latest_results!=='object')throw new Error('Invalid live feed format');
-    draw(payload);
-    return;
-   }catch(error){lastError=error&&error.message?error.message:String(error);}
-   finally{clearTimeout(timer);}
-  }
-  ['todayResults','todayResultsBottom'].forEach(id=>{
-   const node=document.getElementById(id);
-   if(node)node.innerHTML='<div class="today-wait">Live results could not be loaded. '+esc(lastError)+'</div>';
-  });
- }
- refresh();
- setInterval(refresh,30000);
-})();
-</script>
+
 
 </body></html>
