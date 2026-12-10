@@ -3175,14 +3175,18 @@ async function runMarkedPairTest(){
      '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chartHtml+'</div></div></section>';
    }).join('');
   };
-  const verticalChartSection='<section class="marked-howto"><h3>Vertical anchors and vertical-pair matches · separate charts</h3>'+
-   '<p class="marked-small-note">At least 4 independent anchor Jodis are required. Each anchor is a Jodi cell participating in a vertical pair (same weekday across consecutive weeks). Each has its own last digit + 5 opposite-single target.</p>'+
-   (renderDirectionalCards(verticalRuns,'vertical')||'<p class="marked-note">No qualifying vertical sequence with at least 4 anchors.</p>')+
-   '<div class="marked-note">Found '+verticalRuns.length+' qualifying vertical sequences; showing '+Math.min(12,verticalRuns.length)+'. Maximum gap 220 chart cells.</div></section>';
-  const horizontalChartSection='<section class="marked-howto"><h3>Horizontal anchors and horizontal-pair matches · separate charts</h3>'+
-   '<p class="marked-small-note">At least 4 independent anchor Jodis are required. Each anchor is a Jodi cell participating in a horizontal pair (adjacent weekdays in the same week). Each has its own last digit + 5 opposite-single target.</p>'+
-   (renderDirectionalCards(horizontalRuns,'horizontal')||'<p class="marked-note">No qualifying horizontal sequence with at least 4 anchors.</p>')+
-   '<div class="marked-note">Found '+horizontalRuns.length+' qualifying horizontal sequences; showing '+Math.min(12,horizontalRuns.length)+'. Maximum gap 220 chart cells.</div></section>';
+  // Only render a direction when it has at least one fully qualifying run.
+  // Failed searches are omitted entirely rather than displayed as empty cards.
+  const verticalChartSection=verticalRuns.length?
+   '<section class="marked-howto"><h3>Vertical anchor logic · separate charts</h3>'+
+   '<p class="marked-small-note">At least 4 independent anchor Jodis. Each anchor is circled; matching vertical-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
+   renderDirectionalCards(verticalRuns,'vertical')+
+   '<div class="marked-note">Showing '+Math.min(12,verticalRuns.length)+' of '+verticalRuns.length+' qualifying vertical sequences. Maximum gap 220 chart cells.</div></section>':'';
+  const horizontalChartSection=horizontalRuns.length?
+   '<section class="marked-howto"><h3>Horizontal anchor logic · separate charts</h3>'+
+   '<p class="marked-small-note">At least 4 independent anchor Jodis. Each anchor is circled; matching horizontal-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
+   renderDirectionalCards(horizontalRuns,'horizontal')+
+   '<div class="marked-note">Showing '+Math.min(12,horizontalRuns.length)+' of '+horizontalRuns.length+' qualifying horizontal sequences. Maximum gap 220 chart cells.</div></section>':'';
   // Prefer the established +1 increasing-gap sequence over a later equal-gap coincidence.
   // Otherwise a short accidental equal-gap run (e.g. 41,41,41,41,41) can replace
   // the intended progression (213,214,215,216,217) for the same six anchors.
@@ -3215,8 +3219,8 @@ async function runMarkedPairTest(){
     return '<tr><td><span class="marked-expected-dot" style="background:'+previewColors[i%previewColors.length]+'"></span><b>'+digit+'</b></td><td>'+matches.length+' / '+events.length+'</td><td>'+pct.toFixed(1)+'%</td><td>'+samples+'</td></tr>';
    }).join('');
    const previewSection='<section class="marked-howto marked-expected-section"><h3>Experimental expected pairs · historical frequency</h3><p class="marked-small-note">Based on the latest published rolling anchors from all weekdays. These coloured rows show historical vertical-pair frequencies for their opposite-single target digits.</p><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Target</th><th>Archive matches</th><th>Historical share</th><th>Example vertical pairs</th></tr></thead><tbody>'+previewRows+'</tbody></table></div><div class="marked-note"><b>Not a prediction:</b> Historical share is not the probability of a future result.</div></section>';
-   $('count').textContent='No valid 4-anchor or longer series found · experimental frequency shown';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+verticalAnchorSection+'<section class="marked-howto"><h3>No qualifying series found</h3><p class="marked-small-note">The latest published Jodis from Monday through Saturday are taken together, newest to oldest, even when consecutive anchors come from different weekdays or different running weeks. At least four anchors and four vertical pairs must match in order.</p><p class="marked-small-note">Accepted patterns: one identical gap throughout (for example 5, 5, 5, 5, 5), OR strictly increasing gaps by one each time (1, 2, 3, 4, 5). Mixed patterns are rejected.</p><div class="marked-note">Stars and blanks are never Jodis. They remain in their positions and count toward the gap; they are not skipped. Fully closed weeks are omitted.</div></section>'+previewSection;
+   $('count').textContent='No qualifying primary sequence';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+verticalChartSection+horizontalChartSection;
    return;
   }
   const pairMarks=[];
@@ -3300,7 +3304,7 @@ async function runMarkedPairTest(){
    '<div class="marked-note"><b>Accepted gap rule:</b> '+esc(gapLabel)+'. The full sequence must follow one rule only. Mixed patterns such as 3 → 3 → 4 → 4 are rejected.</div>'+
    '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
-   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+verticalChartSection+horizontalChartSection+todayExpectedSection+nextGapPairSection+expectedSection;
+   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+verticalChartSection+horizontalChartSection;
   $('tableArea').innerHTML=html;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
