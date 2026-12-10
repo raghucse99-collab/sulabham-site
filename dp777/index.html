@@ -3088,7 +3088,7 @@ async function runMarkedPairTest(){
   // ADDITIVE ONLY: use the first (latest-anchor) pair already validated by the
   // unchanged Marked Pair Logic. Do not calculate a new gap or alter its matches.
   const todayAnchor=best.anchors[0],todayPair=best.slots[0];
-  const todayExpectedSection='<section class="marked-howto marked-today-expected"><h3>Today's experimental expected Jodi pair</h3>'+
+  const todayExpectedSection='<section class="marked-howto marked-today-expected"><h3>Today&#39;s experimental expected Jodi pair</h3>'+
    '<p class="marked-small-note">This is the pair already matched to the latest running-order anchor by the original logic. No separate search rule is applied.</p>'+
    '<div class="marked-note"><b>Latest anchor:</b> '+esc(todayAnchor.day)+' · '+esc(todayAnchor.row.date||'')+' · <span class="marked-anchor-circle legend-circle"><strong>'+esc(todayAnchor.j)+'</strong></span>'+
    ' → opposite single <b>'+todayAnchor.target+'</b> ('+esc(todayAnchor.j[1])+' + 5, last digit).</div>'+
