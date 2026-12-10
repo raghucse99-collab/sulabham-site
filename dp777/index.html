@@ -3168,11 +3168,14 @@ async function runMarkedPairTest(){
     });
     const chartHtml=renderWeeklyChart(rows.slice(minRi,maxRi+1),'pattern',{markedPair:markPairs,markedAnchor:markAnchors});
     const pairText=run.slots.map(e=>direction==='vertical'?esc(e.upper)+' + '+esc(e.lower):esc(e.left)+' + '+esc(e.right)).join(' → ');
-    return '<section class="marked-howto"><h3>'+direction.toUpperCase()+' sequence '+(index+1)+' · '+run.matched+' anchors</h3>'+
-     '<p class="marked-small-note">Opposite-single targets: '+run.targets.join(' → ')+' · '+(run.mode==='equal'?'Equal gaps':'Increasing gaps +1')+' · Gaps: '+run.gaps.join(' → ')+'</p>'+
+    const sequenceLabel=direction.toUpperCase()+' SEQUENCE '+(index+1);
+    return '<section class="marked-howto marked-direction-sequence" style="border:2px solid #d7a13a;margin:18px 0;padding:14px;border-radius:14px">'+
+     '<h3>'+sequenceLabel+' · '+run.matched+' anchors</h3>'+
+     '<p class="marked-small-note"><b>THIS CHART BELONGS TO '+sequenceLabel+'.</b> Opposite-single targets: '+run.targets.join(' → ')+' · '+(run.mode==='equal'?'Equal gaps':'Increasing gaps +1')+' · Gaps: '+run.gaps.join(' → ')+'</p>'+
      '<p class="marked-small-note">Anchor Jodis (newest → oldest): '+run.anchors.map(a=>esc(a.j)+' ('+esc(a.day)+')').join(' → ')+'</p>'+
      '<p class="marked-small-note">Matched '+(direction==='vertical'?'vertical':'horizontal')+' pairs: '+pairText+'</p>'+
-     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chartHtml+'</div></div></section>';
+     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chartHtml+'</div></div>'+
+     '<p class="marked-small-note"><b>Chart marker check:</b> gold circles = exactly the '+run.matched+' anchors listed above; blue highlights = this sequence’s matching '+(direction==='vertical'?'vertical':'horizontal')+' pair cells.</p></section>';
    }).join('');
   };
   // Only render a direction when it has at least one fully qualifying run.
