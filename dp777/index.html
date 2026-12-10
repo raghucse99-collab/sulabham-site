@@ -3021,7 +3021,7 @@ async function runMarkedPairTest(){
   const runs=[];
   const addRunsFor=(anchors,mode)=>{
    const targets=anchors.map(a=>a.target);
-   const firstList=recentVerticalBySum[targets[0]],secondList=recentVerticalBySum[targets[1]];
+   const firstList=bySum[targets[0]],secondList=bySum[targets[1]];
    for(const first of firstList){
     for(const second of secondList){
      if(second.pos>=first.pos)continue;
@@ -3034,7 +3034,7 @@ async function runMarkedPairTest(){
      let pos=second.pos-nextGap;
      let depth=2;
      while(depth<targets.length){
-      const e=recentVerticalByPos.get(pos);
+      const e=byPos.get(pos);
       if(nextGap>220||!e||e.sum!==targets[depth])break;
       slots.push(e);
       gaps.push(nextGap);
@@ -3071,7 +3071,7 @@ async function runMarkedPairTest(){
   const verticalRuns=[];
   const addVerticalRunsFor=(anchors,mode)=>{
    const targets=anchors.map(a=>a.target);
-   const firstList=bySum[targets[0]],secondList=bySum[targets[1]];
+   const firstList=recentVerticalBySum[targets[0]],secondList=recentVerticalBySum[targets[1]];
    for(const first of firstList){
     for(const second of secondList){
      if(second.pos>=first.pos)continue;
@@ -3082,7 +3082,7 @@ async function runMarkedPairTest(){
      if(nextGap>220)continue;
      let pos=second.pos-nextGap,depth=2;
      while(depth<targets.length){
-      const e=byPos.get(pos);
+      const e=recentVerticalByPos.get(pos);
       if(nextGap>220||!e||e.sum!==targets[depth])break;
       slots.push(e);gaps.push(nextGap);
       if(mode==='increasing')nextGap++;
