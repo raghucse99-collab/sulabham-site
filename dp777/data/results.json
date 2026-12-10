@@ -33,10 +33,10 @@
     },
     "milan-night": {
       "name": "Milan Night",
-      "result": "688-2",
+      "result": "688-21-344",
       "source": "https://dpbossss.com/",
       "source_label": "MILAN NIGHT",
-      "result_changed_at": "2026-12-10T15:46:37+00:00"
+      "result_changed_at": "2026-12-10T17:50:08+00:00"
     },
     "kalyan-night": {
       "name": "Kalyan Night",
@@ -74,7 +74,7 @@
       "result_changed_at": "2026-12-10T15:46:37+00:00"
     }
   },
-  "live_fetched_at": "2026-12-10T17:36:26+00:00",
+  "live_fetched_at": "2026-12-10T17:50:08+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
