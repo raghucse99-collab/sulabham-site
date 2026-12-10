@@ -43,14 +43,14 @@
       "result": "112-4",
       "source": "https://dpbossss.com/",
       "source_label": "KALYAN NIGHT",
-      "result_changed_at": "2026-12-10T16:18:29+00:00"
+      "result_changed_at": "2026-12-10T16:19:08+00:00"
     },
     "rajdhani-night": {
       "name": "Rajdhani Night",
       "result": "458-7",
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI NIGHT",
-      "result_changed_at": "2026-12-10T16:18:29+00:00"
+      "result_changed_at": "2026-12-10T16:19:08+00:00"
     },
     "main-bazar": {
       "name": "Main Bazar",
@@ -74,7 +74,7 @@
       "result_changed_at": "2026-12-10T15:46:37+00:00"
     }
   },
-  "live_fetched_at": "2026-12-10T16:18:29+00:00",
+  "live_fetched_at": "2026-12-10T16:19:08+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
