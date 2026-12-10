@@ -3021,7 +3021,7 @@ async function runMarkedPairTest(){
   const runs=[];
   const addRunsFor=(anchors,mode)=>{
    const targets=anchors.map(a=>a.target);
-   const firstList=bySum[targets[0]],secondList=bySum[targets[1]];
+   const firstList=recentVerticalBySum[targets[0]],secondList=recentVerticalBySum[targets[1]];
    for(const first of firstList){
     for(const second of secondList){
      if(second.pos>=first.pos)continue;
@@ -3034,7 +3034,7 @@ async function runMarkedPairTest(){
      let pos=second.pos-nextGap;
      let depth=2;
      while(depth<targets.length){
-      const e=byPos.get(pos);
+      const e=recentVerticalByPos.get(pos);
       if(nextGap>220||!e||e.sum!==targets[depth])break;
       slots.push(e);
       gaps.push(nextGap);
@@ -3064,6 +3064,10 @@ async function runMarkedPairTest(){
    verticalAnchorPositions.add(cellPos(e.ri,e.di));
   });
   const verticalAnchors=allAnchors.filter(a=>a.ri>=recentStart&&verticalAnchorPositions.has(a.pos));
+  const recentVerticalEvents=events.filter(e=>e.ri>=recentStart+1&&e.upperRi>=recentStart);
+  const recentVerticalByPos=new Map(recentVerticalEvents.map(e=>[e.pos,e]));
+  const recentVerticalBySum=Array.from({length:10},()=>[]);
+  recentVerticalEvents.forEach(e=>recentVerticalBySum[e.sum].push(e));
   const verticalRuns=[];
   const addVerticalRunsFor=(anchors,mode)=>{
    const targets=anchors.map(a=>a.target);
