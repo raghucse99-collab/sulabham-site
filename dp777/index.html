@@ -3109,6 +3109,80 @@ async function runMarkedPairTest(){
    '<p class="marked-small-note">Each Jodi cell that belongs to a valid vertical pair is treated as a separate anchor. For example, in a vertical pair 00 + 70, 00 and 70 are two independent anchors; each calculates its own opposite single using its last digit + 5. This additional search checks rolling 6-, 5- and 4-anchor windows among vertical-pair member Jodis. The original primary sequence above is not changed.</p>'+
    '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Anchors</th><th>Gap rule</th><th>Gaps</th><th>Independent anchors (newest → oldest)</th><th>Matched vertical pairs</th></tr></thead><tbody>'+verticalSequenceRows+'</tbody></table></div>'+
    '<div class="marked-note">Found '+verticalRuns.length+' qualifying additional sequences; showing '+verticalDisplayed.length+'. Maximum gap: 220 chart cells. Historical pattern comparison only, not a prediction.</div></section>';
+  // Separate horizontal search: adjacent weekday Jodis in the SAME week.
+  const horizontalEvents=[];
+  for(let ri=0;ri<rows.length;ri++){
+   for(let di=1;di<days.length;di++){
+    const left=String(rows[ri][days[di-1]+' Jodi']??'').trim();
+    const right=String(rows[ri][days[di]+' Jodi']??'').trim();
+    if(!valid(left)||!valid(right))continue;
+    const total=Number(left[0])+Number(left[1])+Number(right[0])+Number(right[1]);
+    horizontalEvents.push({left,right,total,sum:total%10,ri,leftDi:di-1,rightDi:di,
+     leftDay:days[di-1],rightDay:days[di],pos:cellPos(ri,di)});
+   }
+  }
+  horizontalEvents.sort((a,b)=>b.pos-a.pos);
+  const horizontalAnchorPositions=new Set();
+  horizontalEvents.forEach(e=>{horizontalAnchorPositions.add(cellPos(e.ri,e.leftDi));horizontalAnchorPositions.add(cellPos(e.ri,e.rightDi));});
+  const horizontalAnchors=allAnchors.filter(a=>horizontalAnchorPositions.has(a.pos));
+  const horizontalByPos=new Map(horizontalEvents.map(e=>[e.pos,e]));
+  const horizontalBySum=Array.from({length:10},()=>[]);
+  horizontalEvents.forEach(e=>horizontalBySum[e.sum].push(e));
+  const buildDirectionalRuns=(anchors,bySumMap,byPosition)=>{
+   const found=[];
+   const add=(window,mode)=>{
+    const targets=window.map(a=>a.target);
+    for(const first of (bySumMap[targets[0]]||[])){
+     for(const second of (bySumMap[targets[1]]||[])){
+      if(second.pos>=first.pos)continue;
+      const gap=first.pos-second.pos;if(gap>220)continue;
+      const slots=[first,second],gaps=[gap];
+      let next=mode==='equal'?gap:gap+1,pos=second.pos-next,depth=2;
+      while(depth<targets.length&&next<=220){
+       const e=byPosition.get(pos);if(!e||e.sum!==targets[depth])break;
+       slots.push(e);gaps.push(next);if(mode==='increasing')next++;pos-=next;depth++;
+      }
+      if(slots.length===window.length)found.push({anchors:window.slice(),targets,slots,gaps,mode,matched:slots.length});
+     }
+    }
+   };
+   [6,5,4].forEach(n=>{
+    const limit=Math.min(Math.max(0,anchors.length-n+1),40);
+    for(let start=0;start<limit;start++){const window=anchors.slice(start,start+n);add(window,'equal');add(window,'increasing');}
+   });
+   return found.sort((a,b)=>b.matched-a.matched||(a.mode===b.mode?0:a.mode==='increasing'?-1:1)||b.slots[0].pos-a.slots[0].pos);
+  };
+  const horizontalRuns=buildDirectionalRuns(horizontalAnchors,horizontalBySum,horizontalByPos);
+  const renderDirectionalCards=(found,direction)=>{
+   return found.slice(0,12).map((run,index)=>{
+    const markPairs=[],markAnchors=run.anchors.map(a=>({row:a.row,day:a.day}));
+    let minRi=Math.min(...run.anchors.map(a=>a.ri)),maxRi=Math.max(...run.anchors.map(a=>a.ri));
+    run.slots.forEach(e=>{
+     if(direction==='vertical'){
+      markPairs.push({row:rows[e.upperRi],day:e.day},{row:rows[e.ri],day:e.day});
+      minRi=Math.min(minRi,e.upperRi);maxRi=Math.max(maxRi,e.ri);
+     }else{
+      markPairs.push({row:rows[e.ri],day:e.leftDay},{row:rows[e.ri],day:e.rightDay});
+      minRi=Math.min(minRi,e.ri);maxRi=Math.max(maxRi,e.ri);
+     }
+    });
+    const chartHtml=renderWeeklyChart(rows.slice(minRi,maxRi+1),'pattern',{markedPair:markPairs,markedAnchor:markAnchors});
+    const pairText=run.slots.map(e=>direction==='vertical'?esc(e.upper)+' + '+esc(e.lower):esc(e.left)+' + '+esc(e.right)).join(' → ');
+    return '<section class="marked-howto"><h3>'+direction.toUpperCase()+' sequence '+(index+1)+' · '+run.matched+' anchors</h3>'+
+     '<p class="marked-small-note">Opposite-single targets: '+run.targets.join(' → ')+' · '+(run.mode==='equal'?'Equal gaps':'Increasing gaps +1')+' · Gaps: '+run.gaps.join(' → ')+'</p>'+
+     '<p class="marked-small-note">Anchor Jodis (newest → oldest): '+run.anchors.map(a=>esc(a.j)+' ('+esc(a.day)+')').join(' → ')+'</p>'+
+     '<p class="marked-small-note">Matched '+(direction==='vertical'?'vertical':'horizontal')+' pairs: '+pairText+'</p>'+
+     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chartHtml+'</div></div></section>';
+   }).join('');
+  };
+  const verticalChartSection='<section class="marked-howto"><h3>Vertical anchors and vertical-pair matches · separate charts</h3>'+
+   '<p class="marked-small-note">At least 4 independent anchor Jodis are required. Each anchor is a Jodi cell participating in a vertical pair (same weekday across consecutive weeks). Each has its own last digit + 5 opposite-single target.</p>'+
+   (renderDirectionalCards(verticalRuns,'vertical')||'<p class="marked-note">No qualifying vertical sequence with at least 4 anchors.</p>')+
+   '<div class="marked-note">Found '+verticalRuns.length+' qualifying vertical sequences; showing '+Math.min(12,verticalRuns.length)+'. Maximum gap 220 chart cells.</div></section>';
+  const horizontalChartSection='<section class="marked-howto"><h3>Horizontal anchors and horizontal-pair matches · separate charts</h3>'+
+   '<p class="marked-small-note">At least 4 independent anchor Jodis are required. Each anchor is a Jodi cell participating in a horizontal pair (adjacent weekdays in the same week). Each has its own last digit + 5 opposite-single target.</p>'+
+   (renderDirectionalCards(horizontalRuns,'horizontal')||'<p class="marked-note">No qualifying horizontal sequence with at least 4 anchors.</p>')+
+   '<div class="marked-note">Found '+horizontalRuns.length+' qualifying horizontal sequences; showing '+Math.min(12,horizontalRuns.length)+'. Maximum gap 220 chart cells.</div></section>';
   // Prefer the established +1 increasing-gap sequence over a later equal-gap coincidence.
   // Otherwise a short accidental equal-gap run (e.g. 41,41,41,41,41) can replace
   // the intended progression (213,214,215,216,217) for the same six anchors.
@@ -3219,14 +3293,14 @@ async function runMarkedPairTest(){
   const status='Found '+best.matched+' running-order anchors and '+best.matched+' vertical pairs';
   $('count').textContent=status+' · '+(best.mode==='equal'?'same gap '+best.gaps[0]:'increasing gaps '+gapText);
   let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   allSequencesSection+verticalAnchorSection+'<section class="marked-howto"><h3>Primary sequence · chart detail</h3>'+
+   '<section class="marked-howto"><h3>Primary sequence · chart detail</h3>'+
    '<p class="marked-small-note">Anchors are the latest published Jodis across all weekdays, newest to oldest. They can come from different weekdays and running weeks. Circle = anchor Jodi. Blue box = matching vertical-pair Jodi.</p>'+
    '<div class="marked-run-table-wrap"><table class="marked-run-table marked-anchor-table"><thead><tr><th>#</th><th>Weekday</th><th>Running week</th><th>Anchor Jodi</th><th>Opposite single</th></tr></thead><tbody>'+anchorRows+'</tbody></table></div>'+
    '<h3>Vertical-pair checks</h3><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Pair day</th><th>Pair weeks</th><th>Two Jodis</th><th>Digit sum</th><th>Required</th><th>Gap</th></tr></thead><tbody>'+pairRows+'</tbody></table></div>'+
    '<div class="marked-note"><b>Accepted gap rule:</b> '+esc(gapLabel)+'. The full sequence must follow one rule only. Mixed patterns such as 3 → 3 → 4 → 4 are rejected.</div>'+
    '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
-   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+todayExpectedSection+nextGapPairSection+expectedSection;
+   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+verticalChartSection+horizontalChartSection+todayExpectedSection+nextGapPairSection+expectedSection;
   $('tableArea').innerHTML=html;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
