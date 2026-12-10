@@ -3049,7 +3049,10 @@ async function runMarkedPairTest(){
    addRunsFor(anchors,'equal');
    addRunsFor(anchors,'increasing');
   });
-  runs.sort((a,b)=>b.matched-a.matched||b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos||(a.mode===b.mode?0:a.mode==='equal'?-1:1));
+  // Prefer the established +1 increasing-gap sequence over a later equal-gap coincidence.
+  // Otherwise a short accidental equal-gap run (e.g. 41,41,41,41,41) can replace
+  // the intended progression (213,214,215,216,217) for the same six anchors.
+  runs.sort((a,b)=>b.matched-a.matched||(a.mode===b.mode?0:a.mode==='increasing'?-1:1)||b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos);
   const best=runs[0]||null;
   if(!best){
    const previewAnchors=allAnchors.slice(0,Math.min(6,allAnchors.length));
