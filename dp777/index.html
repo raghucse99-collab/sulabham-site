@@ -3080,7 +3080,15 @@ async function runMarkedPairTest(){
   const anchorMarks=best.anchors.map(a=>({row:a.row,day:a.day}));
   const singleChart=renderWeeklyChart(chartRows,'pattern',{markedPair:pairMarks,markedAnchor:anchorMarks});
   const anchorRows=best.anchors.map((a,i)=>'<tr><td>'+(i+1)+'</td><td>'+esc(a.day)+'</td><td>'+esc(a.row.date||'')+'</td><td><b>'+esc(a.j)+'</b></td><td>'+esc(a.j[1])+' + 5 → <b>'+a.target+'</b></td></tr>').join('');
-  const pairRows=best.slots.map((e,i)=>'<tr><td>'+(i+1)+'</td><td>'+esc(e.day)+'</td><td>'+esc(rows[e.upperRi].date||'')+' → '+esc(rows[e.ri].date||'')+'</td><td><b>'+esc(e.upper)+' + '+esc(e.lower)+'</b></td><td>'+e.total+' → <b>'+e.sum+'</b></td><td>'+best.targets[i]+'</td><td>'+(i===0?'—':best.gaps[i-1])+'</td></tr>').join('');
+  const pairRows=best.slots.map((e,i)=>{
+   // Display each adjacent-week pair in chronological order regardless of
+   // the newest-to-oldest order used by the anchor scan.
+   const firstWeek=rows[e.upperRi],secondWeek=rows[e.ri];
+   const firstKey=parseWeekStart(firstWeek?.date),secondKey=parseWeekStart(secondWeek?.date);
+   const olderWeek=firstKey&&secondKey&&firstKey>secondKey?secondWeek:firstWeek;
+   const newerWeek=olderWeek===firstWeek?secondWeek:firstWeek;
+   return '<tr><td>'+(i+1)+'</td><td>'+esc(e.day)+'</td><td>'+esc(olderWeek?.date||'')+' → '+esc(newerWeek?.date||'')+'</td><td><b>'+esc(e.upper)+' + '+esc(e.lower)+'</b></td><td>'+e.total+' → <b>'+e.sum+'</b></td><td>'+best.targets[i]+'</td><td>'+(i===0?'—':best.gaps[i-1])+'</td></tr>';
+  }).join('');
   const gapText=best.gaps.join(' → ');
   const gapLabel=best.mode==='equal'?'Same gap throughout: '+best.gaps[0]+' cells':'Strictly increasing gaps: '+gapText+' cells';
   // Experimental expected-pair view: show historical frequency of each
