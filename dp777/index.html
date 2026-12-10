@@ -1040,10 +1040,17 @@ function marketWindowActive(m,today){
  return minutes>=toMin(m.open)&&minutes<=toMin(m.close)+120;
 }
 function liveResultFor(m){
- // Always show the latest verified feed value, even when it was published
- // yesterday. Its publication timestamp is displayed beside the result.
+ // Only show a feed result when its own publication timestamp is today in
+ // India. A fresh feed-fetch timestamp must never make yesterday's result
+ // look like today's result. Missing timestamps are treated as unverified.
  if(!liveData?.latest_results)return null;
- const value=String(liveData.latest_results[m.id]?.result||'').trim();
+ const item=liveData.latest_results[m.id];
+ const value=String(item?.result||'').trim();
+ const stamp=item?.result_changed_at;
+ if(!stamp)return null;
+ const published=indiaDateParts(new Date(stamp));
+ const today=indiaDateParts(new Date());
+ if(!Number.isFinite(published.year)||published.year!==today.year||published.month!==today.month||published.day!==today.day)return null;
  return /^(?:OPEN:\d{3}|\d{3}-\d{1,2}(?:-\d{3})?|\d{3})$/.test(value)?value:null;
 }
 function collapseChartWeeks(rows){
@@ -1107,8 +1114,8 @@ function renderLatestResults(){
   const noGameSunday=today.day==='Sun'&&!['sridevi','sridevi-night'].includes(m.id),result=resultForCurrentWeek(m);
   const value=result?formatLatestResult(result):(noGameSunday?'No Game Today':'Not published yet');
   const cls=result?'today-number':'today-number today-wait',timing=m.open&&m.close?m.open+' – '+m.close:'Timing not listed';
-  const item=liveData?.latest_results?.[m.id],stamp=item?.result_changed_at||liveData?.live_fetched_at;
-  const published=stamp?new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date(stamp))+' IST':'No publication timestamp';
+  const item=liveData?.latest_results?.[m.id],stamp=result?item?.result_changed_at:null;
+  const published=stamp?new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date(stamp))+' IST':'No result published today';
   return '<div class="today-item"><div class="today-name">'+esc(m.name)+'</div><div class="'+cls+'">'+value+'</div><div class="today-date">Published: '+esc(published)+'</div><div class="today-timing">'+esc(timing)+'</div><div class="today-actions"><button type="button" data-market="'+m.id+'" data-view="jodi">Jodi</button><button type="button" data-market="'+m.id+'" data-view="panel">Panel</button></div></div>';
  }).join('');
  target.innerHTML=resultMarkup;
