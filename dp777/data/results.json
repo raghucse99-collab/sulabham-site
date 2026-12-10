@@ -54,10 +54,10 @@
     },
     "main-bazar": {
       "name": "Main Bazar",
-      "result": "480-22-589",
+      "result": "237-2",
       "source": "https://dpbossss.com/",
       "source_label": "MAIN BAZAR",
-      "result_changed_at": "2026-12-09T22:19:49+00:00"
+      "result_changed_at": "2026-12-10T17:24:49+00:00"
     },
     "sridevi": {
       "name": "Sridevi",
@@ -74,7 +74,7 @@
       "result_changed_at": "2026-12-10T15:46:37+00:00"
     }
   },
-  "live_fetched_at": "2026-12-10T16:24:43+00:00",
+  "live_fetched_at": "2026-12-10T17:24:49+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
