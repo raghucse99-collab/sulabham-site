@@ -3432,4 +3432,57 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 
 
 
+
+<style id="dp777-mobile-full-chart-fit">
+/* Keep every full-chart wrapper inside the phone viewport; scroll only when needed. */
+.pattern-full-chart,.marked-pair-chart,.osg-week-scroll,.repeat-chart-scroll,.marked-run-table-wrap{
+ width:100%!important;max-width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;
+ -webkit-overflow-scrolling:touch!important;overscroll-behavior-x:contain;
+}
+@media(max-width:600px){
+ .pattern-full-chart .weekly-chart,.marked-pair-chart .weekly-chart,
+ .weekly-chart.six-day-chart,.osg-week-card table.osg-week-chart,
+ table.weekly-chart{
+  display:table!important;width:100%!important;min-width:0!important;max-width:100%!important;
+  table-layout:fixed!important;border-collapse:collapse!important;
+ }
+ .weekly-chart th:first-child,.weekly-chart td.week-date,
+ .osg-week-card table.osg-week-chart thead th:first-child,
+ .osg-week-card table.osg-week-chart tbody th.osg-week-date{
+  width:16%!important;min-width:0!important;max-width:16%!important;
+  white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;
+  padding:4px 2px!important;font-size:8px!important;line-height:1.15!important;
+ }
+ .weekly-chart th:not(:first-child),.weekly-chart td:not(.week-date),
+ .osg-week-card table.osg-week-chart thead th:not(:first-child),
+ .osg-week-card table.osg-week-chart tbody td{
+  width:12%!important;min-width:0!important;max-width:12%!important;
+  padding:4px 1px!important;white-space:normal!important;overflow-wrap:anywhere!important;
+ }
+ .weekly-chart .day-cell{min-width:0!important;width:12%!important;overflow:hidden!important}
+ .weekly-chart .result-stack{min-width:0!important;width:100%!important}
+ .weekly-chart .result-stack span{min-width:0!important;font-size:11px!important;line-height:1.05!important;padding:1px 0!important}
+ .weekly-chart .result-stack .jodi-line{font-size:13px!important}
+ .weekly-chart .result-stack .panel-line{font-size:10px!important;letter-spacing:0!important}
+ .weekly-chart .jodi-line,.weekly-chart .jodi-only{font-size:12px!important;white-space:nowrap!important}
+ .weekly-chart .marked-pair-hit strong,.weekly-chart .pattern-main-hit strong,
+ .weekly-chart .pattern-linked-hit strong{font-size:13px!important}
+ .osg-week-card table.osg-week-chart tbody td{height:40px!important;padding:2px 1px!important}
+ .osg-week-card .osg-original-cell{width:calc(100% - 2px)!important;max-width:100%!important;min-width:0!important;font-size:10px!important}
+ .repeat-weekly-chart{width:100%!important;min-width:0!important;max-width:100%!important;table-layout:fixed!important}
+ .repeat-weekly-chart th,.repeat-weekly-chart td{
+  width:auto!important;min-width:0!important;max-width:none!important;
+  padding:5px 2px!important;white-space:normal!important;overflow-wrap:anywhere!important;
+  font-size:9px!important;line-height:1.2!important;
+ }
+ .repeat-weekly-chart .repeat-week-date{width:16%!important;min-width:0!important;font-size:8px!important}
+ .marked-run-table{width:100%!important;min-width:0!important;table-layout:fixed!important}
+ .marked-run-table th,.marked-run-table td{
+  min-width:0!important;white-space:normal!important;overflow-wrap:anywhere!important;
+  word-break:normal!important;padding:5px 3px!important;font-size:9px!important;
+ }
+ .marked-anchor-table td:nth-child(3),.marked-anchor-table td:nth-child(4){white-space:normal!important}
+ .pattern-full-chart .weekly-chart th,.marked-pair-chart .weekly-chart th{font-size:8px!important}
+}
+</style>
 </body></html>
