@@ -3108,9 +3108,13 @@ async function runMarkedPairTest(){
    '</tbody></table></div><div class="marked-note"><b>Experimental only:</b> This displays the historical Jodi pair matching the latest anchor’s opposite single. It does not guarantee today’s result.</div></section>';
   // ADDITIVE ONLY: extend the detected gap sequence by one step and read the
   // vertical pair at that position. Keep the original Marked Pair sequence untouched.
-  const lastMatchedPair=best.slots[best.slots.length-1];
-  const nextGapNumber=best.mode==='increasing'?best.gaps[best.gaps.length-1]-1:best.gaps[best.gaps.length-1]-1;
-  const nextPairPos=lastMatchedPair.pos-nextGapNumber;
+  // Extend the sequence toward newer chart cells. The matched slots are
+  // stored newest-to-oldest, so use the newest matched pair (slots[0]) and
+  // move forward by the next gap. For an increasing-gap run read backward,
+  // the forward gaps decrease by one: 213,212,... in the newer direction.
+  const newestMatchedPair=best.slots[0];
+  const nextGapNumber=best.mode==='increasing'?best.gaps[0]-1:best.gaps[0];
+  const nextPairPos=newestMatchedPair.pos+nextGapNumber;
   const nextPair=byPos.get(nextPairPos)||null;
   const anchorDigit=nextPair?(nextPair.sum+5)%10:null;
   const todayCandidatePairs=nextPair?events.filter(e=>e.sum===anchorDigit).slice(0,12):[];
