@@ -3085,6 +3085,20 @@ async function runMarkedPairTest(){
    return '<tr><td><span class="marked-expected-dot" style="background:'+expColors[i%expColors.length]+'"></span><b>'+digit+'</b></td><td>'+matches.length+' / '+events.length+'</td><td>'+pct.toFixed(1)+'%</td><td>'+samples+'</td></tr>';
   }).join('');
   const expectedSection='<section class="marked-howto marked-expected-section"><h3>Experimental expected pairs · historical frequency</h3><p class="marked-small-note">These coloured rows show how often a vertical pair in this chart archive produced each opposite-single target digit. Examples are historical pairs, not confirmed upcoming results.</p><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Target</th><th>Archive matches</th><th>Historical share</th><th>Example vertical pairs</th></tr></thead><tbody>'+expectedRows+'</tbody></table></div><div class="marked-note"><b>Not a prediction:</b> The percentage is the share of valid historical vertical pairs in this archive that ended in the target digit. It is not a probability that the digit or pair will occur next.</div></section>';
+  // ADDITIVE ONLY: use the first (latest-anchor) pair already validated by the
+  // unchanged Marked Pair Logic. Do not calculate a new gap or alter its matches.
+  const todayAnchor=best.anchors[0],todayPair=best.slots[0];
+  const todayExpectedSection='<section class="marked-howto marked-today-expected"><h3>Today's experimental expected Jodi pair</h3>'+
+   '<p class="marked-small-note">This is the pair already matched to the latest running-order anchor by the original logic. No separate search rule is applied.</p>'+
+   '<div class="marked-note"><b>Latest anchor:</b> '+esc(todayAnchor.day)+' · '+esc(todayAnchor.row.date||'')+' · <span class="marked-anchor-circle legend-circle"><strong>'+esc(todayAnchor.j)+'</strong></span>'+
+   ' → opposite single <b>'+todayAnchor.target+'</b> ('+esc(todayAnchor.j[1])+' + 5, last digit).</div>'+
+   '<div class="marked-note"><b>Matching vertical Jodis for this target:</b> <span class="marked-pair-legend">'+esc(todayPair.upper)+'</span> + <span class="marked-pair-legend">'+esc(todayPair.lower)+'</span>'+
+   ' = '+todayPair.total+' → <b>'+todayPair.sum+'</b>. Pair weekday: '+esc(todayPair.day)+'. Pair weeks: '+esc(rows[todayPair.upperRi].date||'')+' → '+esc(rows[todayPair.ri].date||'')+'.</div>'+
+   '<div class="marked-small-note">The pair is shown because its four digits produce the latest anchor’s opposite single and it belongs to the qualifying '+(best.mode==='equal'?'same-gap':'strictly increasing-gap')+' sequence ('+esc(gapText)+' cells). It is an experimental historical match, not a confirmed result or reliable probability.</div>'+
+   '<h3>Supporting pairs in the same detected sequence</h3>'+
+   '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Anchor</th><th>Opposite target</th><th>Matched vertical Jodis</th><th>Four-digit sum</th><th>Gap</th></tr></thead><tbody>'+
+   best.slots.map((e,i)=>'<tr'+(i===0?' class="marked-latest-expected"':'')+'><td>'+esc(best.anchors[i].j)+'</td><td><b>'+best.targets[i]+'</b></td><td><span class="marked-pair-legend">'+esc(e.upper)+'</span> + <span class="marked-pair-legend">'+esc(e.lower)+'</span></td><td>'+e.total+' → <b>'+e.sum+'</b></td><td>'+(i===0?'Latest target':best.gaps[i-1])+'</td></tr>').join('')+
+   '</tbody></table></div><div class="marked-note"><b>Experimental only:</b> This displays the historical Jodi pair matching the latest anchor’s opposite single. It does not guarantee today’s result.</div></section>';
   const status='Found '+best.matched+' running-order anchors and '+best.matched+' vertical pairs';
   $('count').textContent=status+' · '+(best.mode==='equal'?'same gap '+best.gaps[0]:'increasing gaps '+gapText);
   let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
@@ -3095,7 +3109,7 @@ async function runMarkedPairTest(){
    '<div class="marked-note"><b>Accepted gap rule:</b> '+esc(gapLabel)+'. The full sequence must follow one rule only. Mixed patterns such as 3 → 3 → 4 → 4 are rejected.</div>'+
    '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
-   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+expectedSection;
+   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+todayExpectedSection+expectedSection;
   $('tableArea').innerHTML=html;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
@@ -3492,5 +3506,11 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
  .marked-anchor-table td:nth-child(3),.marked-anchor-table td:nth-child(4){white-space:normal!important}
  .pattern-full-chart .weekly-chart th,.marked-pair-chart .weekly-chart th{font-size:8px!important}
 }
+</style>
+<style id="dp777-today-expected-pair">
+.marked-today-expected{border:2px solid #d97706;background:#fffdf5}
+.marked-today-expected .marked-pair-legend{display:inline-block;margin:2px;padding:5px 9px;border:2px solid #2563eb;border-radius:8px;background:#dbeafe;color:#123b83;font-weight:950;font-size:16px}
+.marked-today-expected .marked-latest-expected td{background:#fff1c2!important;font-weight:900}
+@media(max-width:520px){.marked-today-expected .marked-run-table th,.marked-today-expected .marked-run-table td{font-size:10px;padding:6px 3px}}
 </style>
 </body></html>
