@@ -2993,7 +2993,7 @@ async function runMarkedPairTest(){
   const rows=sortOldestFirst(collapseChartWeeks(chart.rows)).filter(hasPublishedValue);
   if(rows.length<8)throw new Error('Insufficient chart history.');
   // Directional logic only uses the latest 10 visible running weeks.
-  const recentStart=Math.max(0,rows.length-10);
+  const recentStart=Math.max(0,rows.length-20);
   const cellPos=(ri,di)=>ri*days.length+di;
   // Anchors are the latest published Jodis across ALL six weekdays,
   // in actual chart order. Do not split into Saturday/Friday/etc groups.
@@ -3186,12 +3186,12 @@ async function runMarkedPairTest(){
   // Failed searches are omitted entirely rather than displayed as empty cards.
   const verticalChartSection=verticalRuns.length?
    '<section class="marked-howto"><h3>Vertical anchor logic · separate charts</h3>'+
-   '<p class="marked-small-note">Only the newest anchor sequence is checked within the latest 10 running weeks. At least 4 independent anchor Jodis. Each anchor is circled; matching vertical-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
+   '<p class="marked-small-note">Only the newest anchor sequence is checked within the latest 20 running weeks. At least 4 independent anchor Jodis. Each anchor is circled; matching vertical-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
    renderDirectionalCards(verticalRuns,'vertical')+
    '<div class="marked-note">Showing '+Math.min(12,verticalRuns.length)+' of '+verticalRuns.length+' qualifying vertical sequences. Maximum gap 220 chart cells.</div></section>':'';
   const horizontalChartSection=horizontalRuns.length?
    '<section class="marked-howto"><h3>Horizontal anchor logic · separate charts</h3>'+
-   '<p class="marked-small-note">Only the newest anchor sequence is checked within the latest 10 running weeks. At least 4 independent anchor Jodis. Each anchor is circled; matching horizontal-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
+   '<p class="marked-small-note">Only the newest anchor sequence is checked within the latest 20 running weeks. At least 4 independent anchor Jodis. Each anchor is circled; matching horizontal-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
    renderDirectionalCards(horizontalRuns,'horizontal')+
    '<div class="marked-note">Showing '+Math.min(12,horizontalRuns.length)+' of '+horizontalRuns.length+' qualifying horizontal sequences. Maximum gap 220 chart cells.</div></section>':'';
   // Prefer the established +1 increasing-gap sequence over a later equal-gap coincidence.
