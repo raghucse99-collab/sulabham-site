@@ -12,17 +12,17 @@
     },
     "milan-day": {
       "name": "Milan Day",
-      "result": "157-38-369",
+      "result": "700-7",
       "source": "https://dpbossss.com/",
       "source_label": "MILAN DAY",
-      "result_changed_at": "2026-12-09T14:06:11+00:00"
+      "result_changed_at": "2026-12-10T09:41:07+00:00"
     },
     "rajdhani-day": {
       "name": "Rajdhani Day",
-      "result": "460-05-267",
+      "result": "140-56-123",
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI DAY",
-      "result_changed_at": "2026-12-09T14:06:11+00:00"
+      "result_changed_at": "2026-12-10T09:41:07+00:00"
     },
     "kalyan": {
       "name": "Kalyan",
@@ -73,7 +73,7 @@
       "result_changed_at": "2026-12-09T15:12:14+00:00"
     }
   },
-  "live_fetched_at": "2026-12-10T08:46:11+00:00",
+  "live_fetched_at": "2026-12-10T09:41:07+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
