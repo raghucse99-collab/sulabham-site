@@ -3053,6 +3053,22 @@ async function runMarkedPairTest(){
   // Otherwise a short accidental equal-gap run (e.g. 41,41,41,41,41) can replace
   // the intended progression (213,214,215,216,217) for the same six anchors.
   runs.sort((a,b)=>b.matched-a.matched||(a.mode===b.mode?0:a.mode==='increasing'?-1:1)||b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos);
+  // Keep every qualifying sequence for review; the first row remains the
+  // primary sequence used by the existing chart highlight and expected-pair panels.
+  const orderedRuns=runs.slice().sort((a,b)=>b.matched-a.matched||
+   (a.mode===b.mode?0:a.mode==='increasing'?-1:1)||
+   b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos);
+  const allSequenceRows=orderedRuns.map((run,index)=>{
+   const anchorsText=run.anchors.map(a=>esc(a.j)).join(' → ');
+   const pairsText=run.slots.map(e=>esc(e.upper)+'+'+esc(e.lower)).join(' → ');
+   const rule=run.mode==='equal'?'Equal gap':'Increasing gap';
+   const gapsText=run.gaps.join(' → ');
+   return '<tr><td>'+(index+1)+'</td><td>'+run.matched+'</td><td>'+rule+'</td><td>'+gapsText+'</td><td>'+anchorsText+'</td><td>'+pairsText+'</td></tr>';
+  }).join('');
+  const allSequencesSection='<section class="marked-howto marked-all-sequences"><h3>All qualifying sequences · orderly comparison</h3>'+
+   '<p class="marked-small-note">Sequences are grouped by anchor count (6, then 5, then 4). Within each group, increasing-gap runs appear before equal-gap runs. Each row shows the full anchor order, matching vertical pairs and every gap. The first qualifying row is the primary sequence used in the chart highlight below.</p>'+
+   '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Anchors</th><th>Rule</th><th>Gap progression</th><th>Anchor Jodis (newest → oldest)</th><th>Vertical pairs (newest → oldest)</th></tr></thead><tbody>'+allSequenceRows+'</tbody></table></div>'+
+   '<div class="marked-note">Total qualifying sequences: <b>'+orderedRuns.length+'</b>. Historical pattern comparison only; it does not predict future results.</div></section>';
   const best=runs[0]||null;
   if(!best){
    const previewAnchors=allAnchors.slice(0,Math.min(6,allAnchors.length));
@@ -3143,7 +3159,7 @@ async function runMarkedPairTest(){
   const status='Found '+best.matched+' running-order anchors and '+best.matched+' vertical pairs';
   $('count').textContent=status+' · '+(best.mode==='equal'?'same gap '+best.gaps[0]:'increasing gaps '+gapText);
   let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   '<section class="marked-howto"><h3>Running-order anchors and matching pairs — one chart</h3>'+
+   allSequencesSection+'<section class="marked-howto"><h3>Primary sequence · chart detail</h3>'+
    '<p class="marked-small-note">Anchors are the latest published Jodis across all weekdays, newest to oldest. They can come from different weekdays and running weeks. Circle = anchor Jodi. Blue box = matching vertical-pair Jodi.</p>'+
    '<div class="marked-run-table-wrap"><table class="marked-run-table marked-anchor-table"><thead><tr><th>#</th><th>Weekday</th><th>Running week</th><th>Anchor Jodi</th><th>Opposite single</th></tr></thead><tbody>'+anchorRows+'</tbody></table></div>'+
    '<h3>Vertical-pair checks</h3><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Pair day</th><th>Pair weeks</th><th>Two Jodis</th><th>Digit sum</th><th>Required</th><th>Gap</th></tr></thead><tbody>'+pairRows+'</tbody></table></div>'+
