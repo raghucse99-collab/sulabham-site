@@ -2739,7 +2739,9 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
   html+='<tr class="week-start"><td class="week-date">'+date+'</td>';
   for(const d of days){
    if(!present.includes(d)){html+='<td class="day-cell"><span class="pending">★</span></td>';continue;}
-   const raw=suspectDays.has(d)?['','','']:[r[d+' Open'],r[d+' Jodi'],r[d+' Close']].map(v=>String(v??'').trim());
+   // Marked Pair Logic must display the same source values it counted.
+   // Do not visually blank a weekday in this diagnostic chart.
+   const raw=(suspectDays.has(d)&&mode!=='pattern')?['','','']:[r[d+' Open'],r[d+' Jodi'],r[d+' Close'].map(v=>String(v??'').trim());
    const incompleteToday=containsToday&&d===todayDay&&raw.some(v=>!v||/^\*+$/.test(v));
    const open=incompleteToday?'★':norm(raw[0]),jodi=incompleteToday?'★':norm(raw[1]),close=incompleteToday?'★':norm(raw[2]);
    if(mode==='jodi'||mode==='pattern'){
@@ -2972,12 +2974,18 @@ async function runMarkedPairTest(){
   const parsed=await Promise.race([fetchData(selected),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Chart request timed out.')),22000))]);
   const chart=parsed?.charts?.[key];
   if(!Array.isArray(chart?.rows)||!chart.rows.length)throw new Error('Selected archive '+key+' returned no chart rows.');
-  const days=['Mon','Tue','Wed','Thu','Fri','Sat'];
+  // Use the exact weekday layout of the selected market's displayed chart.
+  // Milan Night has six columns; all other charts include Sunday.
+  const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
-  const closed=row=>days.every(day=>['***','* * *','★'].includes(String(row[day+' Jodi']??'').trim()));
-  const rows=sortOldestFirst(collapseChartWeeks(chart.rows)).filter(row=>!closed(row));
+  // Match renderWeeklyChart's visibility rule exactly: hide only fully empty/
+  // closed weeks. A week with even one real Open, Jodi or Close value remains
+  // in the sequence, and every star/blank cell inside it still counts.
+  const placeholder=v=>{const x=String(v??'').trim().replace(/\s/g,'');return !x||/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(x);};
+  const hasPublishedValue=row=>days.some(day=>['Open','Jodi','Close'].some(part=>!placeholder(row[day+' '+part])));
+  const rows=sortOldestFirst(collapseChartWeeks(chart.rows)).filter(hasPublishedValue);
   if(rows.length<8)throw new Error('Insufficient chart history.');
-  const cellPos=(ri,di)=>ri*6+di;
+  const cellPos=(ri,di)=>ri*days.length+di;
   // Anchors are the latest published Jodis across ALL six weekdays,
   // in actual chart order. Do not split into Saturday/Friday/etc groups.
   const allAnchors=[];
