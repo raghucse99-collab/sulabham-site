@@ -3024,13 +3024,16 @@ async function runMarkedPairTest(){
     for(const second of secondList){
      if(second.pos>=first.pos)continue;
      const firstGap=first.pos-second.pos;
+     // Hard cap requested: never show a sequence whose cell gap exceeds 220.
+     if(firstGap>220)continue;
      const slots=[first,second],gaps=[firstGap];
      let nextGap=mode==='equal'?firstGap:firstGap+1;
+     if(nextGap>220)continue;
      let pos=second.pos-nextGap;
      let depth=2;
      while(depth<targets.length){
       const e=byPos.get(pos);
-      if(!e||e.sum!==targets[depth])break;
+      if(nextGap>220||!e||e.sum!==targets[depth])break;
       slots.push(e);
       gaps.push(nextGap);
       if(mode==='increasing')nextGap++;
