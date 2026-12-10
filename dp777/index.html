@@ -2741,7 +2741,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
    if(!present.includes(d)){html+='<td class="day-cell"><span class="pending">★</span></td>';continue;}
    // Marked Pair Logic must display the same source values it counted.
    // Do not visually blank a weekday in this diagnostic chart.
-   const raw=(suspectDays.has(d)&&mode!=='pattern')?['','','']:[r[d+' Open'],r[d+' Jodi'],r[d+' Close'].map(v=>String(v??'').trim());
+   const raw=(suspectDays.has(d)&&mode!=='pattern')?['','','']:[r[d+' Open'],r[d+' Jodi'],r[d+' Close']].map(v=>String(v??'').trim());
    const incompleteToday=containsToday&&d===todayDay&&raw.some(v=>!v||/^\*+$/.test(v));
    const open=incompleteToday?'★':norm(raw[0]),jodi=incompleteToday?'★':norm(raw[1]),close=incompleteToday?'★':norm(raw[2]);
    if(mode==='jodi'||mode==='pattern'){
