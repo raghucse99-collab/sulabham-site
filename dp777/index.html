@@ -3109,7 +3109,7 @@ async function runMarkedPairTest(){
   // ADDITIVE ONLY: extend the detected gap sequence by one step and read the
   // vertical pair at that position. Keep the original Marked Pair sequence untouched.
   const lastMatchedPair=best.slots[best.slots.length-1];
-  const nextGapNumber=best.mode==='increasing'?best.gaps[best.gaps.length-1]+1:best.gaps[best.gaps.length-1];
+  const nextGapNumber=best.mode==='increasing'?best.gaps[best.gaps.length-1]-1:best.gaps[best.gaps.length-1]-1;
   const nextPairPos=lastMatchedPair.pos-nextGapNumber;
   const nextPair=byPos.get(nextPairPos)||null;
   const anchorDigit=nextPair?(nextPair.sum+5)%10:null;
