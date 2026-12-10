@@ -3052,6 +3052,63 @@ async function runMarkedPairTest(){
    addRunsFor(anchors,'equal');
    addRunsFor(anchors,'increasing');
   });
+  // ADDITIVE VERTICAL-ANCHOR SEARCH (choice A):
+  // Each Jodi that is a member of any valid vertical pair may act as its OWN
+  // anchor. A cell is included once even if it participates in two adjacent
+  // vertical pairs. The original latest-anchor search above remains unchanged.
+  const verticalAnchorPositions=new Set();
+  events.forEach(e=>{
+   verticalAnchorPositions.add(cellPos(e.upperRi,e.di));
+   verticalAnchorPositions.add(cellPos(e.ri,e.di));
+  });
+  const verticalAnchors=allAnchors.filter(a=>verticalAnchorPositions.has(a.pos));
+  const verticalRuns=[];
+  const addVerticalRunsFor=(anchors,mode)=>{
+   const targets=anchors.map(a=>a.target);
+   const firstList=bySum[targets[0]],secondList=bySum[targets[1]];
+   for(const first of firstList){
+    for(const second of secondList){
+     if(second.pos>=first.pos)continue;
+     const firstGap=first.pos-second.pos;
+     if(firstGap>220)continue;
+     const slots=[first,second],gaps=[firstGap];
+     let nextGap=mode==='equal'?firstGap:firstGap+1;
+     if(nextGap>220)continue;
+     let pos=second.pos-nextGap,depth=2;
+     while(depth<targets.length){
+      const e=byPos.get(pos);
+      if(nextGap>220||!e||e.sum!==targets[depth])break;
+      slots.push(e);gaps.push(nextGap);
+      if(mode==='increasing')nextGap++;
+      pos-=nextGap;depth++;
+     }
+     if(slots.length===targets.length)verticalRuns.push({anchors:anchors.slice(),targets,slots,gaps,mode,matched:slots.length});
+    }
+   }
+  };
+  // Check a rolling set of independent vertical-anchor windows, newest first.
+  // Keep this additive search bounded so the phone page remains responsive.
+  [6,5,4].forEach(n=>{
+   const limit=Math.min(Math.max(0,verticalAnchors.length-n+1),40);
+   for(let start=0;start<limit;start++){
+    const window=verticalAnchors.slice(start,start+n);
+    addVerticalRunsFor(window,'equal');
+    addVerticalRunsFor(window,'increasing');
+   }
+  });
+  verticalRuns.sort((a,b)=>b.matched-a.matched||
+   (a.mode===b.mode?0:a.mode==='increasing'?-1:1)||
+   b.slots[0].pos-a.slots[0].pos);
+  const verticalDisplayed=verticalRuns.slice(0,20);
+  const verticalSequenceRows=verticalDisplayed.map((run,index)=>{
+   const anchorsText=run.anchors.map(a=>esc(a.j)+' ('+esc(a.day)+')').join(' → ');
+   const pairsText=run.slots.map(e=>esc(e.upper)+'+'+esc(e.lower)).join(' → ');
+   return '<tr><td>'+(index+1)+'</td><td>'+run.matched+'</td><td>'+(run.mode==='equal'?'Equal':'Increasing +1')+'</td><td>'+run.gaps.join(' → ')+'</td><td>'+anchorsText+'</td><td>'+pairsText+'</td></tr>';
+  }).join('');
+  const verticalAnchorSection='<section class="marked-howto marked-vertical-anchors"><h3>Vertical-pair Jodis as independent anchors · additional search</h3>'+
+   '<p class="marked-small-note">Each Jodi cell that belongs to a valid vertical pair is treated as a separate anchor. For example, in a vertical pair 00 + 70, 00 and 70 are two independent anchors; each calculates its own opposite single using its last digit + 5. This additional search checks rolling 6-, 5- and 4-anchor windows among vertical-pair member Jodis. The original primary sequence above is not changed.</p>'+
+   '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Anchors</th><th>Gap rule</th><th>Gaps</th><th>Independent anchors (newest → oldest)</th><th>Matched vertical pairs</th></tr></thead><tbody>'+verticalSequenceRows+'</tbody></table></div>'+
+   '<div class="marked-note">Found '+verticalRuns.length+' qualifying additional sequences; showing '+verticalDisplayed.length+'. Maximum gap: 220 chart cells. Historical pattern comparison only, not a prediction.</div></section>';
   // Prefer the established +1 increasing-gap sequence over a later equal-gap coincidence.
   // Otherwise a short accidental equal-gap run (e.g. 41,41,41,41,41) can replace
   // the intended progression (213,214,215,216,217) for the same six anchors.
@@ -3085,7 +3142,7 @@ async function runMarkedPairTest(){
    }).join('');
    const previewSection='<section class="marked-howto marked-expected-section"><h3>Experimental expected pairs · historical frequency</h3><p class="marked-small-note">Based on the latest published rolling anchors from all weekdays. These coloured rows show historical vertical-pair frequencies for their opposite-single target digits.</p><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Target</th><th>Archive matches</th><th>Historical share</th><th>Example vertical pairs</th></tr></thead><tbody>'+previewRows+'</tbody></table></div><div class="marked-note"><b>Not a prediction:</b> Historical share is not the probability of a future result.</div></section>';
    $('count').textContent='No valid 4-anchor or longer series found · experimental frequency shown';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div><section class="marked-howto"><h3>No qualifying series found</h3><p class="marked-small-note">The latest published Jodis from Monday through Saturday are taken together, newest to oldest, even when consecutive anchors come from different weekdays or different running weeks. At least four anchors and four vertical pairs must match in order.</p><p class="marked-small-note">Accepted patterns: one identical gap throughout (for example 5, 5, 5, 5, 5), OR strictly increasing gaps by one each time (1, 2, 3, 4, 5). Mixed patterns are rejected.</p><div class="marked-note">Stars and blanks are never Jodis. They remain in their positions and count toward the gap; they are not skipped. Fully closed weeks are omitted.</div></section>'+previewSection;
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+verticalAnchorSection+'<section class="marked-howto"><h3>No qualifying series found</h3><p class="marked-small-note">The latest published Jodis from Monday through Saturday are taken together, newest to oldest, even when consecutive anchors come from different weekdays or different running weeks. At least four anchors and four vertical pairs must match in order.</p><p class="marked-small-note">Accepted patterns: one identical gap throughout (for example 5, 5, 5, 5, 5), OR strictly increasing gaps by one each time (1, 2, 3, 4, 5). Mixed patterns are rejected.</p><div class="marked-note">Stars and blanks are never Jodis. They remain in their positions and count toward the gap; they are not skipped. Fully closed weeks are omitted.</div></section>'+previewSection;
    return;
   }
   const pairMarks=[];
@@ -3162,7 +3219,7 @@ async function runMarkedPairTest(){
   const status='Found '+best.matched+' running-order anchors and '+best.matched+' vertical pairs';
   $('count').textContent=status+' · '+(best.mode==='equal'?'same gap '+best.gaps[0]:'increasing gaps '+gapText);
   let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
-   allSequencesSection+'<section class="marked-howto"><h3>Primary sequence · chart detail</h3>'+
+   allSequencesSection+verticalAnchorSection+'<section class="marked-howto"><h3>Primary sequence · chart detail</h3>'+
    '<p class="marked-small-note">Anchors are the latest published Jodis across all weekdays, newest to oldest. They can come from different weekdays and running weeks. Circle = anchor Jodi. Blue box = matching vertical-pair Jodi.</p>'+
    '<div class="marked-run-table-wrap"><table class="marked-run-table marked-anchor-table"><thead><tr><th>#</th><th>Weekday</th><th>Running week</th><th>Anchor Jodi</th><th>Opposite single</th></tr></thead><tbody>'+anchorRows+'</tbody></table></div>'+
    '<h3>Vertical-pair checks</h3><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Pair day</th><th>Pair weeks</th><th>Two Jodis</th><th>Digit sum</th><th>Required</th><th>Gap</th></tr></thead><tbody>'+pairRows+'</tbody></table></div>'+
