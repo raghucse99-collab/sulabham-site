@@ -3107,21 +3107,24 @@ async function runMarkedPairTest(){
    best.slots.map((e,i)=>'<tr'+(i===0?' class="marked-latest-expected"':'')+'><td>'+esc(best.anchors[i].j)+'</td><td><b>'+best.targets[i]+'</b></td><td><span class="marked-pair-legend">'+esc(e.upper)+'</span> + <span class="marked-pair-legend">'+esc(e.lower)+'</span></td><td>'+e.total+' → <b>'+e.sum+'</b></td><td>'+(i===0?'Latest target':best.gaps[i-1])+'</td></tr>').join('')+
    '</tbody></table></div><div class="marked-note"><b>Experimental only:</b> This displays the historical Jodi pair matching the latest anchor’s opposite single. It does not guarantee today’s result.</div></section>';
   // ADDITIVE ONLY: extend the detected gap sequence by one step and read the
-  // Jodi at that exact chart-cell position. This leaves all existing matches intact.
+  // vertical pair at that position. Keep the original Marked Pair sequence untouched.
   const lastMatchedPair=best.slots[best.slots.length-1];
   const nextGapNumber=best.mode==='increasing'?best.gaps[best.gaps.length-1]+1:best.gaps[best.gaps.length-1];
-  const nextAnchorPos=lastMatchedPair.pos-nextGapNumber;
-  const nextAnchorRi=Math.floor(nextAnchorPos/days.length);
-  const nextAnchorDi=nextAnchorPos%days.length;
-  const nextAnchorRow=rows[nextAnchorRi];
-  const nextAnchorDay=days[nextAnchorDi];
-  const nextAnchorJodi=String(nextAnchorRow?.[nextAnchorDay+' Jodi']??'').trim();
-  const nextAnchorSection='<section class="marked-howto marked-today-expected"><h3>Today&#39;s experimental close Jodi · next-gap anchor</h3>'+
-   '<p class="marked-small-note">The existing sequence is extended by exactly one gap step. The Jodi is read from that chart position; no original anchor or pair-matching rule is changed.</p>'+
-   '<div class="marked-note"><b>Confirmed gap sequence:</b> '+esc(gapText)+' → <b>'+nextGapNumber+'</b> cells.</div>'+
-   '<div class="marked-note"><b>Next-gap chart position:</b> '+esc(nextAnchorDay)+' · '+esc(nextAnchorRow?.date||'')+' · '+(valid(nextAnchorJodi)?'<span class="marked-anchor-circle legend-circle"><strong>'+esc(nextAnchorJodi)+'</strong></span>':'<b>No published Jodi at this position</b>')+'</div>'+
-   (valid(nextAnchorJodi)?'<div class="marked-watch"><b>Experimental close Jodi candidate from the next-gap anchor:</b> <strong>'+esc(nextAnchorJodi)+'</strong></div>':'')+
-   '<div class="marked-note">This is an archive-position lookup from the next gap in the historical sequence, not a guaranteed result or reliable prediction.</div></section>';
+  const nextPairPos=lastMatchedPair.pos-nextGapNumber;
+  const nextPair=byPos.get(nextPairPos)||null;
+  const anchorDigit=nextPair?(nextPair.sum+5)%10:null;
+  const todayCandidatePairs=nextPair?events.filter(e=>e.sum===anchorDigit).slice(0,12):[];
+  const nextGapPairSection='<section class="marked-howto marked-today-expected"><h3>Today\'s expected Jodi · opposite-anchor calculation</h3>'+
+   '<p class="marked-small-note">Separate experimental calculation from the next step of the detected gap sequence. The original anchor and marked-pair logic above is unchanged.</p>'+
+   '<div class="marked-note"><b>Next-gap supporting vertical Jodis:</b> '+(nextPair?'<span class="marked-pair-legend">'+esc(nextPair.upper)+'</span> + <span class="marked-pair-legend">'+esc(nextPair.lower)+'</span>':'No valid vertical pair at the next-gap position')+'</div>'+
+   (nextPair?'<div class="marked-note"><b>Four-digit addition:</b> '+nextPair.upper[0]+' + '+nextPair.upper[1]+' + '+nextPair.lower[0]+' + '+nextPair.lower[1]+' = <b>'+nextPair.total+'</b> → last digit <b>'+nextPair.sum+'</b> → opposite single <b>'+anchorDigit+'</b>.</div>':'')+
+   '<div class="marked-note"><b>Gap extension:</b> '+esc(gapText)+' → <b>'+nextGapNumber+'</b> cells. Position: '+esc(days[nextPairPos%days.length]||'')+' · '+esc(rows[Math.floor(nextPairPos/days.length)]?.date||'')+'.</div>'+
+   (nextPair?'<div class="marked-watch"><b>Today\'s expected anchor number:</b> <strong>'+anchorDigit+'</strong></div>':'')+
+   (nextPair?'<h3>Historical vertical Jodi pairs to look for · target '+anchorDigit+'</h3><p class="marked-small-note">These are the latest archive pairs whose four digits reduce to the calculated opposite anchor. They are examples to check, not guaranteed upcoming Jodis.</p>'+
+    '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Vertical Jodis</th><th>Digit sum</th><th>Day</th><th>Running week</th></tr></thead><tbody>'+
+    todayCandidatePairs.map(e=>'<tr><td><span class="marked-pair-legend">'+esc(e.upper)+'</span> + <span class="marked-pair-legend">'+esc(e.lower)+'</span></td><td>'+e.total+' → <b>'+e.sum+'</b></td><td>'+esc(e.day)+'</td><td>'+esc(rows[e.upperRi].date||'')+' → '+esc(rows[e.ri].date||'')+'</td></tr>').join('')+
+    '</tbody></table></div>':'')+
+   '<div class="marked-note"><b>Reminder:</b> This is a historical pattern calculation, not a confirmed result or reliable probability.</div></section>';
   const status='Found '+best.matched+' running-order anchors and '+best.matched+' vertical pairs';
   $('count').textContent=status+' · '+(best.mode==='equal'?'same gap '+best.gaps[0]:'increasing gaps '+gapText);
   let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
@@ -3132,7 +3135,7 @@ async function runMarkedPairTest(){
    '<div class="marked-note"><b>Accepted gap rule:</b> '+esc(gapLabel)+'. The full sequence must follow one rule only. Mixed patterns such as 3 → 3 → 4 → 4 are rejected.</div>'+
    '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
-   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+todayExpectedSection+nextAnchorSection+expectedSection;
+   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+todayExpectedSection+nextGapPairSection+expectedSection;
   $('tableArea').innerHTML=html;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
