@@ -12,24 +12,24 @@
     },
     "milan-day": {
       "name": "Milan Day",
-      "result": "700-7",
+      "result": "700-79-117",
       "source": "https://dpbossss.com/",
       "source_label": "MILAN DAY",
-      "result_changed_at": "2026-12-10T09:41:07+00:00"
+      "result_changed_at": "2026-12-10T12:34:00+00:00"
     },
     "rajdhani-day": {
       "name": "Rajdhani Day",
-      "result": "670-3",
+      "result": "670-35-690",
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI DAY",
-      "result_changed_at": "2026-12-10T10:45:35+00:00"
+      "result_changed_at": "2026-12-10T12:34:00+00:00"
     },
     "kalyan": {
       "name": "Kalyan",
-      "result": "340-7",
+      "result": "340-77-179",
       "source": "https://dpbossss.com/",
       "source_label": "KALYAN",
-      "result_changed_at": "2026-12-10T10:45:35+00:00"
+      "result_changed_at": "2026-12-10T12:34:00+00:00"
     },
     "milan-night": {
       "name": "Milan Night",
@@ -74,7 +74,7 @@
       "result_changed_at": "2026-12-09T15:12:14+00:00"
     }
   },
-  "live_fetched_at": "2026-12-10T10:45:35+00:00",
+  "live_fetched_at": "2026-12-10T12:34:00+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
