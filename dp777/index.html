@@ -2992,6 +2992,8 @@ async function runMarkedPairTest(){
   const hasPublishedValue=row=>days.some(day=>['Open','Jodi','Close'].some(part=>!placeholder(row[day+' '+part])));
   const rows=sortOldestFirst(collapseChartWeeks(chart.rows)).filter(hasPublishedValue);
   if(rows.length<8)throw new Error('Insufficient chart history.');
+  // Directional logic only uses the latest 10 visible running weeks.
+  const recentStart=Math.max(0,rows.length-10);
   const cellPos=(ri,di)=>ri*days.length+di;
   // Anchors are the latest published Jodis across ALL six weekdays,
   // in actual chart order. Do not split into Saturday/Friday/etc groups.
@@ -3057,11 +3059,11 @@ async function runMarkedPairTest(){
   // anchor. A cell is included once even if it participates in two adjacent
   // vertical pairs. The original latest-anchor search above remains unchanged.
   const verticalAnchorPositions=new Set();
-  events.forEach(e=>{
+  events.filter(e=>e.ri>=recentStart+1&&e.upperRi>=recentStart).forEach(e=>{
    verticalAnchorPositions.add(cellPos(e.upperRi,e.di));
    verticalAnchorPositions.add(cellPos(e.ri,e.di));
   });
-  const verticalAnchors=allAnchors.filter(a=>verticalAnchorPositions.has(a.pos));
+  const verticalAnchors=allAnchors.filter(a=>a.ri>=recentStart&&verticalAnchorPositions.has(a.pos));
   const verticalRuns=[];
   const addVerticalRunsFor=(anchors,mode)=>{
    const targets=anchors.map(a=>a.target);
@@ -3089,12 +3091,10 @@ async function runMarkedPairTest(){
   // Check a rolling set of independent vertical-anchor windows, newest first.
   // Keep this additive search bounded so the phone page remains responsive.
   [6,5,4].forEach(n=>{
-   const limit=Math.min(Math.max(0,verticalAnchors.length-n+1),40);
-   for(let start=0;start<limit;start++){
-    const window=verticalAnchors.slice(start,start+n);
-    addVerticalRunsFor(window,'equal');
-    addVerticalRunsFor(window,'increasing');
-   }
+   if(verticalAnchors.length<n)return;
+   const window=verticalAnchors.slice(0,n);
+   addVerticalRunsFor(window,'equal');
+   addVerticalRunsFor(window,'increasing');
   });
   verticalRuns.sort((a,b)=>b.matched-a.matched||
    (a.mode===b.mode?0:a.mode==='increasing'?-1:1)||
@@ -3111,7 +3111,7 @@ async function runMarkedPairTest(){
    '<div class="marked-note">Found '+verticalRuns.length+' qualifying additional sequences; showing '+verticalDisplayed.length+'. Maximum gap: 220 chart cells. Historical pattern comparison only, not a prediction.</div></section>';
   // Separate horizontal search: adjacent weekday Jodis in the SAME week.
   const horizontalEvents=[];
-  for(let ri=0;ri<rows.length;ri++){
+  for(let ri=recentStart;ri<rows.length;ri++){
    for(let di=1;di<days.length;di++){
     const left=String(rows[ri][days[di-1]+' Jodi']??'').trim();
     const right=String(rows[ri][days[di]+' Jodi']??'').trim();
@@ -3147,8 +3147,8 @@ async function runMarkedPairTest(){
     }
    };
    [6,5,4].forEach(n=>{
-    const limit=Math.min(Math.max(0,anchors.length-n+1),40);
-    for(let start=0;start<limit;start++){const window=anchors.slice(start,start+n);add(window,'equal');add(window,'increasing');}
+    if(anchors.length<n)return;
+    const window=anchors.slice(0,n);add(window,'equal');add(window,'increasing');
    });
    return found.sort((a,b)=>b.matched-a.matched||(a.mode===b.mode?0:a.mode==='increasing'?-1:1)||b.slots[0].pos-a.slots[0].pos);
   };
@@ -3182,12 +3182,12 @@ async function runMarkedPairTest(){
   // Failed searches are omitted entirely rather than displayed as empty cards.
   const verticalChartSection=verticalRuns.length?
    '<section class="marked-howto"><h3>Vertical anchor logic · separate charts</h3>'+
-   '<p class="marked-small-note">At least 4 independent anchor Jodis. Each anchor is circled; matching vertical-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
+   '<p class="marked-small-note">Only the newest anchor sequence is checked within the latest 10 running weeks. At least 4 independent anchor Jodis. Each anchor is circled; matching vertical-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
    renderDirectionalCards(verticalRuns,'vertical')+
    '<div class="marked-note">Showing '+Math.min(12,verticalRuns.length)+' of '+verticalRuns.length+' qualifying vertical sequences. Maximum gap 220 chart cells.</div></section>':'';
   const horizontalChartSection=horizontalRuns.length?
    '<section class="marked-howto"><h3>Horizontal anchor logic · separate charts</h3>'+
-   '<p class="marked-small-note">At least 4 independent anchor Jodis. Each anchor is circled; matching horizontal-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
+   '<p class="marked-small-note">Only the newest anchor sequence is checked within the latest 10 running weeks. At least 4 independent anchor Jodis. Each anchor is circled; matching horizontal-pair Jodis are highlighted in blue. Each anchor uses its own last digit + 5 opposite-single target.</p>'+
    renderDirectionalCards(horizontalRuns,'horizontal')+
    '<div class="marked-note">Showing '+Math.min(12,horizontalRuns.length)+' of '+horizontalRuns.length+' qualifying horizontal sequences. Maximum gap 220 chart cells.</div></section>':'';
   // Prefer the established +1 increasing-gap sequence over a later equal-gap coincidence.
