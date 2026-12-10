@@ -3106,6 +3106,22 @@ async function runMarkedPairTest(){
    '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Anchor</th><th>Opposite target</th><th>Matched vertical Jodis</th><th>Four-digit sum</th><th>Gap</th></tr></thead><tbody>'+
    best.slots.map((e,i)=>'<tr'+(i===0?' class="marked-latest-expected"':'')+'><td>'+esc(best.anchors[i].j)+'</td><td><b>'+best.targets[i]+'</b></td><td><span class="marked-pair-legend">'+esc(e.upper)+'</span> + <span class="marked-pair-legend">'+esc(e.lower)+'</span></td><td>'+e.total+' → <b>'+e.sum+'</b></td><td>'+(i===0?'Latest target':best.gaps[i-1])+'</td></tr>').join('')+
    '</tbody></table></div><div class="marked-note"><b>Experimental only:</b> This displays the historical Jodi pair matching the latest anchor’s opposite single. It does not guarantee today’s result.</div></section>';
+  // ADDITIVE ONLY: extend the detected gap sequence by one step and read the
+  // Jodi at that exact chart-cell position. This leaves all existing matches intact.
+  const lastMatchedPair=best.slots[best.slots.length-1];
+  const nextGapNumber=best.mode==='increasing'?best.gaps[best.gaps.length-1]+1:best.gaps[best.gaps.length-1];
+  const nextAnchorPos=lastMatchedPair.pos-nextGapNumber;
+  const nextAnchorRi=Math.floor(nextAnchorPos/days.length);
+  const nextAnchorDi=nextAnchorPos%days.length;
+  const nextAnchorRow=rows[nextAnchorRi];
+  const nextAnchorDay=days[nextAnchorDi];
+  const nextAnchorJodi=String(nextAnchorRow?.[nextAnchorDay+' Jodi']??'').trim();
+  const nextAnchorSection='<section class="marked-howto marked-today-expected"><h3>Today&#39;s experimental close Jodi · next-gap anchor</h3>'+
+   '<p class="marked-small-note">The existing sequence is extended by exactly one gap step. The Jodi is read from that chart position; no original anchor or pair-matching rule is changed.</p>'+
+   '<div class="marked-note"><b>Confirmed gap sequence:</b> '+esc(gapText)+' → <b>'+nextGapNumber+'</b> cells.</div>'+
+   '<div class="marked-note"><b>Next-gap chart position:</b> '+esc(nextAnchorDay)+' · '+esc(nextAnchorRow?.date||'')+' · '+(valid(nextAnchorJodi)?'<span class="marked-anchor-circle legend-circle"><strong>'+esc(nextAnchorJodi)+'</strong></span>':'<b>No published Jodi at this position</b>')+'</div>'+
+   (valid(nextAnchorJodi)?'<div class="marked-watch"><b>Experimental close Jodi candidate from the next-gap anchor:</b> <strong>'+esc(nextAnchorJodi)+'</strong></div>':'')+
+   '<div class="marked-note">This is an archive-position lookup from the next gap in the historical sequence, not a guaranteed result or reliable prediction.</div></section>';
   const status='Found '+best.matched+' running-order anchors and '+best.matched+' vertical pairs';
   $('count').textContent=status+' · '+(best.mode==='equal'?'same gap '+best.gaps[0]:'increasing gaps '+gapText);
   let html='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+
@@ -3116,7 +3132,7 @@ async function runMarkedPairTest(){
    '<div class="marked-note"><b>Accepted gap rule:</b> '+esc(gapLabel)+'. The full sequence must follow one rule only. Mixed patterns such as 3 → 3 → 4 → 4 are rejected.</div>'+
    '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
-   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+todayExpectedSection+expectedSection;
+   '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+todayExpectedSection+nextAnchorSection+expectedSection;
   $('tableArea').innerHTML=html;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
