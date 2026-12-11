@@ -3058,13 +3058,19 @@ async function runDirectionalJodiSearch(){
     }
    }
   }
-  found.sort((a,b)=>b.anchors.length-a.anchors.length||a.mode.name.localeCompare(b.mode.name));
+  // Keep the 2-Jodi and 3-Jodi results visible independently. A single
+  // top-40 slice used to let 2-Jodi matches crowd out every 3-Jodi card.
+  // Within each group size, show the newest/nearest active sequences first.
+  const newestFirst=(a,b)=>b.anchors[b.anchors.length-1].r-a.anchors[a.anchors.length-1].r||a.mode.name.localeCompare(b.mode.name);
+  const twoJodiFound=found.filter(x=>x.groupSize===2).sort(newestFirst);
+  const threeJodiFound=found.filter(x=>x.groupSize===3).sort(newestFirst);
+  const displayedSequences=[...twoJodiFound.slice(0,20),...threeJodiFound.slice(0,20)];
   if(!found.length){
    $('count').textContent='No qualifying four-anchor sequence found';
    $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No four-anchor straight sequence with matching two- or three-Jodi groups was found in the latest 20 running weeks. Pana values were not used.</div>';
    return;
   }
-  const cards=found.slice(0,40).map((seq,index)=>{
+  const cards=displayedSequences.map((seq,index)=>{
    const anchorMarks=seq.anchors.map(x=>({row:x.row,day:x.day}));
    const pairMarks=seq.groups.flatMap(g=>g.cells.map(x=>({row:x.row,day:x.day})));
    const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],totalGroups:seq.groups.map(g=>g.cells),markedAnchor:anchorMarks});
@@ -3078,7 +3084,8 @@ async function runDirectionalJodiSearch(){
   $('count').textContent=found.length+' active aligned sequences · latest 20 running weeks';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
    '<div class="chart-hint">Only active patterns are shown: the newest anchor must fall in the present week or the next two week rows. Completed-only patterns are hidden. At least four gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and Total are searched separately. No Pana values are used.</div>'+
-   cards+(found.length>40?'<div class="marked-note">Showing 40 of '+found.length+' qualifying sequences.</div>':'')+
+   '<div class="chart-hint"><b>2-Jodi groups:</b> '+twoJodiFound.length+' found ('+Math.min(20,twoJodiFound.length)+' shown). <b>3-Jodi groups:</b> '+threeJodiFound.length+' found ('+Math.min(20,threeJodiFound.length)+' shown). Both group sizes are listed separately; newest active patterns appear first.</div>'+
+   cards+(found.length>displayedSequences.length?'<div class="marked-note">Showing '+displayedSequences.length+' of '+found.length+' qualifying sequences, balanced across 2-Jodi and 3-Jodi groups.</div>':'')+
    '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
  }catch(e){
   $('count').textContent='Directional Jodi search failed';
