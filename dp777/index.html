@@ -954,7 +954,7 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
  <div class="open-digit-controls"><label for="openDigit">Open digit</label><select id="openDigit" class="field"><option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select><button type="button" id="runOpenDigitSearch" class="primary-btn">Search 10 Jodis</button></div>
  <div id="openDigitSummary" class="open-digit-summary" aria-live="polite">Choose an open digit to view its matching గత నమూనాలు Jodis.</div>
 </div>
-<div class="tabs"><button class="tab active" data-view="jodi">Jodi Chart</button><button class="tab" data-view="panel">Panel Chart</button><button class="tab" data-view="target-linked">Number+n Search</button><button class="tab" data-view="reverse-number">Reverse Number+n</button><button class="tab" data-view="reverse-chain">Reverse Number+n Chain</button><button class="tab" data-view="friday-monday">Friday–Monday Progression</button><button class="tab" data-view="repeat">Repeat Logic</button><button class="tab" data-view="linked">Linked Jodi Logic</button><button class="tab" data-view="monday-00">Monday 00 Search</button><button class="tab" data-view="monday-00-link">Monday 00 → Same / Reverse Next Row</button><button class="tab" data-view="saturday-chain">Saturday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="friday-chain">Friday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="opposite-single-gap">Opposite Single + Same Gap</button><button class="tab" data-view="marked-pair-test">Marked Pair Logic · All Charts</button></div>
+<div class="tabs"><button class="tab active" data-view="jodi">Jodi Chart</button><button class="tab" data-view="panel">Panel Chart</button><button class="tab" data-view="target-linked">Number+n Search</button><button class="tab" data-view="reverse-number">Reverse Number+n</button><button class="tab" data-view="reverse-chain">Reverse Number+n Chain</button><button class="tab" data-view="friday-monday">Friday–Monday Progression</button><button class="tab" data-view="repeat">Repeat Logic</button><button class="tab" data-view="linked">Linked Jodi Logic</button><button class="tab" data-view="monday-00">Monday 00 Search</button><button class="tab" data-view="monday-00-link">Monday 00 → Same / Reverse Next Row</button><button class="tab" data-view="saturday-chain">Saturday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="friday-chain">Friday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="opposite-single-gap">Opposite Single + Same Gap</button><button class="tab" data-view="marked-pair-test">Marked Pair Logic · All Charts</button><button class="tab" data-view="directional-jodi">Directional Jodi Sequence · All Directions</button></div>
 <div class="summary"><span class="pill" id="count">0 records</span><span class="pill" id="targetStats" hidden></span></div>
 <div id="tableArea" class="table-wrap"><div class="empty"><strong>Loading chart records…</strong>Please wait while the latest published data is loaded.</div></div>
 <div id="currentChartLabel" class="current-chart-label" aria-live="polite">Time Bazar</div>
@@ -2758,9 +2758,11 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const referenceHit=mode==='pattern'&&patternMarks?.reference?.some(x=>x.row===r&&x.day===d);
     const markedPairHit=mode==='pattern'&&patternMarks?.markedPair?.some(x=>x.row===r&&x.day===d);
     const markedAnchorHit=mode==='pattern'&&patternMarks?.markedAnchor?.some(x=>x.row===r&&x.day===d);
+    const directionalHit=mode==='pattern'&&patternMarks?.directionalPath?.some(x=>x.row===r&&x.day===d);
+    const directionalPending=mode==='pattern'&&patternMarks?.directionalPending?.some(x=>x.row===r&&x.day===d);
     const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
-    const jodiMarkup=jodi==='★'?'<span class="pending">★</span>':markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
-    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+'">'+jodiMarkup+'</td>';
+    const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
+    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+'">'+jodiMarkup+'</td>';
    }
    else {
     const o=panelParts(open),c=panelParts(close);
@@ -2967,6 +2969,79 @@ async function runMilanNightMarkedPairs(){
  }catch(e){
   $('count').textContent='Milan Night marked-pair scan failed';
   $('tableArea').innerHTML='<div class="empty">Could not check Milan Night pairs: '+esc(e.message||String(e))+'</div>';
+ }
+}
+
+async function runDirectionalJodiSearch(){
+ const market=markets.find(m=>m.id===selected)||markets[0];
+ $('targetStats').hidden=true;
+ $('chartTitle').textContent=(market?.name||'Selected chart')+' · Directional Jodi Sequence';
+ $('chartDesc').textContent='Independent positional paths in each direction, ending at a pending cell in the latest week';
+ $('count').textContent='Checking directional Jodi paths…';
+ $('tableArea').innerHTML='<div class="empty">Scanning the latest 20 running weeks in each direction…</div>';
+ try{
+  const parsed=await fetchData(selected),key=chartKeyFor(selected),raw=parsed?.charts?.[key]?.rows||[];
+  const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const placeholder=v=>{const x=String(v??'').trim().replace(/\s/g,'');return !x||/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(x);};
+  const valid=v=>/^\d{2}$/.test(String(v??'').trim());
+  const rows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>days.some(d=>['Open','Jodi','Close'].some(p=>!placeholder(row[d+' '+p]))));
+  if(!rows.length)throw new Error('No published chart rows are available.');
+  const recent=rows.slice(-20),base=rows.length-recent.length,lastRi=recent.length-1;
+  const pending=[];
+  days.forEach((day,di)=>{if(!valid(recent[lastRi][day+' Jodi']))pending.push({row:recent[lastRi],day,di});});
+  const sequences=[];
+  // Each (week-step, weekday-step) is its own independent direction.
+  // The same displacement must repeat at every step; no mixed directions.
+  for(const endpoint of pending){
+   for(let dr=0;dr<recent.length;dr++){
+    for(let dc=-(days.length-1);dc<=days.length-1;dc++){
+     if(dr===0&&dc<=0)continue;
+     if(dr>0&&dr*days.length+dc<=0)continue;
+     const cells=[];
+     for(let k=1;k<=19;k++){
+      const ri=lastRi-k*dr,di=endpoint.di-k*dc;
+      if(ri<0||ri>=recent.length||di<0||di>=days.length)break;
+      const j=String(recent[ri][days[di]+' Jodi']??'').trim();
+      if(!valid(j))break;
+      cells.push({row:recent[ri],ri,day:days[di],di,j});
+     }
+     if(cells.length<4)continue;
+     const path=cells.slice(0,Math.min(cells.length,8)).reverse();
+     const direction=dr===0?'Horizontal':dc===0?'Vertical':dc>0?'Diagonal down-right':'Diagonal down-left';
+     const keyVec=dr+','+dc;
+     sequences.push({endpoint,dr,dc,keyVec,direction,path});
+    }
+   }
+  }
+  const seen=new Set(),unique=sequences.filter(x=>{const k=x.endpoint.di+'|'+x.keyVec+'|'+x.path.map(p=>p.ri+','+p.di).join(';');if(seen.has(k))return false;seen.add(k);return true;});
+  unique.sort((a,b)=>b.path.length-a.path.length||a.dr-b.dr||Math.abs(a.dc)-Math.abs(b.dc)||a.endpoint.di-b.endpoint.di);
+  if(!unique.length){
+   $('count').textContent='No qualifying current directional sequence';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No direction has at least four consecutive published Jodis leading to a pending Jodi cell in the latest week. No completed historical-only pattern is shown.</div>';
+   return;
+  }
+  const cards=unique.slice(0,30).map((seq,index)=>{
+   const marks=seq.path.map(p=>({row:p.row,day:p.day}));
+   const endpointMark=[{row:seq.endpoint.row,day:seq.endpoint.day}];
+   const chart=renderWeeklyChart(recent,'pattern',{directionalPath:marks,directionalPending:endpointMark});
+   const vector=seq.dr===0?'same week, +'+seq.dc+' weekday(s)':seq.dc===0?'+ '+seq.dr+' week(s), same weekday':'+ '+seq.dr+' week(s), '+(seq.dc>0?'+':'')+seq.dc+' weekday(s)';
+   const values=seq.path.map(p=>esc(p.j)+' ('+esc(p.day)+')').join(' → ');
+   const dates=seq.path.map(p=>esc(p.row.date||'')).join(' → ');
+   return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.direction.toUpperCase())+' SEQUENCE '+(index+1)+' · '+seq.path.length+' Jodis</h3>'+
+    '<p class="marked-small-note"><b>Independent direction:</b> '+esc(vector)+'. This exact positional step repeats without mixing another direction.</p>'+
+    '<p class="marked-small-note"><b>Jodis oldest → newest:</b> '+values+' → <b>pending '+esc(seq.endpoint.day)+' ★</b></p>'+
+    '<p class="marked-small-note"><b>Running weeks:</b> '+dates+' → '+esc(seq.endpoint.row.date||'')+'</p>'+
+    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
+    '<p class="marked-small-note">Blue circles = this direction’s matching Jodis; blue outlined star = the pending cell for the latest week.</p></section>';
+  }).join('');
+  $('count').textContent=unique.length+' qualifying directional paths · latest 20 weeks';
+  $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
+   '<div class="chart-hint">Each path is searched independently: horizontal, vertical, diagonal down-right, diagonal down-left, and other fixed row/weekday steps. Every step in a path uses the same displacement. At least four published Jodis are required, and the path must end at a pending Jodi cell in the latest week. Only the latest 20 running weeks are searched.</div>'+
+   cards+(unique.length>30?'<div class="marked-note">Showing 30 of '+unique.length+' qualifying paths.</div>':'')+
+   '<div class="marked-note">This is positional pattern matching only. It does not calculate a reliable future result or betting probability.</div>';
+ }catch(e){
+  $('count').textContent='Directional Jodi search failed';
+  $('tableArea').innerHTML='<div class="empty">Could not complete the directional scan: '+esc(e.message||String(e))+'</div>';
  }
 }
 
@@ -3460,6 +3535,13 @@ document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
   document.querySelector('.panel').scrollIntoView({behavior:'smooth',block:'start'});
   return;
  }
+ if(view==='directional-jodi'){
+  const openTool=$('openDigitTool');if(openTool)openTool.hidden=true;
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));
+  runDirectionalJodiSearch();
+  document.querySelector('.panel').scrollIntoView({behavior:'smooth',block:'start'});
+  return;
+ }
  if(view==='marked-pair-test'){
   const openTool=$('openDigitTool');if(openTool)openTool.hidden=true;
   document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));
@@ -3601,6 +3683,7 @@ async function load(){
  // Do not let the initial archive request overwrite a search view the user
  // opened while that request was still in flight.
  if(view==='marked-pair-test')runMarkedPairTest();
+ else if(view==='directional-jodi')runDirectionalJodiSearch();
  else if(view==='opposite-single-gap')runOppositeSingleGapSearch();
  else renderChart();
  renderLatestResults();
@@ -3715,5 +3798,14 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 .marked-today-expected .marked-pair-legend{display:inline-block;margin:2px;padding:5px 9px;border:2px solid #2563eb;border-radius:8px;background:#dbeafe;color:#123b83;font-weight:950;font-size:16px}
 .marked-today-expected .marked-latest-expected td{background:#fff1c2!important;font-weight:900}
 @media(max-width:520px){.marked-today-expected .marked-run-table th,.marked-today-expected .marked-run-table td{font-size:10px;padding:6px 3px}}
+</style>
+
+<style id="dp777-directional-jodi-sequence">
+.directional-sequence-card{border:2px solid #2864dc!important;border-radius:14px!important;padding:14px!important;margin:18px 0!important;background:#f8fbff!important}
+.directional-path-circle{display:inline-flex;align-items:center;justify-content:center;min-width:38px;min-height:38px;border:3px solid #2563eb;border-radius:50%;background:#eff6ff;color:#102d66;box-shadow:0 0 0 2px rgba(37,99,235,.12)}
+.directional-path-circle .jodi-line{font-size:inherit}
+.directional-pending-cell{background:#eaf2ff!important;outline:3px solid #2563eb;outline-offset:-4px}
+.directional-pending{display:inline-flex!important;align-items:center;justify-content:center;width:36px;height:36px;border:3px solid #2563eb;border-radius:50%;background:#dbeafe;color:#111827!important;font-size:22px!important}
+@media(max-width:520px){.directional-sequence-card{padding:9px!important}.directional-path-circle{min-width:30px;min-height:30px;border-width:2px}}
 </style>
 </body></html>
