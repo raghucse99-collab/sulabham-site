@@ -3049,7 +3049,7 @@ async function runDirectionalJodiSearch(){
   const cards=found.slice(0,40).map((seq,index)=>{
    const anchorMarks=seq.anchors.map(x=>({row:x.row,day:x.day}));
    const pairMarks=seq.groups.flatMap(g=>g.cells.map(x=>({row:x.row,day:x.day})));
-   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],totalGroups:seq.mode.id==='total'?seq.groups.map(g=>g.cells):[],markedAnchor:anchorMarks});
+   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],totalGroups:seq.groups.map(g=>g.cells),markedAnchor:anchorMarks});
    const details=seq.anchors.map((a,i)=>a.j+' ['+a.day+'] → '+seq.groups[i].cells.map(x=>x.j).join(' + ')+' = '+seq.groups[i].sum+' → '+seq.groups[i].last+' (target '+seq.groups[i].target+')').join('<br>');
    return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.anchorDir.name.toUpperCase())+' ANCHORS · '+seq.groupSize+'-JODI GROUPS</h3>'+
     '<p class="marked-small-note"><b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s)+.</p>'+
