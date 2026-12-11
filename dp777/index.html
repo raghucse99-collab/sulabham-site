@@ -3664,19 +3664,18 @@ async function fetchData(marketId=selected){
  if(chartFetchPromises.has(key))return chartFetchPromises.get(key);
  const request=(async()=>{
   const file=encodeURIComponent(key)+'.json';
-  // Prefer same-origin first, then public mirrors. Keep the mobile-compatible
-  // parallel fallback, but share one request across every caller for this chart.
+  // Prefer the live site's own chart file first; then use public mirrors.
+  // Mobile connections can be slow, so allow each source enough time to respond.
   const sources=[
-   'https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/charts/'+file,
-   'https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/charts/'+file,
    '/dp777/data/charts/'+file,
-   'https://raghucse99-collab.github.io/sulabham-site/dp777/data/charts/'+file
+   'https://raghucse99-collab.github.io/sulabham-site/dp777/data/charts/'+file,
+   'https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/charts/'+file,
+   'https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/charts/'+file
   ];
   const errors=[];
-  // Fetch one source at a time. Parallel mirror requests were competing with
-  // the initial selected-chart request on mobile and could leave the UI waiting.
+  // Fetch one source at a time and share the request across callers for this chart.
   for(const base of sources){
-   const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),5000);
+   const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),20000);
    try{
     const res=await fetch(base+'?v='+Date.now(),{cache:'no-store',signal:controller.signal,mode:'cors'});
     if(!res.ok)throw new Error('HTTP '+res.status+' '+base);
