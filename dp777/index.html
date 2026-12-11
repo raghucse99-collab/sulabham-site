@@ -2976,9 +2976,9 @@ async function runDirectionalJodiSearch(){
  const market=markets.find(m=>m.id===selected)||markets[0];
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Directional Jodi Sequence';
- $('chartDesc').textContent='Independent direct, opposite and total Jodi-pair paths';
- $('count').textContent='Checking five independent rules…';
- $('tableArea').innerHTML='<div class="empty">Scanning the latest 20 running weeks in horizontal, vertical and diagonal directions…</div>';
+ $('chartDesc').textContent='Four or more aligned anchors, each matched to a two- or three-Jodi group';
+ $('count').textContent='Checking aligned anchor and Jodi-group sequences…';
+ $('tableArea').innerHTML='<div class="empty">Scanning the latest 20 running weeks…</div>';
  try{
   const parsed=await fetchData(selected),key=chartKeyFor(selected),raw=parsed?.charts?.[key]?.rows||[];
   const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
@@ -2987,85 +2987,72 @@ async function runDirectionalJodiSearch(){
   const rows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>days.some(d=>['Open','Jodi','Close'].some(p=>!placeholder(row[d+' '+p])))).slice(-20);
   if(!rows.length)throw new Error('No published chart rows are available.');
   const H=rows.length,W=days.length;
-  const cell=(r,c)=>({r,c,row:rows[r],day:days[c],j:String(rows[r][days[c]+' Jodi']??'').trim()});
-  const dirs=[
-   {name:'Horizontal',dr:0,dc:1},
-   {name:'Vertical',dr:1,dc:0},
-   {name:'Diagonal down-right',dr:1,dc:1},
-   {name:'Diagonal down-left',dr:1,dc:-1}
-  ];
+  const at=(r,c)=>r>=0&&r<H&&c>=0&&c<W;
+  const get=(r,c)=>({r,c,row:rows[r],day:days[c],j:String(rows[r][days[c]+' Jodi']??'').trim()});
+  const dirs=[{name:'Horizontal',dr:0,dc:1},{name:'Vertical',dr:1,dc:0},{name:'Diagonal down-right',dr:1,dc:1},{name:'Diagonal down-left',dr:1,dc:-1}];
   const modes=[
-   {id:'open-direct',name:'Direct Open',digit:j=>Number(j[0]),opposite:false},
-   {id:'close-direct',name:'Direct Close',digit:j=>Number(j[1]),opposite:false},
-   {id:'open-opposite',name:'Open Opposite',digit:j=>(Number(j[0])+5)%10,opposite:true},
-   {id:'close-opposite',name:'Close Opposite',digit:j=>(Number(j[1])+5)%10,opposite:true},
-   {id:'total',name:'Total · Original Marked Pair rule',digit:j=>(Number(j[1])+5)%10,opposite:true}
+   {id:'open-direct',name:'Direct Open',target:j=>Number(j[0])},
+   {id:'close-direct',name:'Direct Close',target:j=>Number(j[1])},
+   {id:'open-opposite',name:'Open Opposite',target:j=>(Number(j[0])+5)%10},
+   {id:'close-opposite',name:'Close Opposite',target:j=>(Number(j[1])+5)%10},
+   {id:'total',name:'Total · Original Marked Pair rule',target:j=>(Number(j[1])+5)%10}
   ];
-  const anchors=[];
-  for(let r=0;r<H;r++)for(let c=0;c<W;c++){const x=cell(r,c);if(valid(x.j))anchors.push(x);}
-  const candidates=[];
-  for(const mode of modes){
-   for(const dir of dirs){
-    const matches=[];
-    for(const anchor of anchors){
-     const target=mode.digit(anchor.j);
-     for(let r=0;r<H;r++)for(let c=0;c<W;c++){
-      const r2=r+dir.dr,c2=c+dir.dc;
-      if(r2<0||r2>=H||c2<0||c2>=W)continue;
-      const first=cell(r,c),second=cell(r2,c2);
-      if(!valid(first.j)||!valid(second.j))continue;
-      const total=Number(first.j[0])+Number(first.j[1])+Number(second.j[0])+Number(second.j[1]);
-      if(total%10===target){
-       matches.push({anchor,target,first,second,total,last:total%10,mode,dir});
+  const found=[],seen=new Set();
+  // Anchor sequence and matching groups each follow a fixed straight line.
+  // The matching-group track keeps one constant offset from the anchor track,
+  // so the geometry can cross while neither line changes direction mid-run.
+  for(const mode of modes)for(const anchorDir of dirs)for(const groupDir of dirs)for(const groupSize of [2,3]){
+   for(let ar=0;ar<H;ar++)for(let ac=0;ac<W;ac++){
+    for(let offR=-H+1;offR<H;offR++)for(let offC=-W+1;offC<W;offC++){
+     if(offR===0&&offC===0)continue;
+     const anchors=[],groups=[];let ok=true;
+     for(let k=0;k<4;k++){
+      const rr=ar+k*anchorDir.dr,cc=ac+k*anchorDir.dc;
+      const gr=rr+offR,gc=cc+offC;
+      if(!at(rr,cc)||!at(gr,gc)){ok=false;break;}
+      const anchor=get(rr,cc),group=[];
+      if(!valid(anchor.j)){ok=false;break;}
+      let sum=0;
+      for(let n=0;n<groupSize;n++){
+       const pr=gr+n*groupDir.dr,pc=gc+n*groupDir.dc;
+       if(!at(pr,pc)){ok=false;break;}
+       const item=get(pr,pc);
+       if(!valid(item.j)|| (item.r===anchor.r&&item.c===anchor.c)){ok=false;break;}
+       group.push(item);
+       sum+=Number(item.j[0])+Number(item.j[1]);
       }
+      if(!ok||sum%10!==mode.target(anchor.j)){ok=false;break;}
+      anchors.push(anchor);groups.push({cells:group,sum,last:sum%10,target:mode.target(anchor.j)});
      }
-    }
-    // Build straight, non-mixed runs: matching pair starts must advance by
-    // exactly the same directional vector. Each run retains one anchor/mode.
-    const byStart=new Map();
-    for(const m of matches){
-     const k=m.first.r+','+m.first.c;
-     if(!byStart.has(k))byStart.set(k,[]);
-     byStart.get(k).push(m);
-    }
-    for(const m of matches){
-     const run=[m];
-     for(let step=1;step<Math.min(H,W);step++){
-      const rr=m.first.r+step*dir.dr,cc=m.first.c+step*dir.dc;
-      const next=(byStart.get(rr+','+cc)||[]).find(x=>x.anchor.r===m.anchor.r&&x.anchor.c===m.anchor.c);
-      if(!next)break;
-      run.push(next);
-     }
-     if(run.length>=4){
-      const sig=mode.id+'|'+dir.name+'|'+m.anchor.r+','+m.anchor.c+'|'+run.map(x=>x.first.r+','+x.first.c).join(';');
-      if(!candidates.some(x=>x.sig===sig))candidates.push({sig,mode,dir,anchor:m.anchor,target:m.target,run});
-     }
+     if(!ok)continue;
+     const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC;
+     if(seen.has(sig))continue;seen.add(sig);
+     found.push({mode,anchorDir,groupDir,groupSize,anchors,groups,offR,offC});
     }
    }
   }
-  candidates.sort((a,b)=>b.run.length-a.run.length||a.mode.name.localeCompare(b.mode.name));
-  if(!candidates.length){
-   $('count').textContent='No qualifying four-pair sequence found';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No anchor has four consecutive matching two-Jodi pair totals along one straight direction in the latest 20 running weeks. No Pana values were used.</div>';
+  found.sort((a,b)=>b.anchors.length-a.anchors.length||a.mode.name.localeCompare(b.mode.name));
+  if(!found.length){
+   $('count').textContent='No qualifying four-anchor sequence found';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No four-anchor straight sequence with matching two- or three-Jodi groups was found in the latest 20 running weeks. Pana values were not used.</div>';
    return;
   }
-  const cards=candidates.slice(0,40).map((seq,index)=>{
-   const anchorMark=[{row:seq.anchor.row,day:seq.anchor.day}];
-   const pairMarks=[];
-   seq.run.forEach(x=>{pairMarks.push({row:x.first.row,day:x.first.day},{row:x.second.row,day:x.second.day});});
-   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:pairMarks,markedAnchor:anchorMark});
-   const pairText=seq.run.map(x=>x.first.j+' + '+x.second.j+' = '+x.total+' → '+x.last).join(' · ');
-   return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.dir.name.toUpperCase())+' · SEQUENCE '+(index+1)+'</h3>'+
-    '<p class="marked-small-note"><b>Anchor:</b> '+esc(seq.anchor.j)+' ('+esc(seq.anchor.day)+', '+esc(seq.anchor.row.date||'')+') · <b>Target last digit:</b> '+seq.target+'</p>'+
-    '<p class="marked-small-note"><b>Matching pairs, in line:</b> '+esc(pairText)+'</p>'+
+  const cards=found.slice(0,40).map((seq,index)=>{
+   const anchorMarks=seq.anchors.map(x=>({row:x.row,day:x.day}));
+   const pairMarks=seq.groups.flatMap(g=>g.cells.map(x=>({row:x.row,day:x.day})));
+   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:pairMarks,markedAnchor:anchorMarks});
+   const details=seq.anchors.map((a,i)=>a.j+' ['+a.day+'] → '+seq.groups[i].cells.map(x=>x.j).join(' + ')+' = '+seq.groups[i].sum+' → '+seq.groups[i].last+' (target '+seq.groups[i].target+')').join('<br>');
+   return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.anchorDir.name.toUpperCase())+' ANCHORS · '+seq.groupSize+'-JODI GROUPS</h3>'+
+    '<p class="marked-small-note"><b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s)+.</p>'+
+    '<p class="marked-small-note"><b>Four anchor checks (oldest → newest):</b><br>'+details+'</p>'+
     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
-    '<p class="marked-small-note">Gold circle = anchor. Blue circles = both Jodis in each matching pair. Same mode and same straight direction throughout. Pana is ignored.</p></section>';
+    '<p class="marked-small-note">Gold circles = all four anchors. Blue circles = every Jodi in the matching two- or three-Jodi groups. Both tracks keep fixed directions and one calculation mode.</p></section>';
   }).join('');
-  $('count').textContent=candidates.length+' qualifying sequences · latest 20 running weeks';
+  $('count').textContent=found.length+' qualifying aligned sequences · latest 20 running weeks';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
-   '<div class="chart-hint">Five independent rules: Direct Open, Direct Close, Open Opposite, Close Opposite and Total. Each anchor is checked against adjacent two-digit Jodis in horizontal, vertical and both diagonal directions. A sequence needs at least four consecutive matching pairs along the same line. The latest 20 running weeks are used; Pana is never read.</div>'+
-   cards+(candidates.length>40?'<div class="marked-note">Showing 40 of '+candidates.length+' qualifying sequences.</div>':'')+
-   '<div class="marked-note">Pattern matches are historical calculations, not reliable predictions or betting advice.</div>';
+   '<div class="chart-hint">At least four gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and Total are searched separately. No Pana values are used.</div>'+
+   cards+(found.length>40?'<div class="marked-note">Showing 40 of '+found.length+' qualifying sequences.</div>':'')+
+   '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
  }catch(e){
   $('count').textContent='Directional Jodi search failed';
   $('tableArea').innerHTML='<div class="empty">Could not complete the directional scan: '+esc(e.message||String(e))+'</div>';
