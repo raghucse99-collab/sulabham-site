@@ -50,6 +50,12 @@
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI NIGHT"
     },
+    "main-bazar": {
+      "name": "Main Bazar",
+      "result": "499-2",
+      "source": "https://dpbossss.com/",
+      "source_label": "MAIN BAZAR"
+    },
     "sridevi": {
       "name": "Sridevi",
       "result": "167-43-157",
@@ -65,9 +71,9 @@
       "result_changed_at": "2026-12-11T15:11:35+00:00"
     }
   },
-  "live_fetched_at": "2026-12-11T16:29:58+00:00",
+  "live_fetched_at": "2026-12-11T16:47:09+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "partial",
+  "live_status": "ok",
   "charts": {
     "milan-night": {
       "title": "Milan Night historical records",
