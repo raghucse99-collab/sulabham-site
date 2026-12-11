@@ -2759,9 +2759,10 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const markedPairHit=mode==='pattern'&&patternMarks?.markedPair?.some(x=>x.row===r&&x.day===d);
     const markedAnchorHit=mode==='pattern'&&patternMarks?.markedAnchor?.some(x=>x.row===r&&x.day===d);
     const directionalHit=mode==='pattern'&&patternMarks?.directionalPath?.some(x=>x.row===r&&x.day===d);
+    const totalHit=mode==='pattern'&&patternMarks?.totalPath?.some(x=>x.row===r&&x.day===d);
     const directionalPending=mode==='pattern'&&patternMarks?.directionalPending?.some(x=>x.row===r&&x.day===d);
     const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
-    const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
+    const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':totalHit?'<span class="directional-total-rectangle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
     html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+'">'+jodiMarkup+'</td>';
    }
    else {
@@ -3025,6 +3026,8 @@ async function runDirectionalJodiSearch(){
       anchors.push(anchor);groups.push({cells:group,sum,last:sum%10,target:mode.target(anchor.j)});
      }
      if(!ok)continue;
+     // Hide completed-only patterns. Keep only sequences whose newest anchor is in the present week or either of the next two week rows.
+     if(anchors[anchors.length-1].r < H-3)continue;
      const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC;
      if(seen.has(sig))continue;seen.add(sig);
      found.push({mode,anchorDir,groupDir,groupSize,anchors,groups,offR,offC});
@@ -3040,17 +3043,17 @@ async function runDirectionalJodiSearch(){
   const cards=found.slice(0,40).map((seq,index)=>{
    const anchorMarks=seq.anchors.map(x=>({row:x.row,day:x.day}));
    const pairMarks=seq.groups.flatMap(g=>g.cells.map(x=>({row:x.row,day:x.day})));
-   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:pairMarks,markedAnchor:anchorMarks});
+   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],markedAnchor:anchorMarks});
    const details=seq.anchors.map((a,i)=>a.j+' ['+a.day+'] → '+seq.groups[i].cells.map(x=>x.j).join(' + ')+' = '+seq.groups[i].sum+' → '+seq.groups[i].last+' (target '+seq.groups[i].target+')').join('<br>');
    return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.anchorDir.name.toUpperCase())+' ANCHORS · '+seq.groupSize+'-JODI GROUPS</h3>'+
     '<p class="marked-small-note"><b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s)+.</p>'+
     '<p class="marked-small-note"><b>Four anchor checks (oldest → newest):</b><br>'+details+'</p>'+
     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
-    '<p class="marked-small-note">Gold circles = all four anchors. Blue circles = every Jodi in the matching two- or three-Jodi groups. Both tracks keep fixed directions and one calculation mode.</p></section>';
+    '<p class="marked-small-note">Gold circles = all four anchors. Blue circles = matching Jodis in the four digit modes; blue rectangles = matching Jodis in Total mode. Both tracks keep fixed directions and one calculation mode.</p></section>';
   }).join('');
-  $('count').textContent=found.length+' qualifying aligned sequences · latest 20 running weeks';
+  $('count').textContent=found.length+' active aligned sequences · latest 20 running weeks';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
-   '<div class="chart-hint">At least four gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and Total are searched separately. No Pana values are used.</div>'+
+   '<div class="chart-hint">Only active patterns are shown: the newest anchor must fall in the present week or the next two week rows. Completed-only patterns are hidden. At least four gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and Total are searched separately. No Pana values are used.</div>'+
    cards+(found.length>40?'<div class="marked-note">Showing 40 of '+found.length+' qualifying sequences.</div>':'')+
    '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
  }catch(e){
@@ -3816,6 +3819,8 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 
 <style id="dp777-directional-jodi-sequence">
 .directional-sequence-card{border:2px solid #2864dc!important;border-radius:14px!important;padding:14px!important;margin:18px 0!important;background:#f8fbff!important}
+.directional-total-rectangle{display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:38px;padding:0 3px;border:3px solid #2563eb;border-radius:5px;background:#eff6ff;color:#102d66;box-shadow:0 0 0 2px rgba(37,99,235,.12)}
+.directional-total-rectangle .jodi-line{font-size:inherit}
 .directional-path-circle{display:inline-flex;align-items:center;justify-content:center;min-width:38px;min-height:38px;border:3px solid #2563eb;border-radius:50%;background:#eff6ff;color:#102d66;box-shadow:0 0 0 2px rgba(37,99,235,.12)}
 .directional-path-circle .jodi-line{font-size:inherit}
 .directional-pending-cell{background:#eaf2ff!important;outline:3px solid #2563eb;outline-offset:-4px}
