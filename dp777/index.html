@@ -3045,7 +3045,7 @@ async function runDirectionalJodiSearch(){
         if(!placeholder(item.j)){ok=false;break;}
         pendingGroup.push(item);
        }
-       if(!ok||completed<3||anchor.r<H-3)break;
+       if(!ok||completed<4||anchor.r<H-3)break;
        const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC+'|NEXT:'+rr+','+cc;
        if(!seen.has(sig)){
         seen.add(sig);
@@ -3077,8 +3077,8 @@ async function runDirectionalJodiSearch(){
   const threeJodiFound=found.filter(x=>x.groupSize===3).sort(newestFirst);
   const displayedSequences=[...twoJodiFound.slice(0,20),...threeJodiFound.slice(0,20)];
   if(!found.length){
-   $('count').textContent='No qualifying sequence with at least 3 completed anchors and a next upcoming position found';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No sequence with at least three completed anchors and an unpublished next anchor plus matching two- or three-Jodi groups was found in the latest 20 running weeks. Pana values were not used.</div>';
+   $('count').textContent='No qualifying sequence with at least 4 completed anchors and a next upcoming position found';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No sequence with at least four completed anchors and an unpublished next anchor plus matching two- or three-Jodi groups was found in the latest 20 running weeks. Pana values were not used.</div>';
    return;
   }
   const cards=displayedSequences.map((seq,index)=>{
@@ -3095,7 +3095,7 @@ async function runDirectionalJodiSearch(){
   }).join('');
   $('count').textContent=found.length+' active aligned sequences · latest 20 running weeks';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
-   '<div class="chart-hint">Only active patterns are shown: the newest anchor must fall in the present week or the next two week rows. Completed-only patterns are hidden. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. The next position after the completed run and its matching group must still be unpublished. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and Total are searched separately. No Pana values are used.</div>'+
+   '<div class="chart-hint">Only active patterns are shown: the newest anchor must fall in the present week or the next two week rows. Completed-only patterns are hidden. At least four completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. The next position after the completed run and its matching group must still be unpublished. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and Total are searched separately. No Pana values are used.</div>'+
    '<div class="chart-hint"><b>2-Jodi groups:</b> '+twoJodiFound.length+' found ('+Math.min(20,twoJodiFound.length)+' shown). <b>3-Jodi groups:</b> '+threeJodiFound.length+' found ('+Math.min(20,threeJodiFound.length)+' shown). Both group sizes are listed separately; newest active patterns appear first.</div>'+
    cards+(found.length>displayedSequences.length?'<div class="marked-note">Showing '+displayedSequences.length+' of '+found.length+' qualifying sequences, balanced across 2-Jodi and 3-Jodi groups.</div>':'')+
    '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
