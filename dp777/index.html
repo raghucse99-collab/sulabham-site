@@ -2764,7 +2764,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const totalGroupHorizontal=!!totalGroup&&totalGroup.every(x=>x.row===r);
     const totalGroupVertical=!!totalGroup&&totalGroup.every(x=>x.day===d);
     const dayIndex=d=>days.indexOf(d);
-    const totalGroupClass=totalGroupHorizontal?' total-group-cell total-group-horizontal'+(dayIndex(d)===Math.min(...totalGroup.map(x=>dayIndex(x.day)))?' total-group-left':'')+(dayIndex(d)===Math.max(...totalGroup.map(x=>dayIndex(x.day)))?' total-group-right':''):totalGroupVertical?' total-group-cell total-group-vertical'+(rows.indexOf(r)===Math.min(...totalGroup.map(x=>rows.indexOf(x.row)))?' total-group-top':'')+(rows.indexOf(r)===Math.max(...totalGroup.map(x=>rows.indexOf(x.row)))?' total-group-bottom':''):'';
+    const totalGroupClass=!markedAnchorHit&&totalGroupHorizontal?' total-group-cell total-group-horizontal'+(dayIndex(d)===Math.min(...totalGroup.map(x=>dayIndex(x.day)))?' total-group-left':'')+(dayIndex(d)===Math.max(...totalGroup.map(x=>dayIndex(x.day)))?' total-group-right':''):totalGroupVertical?' total-group-cell total-group-vertical'+(rows.indexOf(r)===Math.min(...totalGroup.map(x=>rows.indexOf(x.row)))?' total-group-top':'')+(rows.indexOf(r)===Math.max(...totalGroup.map(x=>rows.indexOf(x.row)))?' total-group-bottom':''):'';
     const totalHit=mode==='pattern'&&(totalGroupIndex>=0||patternMarks?.totalPath?.some(x=>x.row===r&&x.day===d));
     const directionalPending=mode==='pattern'&&patternMarks?.directionalPending?.some(x=>x.row===r&&x.day===d);
     const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
