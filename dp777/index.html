@@ -2761,7 +2761,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const directionalHit=mode==='pattern'&&patternMarks?.directionalPath?.some(x=>x.row===r&&x.day===d);
     const directionalPending=mode==='pattern'&&patternMarks?.directionalPending?.some(x=>x.row===r&&x.day===d);
     const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
-    const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
+    const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
     html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+'">'+jodiMarkup+'</td>';
    }
    else {
