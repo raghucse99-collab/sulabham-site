@@ -2767,16 +2767,21 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     // summed group. This also handles diagonal pairs/triples, not just rows
     // and columns. Only the actual summed Jodis receive the blue fill.
     const totalGroupMember=totalGroupIndex>=0;
-    const totalGroupEdges=totalGroups.reduce((edges,g)=>{
+    // Choose one matching group for this cell's outline. Do not merge edge
+    // flags from different 2/3-Jodi groups: that made separate boxes join
+    // into one long rectangle across an entire chart row.
+    const outlineGroup=totalGroups.find(g=>{
      const rr=g.map(x=>rows.indexOf(x.row)),cc=g.map(x=>dayIndex(x.day));
-     const minR=Math.min(...rr),maxR=Math.max(...rr),minC=Math.min(...cc),maxC=Math.max(...cc);
-     if(rowIndex<minR||rowIndex>maxR||cellDayIndex<minC||cellDayIndex>maxC)return edges;
-     if(rowIndex===minR)edges.top=true;
-     if(rowIndex===maxR)edges.bottom=true;
-     if(cellDayIndex===minC)edges.left=true;
-     if(cellDayIndex===maxC)edges.right=true;
-     return edges;
-    },{top:false,bottom:false,left:false,right:false});
+     return rowIndex>=Math.min(...rr)&&rowIndex<=Math.max(...rr)&&cellDayIndex>=Math.min(...cc)&&cellDayIndex<=Math.max(...cc);
+    });
+    const outlineRows=outlineGroup?.map(x=>rows.indexOf(x.row))||[];
+    const outlineCols=outlineGroup?.map(x=>dayIndex(x.day))||[];
+    const totalGroupEdges={
+     top:!!outlineGroup&&rowIndex===Math.min(...outlineRows),
+     bottom:!!outlineGroup&&rowIndex===Math.max(...outlineRows),
+     left:!!outlineGroup&&cellDayIndex===Math.min(...outlineCols),
+     right:!!outlineGroup&&cellDayIndex===Math.max(...outlineCols)
+    };
     const totalGroupOutline=totalGroupEdges.top||totalGroupEdges.bottom||totalGroupEdges.left||totalGroupEdges.right;
     const totalGroupClass=totalGroupOutline&&!markedAnchorHit?' total-group-cell'+(totalGroupEdges.top?' total-group-top':'')+(totalGroupEdges.bottom?' total-group-bottom':'')+(totalGroupEdges.left?' total-group-left':'')+(totalGroupEdges.right?' total-group-right':''):'';
     const totalHit=mode==='pattern'&&(totalGroupMember||patternMarks?.totalPath?.some(x=>x.row===r&&x.day===d));
