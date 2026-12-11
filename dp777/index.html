@@ -2766,15 +2766,19 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     // Draw one shared rectangle around the complete bounding area of each
     // summed group. This also handles diagonal pairs/triples, not just rows
     // and columns. Only the actual summed Jodis receive the blue fill.
-    const totalGroupOutline=totalGroups.some(g=>{
+    const totalGroupMember=totalGroupIndex>=0;
+    const totalGroupEdges=totalGroups.reduce((edges,g)=>{
      const rr=g.map(x=>rows.indexOf(x.row)),cc=g.map(x=>dayIndex(x.day));
      const minR=Math.min(...rr),maxR=Math.max(...rr),minC=Math.min(...cc),maxC=Math.max(...cc);
-     return rowIndex>=minR&&rowIndex<=maxR&&cellDayIndex>=minC&&cellDayIndex<=maxC&&
-      (rowIndex===minR||rowIndex===maxR||cellDayIndex===minC||cellDayIndex===maxC);
-    });
-    const totalGroupMember=totalGroupIndex>=0;
-    const groupBounds=totalGroup?{minR:Math.min(...totalGroup.map(x=>rows.indexOf(x.row))),maxR:Math.max(...totalGroup.map(x=>rows.indexOf(x.row))),minC:Math.min(...totalGroup.map(x=>dayIndex(x.day))),maxC:Math.max(...totalGroup.map(x=>dayIndex(x.day)))}:null;
-    const totalGroupClass=totalGroupOutline&&!markedAnchorHit?' total-group-cell'+(groupBounds&&rowIndex===groupBounds.minR?' total-group-top':'')+(groupBounds&&rowIndex===groupBounds.maxR?' total-group-bottom':'')+(groupBounds&&cellDayIndex===groupBounds.minC?' total-group-left':'')+(groupBounds&&cellDayIndex===groupBounds.maxC?' total-group-right':''):'';
+     if(rowIndex<minR||rowIndex>maxR||cellDayIndex<minC||cellDayIndex>maxC)return edges;
+     if(rowIndex===minR)edges.top=true;
+     if(rowIndex===maxR)edges.bottom=true;
+     if(cellDayIndex===minC)edges.left=true;
+     if(cellDayIndex===maxC)edges.right=true;
+     return edges;
+    },{top:false,bottom:false,left:false,right:false});
+    const totalGroupOutline=totalGroupEdges.top||totalGroupEdges.bottom||totalGroupEdges.left||totalGroupEdges.right;
+    const totalGroupClass=totalGroupOutline&&!markedAnchorHit?' total-group-cell'+(totalGroupEdges.top?' total-group-top':'')+(totalGroupEdges.bottom?' total-group-bottom':'')+(totalGroupEdges.left?' total-group-left':'')+(totalGroupEdges.right?' total-group-right':''):'';
     const totalHit=mode==='pattern'&&(totalGroupMember||patternMarks?.totalPath?.some(x=>x.row===r&&x.day===d));
     const directionalPending=mode==='pattern'&&patternMarks?.directionalPending?.some(x=>x.row===r&&x.day===d);
     const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
