@@ -2725,7 +2725,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
  const compactDate=v=>String(v||'').replace(/20(\d{2})/g,'$1').replace(/\s+to\s+/i,'<TO>');
  const panelParts=v=>{v=String(v??'').trim();return /^\d{3}$/.test(v)?v.split(''):v==='★'?['★','★','★']:v.split('');};
  const isRedJodi=v=>/^\d{2}$/.test(String(v))&&(String(v)[0]===String(v)[1]||Math.abs(Number(String(v)[0])-Number(String(v)[1]))===5);
- let html='<table class="weekly-chart'+(days.length===6?' six-day-chart':'')+'"><colgroup><col class="date-col">'+days.map(()=>'<col>').join('')+'</colgroup><thead><tr><th>Date</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr></thead><tbody>';
+ let html='<table class="weekly-chart'+(days.length===6?' six-day-chart':'')+(patternMarks?.totalGroups?.length?' total-groups':'')+'"><colgroup><col class="date-col">'+days.map(()=>'<col>').join('')+'</colgroup><thead><tr><th>Date</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr></thead><tbody>';
  for(const r of rows){
   // Hide a week only when every day is blank or marked with stars.
   // Keep the entire week if even one published number exists.
@@ -2759,11 +2759,17 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const markedPairHit=mode==='pattern'&&patternMarks?.markedPair?.some(x=>x.row===r&&x.day===d);
     const markedAnchorHit=mode==='pattern'&&patternMarks?.markedAnchor?.some(x=>x.row===r&&x.day===d);
     const directionalHit=mode==='pattern'&&patternMarks?.directionalPath?.some(x=>x.row===r&&x.day===d);
-    const totalHit=mode==='pattern'&&patternMarks?.totalPath?.some(x=>x.row===r&&x.day===d);
+    const totalGroup=mode==='pattern'?(patternMarks?.totalGroups||[]).find(g=>g.some(x=>x.row===r&&x.day===d)):null;
+    const totalGroupIndex=totalGroup?totalGroup.findIndex(x=>x.row===r&&x.day===d):-1;
+    const totalGroupHorizontal=!!totalGroup&&totalGroup.every(x=>x.row===r);
+    const totalGroupVertical=!!totalGroup&&totalGroup.every(x=>x.day===d);
+    const dayIndex=d=>days.indexOf(d);
+    const totalGroupClass=totalGroupHorizontal?' total-group-cell total-group-horizontal'+(dayIndex(d)===Math.min(...totalGroup.map(x=>dayIndex(x.day)))?' total-group-left':'')+(dayIndex(d)===Math.max(...totalGroup.map(x=>dayIndex(x.day)))?' total-group-right':''):totalGroupVertical?' total-group-cell total-group-vertical'+(rows.indexOf(r)===Math.min(...totalGroup.map(x=>rows.indexOf(x.row)))?' total-group-top':'')+(rows.indexOf(r)===Math.max(...totalGroup.map(x=>rows.indexOf(x.row)))?' total-group-bottom':''):'';
+    const totalHit=mode==='pattern'&&(totalGroupIndex>=0||patternMarks?.totalPath?.some(x=>x.row===r&&x.day===d));
     const directionalPending=mode==='pattern'&&patternMarks?.directionalPending?.some(x=>x.row===r&&x.day===d);
     const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
-    const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':totalHit?'<span class="directional-total-rectangle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
-    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+'">'+jodiMarkup+'</td>';
+    const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':totalGroupHorizontal||totalGroupVertical?'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>':totalHit?'<span class="directional-total-rectangle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
+    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+totalGroupClass+'">'+jodiMarkup+'</td>';
    }
    else {
     const o=panelParts(open),c=panelParts(close);
@@ -3043,7 +3049,7 @@ async function runDirectionalJodiSearch(){
   const cards=found.slice(0,40).map((seq,index)=>{
    const anchorMarks=seq.anchors.map(x=>({row:x.row,day:x.day}));
    const pairMarks=seq.groups.flatMap(g=>g.cells.map(x=>({row:x.row,day:x.day})));
-   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],markedAnchor:anchorMarks});
+   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],totalGroups:seq.mode.id==='total'?seq.groups.map(g=>g.cells):[],markedAnchor:anchorMarks});
    const details=seq.anchors.map((a,i)=>a.j+' ['+a.day+'] → '+seq.groups[i].cells.map(x=>x.j).join(' + ')+' = '+seq.groups[i].sum+' → '+seq.groups[i].last+' (target '+seq.groups[i].target+')').join('<br>');
    return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.anchorDir.name.toUpperCase())+' ANCHORS · '+seq.groupSize+'-JODI GROUPS</h3>'+
     '<p class="marked-small-note"><b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s)+.</p>'+
@@ -3820,6 +3826,16 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 <style id="dp777-directional-jodi-sequence">
 .directional-sequence-card{border:2px solid #2864dc!important;border-radius:14px!important;padding:14px!important;margin:18px 0!important;background:#f8fbff!important}
 .directional-total-rectangle{display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:38px;padding:0 3px;border:3px solid #2563eb;border-radius:5px;background:#eff6ff;color:#102d66;box-shadow:0 0 0 2px rgba(37,99,235,.12)}
+/* Total groups are enclosed by ONE shared blue outline, not one box per Jodi. */
+.weekly-chart.total-groups{border-spacing:0!important}
+.weekly-chart.total-groups td.total-group-cell{background:#eff6ff!important;border-top:3px solid #2563eb!important;border-bottom:3px solid #2563eb!important;color:#102d66!important;position:relative}
+.weekly-chart.total-groups td.total-group-horizontal{border-left:0!important;border-right:0!important}
+.weekly-chart.total-groups td.total-group-horizontal.total-group-left{border-left:3px solid #2563eb!important;border-radius:6px 0 0 6px}
+.weekly-chart.total-groups td.total-group-horizontal.total-group-right{border-right:3px solid #2563eb!important;border-radius:0 6px 6px 0}
+.weekly-chart.total-groups td.total-group-vertical{border-left:3px solid #2563eb!important;border-right:3px solid #2563eb!important;border-top:0!important;border-bottom:0!important}
+.weekly-chart.total-groups td.total-group-vertical.total-group-top{border-top:3px solid #2563eb!important;border-radius:6px 6px 0 0}
+.weekly-chart.total-groups td.total-group-vertical.total-group-bottom{border-bottom:3px solid #2563eb!important;border-radius:0 0 6px 6px}
+.weekly-chart.total-groups td.total-group-cell .jodi-line{color:#102d66!important;font-size:16px!important}
 .directional-total-rectangle .jodi-line{font-size:inherit}
 .directional-path-circle{display:inline-flex;align-items:center;justify-content:center;min-width:38px;min-height:38px;border:3px solid #2563eb;border-radius:50%;background:#eff6ff;color:#102d66;box-shadow:0 0 0 2px rgba(37,99,235,.12)}
 .directional-path-circle .jodi-line{font-size:inherit}
