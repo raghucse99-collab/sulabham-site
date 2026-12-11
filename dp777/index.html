@@ -3026,7 +3026,15 @@ async function runDirectionalJodiSearch(){
    {id:'addition-close-anchor-open',name:'Addition Close → Anchor Open (first digit)',addition:'close',target:j=>Number(j[0])},
    {id:'addition-close-anchor-close',name:'Addition Close → Anchor Close (last digit)',addition:'close',target:j=>Number(j[1])},
    {id:'addition-total-anchor-open',name:'Addition Total → Anchor Open (first digit)',addition:'total',target:j=>Number(j[0])},
-   {id:'addition-total-anchor-close',name:'Addition Total → Anchor Close (last digit)',addition:'total',target:j=>Number(j[1])}
+   {id:'addition-total-anchor-close',name:'Addition Total → Anchor Close (last digit)',addition:'total',target:j=>Number(j[1])},
+   // Opposite-anchor counterparts: opposite digit is +5 modulo 10
+   // (6↔1, 2↔7), independently checked for anchor open and close.
+   {id:'addition-open-anchor-open-opposite',name:'Addition Open → Anchor Open Opposite',addition:'open',target:j=>(Number(j[0])+5)%10},
+   {id:'addition-open-anchor-close-opposite',name:'Addition Open → Anchor Close Opposite',addition:'open',target:j=>(Number(j[1])+5)%10},
+   {id:'addition-close-anchor-open-opposite',name:'Addition Close → Anchor Open Opposite',addition:'close',target:j=>(Number(j[0])+5)%10},
+   {id:'addition-close-anchor-close-opposite',name:'Addition Close → Anchor Close Opposite',addition:'close',target:j=>(Number(j[1])+5)%10},
+   {id:'addition-total-anchor-open-opposite',name:'Addition Total → Anchor Open Opposite',addition:'total',target:j=>(Number(j[0])+5)%10},
+   {id:'addition-total-anchor-close-opposite',name:'Addition Total → Anchor Close Opposite',addition:'total',target:j=>(Number(j[1])+5)%10}
   ];
   const found=[],seen=new Set();
   // Anchor sequence and matching groups each follow a fixed straight line.
