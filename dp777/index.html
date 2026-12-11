@@ -3094,16 +3094,9 @@ async function runDirectionalJodiSearch(){
       if(sum%10!==mode.target(anchor.j)){ok=false;break;}
       anchors.push(anchor);groups.push({cells:group,sum,last:sum%10,target:mode.target(anchor.j)});completed++;
      }
-     // Keep completed historical tracks visible too. The earlier version
-     // displayed a track only when its next anchor/group was still pending,
-     // which made valid older matches disappear as soon as later results posted.
-     if(completed>=3){
-      const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC+'|HISTORICAL';
-      if(!seen.has(sig)){
-       seen.add(sig);
-       found.push({mode,anchorDir,groupDir,groupSize,anchors:anchors.slice(),groups:groups.slice(),historicalOnly:true,offR,offC});
-      }
-     }
+     // Do not display a completed-only historical track. A sequence is shown
+     // only while its next anchor or matching Jodi group is still pending.
+     // If a published next step fails the rule, the sequence is discarded.
     }
    }
   }
@@ -3127,20 +3120,20 @@ async function runDirectionalJodiSearch(){
    const pendingMarks=(seq.pendingAnchor?[seq.pendingAnchor]:[]).concat(seq.pendingGroup||[]).map(x=>({row:x.row,day:x.day}));
    const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],totalGroups:seq.groups.map(g=>g.cells),markedAnchor:anchorMarks,directionalPending:pendingMarks});
    const completedDetails=seq.anchors.map((a,i)=>a.j+' ['+a.day+'] → '+seq.groups[i].cells.map(x=>x.j).join(' + ')+' = '+seq.groups[i].sum+' → '+seq.groups[i].last+' (target '+seq.groups[i].target+')').join('<br>');
-   const nextDetails=seq.publishedNextAnchor?'<br><b>Next anchor already published:</b> '+seq.publishedNextAnchor.j+' ['+seq.publishedNextAnchor.day+']. Its matching '+seq.groupSize+'-Jodi group is still unpublished.': seq.pendingAnchor?'<br><b>Next position after '+seq.anchors.length+' completed — UPCOMING:</b> '+seq.pendingAnchor.day+' anchor and '+seq.groupSize+' matching Jodi cell(s) are pending.':'<br><b>Historical completed sequence:</b> all '+seq.anchors.length+' anchor-to-Jodi matches are already published.';
+   const nextDetails=seq.publishedNextAnchor?'<br><b>Next anchor already published:</b> '+seq.publishedNextAnchor.j+' ['+seq.publishedNextAnchor.day+']. Its matching '+seq.groupSize+'-Jodi group is still unpublished.': seq.pendingAnchor?'<br><b>Next position after '+seq.anchors.length+' completed — UPCOMING:</b> '+seq.pendingAnchor.day+' anchor and '+seq.groupSize+' matching Jodi cell(s) are pending.':'';
    const details=completedDetails+nextDetails;
    return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.anchorDir.name.toUpperCase())+' ANCHORS · '+seq.groupSize+'-JODI GROUPS</h3>'+
-    '<p class="marked-small-note"><b>Anchor set:</b> '+(seq.anchors.length>=4?'Extended 4+ anchor sequence':'Original 3-anchor sequence')+(seq.historicalOnly?' · Historical':'')+'. <b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s).</p>'+
+    '<p class="marked-small-note"><b>Anchor set:</b> '+(seq.anchors.length>=4?'Extended 4+ anchor sequence':'Original 3-anchor sequence')+(seq.historicalOnly?' · Active':'')+'. <b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s).</p>'+
     '<p class="marked-small-note"><b>Completed checks (oldest → newest):</b><br>'+details+'</p>'+
     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
     '<p class="marked-small-note">Gold circles = all completed anchors. Blue circles/rectangles = their completed matching Jodis. Blue stars = the next pending anchor and matching Jodi positions.</p></section>';
   }).join('');
   $('count').textContent=found.length+' active aligned sequences · latest 20 running weeks';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
-   '<div class="chart-hint">Both historical completed patterns and active patterns are shown. A match is not hidden merely because later results have been published. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and the original Total rule remain unchanged. Additional Addition Open, Addition Close and Addition Total modes keep the anchor Jodi unchanged and apply the selected digit calculation only to the matching Jodi group. Each is separately checked against Anchor Open (first digit) and Anchor Close (last digit). No Pana values are used.</div>'+
+   '<div class="chart-hint">Only live/pending patterns are shown. If the next published step fails the rule, that sequence is hidden. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and the original Total rule remain unchanged. Additional Addition Open, Addition Close and Addition Total modes keep the anchor Jodi unchanged and apply the selected digit calculation only to the matching Jodi group. Each is separately checked against Anchor Open (first digit) and Anchor Close (last digit). No Pana values are used.</div>'+
    '<div class="chart-hint"><b>Historical and active matches:</b> '+found.length+'. <b>Original 3-anchor logic:</b> '+threeOnlyCount+' sequences. <b>Additional 4-or-more-anchor sequences:</b> '+fourPlusCount+'. Both are retained together. <b>2-Jodi groups:</b> '+twoJodiFound.length+' found ('+Math.min(20,twoJodiFound.length)+' shown). <b>3-Jodi groups:</b> '+threeJodiFound.length+' found ('+Math.min(20,threeJodiFound.length)+' shown).</div>'+
    cards+(found.length>displayedSequences.length?'<div class="marked-note">Showing '+displayedSequences.length+' of '+found.length+' qualifying sequences, balanced across 2-Jodi and 3-Jodi groups.</div>':'')+
-   '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
+   '<div class="marked-note">These are number-pattern possibilities, not reliable predictions or betting advice.</div>';
  }catch(e){
   $('count').textContent='Directional Jodi search failed';
   $('tableArea').innerHTML='<div class="empty">Could not complete the directional scan: '+esc(e.message||String(e))+'</div>';
