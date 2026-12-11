@@ -2767,28 +2767,25 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     // summed group. This also handles diagonal pairs/triples, not just rows
     // and columns. Only the actual summed Jodis receive the blue fill.
     const totalGroupMember=totalGroupIndex>=0;
-    // Choose one matching group for this cell's outline. Do not merge edge
-    // flags from different 2/3-Jodi groups: that made separate boxes join
-    // into one long rectangle across an entire chart row.
-    const outlineGroup=totalGroups.find(g=>{
-     const rr=g.map(x=>rows.indexOf(x.row)),cc=g.map(x=>dayIndex(x.day));
-     return rowIndex>=Math.min(...rr)&&rowIndex<=Math.max(...rr)&&cellDayIndex>=Math.min(...cc)&&cellDayIndex<=Math.max(...cc);
+    // Outline only the exact Jodi cells used in each sum. Add a connector
+    // from each member to the next member in that same 2- or 3-Jodi group;
+    // never draw a bounding box around unrelated cells.
+    const totalGroupLinks=new Set();
+    totalGroups.forEach(g=>{
+     for(let i=0;i<g.length-1;i++){
+      const a=g[i],b=g[i+1];
+      if(a.row!==r||a.day!==d)continue;
+      const dr=rows.indexOf(b.row)-rows.indexOf(a.row),dc=dayIndex(b.day)-dayIndex(a.day);
+      const dir=dr===0?(dc>0?'right':'left'):dc===0?(dr>0?'down':'up'):dr>0?(dc>0?'down-right':'down-left'):(dc>0?'up-right':'up-left');
+      totalGroupLinks.add('total-group-link-'+dir);
+     }
     });
-    const outlineRows=outlineGroup?.map(x=>rows.indexOf(x.row))||[];
-    const outlineCols=outlineGroup?.map(x=>dayIndex(x.day))||[];
-    const totalGroupEdges={
-     top:!!outlineGroup&&rowIndex===Math.min(...outlineRows),
-     bottom:!!outlineGroup&&rowIndex===Math.max(...outlineRows),
-     left:!!outlineGroup&&cellDayIndex===Math.min(...outlineCols),
-     right:!!outlineGroup&&cellDayIndex===Math.max(...outlineCols)
-    };
-    const totalGroupOutline=totalGroupEdges.top||totalGroupEdges.bottom||totalGroupEdges.left||totalGroupEdges.right;
-    const totalGroupClass=totalGroupOutline?' total-group-cell'+(totalGroupEdges.top?' total-group-top':'')+(totalGroupEdges.bottom?' total-group-bottom':'')+(totalGroupEdges.left?' total-group-left':'')+(totalGroupEdges.right?' total-group-right':''):'';
+    const totalGroupLinkClass=[...totalGroupLinks].join(' ');
     const totalHit=mode==='pattern'&&(totalGroupMember||patternMarks?.totalPath?.some(x=>x.row===r&&x.day===d));
     const directionalPending=mode==='pattern'&&patternMarks?.directionalPending?.some(x=>x.row===r&&x.day===d);
     const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
     const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':totalGroupMember?'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>':totalHit?'<span class="directional-total-rectangle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
-    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+(totalGroupMember?' total-group-member':'')+totalGroupClass+'">'+jodiMarkup+'</td>';
+    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+(totalGroupMember?' total-group-member':'')+(totalGroupLinkClass?' '+totalGroupLinkClass:'')+'">'+jodiMarkup+'</td>';
    }
    else {
     const o=panelParts(open),c=panelParts(close);
@@ -3051,7 +3048,9 @@ async function runDirectionalJodiSearch(){
       anchors.push(anchor);groups.push({cells:group,sum,last:sum%10,target:mode.target(anchor.j)});
      }
      if(!ok)continue;
-     // Hide completed-only patterns. Keep only sequences whose newest anchor is in the present week or either of the next two week rows.
+     // Apply equally to 2-Jodi and 3-Jodi groups: keep only active sequences
+     // whose newest anchor is in the present week or either of the next two
+     // published week rows, so the next pattern is still approaching.
      if(anchors[anchors.length-1].r < H-3)continue;
      const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC;
      if(seen.has(sig))continue;seen.add(sig);
@@ -3845,15 +3844,19 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 <style id="dp777-directional-jodi-sequence">
 .directional-sequence-card{border:2px solid #2864dc!important;border-radius:14px!important;padding:14px!important;margin:18px 0!important;background:#f8fbff!important}
 .directional-total-rectangle{display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:38px;padding:0 3px;border:3px solid #2563eb;border-radius:5px;background:#eff6ff;color:#102d66;box-shadow:0 0 0 2px rgba(37,99,235,.12)}
-/* Total groups are enclosed by ONE shared blue outline, not one box per Jodi. */
-.weekly-chart.total-groups{border-spacing:0!important}
-.weekly-chart.total-groups td.total-group-cell{background:transparent!important;color:#102d66!important;position:relative}
-.weekly-chart.total-groups td.total-group-cell.total-group-top{border-top:5px solid #2563eb!important}
-.weekly-chart.total-groups td.total-group-cell.total-group-bottom{border-bottom:5px solid #2563eb!important}
-.weekly-chart.total-groups td.total-group-cell.total-group-left{border-left:5px solid #2563eb!important;border-radius:6px 0 0 6px}
-.weekly-chart.total-groups td.total-group-cell.total-group-right{border-right:5px solid #2563eb!important;border-radius:0 6px 6px 0}
-.weekly-chart.total-groups td.total-group-cell.total-group-member{background:#eff6ff!important}
-.weekly-chart.total-groups td.total-group-cell .jodi-line{color:#102d66!important;font-size:16px!important}
+/* Exact-cell zig-zag marking: only summed Jodis are boxed and linked. */
+.weekly-chart.total-groups td.total-group-member{position:relative!important;z-index:2!important;overflow:visible!important;border-radius:10px!important;box-shadow:inset 0 0 0 5px #2563eb!important;background:#eff6ff!important;color:#102d66!important}
+.weekly-chart.total-groups td.total-group-member .jodi-line,.weekly-chart.total-groups td.total-group-member .marked-anchor-circle{position:relative;z-index:3}
+.weekly-chart.total-groups td.total-group-member .jodi-line{color:#102d66!important;font-size:16px!important}
+.weekly-chart.total-groups td.total-group-member[class*="total-group-link-"]::after{content:"";position:absolute;left:50%;top:50%;height:0;border-top:5px solid #2563eb;transform-origin:left center;pointer-events:none;z-index:1;width:100%}
+.weekly-chart.total-groups td.total-group-link-right::after{transform:rotate(0deg)}
+.weekly-chart.total-groups td.total-group-link-left::after{transform:rotate(180deg)}
+.weekly-chart.total-groups td.total-group-link-down::after{transform:rotate(90deg)}
+.weekly-chart.total-groups td.total-group-link-up::after{transform:rotate(270deg)}
+.weekly-chart.total-groups td.total-group-link-down-right::after{width:141%;transform:rotate(45deg)}
+.weekly-chart.total-groups td.total-group-link-down-left::after{width:141%;transform:rotate(135deg)}
+.weekly-chart.total-groups td.total-group-link-up-right::after{width:141%;transform:rotate(315deg)}
+.weekly-chart.total-groups td.total-group-link-up-left::after{width:141%;transform:rotate(225deg)}
 .directional-total-rectangle .jodi-line{font-size:inherit}
 .directional-path-circle{display:inline-flex;align-items:center;justify-content:center;min-width:38px;min-height:38px;border:3px solid #2563eb;border-radius:50%;background:#eff6ff;color:#102d66;box-shadow:0 0 0 2px rgba(37,99,235,.12)}
 .directional-path-circle .jodi-line{font-size:inherit}
