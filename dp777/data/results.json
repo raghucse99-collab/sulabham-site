@@ -31,6 +31,13 @@
       "source_label": "KALYAN",
       "result_changed_at": "2026-12-11T12:36:22+00:00"
     },
+    "milan-night": {
+      "name": "Milan Night",
+      "result": "266-4",
+      "source": "https://dpbossss.com/",
+      "source_label": "MILAN NIGHT",
+      "result_changed_at": "2026-12-11T15:41:32+00:00"
+    },
     "kalyan-night": {
       "name": "Kalyan Night",
       "result": "112-49-360",
@@ -67,9 +74,9 @@
       "result_changed_at": "2026-12-11T15:11:35+00:00"
     }
   },
-  "live_fetched_at": "2026-12-11T15:37:08+00:00",
+  "live_fetched_at": "2026-12-11T15:41:32+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "partial",
+  "live_status": "ok",
   "charts": {
     "sridevi": {
       "title": "Sridevi Night historical records",
