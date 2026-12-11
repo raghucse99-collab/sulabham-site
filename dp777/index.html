@@ -2727,17 +2727,19 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
  const isRedJodi=v=>/^\d{2}$/.test(String(v))&&(String(v)[0]===String(v)[1]||Math.abs(Number(String(v)[0])-Number(String(v)[1]))===5);
  let html='<table class="weekly-chart'+(days.length===6?' six-day-chart':'')+(patternMarks?.totalGroups?.length?' total-groups':'')+'"><colgroup><col class="date-col">'+days.map(()=>'<col>').join('')+'</colgroup><thead><tr><th>Date</th>'+days.map(d=>'<th>'+d.toUpperCase()+'</th>').join('')+'</tr></thead><tbody>';
  for(const r of rows){
-  // Hide a week only when every day is blank or marked with stars.
-  // Keep the entire week if even one published number exists.
-  // Decide using exactly the three values shown in each visible day cell.
-  // Ignore auxiliary Panel/result fields: they can contain stray data even when
-  // the displayed weekly line is entirely unpublished.
+  // Hide a week only when it has neither published results nor marked
+  // pending cells. Directional search uses one virtual blank upcoming week;
+  // retain that row in pattern cards so its future stars are actually visible.
   const hasAnyPublishedNumber=days.some(d=>['Open','Jodi','Close'].some(part=>{
    const value=String(r[d+' '+part]??'').trim();
    const compact=value.replace(/\s/g,'');
    return compact!==''&&!/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(compact);
   }));
-  if(!hasAnyPublishedNumber) continue;
+  const hasMarkedPendingPatternCell=mode==='pattern'&&(
+   patternMarks?.directionalPending?.some(x=>x.row===r)||
+   patternMarks?.markedAnchor?.some(x=>x.row===r)
+  );
+  if(!hasAnyPublishedNumber&&!hasMarkedPendingPatternCell) continue;
   const rawDate=String(r.date||'');
   const date=compactDate(rawDate).split('<TO>').map(esc).join('<span class="date-to">to</span>');
   const dateParts=[...rawDate.matchAll(/(\d{1,2})[-\/](\d{1,2})[-\/](\d{2,4})/g)].map(m=>{let y=Number(m[3]);if(y<100)y+=2000;return new Date(y,Number(m[2])-1,Number(m[1]));});
