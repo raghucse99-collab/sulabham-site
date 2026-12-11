@@ -2783,12 +2783,12 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
      right:!!outlineGroup&&cellDayIndex===Math.max(...outlineCols)
     };
     const totalGroupOutline=totalGroupEdges.top||totalGroupEdges.bottom||totalGroupEdges.left||totalGroupEdges.right;
-    const totalGroupClass=totalGroupOutline&&!markedAnchorHit?' total-group-cell'+(totalGroupEdges.top?' total-group-top':'')+(totalGroupEdges.bottom?' total-group-bottom':'')+(totalGroupEdges.left?' total-group-left':'')+(totalGroupEdges.right?' total-group-right':''):'';
+    const totalGroupClass=totalGroupOutline?' total-group-cell'+(totalGroupEdges.top?' total-group-top':'')+(totalGroupEdges.bottom?' total-group-bottom':'')+(totalGroupEdges.left?' total-group-left':'')+(totalGroupEdges.right?' total-group-right':''):'';
     const totalHit=mode==='pattern'&&(totalGroupMember||patternMarks?.totalPath?.some(x=>x.row===r&&x.day===d));
     const directionalPending=mode==='pattern'&&patternMarks?.directionalPending?.some(x=>x.row===r&&x.day===d);
     const hitClass=markedPairHit?' marked-pair-hit':linkedHit?' pattern-linked-hit':referenceHit?' pattern-reference-hit':mainHit?' pattern-main-hit':'';
     const jodiMarkup=jodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':totalGroupMember?'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>':totalHit?'<span class="directional-total-rectangle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>';
-    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+(totalGroupMember&&!markedAnchorHit?' total-group-member':'')+totalGroupClass+'">'+jodiMarkup+'</td>';
+    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+(totalGroupMember?' total-group-member':'')+totalGroupClass+'">'+jodiMarkup+'</td>';
    }
    else {
     const o=panelParts(open),c=panelParts(close);
