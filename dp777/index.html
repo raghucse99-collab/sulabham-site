@@ -3071,7 +3071,7 @@ async function runDirectionalJodiSearch(){
      if(!pendingGroupOK)continue;
      for(const mode of modes){
       const revAnchors=[],revGroups=[];
-      let completed=0,failed=false;
+      let completed=0;
       // If the next anchor is already published, it is present but its Jodi
       // group is pending. The anchor itself is not counted as a completed pair.
       for(let k=1;k<=H;k++){
@@ -3097,14 +3097,13 @@ async function runDirectionalJodiSearch(){
         else sum+=Number(item.j[0])+Number(item.j[1]);
        }
        if(sum%10!==mode.target(anchor.j)){
-        failed=true;
         break;
        }
        revAnchors.push(anchor);
        revGroups.push({cells:group,sum,last:sum%10,target:mode.target(anchor.j)});
        completed++;
       }
-      if(failed||completed<3)continue;
+      if(completed<3)continue;
       const anchors=revAnchors.reverse(),groups=revGroups.reverse();
       const isPublishedNext=valid(pendingAnchor.j);
       const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC+'|'+pr+','+pc;
