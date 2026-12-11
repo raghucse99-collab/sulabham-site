@@ -3013,14 +3013,13 @@ async function runDirectionalJodiSearch(){
   if(!rows.length)throw new Error('No published chart rows are available.');
   // Search every published week, but keep the rendered chart to the latest
   // 20 weeks plus one virtual upcoming week.
-  const displayRows=rows.slice(-20);
   const latestWeekStart=parseWeekStart(rows[rows.length-1].date);
   if(latestWeekStart){
    const fmtWeekDate=ms=>{const d=new Date(ms);return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();};
    const nextWeekStart=latestWeekStart+7*24*60*60*1000;
    rows.push({date:fmtWeekDate(nextWeekStart)+' to '+fmtWeekDate(nextWeekStart+6*24*60*60*1000)});
   }
-  const H=rows.length,W=days.length;
+  const displayRows=rows.slice(-21);
   const H=rows.length,W=days.length;
   const at=(r,c)=>r>=0&&r<H&&c>=0&&c<W;
   const get=(r,c)=>({r,c,row:rows[r],day:days[c],j:String(rows[r][days[c]+' Jodi']??'').trim()});
