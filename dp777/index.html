@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="dp777-build-version" content="2026-12-10-sliding-anchor-windows-20w"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="dp777-build-version" content="2026-12-11-chronological-to-latest-20w"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101827"><meta name="description" content="DP 777 — colourful live results, గత నమూనాలు charts and the date-wise Milan Day archive from 1992 to 2026.">
 <title>DP 777 — Matka Results &amp; Charts</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%2327105c%22/%3E%3Cpath d=%22M8 43 5 18l15 12L31 6l11 24 17-12-5 25z%22 fill=%22%23facc15%22/%3E%3Ctext x=%2232%22 y=%2255%22 font-size=%2215%22 font-weight=%22900%22 text-anchor=%22middle%22 fill=%22white%22%3E777%3C/text%3E%3C/svg%3E">
@@ -3022,35 +3022,30 @@ async function runMarkedPairTest(){
   events.forEach(e=>bySum[e.sum].push(e));
   const runs=[];
   const addRunsFor=(anchors,mode)=>{
-   const targets=anchors.map(a=>a.target);
-   const firstList=bySum[targets[0]],secondList=bySum[targets[1]];
+   // Read anchor targets oldest-to-newest and follow matching pairs forward.
+   const chronologicalAnchors=anchors.slice().reverse();
+   const targets=chronologicalAnchors.map(a=>a.target);
+   const latestPairPos=events.length?Math.max(...events.map(e=>e.pos)):-1;
+   const firstList=bySum[targets[0]];
    for(const first of firstList){
-    for(const second of secondList){
-     if(second.pos>=first.pos)continue;
-     const firstGap=first.pos-second.pos;
-     // Hard cap requested: never show a sequence whose cell gap exceeds 220.
-     if(firstGap>220)continue;
-     const slots=[first,second],gaps=[firstGap];
-     let nextGap=mode==='equal'?firstGap:firstGap+1;
-     if(nextGap>220)continue;
-     let pos=second.pos-nextGap;
-     let depth=2;
-     while(depth<targets.length){
-      const e=byPos.get(pos);
-      if(nextGap>220||!e||e.sum!==targets[depth])break;
-      slots.push(e);
-      gaps.push(nextGap);
-      if(mode==='increasing')nextGap++;
-      pos-=nextGap;
-      depth++;
-     }
-     if(slots.length===targets.length)runs.push({anchors:anchors.slice(),targets,slots,gaps,mode,matched:slots.length});
+    const slots=[first],gaps=[];
+    let previous=first.pos,step=null,depth=1;
+    for(let pos=first.pos+1;depth<targets.length;pos++){
+     const gap=pos-previous;
+     if(gap>220)break;
+     const e=byPos.get(pos);
+     if(!e)continue;
+     if(mode==='equal'&&step!==null&&gap!==step)continue;
+     if(mode==='increasing'&&step!==null&&gap!==step+1)continue;
+     if(e.sum!==targets[depth])continue;
+     if(step===null)step=gap;
+     slots.push(e);gaps.push(gap);previous=pos;depth++;
+    }
+    if(slots.length===targets.length&&slots[slots.length-1].pos===latestPairPos){
+     runs.push({anchors:chronologicalAnchors,targets,slots,gaps,mode,matched:slots.length});
     }
    }
   };
-  // Test every consecutive 6-, 5- and 4-anchor window inside the latest
-  // 20 running weeks, newest windows first. This avoids missing a valid
-  // current-window pattern merely because the newest four anchors differ.
   [6,5,4].forEach(n=>{
    for(let start=0;start<=allAnchors.length-n;start++){
     const anchors=allAnchors.slice(start,start+n);
@@ -3074,30 +3069,26 @@ async function runMarkedPairTest(){
   recentVerticalEvents.forEach(e=>recentVerticalBySum[e.sum].push(e));
   const verticalRuns=[];
   const addVerticalRunsFor=(anchors,mode)=>{
-   const targets=anchors.map(a=>a.target);
-   const firstList=recentVerticalBySum[targets[0]],secondList=recentVerticalBySum[targets[1]];
-   for(const first of firstList){
-    for(const second of secondList){
-     if(second.pos>=first.pos)continue;
-     const firstGap=first.pos-second.pos;
-     if(firstGap>220)continue;
-     const slots=[first,second],gaps=[firstGap];
-     let nextGap=mode==='equal'?firstGap:firstGap+1;
-     if(nextGap>220)continue;
-     let pos=second.pos-nextGap,depth=2;
-     while(depth<targets.length){
-      const e=recentVerticalByPos.get(pos);
-      if(nextGap>220||!e||e.sum!==targets[depth])break;
-      slots.push(e);gaps.push(nextGap);
-      if(mode==='increasing')nextGap++;
-      pos-=nextGap;depth++;
-     }
-     if(slots.length===targets.length)verticalRuns.push({anchors:anchors.slice(),targets,slots,gaps,mode,matched:slots.length});
+   const chronologicalAnchors=anchors.slice().reverse();
+   const targets=chronologicalAnchors.map(a=>a.target);
+   const latestPairPos=recentVerticalEvents.length?Math.max(...recentVerticalEvents.map(e=>e.pos)):-1;
+   for(const first of recentVerticalBySum[targets[0]]){
+    const slots=[first],gaps=[];
+    let previous=first.pos,step=null,depth=1;
+    for(let pos=first.pos+1;depth<targets.length;pos++){
+     const gap=pos-previous;if(gap>220)break;
+     const e=recentVerticalByPos.get(pos);if(!e)continue;
+     if(mode==='equal'&&step!==null&&gap!==step)continue;
+     if(mode==='increasing'&&step!==null&&gap!==step+1)continue;
+     if(e.sum!==targets[depth])continue;
+     if(step===null)step=gap;
+     slots.push(e);gaps.push(gap);previous=pos;depth++;
+    }
+    if(slots.length===targets.length&&slots[slots.length-1].pos===latestPairPos){
+     verticalRuns.push({anchors:chronologicalAnchors,targets,slots,gaps,mode,matched:slots.length});
     }
    }
   };
-  // Check a rolling set of independent vertical-anchor windows, newest first.
-  // Keep this additive search bounded so the phone page remains responsive.
   [6,5,4].forEach(n=>{
    for(let start=0;start<=verticalAnchors.length-n;start++){
     const window=verticalAnchors.slice(start,start+n);
@@ -3116,7 +3107,7 @@ async function runMarkedPairTest(){
   }).join('');
   const verticalAnchorSection='<section class="marked-howto marked-vertical-anchors"><h3>Vertical-pair Jodis as independent anchors · additional search</h3>'+
    '<p class="marked-small-note">Each Jodi cell that belongs to a valid vertical pair is treated as a separate anchor. For example, in a vertical pair 00 + 70, 00 and 70 are two independent anchors; each calculates its own opposite single using its last digit + 5. This additional search checks rolling 6-, 5- and 4-anchor windows among vertical-pair member Jodis. The original primary sequence above is not changed.</p>'+
-   '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Anchors</th><th>Gap rule</th><th>Gaps</th><th>Independent anchors (newest → oldest)</th><th>Matched vertical pairs</th></tr></thead><tbody>'+verticalSequenceRows+'</tbody></table></div>'+
+   '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Anchors</th><th>Gap rule</th><th>Gaps</th><th>Independent anchors (oldest → newest)</th><th>Matched vertical pairs</th></tr></thead><tbody>'+verticalSequenceRows+'</tbody></table></div>'+
    '<div class="marked-note">Found '+verticalRuns.length+' qualifying additional sequences; showing '+verticalDisplayed.length+'. Maximum gap: 220 chart cells. Historical pattern comparison only, not a prediction.</div></section>';
   // Separate horizontal search: adjacent weekday Jodis in the SAME week.
   const horizontalEvents=[];
@@ -3139,20 +3130,24 @@ async function runMarkedPairTest(){
   horizontalEvents.forEach(e=>horizontalBySum[e.sum].push(e));
   const buildDirectionalRuns=(anchors,bySumMap,byPosition)=>{
    const found=[];
+   const latestPairPos=horizontalEvents.length?Math.max(...horizontalEvents.map(e=>e.pos)):-1;
    const add=(window,mode)=>{
-    const targets=window.map(a=>a.target);
+    const chronologicalAnchors=window.slice().reverse();
+    const targets=chronologicalAnchors.map(a=>a.target);
     for(const first of (bySumMap[targets[0]]||[])){
-     for(const second of (bySumMap[targets[1]]||[])){
-      if(second.pos>=first.pos)continue;
-      const gap=first.pos-second.pos;if(gap>220)continue;
-      const slots=[first,second],gaps=[gap];
-      let next=mode==='equal'?gap:gap+1,pos=second.pos-next,depth=2;
-      while(depth<targets.length&&next<=220){
-       const e=byPosition.get(pos);if(!e||e.sum!==targets[depth])break;
-       slots.push(e);gaps.push(next);if(mode==='increasing')next++;pos-=next;depth++;
-      }
-      if(slots.length===window.length)found.push({anchors:window.slice(),targets,slots,gaps,mode,matched:slots.length});
+     const slots=[first],gaps=[];
+     let previous=first.pos,step=null,depth=1;
+     for(let pos=first.pos+1;depth<targets.length;pos++){
+      const gap=pos-previous;if(gap>220)break;
+      const e=byPosition.get(pos);if(!e)continue;
+      if(mode==='equal'&&step!==null&&gap!==step)continue;
+      if(mode==='increasing'&&step!==null&&gap!==step+1)continue;
+      if(e.sum!==targets[depth])continue;
+      if(step===null)step=gap;
+      slots.push(e);gaps.push(gap);previous=pos;depth++;
      }
+     if(slots.length===targets.length&&slots[slots.length-1].pos===latestPairPos)
+      found.push({anchors:chronologicalAnchors,targets,slots,gaps,mode,matched:slots.length});
     }
    };
    [6,5,4].forEach(n=>{
@@ -3160,7 +3155,7 @@ async function runMarkedPairTest(){
      const window=anchors.slice(start,start+n);add(window,'equal');add(window,'increasing');
     }
    });
-   return found.sort((a,b)=>b.matched-a.matched||(a.mode===b.mode?0:a.mode==='increasing'?-1:1)||b.slots[0].pos-a.slots[0].pos);
+   return found.sort((a,b)=>b.matched-a.matched||(a.mode===b.mode?0:a.mode==='increasing'?-1:1)||b.slots[b.slots.length-1].pos-a.slots[a.slots.length-1].pos);
   };
   const horizontalRuns=buildDirectionalRuns(horizontalAnchors,horizontalBySum,horizontalByPos);
   const renderDirectionalCards=(found,direction)=>{
@@ -3182,7 +3177,7 @@ async function runMarkedPairTest(){
     return '<section class="marked-howto marked-direction-sequence" style="border:2px solid #d7a13a;margin:18px 0;padding:14px;border-radius:14px">'+
      '<h3>'+sequenceLabel+' · '+run.matched+' anchors</h3>'+
      '<p class="marked-small-note"><b>THIS CHART BELONGS TO '+sequenceLabel+'.</b> Opposite-single targets: '+run.targets.join(' → ')+' · '+(run.mode==='equal'?'Equal gaps':'Increasing gaps +1')+' · Gaps: '+run.gaps.join(' → ')+'</p>'+
-     '<p class="marked-small-note">Anchor Jodis (newest → oldest): '+run.anchors.map(a=>esc(a.j)+' ('+esc(a.day)+')').join(' → ')+'</p>'+
+     '<p class="marked-small-note">Anchor Jodis (oldest → newest): '+run.anchors.map(a=>esc(a.j)+' ('+esc(a.day)+')').join(' → ')+'</p>'+
      '<p class="marked-small-note">Matched '+(direction==='vertical'?'vertical':'horizontal')+' pairs: '+pairText+'</p>'+
      '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chartHtml+'</div></div>'+
      '<p class="marked-small-note"><b>Chart marker check:</b> gold circles = exactly the '+run.matched+' anchors listed above; blue highlights = this sequence’s matching '+(direction==='vertical'?'vertical':'horizontal')+' pair cells.</p></section>';
