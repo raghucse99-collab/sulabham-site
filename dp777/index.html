@@ -3021,9 +3021,12 @@ async function runDirectionalJodiSearch(){
    {id:'total',name:'Total · Original Marked Pair rule',target:j=>(Number(j[1])+5)%10},
    // Additional modes: keep the anchor Jodi unchanged and apply the
    // selected digit calculation only to the matching addition Jodis.
-   {id:'addition-open',name:'Addition Open · Original Anchor',addition:'open',target:j=>Number(j[1])},
-   {id:'addition-close',name:'Addition Close · Original Anchor',addition:'close',target:j=>Number(j[1])},
-   {id:'addition-total',name:'Addition Total · Original Anchor',addition:'total',target:j=>Number(j[1])}
+   {id:'addition-open-anchor-open',name:'Addition Open → Anchor Open (first digit)',addition:'open',target:j=>Number(j[0])},
+   {id:'addition-open-anchor-close',name:'Addition Open → Anchor Close (last digit)',addition:'open',target:j=>Number(j[1])},
+   {id:'addition-close-anchor-open',name:'Addition Close → Anchor Open (first digit)',addition:'close',target:j=>Number(j[0])},
+   {id:'addition-close-anchor-close',name:'Addition Close → Anchor Close (last digit)',addition:'close',target:j=>Number(j[1])},
+   {id:'addition-total-anchor-open',name:'Addition Total → Anchor Open (first digit)',addition:'total',target:j=>Number(j[0])},
+   {id:'addition-total-anchor-close',name:'Addition Total → Anchor Close (last digit)',addition:'total',target:j=>Number(j[1])}
   ];
   const found=[],seen=new Set();
   // Anchor sequence and matching groups each follow a fixed straight line.
@@ -3134,7 +3137,7 @@ async function runDirectionalJodiSearch(){
   }).join('');
   $('count').textContent=found.length+' active aligned sequences · latest 20 running weeks';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
-   '<div class="chart-hint">Both historical completed patterns and active patterns are shown. A match is not hidden merely because later results have been published. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and the original Total rule remain unchanged. Additional Addition Open, Addition Close and Addition Total modes keep the anchor Jodi unchanged and apply the selected digit calculation only to the matching Jodi group. No Pana values are used.</div>'+
+   '<div class="chart-hint">Both historical completed patterns and active patterns are shown. A match is not hidden merely because later results have been published. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and the original Total rule remain unchanged. Additional Addition Open, Addition Close and Addition Total modes keep the anchor Jodi unchanged and apply the selected digit calculation only to the matching Jodi group. Each is separately checked against Anchor Open (first digit) and Anchor Close (last digit). No Pana values are used.</div>'+
    '<div class="chart-hint"><b>Historical and active matches:</b> '+found.length+'. <b>Original 3-anchor logic:</b> '+threeOnlyCount+' sequences. <b>Additional 4-or-more-anchor sequences:</b> '+fourPlusCount+'. Both are retained together. <b>2-Jodi groups:</b> '+twoJodiFound.length+' found ('+Math.min(20,twoJodiFound.length)+' shown). <b>3-Jodi groups:</b> '+threeJodiFound.length+' found ('+Math.min(20,threeJodiFound.length)+' shown).</div>'+
    cards+(found.length>displayedSequences.length?'<div class="marked-note">Showing '+displayedSequences.length+' of '+found.length+' qualifying sequences, balanced across 2-Jodi and 3-Jodi groups.</div>':'')+
    '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
