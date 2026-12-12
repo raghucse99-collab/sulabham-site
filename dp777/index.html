@@ -3003,23 +3003,14 @@ async function runDirectionalJodiSearch(){
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Directional Jodi Sequence';
  $('chartDesc').textContent='Previous 3+ anchor logic retained; additional 4+ anchor sequences shown, each followed by its next upcoming position';
  $('count').textContent='Checking aligned anchor and Jodi-group sequences…';
- $('tableArea').innerHTML='<div class="empty">Scanning the full published history…</div>';
+ $('tableArea').innerHTML='<div class="empty">Scanning the latest 20 running weeks…</div>';
  try{
   const parsed=await fetchData(selected),key=chartKeyFor(selected),raw=parsed?.charts?.[key]?.rows||[];
   const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
   const placeholder=v=>{const x=String(v??'').trim().replace(/\s/g,'');return !x||/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(x);};
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
-  const rows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>days.some(d=>valid(row[d+' Jodi'])));
+  const rows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>days.some(d=>valid(row[d+' Jodi']))).slice(-20);
   if(!rows.length)throw new Error('No published chart rows are available.');
-  // Search every published week, but keep the rendered chart to the latest
-  // 20 weeks plus one virtual upcoming week.
-  const latestWeekStart=parseWeekStart(rows[rows.length-1].date);
-  if(latestWeekStart){
-   const fmtWeekDate=ms=>{const d=new Date(ms);return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();};
-   const nextWeekStart=latestWeekStart+7*24*60*60*1000;
-   rows.push({date:fmtWeekDate(nextWeekStart)+' to '+fmtWeekDate(nextWeekStart+6*24*60*60*1000)});
-  }
-  const displayRows=rows.slice(-21);
   const H=rows.length,W=days.length;
   const at=(r,c)=>r>=0&&r<H&&c>=0&&c<W;
   const get=(r,c)=>({r,c,row:rows[r],day:days[c],j:String(rows[r][days[c]+' Jodi']??'').trim()});
@@ -3029,89 +3020,79 @@ async function runDirectionalJodiSearch(){
    {id:'close-direct',name:'Direct Close',target:j=>Number(j[1])},
    {id:'open-opposite',name:'Open Opposite',target:j=>(Number(j[0])+5)%10},
    {id:'close-opposite',name:'Close Opposite',target:j=>(Number(j[1])+5)%10},
-   {id:'total',name:'Total · Original Marked Pair rule',target:j=>(Number(j[1])+5)%10},
-   // Additional modes: keep the anchor Jodi unchanged and apply the
-   // selected digit calculation only to the matching addition Jodis.
-   {id:'addition-open-anchor-open',name:'Addition Open → Anchor Open (first digit)',addition:'open',target:j=>Number(j[0])},
-   {id:'addition-open-anchor-close',name:'Addition Open → Anchor Close (last digit)',addition:'open',target:j=>Number(j[1])},
-   {id:'addition-close-anchor-open',name:'Addition Close → Anchor Open (first digit)',addition:'close',target:j=>Number(j[0])},
-   {id:'addition-close-anchor-close',name:'Addition Close → Anchor Close (last digit)',addition:'close',target:j=>Number(j[1])},
-   {id:'addition-total-anchor-open',name:'Addition Total → Anchor Open (first digit)',addition:'total',target:j=>Number(j[0])},
-   {id:'addition-total-anchor-close',name:'Addition Total → Anchor Close (last digit)',addition:'total',target:j=>Number(j[1])},
-   // Opposite-anchor counterparts: opposite digit is +5 modulo 10
-   // (6↔1, 2↔7), independently checked for anchor open and close.
-   {id:'addition-open-anchor-open-opposite',name:'Addition Open → Anchor Open Opposite',addition:'open',target:j=>(Number(j[0])+5)%10},
-   {id:'addition-open-anchor-close-opposite',name:'Addition Open → Anchor Close Opposite',addition:'open',target:j=>(Number(j[1])+5)%10},
-   {id:'addition-close-anchor-open-opposite',name:'Addition Close → Anchor Open Opposite',addition:'close',target:j=>(Number(j[0])+5)%10},
-   {id:'addition-close-anchor-close-opposite',name:'Addition Close → Anchor Close Opposite',addition:'close',target:j=>(Number(j[1])+5)%10},
-   {id:'addition-total-anchor-open-opposite',name:'Addition Total → Anchor Open Opposite',addition:'total',target:j=>(Number(j[0])+5)%10},
-   {id:'addition-total-anchor-close-opposite',name:'Addition Total → Anchor Close Opposite',addition:'total',target:j=>(Number(j[1])+5)%10}
+   {id:'total',name:'Total · Original Marked Pair rule',target:j=>(Number(j[1])+5)%10}
   ];
   const found=[],seen=new Set();
-  // Search backwards from every possible pending/current anchor position.
-  // This allows older completed anchors anywhere in the archive to contribute,
-  // while every returned sequence must still lead to a pending position in
-  // the latest three chart rows. No historical-only sequences are displayed.
-  const recentStart=Math.max(0,H-3);
-  for(let pr=recentStart;pr<H;pr++)for(let pc=0;pc<W;pc++){
-   const pendingAnchor=get(pr,pc);
-   if(!placeholder(pendingAnchor.j)&&!valid(pendingAnchor.j))continue;
-   for(const anchorDir of dirs)for(const groupDir of dirs)for(const groupSize of [2,3]){
+  // Anchor sequence and matching groups each follow a fixed straight line.
+  // The matching-group track keeps one constant offset from the anchor track,
+  // so the geometry can cross while neither line changes direction mid-run.
+  for(const mode of modes)for(const anchorDir of dirs)for(const groupDir of dirs)for(const groupSize of [2,3]){
+   for(let ar=0;ar<H;ar++)for(let ac=0;ac<W;ac++){
     for(let offR=-H+1;offR<H;offR++)for(let offC=-W+1;offC<W;offC++){
      if(offR===0&&offC===0)continue;
-     const pendingGroup=[];
-     let pendingGroupOK=true;
-     for(let n=0;n<groupSize;n++){
-      const gr=pr+offR+n*groupDir.dr,gc=pc+offC+n*groupDir.dc;
-      if(!at(gr,gc)){pendingGroupOK=false;break;}
-      const item=get(gr,gc);
-      if(!placeholder(item.j)){pendingGroupOK=false;break;}
-      pendingGroup.push(item);
-     }
-     if(!pendingGroupOK)continue;
-     for(const mode of modes){
-      const revAnchors=[],revGroups=[];
-      let completed=0;
-      // If the next anchor is already published, it is present but its Jodi
-      // group is pending. The anchor itself is not counted as a completed pair.
-      for(let k=1;k<=H;k++){
-       const ar=pr-k*anchorDir.dr,ac=pc-k*anchorDir.dc;
-       const gr=ar+offR,gc=ac+offC;
-       if(!at(ar,ac)||!at(gr,gc))break;
-       const anchor=get(ar,ac);
-       if(!valid(anchor.j))break;
-       const group=[];
-       let allPublished=true;
+     const anchors=[],groups=[];let ok=true,completed=0;
+     // Extend each straight-line pattern for as many consecutive completed
+     // anchor/group matches as the chart contains; stop at the first pending cell.
+     for(let k=0;k<H;k++){
+      const rr=ar+k*anchorDir.dr,cc=ac+k*anchorDir.dc;
+      const gr=rr+offR,gc=cc+offC;
+      if(!at(rr,cc)||!at(gr,gc)){ok=false;break;}
+      const anchor=get(rr,cc),group=[];
+      if(placeholder(anchor.j)){
+       const pendingGroup=[];
        for(let n=0;n<groupSize;n++){
-        const rr=gr+n*groupDir.dr,cc=gc+n*groupDir.dc;
-        if(!at(rr,cc)){allPublished=false;break;}
-        const item=get(rr,cc);
-        group.push(item);
-        if(!valid(item.j))allPublished=false;
+        const pr=gr+n*groupDir.dr,pc=gc+n*groupDir.dc;
+        if(!at(pr,pc)){ok=false;break;}
+        const item=get(pr,pc);
+        if(!placeholder(item.j)){ok=false;break;}
+        pendingGroup.push(item);
        }
-       if(!allPublished)break;
-       let sum=0;
-       for(const item of group){
-        if(mode.addition==='open')sum+=Number(item.j[0]);
-        else if(mode.addition==='close')sum+=Number(item.j[1]);
-        else sum+=Number(item.j[0])+Number(item.j[1]);
+       if(!ok||completed<3||anchor.r<H-3)break;
+       const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC+'|NEXT:'+rr+','+cc;
+       if(!seen.has(sig)){
+        seen.add(sig);
+        found.push({mode,anchorDir,groupDir,groupSize,anchors:anchors.slice(),groups:groups.slice(),pendingAnchor:anchor,pendingGroup,offR,offC});
        }
-       if(sum%10!==mode.target(anchor.j)){
-        break;
-       }
-       revAnchors.push(anchor);
-       revGroups.push({cells:group,sum,last:sum%10,target:mode.target(anchor.j)});
-       completed++;
+       break;
       }
-      if(completed<3)continue;
-      const anchors=revAnchors.reverse(),groups=revGroups.reverse();
-      const isPublishedNext=valid(pendingAnchor.j);
-      const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC+'|'+pr+','+pc;
-      if(seen.has(sig))continue;
-      seen.add(sig);
-      found.push({mode,anchorDir,groupDir,groupSize,anchors,groups,
-       ...(isPublishedNext?{publishedNextAnchor:pendingAnchor}:{pendingAnchor}),
-       pendingGroup,offR,offC});
+      if(!valid(anchor.j)){ok=false;break;}
+      let sum=0,allPublished=true,allPending=true;
+      for(let n=0;n<groupSize;n++){
+       const pr=gr+n*groupDir.dr,pc=gc+n*groupDir.dc;
+       if(!at(pr,pc)){ok=false;allPublished=false;allPending=false;break;}
+       const item=get(pr,pc);
+       group.push(item);
+       if(!valid(item.j))allPublished=false;
+       if(!placeholder(item.j))allPending=false;
+      }
+      if(!ok||group.length!==groupSize){ok=false;break;}
+      // A new anchor can be published before its matching Jodi group.
+      // Retain the previous completed run and show this anchor with its
+      // pending group, rather than discarding the whole sequence.
+      if(allPending){
+       if(completed>=3&&anchor.r>=H-3){
+        const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC+'|PUBLISHED-ANCHOR:'+rr+','+cc;
+        if(!seen.has(sig)){
+         seen.add(sig);
+         found.push({mode,anchorDir,groupDir,groupSize,anchors:anchors.slice(),groups:groups.slice(),publishedNextAnchor:anchor,pendingGroup:group,offR,offC});
+        }
+       }
+       break;
+      }
+      if(!allPublished){ok=false;break;}
+      for(const item of group)sum+=Number(item.j[0])+Number(item.j[1]);
+      if(sum%10!==mode.target(anchor.j)){ok=false;break;}
+      anchors.push(anchor);groups.push({cells:group,sum,last:sum%10,target:mode.target(anchor.j)});completed++;
+     }
+     // Keep completed historical tracks visible too. The earlier version
+     // displayed a track only when its next anchor/group was still pending,
+     // which made valid older matches disappear as soon as later results posted.
+     if(completed>=3){
+      const sig=mode.id+'|'+anchorDir.name+'|'+groupDir.name+'|'+groupSize+'|'+anchors.map(x=>x.r+','+x.c).join(';')+'|'+offR+','+offC+'|HISTORICAL';
+      if(!seen.has(sig)){
+       seen.add(sig);
+       found.push({mode,anchorDir,groupDir,groupSize,anchors:anchors.slice(),groups:groups.slice(),historicalOnly:true,offR,offC});
+      }
      }
     }
    }
@@ -3127,29 +3108,29 @@ async function runDirectionalJodiSearch(){
   const threeOnlyCount=found.filter(x=>x.anchors.length===3).length;
   if(!found.length){
    $('count').textContent='No qualifying sequence with at least 3 completed anchors and a next upcoming position found';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No sequence with at least three completed anchors and an unpublished next anchor plus matching two- or three-Jodi groups was found in the latest 20 published weeks plus the next blank upcoming week. Pana values were not used.</div>';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No sequence with at least three completed anchors and an unpublished next anchor plus matching two- or three-Jodi groups was found in the latest 20 running weeks. Pana values were not used.</div>';
    return;
   }
   const cards=displayedSequences.map((seq,index)=>{
    const anchorMarks=[...seq.anchors,...(seq.publishedNextAnchor?[seq.publishedNextAnchor]:[])].map(x=>({row:x.row,day:x.day}));
    const pairMarks=seq.groups.flatMap(g=>g.cells.map(x=>({row:x.row,day:x.day}))); 
    const pendingMarks=(seq.pendingAnchor?[seq.pendingAnchor]:[]).concat(seq.pendingGroup||[]).map(x=>({row:x.row,day:x.day}));
-   const chart=renderWeeklyChart(displayRows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],totalGroups:seq.groups.map(g=>g.cells),markedAnchor:anchorMarks.filter(x=>displayRows.includes(x.row)),directionalPending:pendingMarks.filter(x=>displayRows.includes(x.row))});
+   const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],totalGroups:seq.groups.map(g=>g.cells),markedAnchor:anchorMarks,directionalPending:pendingMarks});
    const completedDetails=seq.anchors.map((a,i)=>a.j+' ['+a.day+'] → '+seq.groups[i].cells.map(x=>x.j).join(' + ')+' = '+seq.groups[i].sum+' → '+seq.groups[i].last+' (target '+seq.groups[i].target+')').join('<br>');
-   const nextDetails=seq.publishedNextAnchor?'<br><b>Next anchor already published:</b> '+seq.publishedNextAnchor.j+' ['+seq.publishedNextAnchor.day+']. Its matching '+seq.groupSize+'-Jodi group is still unpublished.': seq.pendingAnchor?'<br><b>Next position after '+seq.anchors.length+' completed — UPCOMING:</b> '+seq.pendingAnchor.day+' anchor and '+seq.groupSize+' matching Jodi cell(s) are pending.':'';
+   const nextDetails=seq.publishedNextAnchor?'<br><b>Next anchor already published:</b> '+seq.publishedNextAnchor.j+' ['+seq.publishedNextAnchor.day+']. Its matching '+seq.groupSize+'-Jodi group is still unpublished.': seq.pendingAnchor?'<br><b>Next position after '+seq.anchors.length+' completed — UPCOMING:</b> '+seq.pendingAnchor.day+' anchor and '+seq.groupSize+' matching Jodi cell(s) are pending.':'<br><b>Historical completed sequence:</b> all '+seq.anchors.length+' anchor-to-Jodi matches are already published.';
    const details=completedDetails+nextDetails;
    return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.anchorDir.name.toUpperCase())+' ANCHORS · '+seq.groupSize+'-JODI GROUPS</h3>'+
-    '<p class="marked-small-note"><b>Anchor set:</b> '+(seq.anchors.length>=4?'Extended 4+ anchor sequence':'Original 3-anchor sequence')+(seq.historicalOnly?' · Active':'')+'. <b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s).</p>'+
+    '<p class="marked-small-note"><b>Anchor set:</b> '+(seq.anchors.length>=4?'Extended 4+ anchor sequence':'Original 3-anchor sequence')+(seq.historicalOnly?' · Historical':'')+'. <b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s).</p>'+
     '<p class="marked-small-note"><b>Completed checks (oldest → newest):</b><br>'+details+'</p>'+
     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
     '<p class="marked-small-note">Gold circles = all completed anchors. Blue circles/rectangles = their completed matching Jodis. Blue stars = the next pending anchor and matching Jodi positions.</p></section>';
   }).join('');
-  $('count').textContent=found.length+' active aligned sequences · full published history + 1 blank upcoming week';
+  $('count').textContent=found.length+' active aligned sequences · latest 20 running weeks';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
-   '<div class="chart-hint">Only live/pending patterns are shown. If the next published step fails the rule, that sequence is hidden. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and the original Total rule remain unchanged. Additional Addition Open, Addition Close and Addition Total modes keep the anchor Jodi unchanged and apply the selected digit calculation only to the matching Jodi group. Each is separately checked against Anchor Open (first digit) and Anchor Close (last digit). No Pana values are used.</div>'+
+   '<div class="chart-hint">Both historical completed patterns and active patterns are shown. A match is not hidden merely because later results have been published. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and Total are searched separately. No Pana values are used.</div>'+
    '<div class="chart-hint"><b>Historical and active matches:</b> '+found.length+'. <b>Original 3-anchor logic:</b> '+threeOnlyCount+' sequences. <b>Additional 4-or-more-anchor sequences:</b> '+fourPlusCount+'. Both are retained together. <b>2-Jodi groups:</b> '+twoJodiFound.length+' found ('+Math.min(20,twoJodiFound.length)+' shown). <b>3-Jodi groups:</b> '+threeJodiFound.length+' found ('+Math.min(20,threeJodiFound.length)+' shown).</div>'+
    cards+(found.length>displayedSequences.length?'<div class="marked-note">Showing '+displayedSequences.length+' of '+found.length+' qualifying sequences, balanced across 2-Jodi and 3-Jodi groups.</div>':'')+
-   '<div class="marked-note">These are number-pattern possibilities, not reliable predictions or betting advice.</div>';
+   '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
  }catch(e){
   $('count').textContent='Directional Jodi search failed';
   $('tableArea').innerHTML='<div class="empty">Could not complete the directional scan: '+esc(e.message||String(e))+'</div>';
