@@ -1040,10 +1040,20 @@ function marketWindowActive(m,today){
  const toMin=t=>Number(t.slice(0,2))*60+Number(t.slice(3));
  return minutes>=toMin(m.open)&&minutes<=toMin(m.close)+120;
 }
+function marketOperatingDays(m){
+ const fiveDay=new Set(['main-bazar','rajdhani-night','kalyan-night']);
+ const sixDay=new Set(['time-bazar','milan-day','milan-day-archive','rajdhani-day','kalyan','milan-night']);
+ if(fiveDay.has(m.id))return ['Mon','Tue','Wed','Thu','Fri'];
+ if(sixDay.has(m.id))return ['Mon','Tue','Wed','Thu','Fri','Sat'];
+ return ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+}
+function marketOperatesToday(m,today=currentWeekDayKey()){
+ return marketOperatingDays(m).includes(today.day);
+}
 function liveResultFor(m){
- // Only show a feed result when its own publication timestamp is today in
- // India. A fresh feed-fetch timestamp must never make yesterday's result
- // look like today's result. Missing timestamps are treated as unverified.
+ // Never show a result on a market's weekly closed day. On operating days,
+ // accept only a result whose own publication timestamp is today in India.
+ if(!marketOperatesToday(m))return null;
  if(!liveData?.latest_results)return null;
  const item=liveData.latest_results[m.id];
  const value=String(item?.result||'').trim();
@@ -1092,6 +1102,7 @@ function applyLiveResultsToCharts(){
 function resultForCurrentWeek(m){
  // Today's timestamped live feed takes priority, including Open-only and
  // Open+Jodi results; the గత నమూనాలు chart is a fallback only.
+ if(!marketOperatesToday(m))return null;
  const live=liveResultFor(m);
  if(live)return live;
  const key=chartKeyFor(m.id),chart=data.charts?.[key],today=currentWeekDayKey();
@@ -1112,8 +1123,8 @@ function renderLatestResults(){
  if(!target)return;
  const today=currentWeekDayKey();
  const resultMarkup=markets.filter(m=>m.showLive!==false).map(m=>{
-  const noGameSunday=today.day==='Sun'&&!['sridevi','sridevi-night'].includes(m.id),result=resultForCurrentWeek(m);
-  const value=result?formatLatestResult(result):(noGameSunday?'No Game Today':'Not published yet');
+  const noGameToday=!marketOperatesToday(m,today),result=resultForCurrentWeek(m);
+  const value=result?formatLatestResult(result):(noGameToday?'No Game Today':'Not published yet');
   const cls=result?'today-number':'today-number today-wait',timing=m.open&&m.close?m.open+' – '+m.close:'Timing not listed';
   const item=liveData?.latest_results?.[m.id],stamp=result?item?.result_changed_at:null;
   const published=stamp?new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date(stamp))+' IST':'No result published today';
