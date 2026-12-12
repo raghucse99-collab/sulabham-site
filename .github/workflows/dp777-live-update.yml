@@ -11,7 +11,7 @@ on:
       - "dp777/index.html"
   schedule:
     # Run every ten minutes, offset from the busiest top-of-hour window; pushes to this workflow also trigger an immediate refresh.
-    - cron: "3,13,23,33,43,53 * * * *"
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
