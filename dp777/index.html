@@ -3107,6 +3107,28 @@ async function runDirectionalJodiSearch(){
     }
    }
   }
+  // Remove shorter contiguous prefixes/subsequences when the same exact
+  // formula, anchor/group directions, group size and offset already form a
+  // longer continuous sequence. Keep genuinely independent 3-anchor tracks.
+  const isContainedInLonger=(seq,other)=>{
+   if(other===seq||other.anchors.length<=seq.anchors.length||
+      other.mode.id!==seq.mode.id||other.anchorDir.name!==seq.anchorDir.name||
+      other.groupDir.name!==seq.groupDir.name||other.groupSize!==seq.groupSize||
+      other.offR!==seq.offR||other.offC!==seq.offC) return false;
+   const sameCell=(a,b)=>a.r===b.r&&a.c===b.c;
+   for(let start=0;start<=other.anchors.length-seq.anchors.length;start++){
+    let match=true;
+    for(let k=0;k<seq.anchors.length;k++){
+     if(!sameCell(seq.anchors[k],other.anchors[start+k])){match=false;break;}
+     const sg=seq.groups[k]?.cells||[],og=other.groups[start+k]?.cells||[];
+     if(sg.length!==og.length||sg.some((cell,n)=>!sameCell(cell,og[n]))){match=false;break;}
+    }
+    if(match)return true;
+   }
+   return false;
+  };
+  const dedupedFound=found.filter(seq=>!found.some(other=>isContainedInLonger(seq,other)));
+  found.splice(0,found.length,...dedupedFound);
   // Keep the 2-Jodi and 3-Jodi results visible independently. A single
   // top-40 slice used to let 2-Jodi matches crowd out every 3-Jodi card.
   // Within each group size, show the newest/nearest active sequences first.
