@@ -3757,22 +3757,45 @@ async function fetchData(marketId=selected){
  finally{if(chartFetchPromises.get(key)===request)chartFetchPromises.delete(key);}
 }
 async function refreshLiveResults(){
- for(const base of LIVE_DATA_URLS){
-  const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),4000);
+ // Read all mirrors and choose the newest feed. The same-origin Pages copy or
+ // a CDN edge can lag behind GitHub; accepting the first valid JSON may hide
+ // results that are already present in a fresher mirror.
+ const urls=[
+  'https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/latest_results.json',
+  'https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/latest_results.json',
+  '/dp777/data/latest_results.json',
+  'data/latest_results.json'
+ ];
+ const fetchOne=async base=>{
+  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),5000);
   try{
-   const res=await fetch(base+'?v='+Date.now(),{cache:'no-store',signal:controller.signal});
+   const res=await fetch(base+(base.includes('?')?'&':'?')+'v='+Date.now(),{cache:'no-store',signal:controller.signal});
    if(!res.ok)throw new Error('HTTP '+res.status);
    const parsed=await res.json();
    if(!parsed||!parsed.latest_results||typeof parsed.latest_results!=='object')throw new Error('invalid live feed');
-   liveData=parsed;liveData.live_status=parsed.live_status||'ok';
-   // Historical chart archives are loaded separately and cached in memory.
-   // Refresh only the small live-results feed here; do not download every chart
-   // again every 30 seconds or compete with the selected chart's first load.
-   applyLiveResultsToCharts();renderLatestResults();return;
-  }catch(e){/* Try the alternate CDN. */}
-  finally{clearTimeout(timeout);}
+   return parsed;
+  }finally{clearTimeout(timeout);}
+ };
+ const candidates=await Promise.allSettled(urls.map(fetchOne));
+ const valid=candidates.filter(x=>x.status==='fulfilled').map(x=>x.value);
+ if(!valid.length){
+  liveData.live_status='error';renderLatestResults();
+  const status=$('updated');if(status&&!data.updated_at)status.textContent='Live results feed unavailable; గత నమూనాలు data is checked separately.';
+  return;
  }
- liveData.live_status='error';renderLatestResults();const status=$('updated');if(status&&!data.updated_at)status.textContent='Live results feed unavailable; గత నమూనాలు data is checked separately.';
+ const stamp=x=>Date.parse(x.live_fetched_at||x.updated_at||0)||0;
+ valid.sort((a,b)=>stamp(b)-stamp(a));
+ liveData=valid[0];liveData.live_status=liveData.live_status||'ok';
+ // Merge any per-market result that is newer than the selected feed's copy.
+ for(const candidate of valid.slice(1)){
+  for(const [market,item] of Object.entries(candidate.latest_results)){
+   const current=liveData.latest_results[market];
+   if(!current||((Date.parse(item?.result_changed_at||0)||0)>(Date.parse(current?.result_changed_at||0)||0))){
+    liveData.latest_results[market]=item;
+   }
+  }
+ }
+ applyLiveResultsToCharts();renderLatestResults();
 }
 // Render the market navigation immediately; a slow or malformed data feed
 // must never leave the page looking completely blank.
