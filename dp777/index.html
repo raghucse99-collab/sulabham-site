@@ -2832,7 +2832,7 @@ async function runMonday00LinkSearch(){
   // Closed weekdays are removed from the search grid, so they cannot become
   // false anchors, matching Jodis, pending positions, or failed steps.
   const fiveDayMarkets=new Set(['main-bazar','rajdhani-night','kalyan-night']);
-  const sixDayMarkets=new Set(['time-bazar','milan-day','milan-day-archive','rajdhani-day','kalyan']);
+  const sixDayMarkets=new Set(['time-bazar','milan-day','milan-day-archive','rajdhani-day','kalyan','milan-night']);
   const days=fiveDayMarkets.has(selected)
    ? ['Mon','Tue','Wed','Thu','Fri']
    : sixDayMarkets.has(selected)
