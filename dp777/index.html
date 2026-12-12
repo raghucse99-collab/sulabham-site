@@ -2796,7 +2796,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
   }
   html+='</tr>';
  }
- return html+'</tbody></table>';
+ return html+'</tbody></table><div class="chart-market-caption">'+esc((markets.find(m=>m.id===selected)?.name)||selected||'')+'</div>';
 }
 async function openMarketChart(target,chosenView){
  if(!markets.some(m=>m.id===target))return;
