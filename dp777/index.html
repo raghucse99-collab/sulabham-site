@@ -3020,7 +3020,17 @@ async function runDirectionalJodiSearch(){
    {id:'close-direct',name:'Direct Close',target:j=>Number(j[1])},
    {id:'open-opposite',name:'Open Opposite',target:j=>(Number(j[0])+5)%10},
    {id:'close-opposite',name:'Close Opposite',target:j=>(Number(j[1])+5)%10},
-   {id:'total',name:'Total · Original Marked Pair rule',target:j=>(Number(j[1])+5)%10}
+   {id:'total',name:'Total · Original Marked Pair rule',target:j=>(Number(j[1])+5)%10},
+   ...[
+    {id:'addition-open',name:'Addition Open',value:g=>g.reduce((n,x)=>n+Number(x.j[0]),0)},
+    {id:'addition-close',name:'Addition Close',value:g=>g.reduce((n,x)=>n+Number(x.j[1]),0)},
+    {id:'addition-total',name:'Addition Total',value:g=>g.reduce((n,x)=>n+Number(x.j[0])+Number(x.j[1]),0)}
+   ].flatMap(a=>[
+    {...a,id:a.id+'-anchor-open',name:a.name+' → Anchor Open',target:j=>Number(j[0])},
+    {...a,id:a.id+'-anchor-close',name:a.name+' → Anchor Close',target:j=>Number(j[1])},
+    {...a,id:a.id+'-open-opposite',name:a.name+' → Anchor Open Opposite',target:j=>(Number(j[0])+5)%10},
+    {...a,id:a.id+'-close-opposite',name:a.name+' → Anchor Close Opposite',target:j=>(Number(j[1])+5)%10}
+   ])
   ];
   const found=[],seen=new Set();
   // Anchor sequence and matching groups each follow a fixed straight line.
@@ -3080,7 +3090,7 @@ async function runDirectionalJodiSearch(){
        break;
       }
       if(!allPublished){ok=false;break;}
-      for(const item of group)sum+=Number(item.j[0])+Number(item.j[1]);
+      sum=mode.value?mode.value(group):group.reduce((n,item)=>n+Number(item.j[0])+Number(item.j[1]),0);
       if(sum%10!==mode.target(anchor.j)){ok=false;break;}
       anchors.push(anchor);groups.push({cells:group,sum,last:sum%10,target:mode.target(anchor.j)});completed++;
      }
@@ -3127,7 +3137,7 @@ async function runDirectionalJodiSearch(){
   }).join('');
   $('count').textContent=found.length+' active aligned sequences · latest 20 running weeks';
   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div>'+
-   '<div class="chart-hint">Both historical completed patterns and active patterns are shown. A match is not hidden merely because later results have been published. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and Total are searched separately. No Pana values are used.</div>'+
+   '<div class="chart-hint">Both historical completed patterns and active patterns are shown. A match is not hidden merely because later results have been published. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and the original Total rule are searched separately. Addition Open, Addition Close and Addition Total are each checked separately against Anchor Open, Anchor Close, Anchor Open Opposite and Anchor Close Opposite. Opposite = +5 modulo 10. No Pana values are used.</div>'+
    '<div class="chart-hint"><b>Historical and active matches:</b> '+found.length+'. <b>Original 3-anchor logic:</b> '+threeOnlyCount+' sequences. <b>Additional 4-or-more-anchor sequences:</b> '+fourPlusCount+'. Both are retained together. <b>2-Jodi groups:</b> '+twoJodiFound.length+' found ('+Math.min(20,twoJodiFound.length)+' shown). <b>3-Jodi groups:</b> '+threeJodiFound.length+' found ('+Math.min(20,threeJodiFound.length)+' shown).</div>'+
    cards+(found.length>displayedSequences.length?'<div class="marked-note">Showing '+displayedSequences.length+' of '+found.length+' qualifying sequences, balanced across 2-Jodi and 3-Jodi groups.</div>':'')+
    '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
