@@ -40,21 +40,24 @@
     },
     "kalyan-night": {
       "name": "Kalyan Night",
-      "result": "389-0",
+      "result": "389-01-236",
       "source": "https://dpbossss.com/",
-      "source_label": "KALYAN NIGHT"
+      "source_label": "KALYAN NIGHT",
+      "result_changed_at": "2026-12-12T00:50:57+00:00"
     },
     "rajdhani-night": {
       "name": "Rajdhani Night",
-      "result": "179-7",
+      "result": "179-70-190",
       "source": "https://dpbossss.com/",
-      "source_label": "RAJDHANI NIGHT"
+      "source_label": "RAJDHANI NIGHT",
+      "result_changed_at": "2026-12-12T00:50:57+00:00"
     },
     "main-bazar": {
       "name": "Main Bazar",
-      "result": "499-2",
+      "result": "499-21-290",
       "source": "https://dpbossss.com/",
-      "source_label": "MAIN BAZAR"
+      "source_label": "MAIN BAZAR",
+      "result_changed_at": "2026-12-12T00:50:57+00:00"
     },
     "sridevi": {
       "name": "Sridevi",
@@ -71,7 +74,7 @@
       "result_changed_at": "2026-12-11T15:11:35+00:00"
     }
   },
-  "live_fetched_at": "2026-12-11T17:58:16+00:00",
+  "live_fetched_at": "2026-12-12T00:50:57+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
