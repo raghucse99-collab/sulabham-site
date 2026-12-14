@@ -119,7 +119,10 @@ def _row_start(row):
 def _result_trading_date(stamp, market_id):
     """Night-market results posted shortly after midnight belong to prior session day."""
     local = stamp.astimezone(TZ)
-    if market_id in {"milan-night", "kalyan-night", "rajdhani-night", "main-bazar", "sridevi-night"} and local.hour < 6:
+    # Night-market results first detected after midnight but before noon
+    # belong to the previous evening's session. This covers delayed morning
+    # refreshes without assigning yesterday's close to today's chart cell.
+    if market_id in {"milan-night", "kalyan-night", "rajdhani-night", "main-bazar", "sridevi-night"} and local.hour < 12:
         return local.date() - timedelta(days=1)
     return local.date()
 
@@ -141,32 +144,45 @@ def main():
             if not isinstance(rows, list):
                 print(f"Skip chart without rows: {path.name}")
                 continue
-            row = row_for_week(rows, start, end)
             # Always keep the current dated week visible, even before a result is published.
-            day = DAYS[today.weekday()]
+            row_for_week(rows, start, end)
             item = latest.get(market_id, {})
             posted = str(item.get("telegram_posted_at", ""))
-            # Telegram items must carry a post timestamp from today. For non-Telegram
-            # live cards, the current fetch timestamp can date the observation.
-            # Only place homepage results into today's chart when the observed
-            # result actually changed today. A routine fetch timestamp does not
-            # prove that the displayed result is today's result.
+            # Use the result's observed session date, not the workflow's run date.
+            # This lets a later refresh backfill a missed result into yesterday's
+            # cell instead of incorrectly skipping it or writing it under today.
             source_stamp = posted if str(item.get("source", "")).startswith("https://t.me/") else str(item.get("result_changed_at") or "")
             try:
-                stamp = _result_trading_date(datetime.fromisoformat(source_stamp.replace("Z", "+00:00")), market_id)
+                trading_date = _result_trading_date(datetime.fromisoformat(source_stamp.replace("Z", "+00:00")), market_id)
             except (ValueError, TypeError):
-                stamp = None
+                trading_date = None
             result_text = str(item.get("result", "")).strip()
-            # Only a complete result with evidence that it changed today may
-            # enter the historical chart. Partial Open/Jodi values belong in Live
-            # only and must never be written into chart cells.
+            # Only complete results with a dated observation may enter chart cells.
+            # Fill blanks/placeholders only; never overwrite an existing real value
+            # during an automatic recovery pass.
             match = RESULT_RE.fullmatch(result_text)
-            if item and stamp == today and match:
+            if item and trading_date and match:
+                target_start, target_end = week_bounds(trading_date)
+                target_row = row_for_week(rows, target_start, target_end)
+                day = DAYS[trading_date.weekday()]
                 op, jodi, cl = match.groups()
-                row[f"{day} Open"] = op
-                row[f"{day} Jodi"] = jodi.zfill(2)
-                row[f"{day} Close"] = cl
-                updated += 1
+                values = {
+                    f"{day} Open": op,
+                    f"{day} Jodi": jodi.zfill(2),
+                    f"{day} Close": cl,
+                }
+                changed = False
+                for field, value in values.items():
+                    existing = str(target_row.get(field, "") or "").strip()
+                    if _is_placeholder(existing):
+                        target_row[field] = value
+                        changed = True
+                    elif existing == value:
+                        continue
+                    else:
+                        print(f"Preserved existing {chart_key} {trading_date} {field}={existing}; source has {value}.")
+                if changed:
+                    updated += 1
             chart["rows"] = rows
             chart["updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             if "charts" in doc:
