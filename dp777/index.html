@@ -3252,7 +3252,7 @@ async function runDirectionalJodiSearch(){
  }
 }
 
-async function buildOpenClosePanaLogic(rows,days){
+function buildOpenClosePanaLogic(rows,days){
  const digitOfPana=value=>{
   const pana=String(value??'').trim();
   return /^\d{3}$/.test(pana)?String([...pana].reduce((sum,d)=>sum+Number(d),0)%10):'';
