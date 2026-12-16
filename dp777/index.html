@@ -2830,7 +2830,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     // Jodi from the two Pana totals if the source has not populated Jodi yet.
     const panaDigit=v=>{
      const s=String(v??'').trim();
-     return /^\\d{3}$/.test(s)?String([...s].reduce((n,d)=>n+Number(d),0)%10):'';
+     return /^\d{3}$/.test(s)?String([...s].reduce((n,d)=>n+Number(d),0)%10):'';
     };
     let displayJodi=jodi;
     if(mode==='jodi'){
