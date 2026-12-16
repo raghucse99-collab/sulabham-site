@@ -33,31 +33,31 @@
     },
     "milan-night": {
       "name": "Milan Night",
-      "result": "136-0",
+      "result": "136-02-138",
       "source": "https://dpbossss.com/",
       "source_label": "MILAN NIGHT",
-      "result_changed_at": "2026-12-15T15:47:42+00:00"
+      "result_changed_at": "2026-12-16T03:47:13+00:00"
     },
     "kalyan-night": {
       "name": "Kalyan Night",
-      "result": "460-08-990",
+      "result": "468-80-334",
       "source": "https://dpbossss.com/",
       "source_label": "KALYAN NIGHT",
-      "result_changed_at": "2026-12-14T21:42:54+00:00"
+      "result_changed_at": "2026-12-16T03:47:13+00:00"
     },
     "rajdhani-night": {
       "name": "Rajdhani Night",
-      "result": "556-68-116",
+      "result": "358-62-138",
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI NIGHT",
-      "result_changed_at": "2026-12-14T21:42:54+00:00"
+      "result_changed_at": "2026-12-16T03:47:13+00:00"
     },
     "main-bazar": {
       "name": "Main Bazar",
-      "result": "255-24-446",
+      "result": "556-68-260",
       "source": "https://dpbossss.com/",
       "source_label": "MAIN BAZAR",
-      "result_changed_at": "2026-12-14T21:42:54+00:00"
+      "result_changed_at": "2026-12-16T03:47:13+00:00"
     },
     "sridevi": {
       "name": "Sridevi",
@@ -74,7 +74,7 @@
       "result_changed_at": "2026-12-15T15:47:42+00:00"
     }
   },
-  "live_fetched_at": "2026-12-15T15:47:42+00:00",
+  "live_fetched_at": "2026-12-16T03:47:13+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
