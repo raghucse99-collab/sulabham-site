@@ -2806,7 +2806,14 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
    // Preserve every component already published today. Only missing
    // components remain stars; an unfinished Close must not hide the Open Pana.
    const open=norm(raw[0]),jodi=norm(raw[1]),close=norm(raw[2]);
-   if(mode==='jodi'||mode==='pattern'){
+   if(mode==='pana-pattern'){
+    const isOpen=patternMarks?.panaPart==='Open';
+    const panaValue=String(r[d+(isOpen?' Open':' Close')]??'').trim();
+    const panaAnchor=(isOpen?patternMarks?.panaOpenAnchor:patternMarks?.panaCloseAnchor)?.some(x=>x.row===r&&x.day===d);
+    const panaMatch=(isOpen?patternMarks?.panaOpenMatch:patternMarks?.panaCloseMatch)?.some(x=>x.row===r&&x.day===d);
+    const shown=panaValue&&!/^\\*+$/.test(panaValue)?panaValue:'★';
+    html+='<td class="day-cell pana-value-cell'+(panaAnchor?' pana-open-anchor-cell':'')+(panaMatch?' pana-match-cell':'')+'"><strong class="pana-value-text">'+esc(shown)+'</strong></td>';
+   } else if(mode==='jodi'||mode==='pattern'){
     const mainHit=mode==='pattern'&&patternMarks?.main?.some(x=>x.row===r&&x.day===d);
     const linkedHit=mode==='pattern'&&patternMarks?.linked?.some(x=>x.row===r&&x.day===d);
     const referenceHit=mode==='pattern'&&patternMarks?.reference?.some(x=>x.row===r&&x.day===d);
@@ -3319,7 +3326,8 @@ function buildOpenClosePanaLogic(rows,days){
    const unique=[...new Map(marks.map(x=>[x.r+','+x.c,x])).values()];
    const anchorMark={row:a.row,day:a.day,pana:a.pana,ank:a.ank};
    const matchMarks=unique.map(x=>({row:x.row,day:x.day,pana:x.pana,ank:x.ank}));
-   const chart=renderWeeklyChart(rows,'pattern',{
+   const chart=renderWeeklyChart(rows,'pana-pattern',{
+    panaPart:item.part,
     panaOpenAnchor:item.part==='Open'?[anchorMark]:[],
     panaCloseAnchor:item.part==='Close'?[anchorMark]:[],
     panaOpenMatch:item.part==='Open'?matchMarks:[],
@@ -4156,6 +4164,6 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 .pana-anchor-cell{position:relative!important}
 .pana-anchor-badge{display:inline-block;margin:1px 1px 2px;padding:2px 4px;border:2px solid #d97706;border-radius:12px;background:#fff4cc;color:#78350f;font-size:8px;font-weight:900;line-height:1.15;white-space:nowrap}
 .pana-anchor-badge.close{border-color:#7c3aed;background:#f3e8ff;color:#5b21b6}
-.pana-open-anchor-cell,.pana-close-anchor-cell{background:#fff8e6!important}.pana-match-cell{background:#dbeafe!important;outline:3px solid #2563eb;outline-offset:-3px}.pana-anchor-badge.match{border-color:#2563eb;background:#dbeafe;color:#1e3a8a}
+.pana-open-anchor-cell,.pana-close-anchor-cell{background:#fff8e6!important}.pana-match-cell{background:#dbeafe!important;outline:3px solid #2563eb;outline-offset:-3px}.pana-value-cell{font-size:1.08em}.pana-value-cell .pana-value-text{display:inline-block;font-weight:800;letter-spacing:.02em}.pana-value-cell.pana-open-anchor-cell .pana-value-text{color:#8a4b08}.pana-value-cell.pana-match-cell .pana-value-text{color:#173b83}.pana-anchor-badge.match{border-color:#2563eb;background:#dbeafe;color:#1e3a8a}
 </style>
 </body></html>
