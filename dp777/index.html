@@ -1068,6 +1068,9 @@ function collapseChartWeeks(rows){
  const out=[],positions=new Map(),placeholder=v=>!String(v??'').trim()||/^[★☆*\s—-]+$/.test(String(v).trim());
  const score=r=>Object.entries(r).reduce((n,[k,v])=>n+(k!=='date'&&!placeholder(v)?1:0),0);
  for(const incoming of (Array.isArray(rows)?rows:[])){
+  // Some feeds can contain null/undefined placeholders between weekly records.
+  // Never let those become empty chart rows consumed by weekday logic.
+  if(!incoming||typeof incoming!=='object'||Array.isArray(incoming))continue;
   const row={...incoming},key=parseWeekStart(row.date);
   if(!key||!positions.has(key)){if(key)positions.set(key,out.length);out.push(row);continue;}
   const idx=positions.get(key),current=out[idx];
@@ -3085,7 +3088,8 @@ async function runDirectionalJodiSearch(){
   // Merge fetched archive and timestamped live partial results before scanning.
   data={...data,charts:{...(data.charts||{}),...(parsed?.charts||{})}};
   applyLiveResultsToCharts();
-  const raw=data.charts?.[key]?.rows||[];
+  const sourceRows=data.charts?.[key]?.rows;
+  const raw=Array.isArray(sourceRows)?sourceRows.filter(row=>row&&typeof row==='object'&&!Array.isArray(row)).map(row=>({...row})):[];
   const days=chartDaysForMarket(selected);
   const placeholder=v=>{const x=String(v??'').trim().replace(/\s/g,'');return !x||/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(x);};
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
