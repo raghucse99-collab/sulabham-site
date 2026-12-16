@@ -3269,10 +3269,22 @@ async function runDirectionalJodiSearch(){
   // Keep the 2-Jodi and 3-Jodi results visible independently. A single
   // top-40 slice used to let 2-Jodi matches crowd out every 3-Jodi card.
   // Within each group size, show the newest/nearest active sequences first.
-  const newestFirst=(a,b)=>b.anchors[b.anchors.length-1].r-a.anchors[a.anchors.length-1].r||a.mode.name.localeCompare(b.mode.name);
+  // Put sequences with an actual next pending position before completed-only history.
+  // Among active sequences, show the nearest/current pending position first, then
+  // the newest completed anchor. Keep 2-Jodi and 3-Jodi quotas, then interleave
+  // both groups by the same urgency/date ordering.
+  const newestFirst=(a,b)=>{
+   const activeA=!!(a.publishedNextAnchor||a.pendingAnchor),activeB=!!(b.publishedNextAnchor||b.pendingAnchor);
+   if(activeA!==activeB)return activeA?-1:1;
+   const nextA=(a.publishedNextAnchor||a.pendingAnchor)?.r??-1;
+   const nextB=(b.publishedNextAnchor||b.pendingAnchor)?.r??-1;
+   return nextB-nextA||
+    b.anchors[b.anchors.length-1].r-a.anchors[a.anchors.length-1].r||
+    a.mode.name.localeCompare(b.mode.name);
+  };
   const twoJodiFound=found.filter(x=>x.groupSize===2).sort(newestFirst);
   const threeJodiFound=found.filter(x=>x.groupSize===3).sort(newestFirst);
-  const displayedSequences=[...twoJodiFound.slice(0,20),...threeJodiFound.slice(0,20)];
+  const displayedSequences=[...twoJodiFound.slice(0,20),...threeJodiFound.slice(0,20)].sort(newestFirst);
   const fourPlusCount=found.filter(x=>x.anchors.length>=4).length;
   const threeOnlyCount=found.filter(x=>x.anchors.length===3).length;
   if(!found.length){
@@ -3308,10 +3320,17 @@ async function runDirectionalJodiSearch(){
       '<small>These are calculations from the same completed historical matches, not guaranteed future results.</small></div>'
     : '';
    const nextDetails=seq.publishedNextAnchor?'<br><b>Next anchor already published:</b> '+seq.publishedNextAnchor.j+' ['+seq.publishedNextAnchor.day+']. Its matching '+seq.groupSize+'-Jodi group is still unpublished.': seq.pendingAnchor?'<br><b>Next position after '+seq.anchors.length+' completed — UPCOMING:</b> '+seq.pendingAnchor.day+' anchor and '+seq.groupSize+' matching Jodi cell(s) are pending.':'<br><b>Historical completed sequence:</b> all '+seq.anchors.length+' anchor-to-Jodi matches are already published.';
+   const nextAnchorForTarget=seq.publishedNextAnchor||null;
+   const nextTargetValue=nextAnchorForTarget?seq.mode.target(nextAnchorForTarget.j):null;
+   const nextTargetDetails=nextAnchorForTarget
+    ? '<div class="repeat-next-target"><b>NEXT TARGET JODI · CALCULATED</b><br><strong>'+esc(String(nextTargetValue))+'</strong><small>Using the same '+esc(seq.mode.name)+' rule from the published '+esc(nextAnchorForTarget.j)+' ['+esc(nextAnchorForTarget.day)+'] anchor. The matching '+seq.groupSize+' Jodi position(s): '+(seq.pendingGroup||[]).map(x=>esc(x.day)).join(', ')+' are still pending.</small></div>'
+    : seq.pendingAnchor
+     ? '<div class="repeat-next-target"><b>NEXT TARGET JODI · WAITING FOR ANCHOR</b><br><strong>—</strong><small>'+esc(seq.pendingAnchor.day)+' anchor has not been published yet. The target will be calculated from that actual result; no number is guessed.</small></div>'
+     : '';
    const details=completedDetails+nextDetails;
    return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.anchorDir.name.toUpperCase())+' ANCHORS · '+seq.groupSize+'-JODI GROUPS</h3>'+
     '<p class="marked-small-note"><b>Anchor set:</b> '+(seq.anchors.length>=4?'Extended 4+ anchor sequence':'Original 3-anchor sequence')+(seq.historicalOnly?' · Historical':'')+'. <b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s).</p>'+
-    '<p class="marked-small-note"><b>Completed checks (oldest → newest):</b><br>'+details+'</p>'+
+    '<p class="marked-small-note"><b>Completed checks (oldest → newest):</b><br>'+details+'</p>'+nextTargetDetails+
     expectedCloseDetails+
     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
     '<p class="marked-small-note">Gold circles = all completed anchors. Blue circles/rectangles = their completed matching Jodis. Blue stars = the next pending anchor and matching Jodi positions.</p></section>';
