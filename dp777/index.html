@@ -3177,11 +3177,33 @@ async function runDirectionalJodiSearch(){
    const pendingMarks=(seq.pendingAnchor?[seq.pendingAnchor]:[]).concat(seq.pendingGroup||[]).map(x=>({row:x.row,day:x.day}));
    const chart=renderWeeklyChart(rows,'pattern',{directionalPath:seq.mode.id==='total'?[]:pairMarks,totalPath:seq.mode.id==='total'?pairMarks:[],totalGroups:seq.groups.map(g=>g.cells),markedAnchor:anchorMarks,directionalPending:pendingMarks});
    const completedDetails=seq.anchors.map((a,i)=>a.j+' ['+a.day+'] → '+seq.groups[i].cells.map(x=>x.j).join(' + ')+' = '+seq.groups[i].sum+' → '+seq.groups[i].last+' (target '+seq.groups[i].target+')').join('<br>');
+   // When an Open-side anchor is 0 and its matched Jodi group also resolves
+   // to 0, derive the corresponding Close-side values from those exact same
+   // matched Jodis. This is an additional readout only; it does not alter or
+   // filter the original directional-sequence matches.
+   const openZeroCloseGroups=seq.groups.map((g,i)=>({g,anchor:seq.anchors[i]})).filter(({g})=>
+    g.last===0 && g.target===0 && (seq.mode.id==='open-direct'||seq.mode.id.endsWith('-anchor-open'))
+   );
+   const expectedCloseDetails=openZeroCloseGroups.length
+    ? '<div class="chart-hint"><b>OPEN 0 → MATCHED CLOSE VALUES (same historical Jodi groups)</b><br>'+
+      openZeroCloseGroups.map(({g,anchor})=>{
+       const closeDigits=g.cells.map(x=>Number(x.j[1]));
+       const closeTotal=closeDigits.reduce((n,x)=>n+x,0)%10;
+       const closeOpposite=(closeTotal+5)%10;
+       return '<div class="marked-small-note"><b>'+esc(anchor.j)+' ['+esc(anchor.day)+'] · Open result 0</b><br>'+
+        'Matched Jodis: '+g.cells.map(x=>esc(x.j)).join(' + ')+'<br>'+
+        'Close digits: '+closeDigits.join(' + ')+'<br>'+
+        '<b>Historical Addition Close:</b> '+closeTotal+
+        ' · <b>Close Opposite:</b> '+closeOpposite+'</div>';
+      }).join('')+
+      '<small>These are calculations from the same completed historical matches, not guaranteed future results.</small></div>'
+    : '';
    const nextDetails=seq.publishedNextAnchor?'<br><b>Next anchor already published:</b> '+seq.publishedNextAnchor.j+' ['+seq.publishedNextAnchor.day+']. Its matching '+seq.groupSize+'-Jodi group is still unpublished.': seq.pendingAnchor?'<br><b>Next position after '+seq.anchors.length+' completed — UPCOMING:</b> '+seq.pendingAnchor.day+' anchor and '+seq.groupSize+' matching Jodi cell(s) are pending.':'<br><b>Historical completed sequence:</b> all '+seq.anchors.length+' anchor-to-Jodi matches are already published.';
    const details=completedDetails+nextDetails;
    return '<section class="marked-howto directional-sequence-card"><h3>'+esc(seq.mode.name.toUpperCase())+' · '+esc(seq.anchorDir.name.toUpperCase())+' ANCHORS · '+seq.groupSize+'-JODI GROUPS</h3>'+
     '<p class="marked-small-note"><b>Anchor set:</b> '+(seq.anchors.length>=4?'Extended 4+ anchor sequence':'Original 3-anchor sequence')+(seq.historicalOnly?' · Historical':'')+'. <b>Pair-group direction:</b> '+esc(seq.groupDir.name)+'. Anchor track offset: '+seq.offR+' week(s), '+seq.offC+' weekday(s).</p>'+
     '<p class="marked-small-note"><b>Completed checks (oldest → newest):</b><br>'+details+'</p>'+
+    expectedCloseDetails+
     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
     '<p class="marked-small-note">Gold circles = all completed anchors. Blue circles/rectangles = their completed matching Jodis. Blue stars = the next pending anchor and matching Jodi positions.</p></section>';
   }).join('');
