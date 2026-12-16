@@ -3252,7 +3252,40 @@ async function runDirectionalJodiSearch(){
  }
 }
 
-async function runMarkedPairTest(){
+async function buildOpenClosePanaLogic(rows,days){
+ const digitOfPana=value=>{
+  const pana=String(value??'').trim();
+  return /^\d{3}$/.test(pana)?String([...pana].reduce((sum,d)=>sum+Number(d),0)%10):'';
+ };
+ const makeSection=part=>{
+  const start=Math.max(0,rows.length-20),anchors=[];
+  for(let ri=start;ri<rows.length;ri++)for(const day of days){
+   const pana=String(rows[ri][day+' '+part]??'').trim(),ank=digitOfPana(pana);
+   if(ank!=='')anchors.push({ri,day,pana,ank,target:(Number(ank)+5)%10,row:rows[ri]});
+  }
+  const vertical=[],horizontal=[];
+  for(let ri=Math.max(1,start);ri<rows.length;ri++)for(const day of days){
+   const a=digitOfPana(rows[ri-1][day+' '+part]),b=digitOfPana(rows[ri][day+' '+part]);
+   if(a!==''&&b!=='')vertical.push({a,b,sum:(Number(a)+Number(b))%10,day,from:rows[ri-1],to:rows[ri]});
+  }
+  for(let ri=start;ri<rows.length;ri++)for(let di=1;di<days.length;di++){
+   const a=digitOfPana(rows[ri][days[di-1]+' '+part]),b=digitOfPana(rows[ri][days[di]+' '+part]);
+   if(a!==''&&b!=='')horizontal.push({a,b,sum:(Number(a)+Number(b))%10,leftDay:days[di-1],rightDay:days[di],row:rows[ri]});
+  }
+  const body=anchors.slice().reverse().map((a,index)=>{
+   const vm=vertical.filter(e=>e.sum===a.target),hm=horizontal.filter(e=>e.sum===a.target);
+   const vs=vm.slice(-3).map(e=>e.a+'+'+e.b+' ('+e.day+')').join(' · ')||'—';
+   const hs=hm.slice(-3).map(e=>e.a+'+'+e.b+' ('+e.leftDay+'–'+e.rightDay+')').join(' · ')||'—';
+   return '<tr><td>'+(index+1)+'</td><td>'+esc(a.day)+'</td><td>'+esc(a.row.date||'')+'</td><td><b>'+esc(a.pana)+'</b></td><td><b>'+a.ank+'</b></td><td><b>'+a.target+'</b></td><td>'+vm.length+'</td><td>'+vs+'</td><td>'+hm.length+'</td><td>'+hs+'</td></tr>';
+  }).join('');
+  return '<section class="marked-howto marked-pana-logic"><h3>'+part+' Pana logic · separate from completed Jodi logic</h3>'+
+   '<p class="marked-small-note">Each published '+part+' Pana is reduced to its ank (sum of its three digits, last digit). That ank acts as an independent anchor; its opposite-single target is ank + 5 modulo 10. The target is checked against sums of two '+part+' ank values vertically (same weekday in adjacent running weeks) and horizontally (adjacent working days in one week). Partial Open data is included immediately. Missing Pana values are ignored; no Jodi is invented.</p>'+
+   '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Day</th><th>Week</th><th>'+part+' Pana</th><th>'+part+' ank</th><th>Opposite target</th><th>Vertical matches</th><th>Examples</th><th>Horizontal matches</th><th>Examples</th></tr></thead><tbody>'+(body||'<tr><td colspan="10">No published '+part+' Pana values in the latest 20 running weeks.</td></tr>')+'</tbody></table></div>'+
+   '<div class="marked-note">Latest 20 running weeks · '+anchors.length+' published '+part+' Pana anchors. Historical comparison only; not a guaranteed future result.</div></section>';
+ };
+ return makeSection('Open')+makeSection('Close');
+}
+function runMarkedPairTest(){
  const market=markets.find(m=>m.id===selected)||markets[0];
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic';
@@ -3497,6 +3530,7 @@ async function runMarkedPairTest(){
    '<p class="marked-small-note">Sequences are grouped by anchor count (6, then 5, then 4). Within each group, increasing-gap runs appear before equal-gap runs. Each row shows the full anchor order, matching vertical pairs and every gap. The first qualifying row is the primary sequence used in the chart highlight below.</p>'+
    '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Anchors</th><th>Rule</th><th>Gap progression</th><th>Anchor Jodis (newest → oldest)</th><th>Vertical pairs (newest → oldest)</th></tr></thead><tbody>'+allSequenceRows+'</tbody></table></div>'+
    '<div class="marked-note">Total qualifying sequences: <b>'+orderedRuns.length+'</b>. Historical pattern comparison only; it does not predict future results.</div></section>';
+  const panaLogicSection=buildOpenClosePanaLogic(rows,days);
   const best=runs[0]||null;
   if(!best){
    const previewAnchors=allAnchors.slice(0,Math.min(6,allAnchors.length));
@@ -3510,7 +3544,7 @@ async function runMarkedPairTest(){
    }).join('');
    const previewSection='<section class="marked-howto marked-expected-section"><h3>Experimental expected pairs · historical frequency</h3><p class="marked-small-note">Based on the latest published rolling anchors from all weekdays. These coloured rows show historical vertical-pair frequencies for their opposite-single target digits.</p><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Target</th><th>Archive matches</th><th>Historical share</th><th>Example vertical pairs</th></tr></thead><tbody>'+previewRows+'</tbody></table></div><div class="marked-note"><b>Not a prediction:</b> Historical share is not the probability of a future result.</div></section>';
    $('count').textContent='No qualifying primary sequence';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+verticalChartSection+horizontalChartSection;
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+verticalChartSection+horizontalChartSection+panaLogicSection;
    return;
   }
   const pairMarks=[];
@@ -3595,7 +3629,7 @@ async function runMarkedPairTest(){
    '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
    '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+verticalChartSection+horizontalChartSection;
-  $('tableArea').innerHTML=html;
+  $('tableArea').innerHTML=html+panaLogicSection;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
   $('tableArea').innerHTML='<div class="empty">'+esc(e.message||String(e))+'</div>';
