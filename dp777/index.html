@@ -1095,9 +1095,10 @@ function applyLiveResultsToCharts(){
   let match=value.match(/^(\d{3})-(\d{1,2})-(\d{3})$/);
   if(match){open=match[1];jodi=match[2].padStart(2,'0');close=match[3];}
   else if((match=value.match(/^(\d{3})-(\d{1,2})$/))){
-   // A partial feed such as 550-0 is Open Pana + Open Ank, not a Jodi.
-   // Store only the published Open Pana; wait for the actual two-digit Jodi.
+   // Partial feed = Open Pana + Open ank. Display the known Open digit
+   // immediately as 7X; X remains pending until the actual Jodi is published.
    open=match[1];
+   jodi=match[2].padEnd(2,'X');
   }
   else if((match=value.match(/^OPEN:(\d{3})$/))||(match=value.match(/^(\d{3})$/))){open=match[1];}
   else continue;
@@ -3315,11 +3316,14 @@ function buildOpenClosePanaLogic(rows,days){
      }
      if(sum%10===formula.target)found.push({group,dir:dir.name,sum:sum%10});
     }
-    if(found.length)cards.push({part,anchor,formula,matches:found.slice(0,4)});
+    // Always keep the published Pana anchor visible, even before any
+    // completed matching Jodi group exists. This makes Open-only logic appear
+    // immediately instead of waiting for the Close result.
+    cards.push({part,anchor,formula,matches:found.slice(0,4)});
    }
   }
  }
- if(!cards.length)return '<section class="marked-howto"><h3>Open / Close Pana anchor charts</h3><p class="marked-small-note">No matching 2-Jodi or 3-Jodi groups were found in the latest 20 running weeks. Published Pana anchors were included in the scan.</p></section>';
+ if(!cards.length)return '<section class="marked-howto"><h3>Open / Close Pana anchor charts</h3><p class="marked-small-note">No Open or Close Pana has been published in the latest 20 running weeks yet. The section will appear as soon as a Pana is published; it will not wait for both Jodi digits or Close.</p></section>';
  const ordered=cards.sort((a,b)=>b.anchor.r-a.anchor.r||b.anchor.c-a.anchor.c).slice(0,18);
  return '<section class="marked-howto pana-chart-logic"><h3>Open / Close Pana anchors · visual chart matches</h3>'+
   '<p class="marked-small-note">Gold O/C badges mark the published Pana and its ank. Blue cells mark exact 2-Jodi or 3-Jodi groups matching the separate Open, Close or Total calculation against the anchor or its opposite (+5 modulo 10). Horizontal, vertical and diagonal groups are checked independently. Only published Jodis are counted.</p>'+
@@ -3333,7 +3337,7 @@ function buildOpenClosePanaLogic(rows,days){
    return '<article class="pana-chart-card"><h4>'+(index+1)+'. '+item.part+' Pana '+esc(a.pana)+' · ank '+a.ank+' · opposite '+a.target+'</h4>'+
     '<p class="marked-small-note"><b>'+esc(item.formula.name)+'</b> · target '+item.formula.target+' · '+item.matches.length+' matching groups</p>'+
     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
-    '<p class="marked-small-note"><b>Blue highlighted matches:</b><br>'+samples+'</p></article>';
+    '<p class="marked-small-note"><b>Blue highlighted matches:</b><br>'+(samples||'No completed matching group yet. The Open/Close Pana anchor is already active; pending Jodi digits are not treated as completed results.')+'</p></article>';
   }).join('')+
   '<div class="marked-note">Latest 20 running weeks · separate Open and Close anchor tracks. Gold O/C badges = Pana anchors; blue cells = matching Jodi groups.</div></section>';
 }
