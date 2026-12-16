@@ -1107,7 +1107,7 @@ function applyLiveResultsToCharts(){
   // parseWeekStart is also used by historical sorting and returns milliseconds.
   // Convert the chart's week-start date to ISO explicitly before matching today's week.
   const weekStartIso=raw=>{
-   const match=String(raw||'').match(/(\\d{1,2})[-/]([A-Za-z]{3}|\\d{1,2})[-/](\\d{2,4})/i);
+   const match=String(raw||'').match(/(\d{1,2})[-/]([A-Za-z]{3}|\d{1,2})[-/](\d{2,4})/i);
    if(!match)return '';
    const day=Number(match[1]),monthToken=match[2],yy=Number(match[3]),year=yy<100?2000+yy:yy;
    const month=monthToken.match(/^[A-Za-z]/)?({jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12})[monthToken.slice(0,3).toLowerCase()]:Number(monthToken);
@@ -3075,12 +3075,26 @@ async function runDirectionalJodiSearch(){
  $('count').textContent='Checking aligned anchor and Jodi-group sequences…';
  $('tableArea').innerHTML='<div class="empty">Scanning the latest 20 running weeks…</div>';
  try{
-  const parsed=await fetchData(selected),key=chartKeyFor(selected),raw=data.charts?.[key]?.rows||parsed?.charts?.[key]?.rows||[];
-  const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const parsed=await fetchData(selected),key=chartKeyFor(selected);
+  // Merge fetched archive and timestamped live partial results before scanning.
+  data={...data,charts:{...(data.charts||{}),...(parsed?.charts||{})}};
+  applyLiveResultsToCharts();
+  const raw=data.charts?.[key]?.rows||[];
+  const days=chartDaysForMarket(selected);
   const placeholder=v=>{const x=String(v??'').trim().replace(/\s/g,'');return !x||/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(x);};
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
-  const rows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>days.some(d=>valid(row[d+' Jodi']))).slice(-20);
+  const allRows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>days.some(d=>['Open','Jodi','Close'].some(part=>!placeholder(row[d+' '+part]))));
+  const rows=allRows.slice(-20);
+  const panaLogicSection=buildOpenClosePanaLogic(rows,days);
   if(!rows.length)throw new Error('No published chart rows are available.');
+  const jodiRows=rows.filter(row=>days.some(d=>valid(row[d+' Jodi'])));
+  if(!jodiRows.length){
+   $('count').textContent='No completed Jodi anchors yet';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No completed two-digit Jodi anchors are available yet. Published Open and Close Pana anchors are shown separately below.</div>'+panaLogicSection;
+   return;
+  }
+  // Jodi geometry uses completed two-digit Jodis only; Pana tracks remain separate.
+  const rows=jodiRows.slice(-20);
   const H=rows.length,W=days.length;
   const at=(r,c)=>r>=0&&r<H&&c>=0&&c<W;
   const get=(r,c)=>({r,c,row:rows[r],day:days[c],j:String(rows[r][days[c]+' Jodi']??'').trim()});
@@ -3210,7 +3224,7 @@ async function runDirectionalJodiSearch(){
   const threeOnlyCount=found.filter(x=>x.anchors.length===3).length;
   if(!found.length){
    $('count').textContent='No qualifying sequence with at least 3 completed anchors and a next upcoming position found';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No sequence with at least three completed anchors and an unpublished next anchor plus matching two- or three-Jodi groups was found in the latest 20 running weeks. Pana values were not used.</div>';
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No qualifying completed Jodi sequence was found. Open and Close Pana are analysed independently below.</div>'+panaLogicSection;
    return;
   }
   const cards=displayedSequences.map((seq,index)=>{
@@ -3254,7 +3268,8 @@ async function runDirectionalJodiSearch(){
    '<div class="chart-hint">Both historical completed patterns and active patterns are shown. A match is not hidden merely because later results have been published. At least three completed gold-circled anchors must lie on one straight horizontal, vertical or diagonal line. Each anchor is matched to a group of either two or three adjacent two-digit Jodis on a second fixed line, with a consistent offset. Direct Open, Direct Close, Open Opposite, Close Opposite and the original Total rule are searched separately. Addition Open = sum of the first digits of every Jodi, modulo 10. Addition Close = sum of the last digits of every Jodi, modulo 10. Addition Total = calculate each Jodi total (Open + Close, modulo 10), then add those totals, modulo 10. Each calculation is checked separately against Anchor Open, Anchor Close, Anchor Open Opposite and Anchor Close Opposite. Opposite = +5 modulo 10. The same formulas apply to 2-Jodi, 3-Jodi and larger groups. No Pana values are used.</div>'+
    '<div class="chart-hint"><b>Historical and active matches:</b> '+found.length+'. <b>Original 3-anchor logic:</b> '+threeOnlyCount+' sequences. <b>Additional 4-or-more-anchor sequences:</b> '+fourPlusCount+'. Both are retained together. <b>2-Jodi groups:</b> '+twoJodiFound.length+' found ('+Math.min(20,twoJodiFound.length)+' shown). <b>3-Jodi groups:</b> '+threeJodiFound.length+' found ('+Math.min(20,threeJodiFound.length)+' shown).</div>'+
    cards+(found.length>displayedSequences.length?'<div class="marked-note">Showing '+displayedSequences.length+' of '+found.length+' qualifying sequences, balanced across 2-Jodi and 3-Jodi groups.</div>':'')+
-   '<div class="marked-note">These are historical number-pattern matches, not reliable predictions or betting advice.</div>';
+   panaLogicSection+
+   '<div class="marked-note">Jodi patterns and Open/Close Pana patterns are separate historical analyses, not reliable predictions or betting advice.</div>';
  }catch(e){
   $('count').textContent='Directional Jodi search failed';
   $('tableArea').innerHTML='<div class="empty">Could not complete the directional scan: '+esc(e.message||String(e))+'</div>';
@@ -3273,7 +3288,7 @@ function buildOpenClosePanaLogic(rows,days){
    if(ank!=='')anchors.push({ri,day,pana,ank,target:(Number(ank)+5)%10,row:rows[ri]});
   }
   const vertical=[],horizontal=[];
-  for(let ri=Math.max(1,start);ri<rows.length;ri++)for(const day of days){
+  for(let ri=Math.max(1,start+1);ri<rows.length;ri++)for(const day of days){
    const a=digitOfPana(rows[ri-1][day+' '+part]),b=digitOfPana(rows[ri][day+' '+part]);
    if(a!==''&&b!=='')vertical.push({a,b,sum:(Number(a)+Number(b))%10,day,from:rows[ri-1],to:rows[ri]});
   }
