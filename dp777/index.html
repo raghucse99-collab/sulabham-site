@@ -3245,7 +3245,7 @@ async function runDirectionalJodiSearch(){
   const threeOnlyCount=found.filter(x=>x.anchors.length===3).length;
   if(!found.length){
    $('count').textContent='No qualifying sequence with at least 3 completed anchors and a next upcoming position found';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No qualifying completed Jodi sequence was found. Open and Close Pana are analysed independently below.</div>'+panaLogicSection;
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No qualifying Jodi-anchor sequence was found in the current chart window.</div>';
    return;
   }
   const cards=displayedSequences.map((seq,index)=>{
@@ -3296,68 +3296,6 @@ async function runDirectionalJodiSearch(){
  }
 }
 
-function buildOpenClosePanaLogic(rows,days){
- const ankOf=v=>{const x=String(v??'').trim();return /^\\d{3}$/.test(x)?[...x].reduce((n,d)=>n+Number(d),0)%10:null;};
- const H=rows.length,W=days.length,at=(r,c)=>r>=0&&r<H&&c>=0&&c<W;
- const panaCell=(r,c,part)=>{
-  const row=rows[r]&&typeof rows[r]==='object'?rows[r]:{};
-  const pana=String(row[days[c]+' '+part]??'').trim();
-  return {row,day:days[c],pana,ank:ankOf(pana),r,c};
- };
- const jodiCell=(r,c,part)=>{
-  const row=rows[r]&&typeof rows[r]==='object'?rows[r]:{};
-  const jodi=String(row[days[c]+' Jodi']??'').trim();
-  const digit=part==='Open'?jodi[0]:jodi[1];
-  const publishedPana=row[days[c]+' '+part];
-  const resolved=/^\\d$/.test(digit||'')?Number(digit):ankOf(publishedPana);
-  return {row,day:days[c],jodi,digit:resolved,r,c};
- };
- const cards=[];
- for(const part of ['Open','Close']){
-  for(let r=0;r<H;r++)for(let c=0;c<W;c++){
-   const anchor=panaCell(r,c,part);
-   if(anchor.ank===null)continue;
-   const matches=[];
-   // Match the anchor's ank against TWO Jodi digits on the same side.
-   // Open uses only the first digit; Close uses only the second digit.
-   // Geometry stays horizontal (adjacent working days) or vertical
-   // (same weekday in adjacent running weeks), as in the chart logic.
-   for(const dir of [{name:'Horizontal',dr:0,dc:1},{name:'Vertical',dr:1,dc:0}]){
-    for(let sr=0;sr<H;sr++)for(let sc=0;sc<W;sc++){
-     const nr=sr+dir.dr,nc=sc+dir.dc;
-     if(!at(nr,nc))continue;
-     const a=jodiCell(sr,sc,part),b=jodiCell(nr,nc,part);
-     if(a.digit===null||b.digit===null)continue;
-     if((a.r===r&&a.c===c)||(b.r===r&&b.c===c))continue;
-     if((a.digit+b.digit)%10===anchor.ank)matches.push({group:[a,b],dir:dir.name,sum:anchor.ank});
-    }
-   }
-   cards.push({part,anchor,matches});
-  }
- }
- if(!cards.length)return '<section class="marked-howto pana-chart-logic"><h3>Open / Close Pana → Jodi anchor logic</h3><p class="marked-small-note">No Open or Close Pana has been published in the latest 20 running weeks. Each published Pana will immediately become an anchor; matching Jodi digits are checked independently for Open and Close.</p></section>';
- const ordered=cards.sort((a,b)=>b.anchor.r-a.anchor.r||b.anchor.c-a.anchor.c).slice(0,18);
- return '<section class="marked-howto pana-chart-logic"><h3>Open / Close Pana anchor → Jodi matches</h3>'+
-  '<p class="marked-small-note"><b>Original anchor rule:</b> Pana ank = sum of its three digits, last digit. That ank is the target. For an Open Pana anchor, find TWO Open Jodi digits whose sum (mod 10) equals the target. For a Close Pana anchor, find TWO Close Jodi digits whose sum (mod 10) equals the target. Never add Pana anks to each other, never use the opposite (+5), and never mix Open with Close. Check adjacent working days horizontally and the same weekday in adjacent running weeks vertically. Gold marks the Pana anchor; blue marks the two matching Jodi cells. Partial Open/Close Jodis are used as soon as their relevant digit is published.</p>'+
-  ordered.map((item,index)=>{
-   const a=item.anchor;
-   const unique=[...new Map(item.matches.flatMap(m=>m.group).map(x=>[x.r+','+x.c,x])).values()];
-   const anchorMark={row:a.row,day:a.day,pana:a.pana,ank:a.ank};
-   const matchMarks=unique.map(x=>({row:x.row,day:x.day,pana:x.jodi,ank:x.digit}));
-   const chart=renderWeeklyChart(rows,'pattern',{
-    panaOpenAnchor:item.part==='Open'?[anchorMark]:[],
-    panaCloseAnchor:item.part==='Close'?[anchorMark]:[],
-    panaOpenMatch:item.part==='Open'?matchMarks:[],
-    panaCloseMatch:item.part==='Close'?matchMarks:[]
-   });
-   const samples=item.matches.map(m=>m.group.map(x=>x.jodi+' → '+x.digit+' ('+x.day+')').join(' + ')+' = '+m.sum+' · '+m.dir).join('<br>')||'No completed matching Jodi pair in the displayed weeks.';
-   return '<article class="pana-chart-card"><h4>'+(index+1)+'. '+item.part+' Pana anchor '+esc(a.pana)+' · ank/target '+a.ank+'</h4>'+
-    '<p class="marked-small-note"><b>'+item.part+' Jodi digit pairs:</b> '+item.matches.length+' matching pairs</p>'+
-    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
-    '<p class="marked-small-note"><b>Matching Jodi pairs:</b><br>'+samples+'</p></article>';
-  }).join('')+
-  '<div class="marked-note">Gold = published Pana anchor. Blue = matching Jodi cells. Open and Close are calculated independently using the same formula.</div></section>';
-}
 async function runMarkedPairTest(){
  const market=markets.find(m=>m.id===selected)||markets[0];
  $('targetStats').hidden=true;
@@ -3607,7 +3545,6 @@ async function runMarkedPairTest(){
    '<p class="marked-small-note">Sequences are grouped by anchor count (6, then 5, then 4). Within each group, increasing-gap runs appear before equal-gap runs. Each row shows the full anchor order, matching vertical pairs and every gap. The first qualifying row is the primary sequence used in the chart highlight below.</p>'+
    '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Anchors</th><th>Rule</th><th>Gap progression</th><th>Anchor Jodis (newest → oldest)</th><th>Vertical pairs (newest → oldest)</th></tr></thead><tbody>'+allSequenceRows+'</tbody></table></div>'+
    '<div class="marked-note">Total qualifying sequences: <b>'+orderedRuns.length+'</b>. Historical pattern comparison only; it does not predict future results.</div></section>';
-  const panaLogicSection=buildOpenClosePanaLogic(rows,chartDaysForMarket(selected));
   const best=runs[0]||null;
   if(!best){
    const previewAnchors=allAnchors.slice(0,Math.min(6,allAnchors.length));
@@ -3621,7 +3558,7 @@ async function runMarkedPairTest(){
    }).join('');
    const previewSection='<section class="marked-howto marked-expected-section"><h3>Experimental expected pairs · historical frequency</h3><p class="marked-small-note">Based on the latest published rolling anchors from all weekdays. These coloured rows show historical vertical-pair frequencies for their opposite-single target digits.</p><div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>Target</th><th>Archive matches</th><th>Historical share</th><th>Example vertical pairs</th></tr></thead><tbody>'+previewRows+'</tbody></table></div><div class="marked-note"><b>Not a prediction:</b> Historical share is not the probability of a future result.</div></section>';
    $('count').textContent='No qualifying primary sequence';
-   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+verticalChartSection+horizontalChartSection+panaLogicSection;
+   $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — MARKED PAIR LOGIC</div>'+verticalChartSection+horizontalChartSection;
    return;
   }
   const pairMarks=[];
@@ -3706,7 +3643,7 @@ async function runMarkedPairTest(){
    '<div class="marked-note"><b>Chart markers:</b> <span class="marked-anchor-circle legend-circle"><strong>67</strong></span> circled = anchor. <span class="marked-pair-legend">09</span> blue box = matching vertical-pair Jodi. Stars and blanks count as positions but cannot form pairs.</div>'+
    '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+singleChart+'</div></div>'+
    '<div class="marked-small-note">'+status+'. '+(best.mode==='equal'?'All gaps are identical.':'Each gap increases by exactly one cell.')+'</div></section>'+verticalChartSection+horizontalChartSection;
-  $('tableArea').innerHTML=html+panaLogicSection;
+  $('tableArea').innerHTML=html;
  }catch(e){
   $('count').textContent='Marked-pair scan failed';
   $('tableArea').innerHTML='<div class="empty">'+esc(e.message||String(e))+'</div>';
