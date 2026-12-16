@@ -1086,11 +1086,16 @@ function collapseChartWeeks(rows){
  return out;
 }
 function applyLiveResultsToCharts(){
- // Copy every published component into the current week's archive row.
- // Partial Open and Open+Jodi results are useful immediately; later full
- // results fill the remaining cells without clearing values already present.
+ // Merge the latest published result into the market day it belongs to.
+ // Some night-market results are published after midnight; before that
+ // market's next opening they belong to the previous operating day.
  const today=currentWeekDayKey(),changedKeys=new Set();
  if(!liveData?.latest_results)return changedKeys;
+ const weekdayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+ const mondayStart=date=>{
+  const d=new Date(date);d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));
+  return d.toISOString().slice(0,10);
+ };
  for(const m of markets.filter(x=>x.showLive!==false)){
   const value=String(liveResultFor(m)||'').trim(),key=chartKeyFor(m.id),chart=data.charts?.[key];
   if(!value||!chart||!Array.isArray(chart.rows))continue;
@@ -1098,18 +1103,29 @@ function applyLiveResultsToCharts(){
   let match=value.match(/^(\d{3})-(\d{1,2})-(\d{3})$/);
   if(match){open=match[1];jodi=match[2].padStart(2,'0');close=match[3];}
   else if((match=value.match(/^(\d{3})-(\d{1,2})$/))){
-   // Partial feed = Open Pana + Open ank. Display the known Open digit
-   // immediately as 7X; X remains pending until the actual Jodi is published.
-   open=match[1];
-   jodi=match[2].padEnd(2,'X');
+   open=match[1];jodi=match[2].padEnd(2,'X');
   }
   else if((match=value.match(/^OPEN:(\d{3})$/))||(match=value.match(/^(\d{3})$/))){open=match[1];}
   else continue;
   chart.rows=collapseChartWeeks(chart.rows);
-  // parseWeekStart returns an ISO date string (YYYY-MM-DD), so compare
-  // it directly with currentWeekDayKey().weekStart, not a millisecond timestamp.
-  // parseWeekStart is also used by historical sorting and returns milliseconds.
-  // Convert the chart's week-start date to ISO explicitly before matching today's week.
+  let resultDate=new Date(Date.UTC(today.parts.year,today.parts.month-1,today.parts.day));
+  let resultDay=today.day;
+  const item=liveData.latest_results[m.id];
+  if(item?.result_changed_at&&m.open){
+   const published=new Date(item.result_changed_at);
+   const local=indiaDateParts(published);
+   const timeParts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(published);
+   const minute=(Number(timeParts.find(p=>p.type==='hour')?.value||0)*60)+Number(timeParts.find(p=>p.type==='minute')?.value||0);
+   const opening=Number(m.open.slice(0,2))*60+Number(m.open.slice(3));
+   const isToday=local.year===today.parts.year&&local.month===today.parts.month&&local.day===today.parts.day;
+   if(isToday&&minute<opening){
+    const operatingDays=marketOperatingDays(m);
+    resultDate.setUTCDate(resultDate.getUTCDate()-1);
+    for(let n=0;n<7&&!operatingDays.includes(weekdayNames[resultDate.getUTCDay()]);n++)resultDate.setUTCDate(resultDate.getUTCDate()-1);
+    resultDay=weekdayNames[resultDate.getUTCDay()];
+   }
+  }
+  const resultWeekStart=mondayStart(resultDate);
   const weekStartIso=raw=>{
    const match=String(raw||'').match(/(\d{1,2})[-/]([A-Za-z]{3}|\d{1,2})[-/](\d{2,4})/i);
    if(!match)return '';
@@ -1117,12 +1133,12 @@ function applyLiveResultsToCharts(){
    const month=monthToken.match(/^[A-Za-z]/)?({jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12})[monthToken.slice(0,3).toLowerCase()]:Number(monthToken);
    return year+'-'+String(month).padStart(2,'0')+'-'+String(day).padStart(2,'0');
   };
-  const row=chart.rows.find(r=>weekStartIso(r.date)===today.weekStart);
+  const row=chart.rows.find(r=>weekStartIso(r.date)===resultWeekStart);
   if(!row)continue;
   let changed=false;
   for(const [part,next] of [['Open',open],['Jodi',jodi],['Close',close]]){
    if(!next)continue;
-   const field=today.day+' '+part;
+   const field=resultDay+' '+part;
    if(String(row[field]??'').trim()!==next){row[field]=next;changed=true;}
   }
   if(changed)changedKeys.add(key);
