@@ -3309,7 +3309,7 @@ function buildOpenClosePanaLogic(rows,days){
  if(!cards.length)return '<section class="marked-howto pana-chart-logic"><h3>Open / Close Pana ank logic</h3><p class="marked-small-note">No Open or Close Pana has been published in the latest 20 running weeks. The logic will activate as soon as a Pana is published; it does not wait for a Jodi or the other Pana.</p></section>';
  const ordered=cards.sort((a,b)=>b.anchor.r-a.anchor.r||b.anchor.c-a.anchor.c).slice(0,18);
  return '<section class="marked-howto pana-chart-logic"><h3>Open / Close Pana ank logic · chart matches</h3>'+
-  '<p class="marked-small-note">Rule: Pana ank = sum of its three digits, last digit. The anchor's OWN ank is the target: find TWO Open anks for an Open anchor, or TWO Close anks for a Close anchor, whose sum (mod 10) equals that same ank. No opposite calculation is used. Check horizontal adjacent working days and vertical same weekdays in adjacent running weeks only. Blue cells are the two matching Pana values; gold/purple badge is the anchor. Jodi values are not used in this calculation.</p>'+
+  '<p class="marked-small-note">Rule: Pana ank = sum of its three digits, last digit. The anchor ank itself is the target: find TWO Open anks for an Open anchor, or TWO Close anks for a Close anchor, whose sum (mod 10) equals that same ank. No opposite calculation is used. Check horizontal adjacent working days and vertical same weekdays in adjacent running weeks only. Blue cells are the two matching Pana values; gold/purple badge is the anchor. Jodi values are not used in this calculation.</p>'+
   ordered.map((item,index)=>{
    const a=item.anchor,marks=item.matches.flatMap(m=>m.group);
    const unique=[...new Map(marks.map(x=>[x.r+','+x.c,x])).values()];
