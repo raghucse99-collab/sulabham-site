@@ -3285,7 +3285,7 @@ function buildOpenClosePanaLogic(rows,days){
  };
  return makeSection('Open')+makeSection('Close');
 }
-function runMarkedPairTest(){
+async function runMarkedPairTest(){
  const market=markets.find(m=>m.id===selected)||markets[0];
  $('targetStats').hidden=true;
  $('chartTitle').textContent=(market?.name||'Selected chart')+' · Marked Pair Logic';
