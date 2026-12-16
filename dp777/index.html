@@ -1102,7 +1102,8 @@ function applyLiveResultsToCharts(){
   else if((match=value.match(/^OPEN:(\d{3})$/))||(match=value.match(/^(\d{3})$/))){open=match[1];}
   else continue;
   chart.rows=collapseChartWeeks(chart.rows);
-  const row=chart.rows.find(r=>parseWeekStart(r.date)===today.weekStart);
+  const targetWeekStart=new Date(today.weekStart+'T00:00:00').getTime();
+  const row=chart.rows.find(r=>parseWeekStart(r.date)===targetWeekStart);
   if(!row)continue;
   let changed=false;
   for(const [part,next] of [['Open',open],['Jodi',jodi],['Close',close]]){
@@ -1123,7 +1124,8 @@ function resultForCurrentWeek(m){
  const key=chartKeyFor(m.id),chart=data.charts?.[key],today=currentWeekDayKey();
  if(!chart||!Array.isArray(chart.rows))return null;
  chart.rows=collapseChartWeeks(chart.rows);
- const row=chart.rows.find(r=>parseWeekStart(r.date)===today.weekStart);
+ const targetWeekStart=new Date(today.weekStart+'T00:00:00').getTime();
+ const row=chart.rows.find(r=>parseWeekStart(r.date)===targetWeekStart);
  if(!row)return null;
  const open=String(row[today.day+' Open']||'').replace(/\D/g,'');
  const jodi=String(row[today.day+' Jodi']||'').replace(/\D/g,'');
