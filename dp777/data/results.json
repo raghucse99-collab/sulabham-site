@@ -7,21 +7,15 @@
       "name": "Time Bazar",
       "result": "346-30-145",
       "source": "https://dpbossss.com/",
-      "source_label": "TIME BAZAR"
-    },
-    "milan-day": {
-      "name": "Milan Day",
-      "result": "377-79-234",
-      "source": "https://dpbossss.com/",
-      "source_label": "MILAN DAY",
-      "result_changed_at": "2026-12-15T12:59:46+00:00"
+      "source_label": "TIME BAZAR",
+      "result_changed_at": "2026-12-16T09:40:11+00:00"
     },
     "rajdhani-day": {
       "name": "Rajdhani Day",
-      "result": "113-52-138",
+      "result": "125-85-140",
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI DAY",
-      "result_changed_at": "2026-12-15T12:59:46+00:00"
+      "result_changed_at": "2026-12-16T09:40:11+00:00"
     },
     "kalyan": {
       "name": "Kalyan",
@@ -73,9 +67,9 @@
       "result_changed_at": "2026-12-15T15:47:42+00:00"
     }
   },
-  "live_fetched_at": "2026-12-16T09:25:02+00:00",
+  "live_fetched_at": "2026-12-16T09:40:11+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "ok",
+  "live_status": "partial",
   "charts": {
     "time-bazar": {
       "title": "Time Bazar historical records",
