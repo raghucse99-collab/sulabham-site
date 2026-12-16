@@ -172,10 +172,12 @@ def main():
             item["result_changed_at"] = fetched_at
         elif prior.get("result") == value and prior.get("result_changed_at"):
             item["result_changed_at"] = prior["result_changed_at"]
-        elif re.fullmatch(r"\d{3}-\d{1,2}", value) and within_market_window(market_id) and current_chart_day_is_blank(market_id):
-            # One-time bootstrap for an already-visible OPEN result when the
-            # new change tracker is first deployed. Do not bootstrap complete
-            # old results into today's chart merely because the page was fetched.
+        elif (RESULT_RE.fullmatch(value) or PARTIAL_RE.fullmatch(value)) and within_market_window(market_id) and current_chart_day_is_blank(market_id):
+            # If the source already displays today's result but the tracker has
+            # no timestamp (or retained yesterday's timestamp for an unchanged
+            # value), record when it was first observed during this market's
+            # current session. The blank chart cell prevents overwriting a
+            # result already recorded for today.
             item["result_changed_at"] = fetched_at
     old["live_source"] = LIVE_URL
     old["latest_results"] = current
