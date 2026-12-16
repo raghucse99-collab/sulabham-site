@@ -3530,7 +3530,7 @@ function runMarkedPairTest(){
    '<p class="marked-small-note">Sequences are grouped by anchor count (6, then 5, then 4). Within each group, increasing-gap runs appear before equal-gap runs. Each row shows the full anchor order, matching vertical pairs and every gap. The first qualifying row is the primary sequence used in the chart highlight below.</p>'+
    '<div class="marked-run-table-wrap"><table class="marked-run-table"><thead><tr><th>#</th><th>Anchors</th><th>Rule</th><th>Gap progression</th><th>Anchor Jodis (newest → oldest)</th><th>Vertical pairs (newest → oldest)</th></tr></thead><tbody>'+allSequenceRows+'</tbody></table></div>'+
    '<div class="marked-note">Total qualifying sequences: <b>'+orderedRuns.length+'</b>. Historical pattern comparison only; it does not predict future results.</div></section>';
-  const panaLogicSection=buildOpenClosePanaLogic(rows,days);
+  const panaLogicSection=buildOpenClosePanaLogic(rows,chartDaysForMarket(selected));
   const best=runs[0]||null;
   if(!best){
    const previewAnchors=allAnchors.slice(0,Math.min(6,allAnchors.length));
