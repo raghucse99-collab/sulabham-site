@@ -3283,7 +3283,7 @@ async function runDirectionalJodiSearch(){
 }
 
 function buildOpenClosePanaLogic(rows,days){
- const ankOf=v=>{const x=String(v??'').trim();return /^\\d{3}$/.test(x)?[...x].reduce((n,d)=>n+Number(d),0)%10:null;};
+ const ankOf=v=>{const x=String(v??'').trim();return /^\d{3}$/.test(x)?[...x].reduce((n,d)=>n+Number(d),0)%10:null;};
  const H=rows.length,W=days.length,at=(r,c)=>r>=0&&r<H&&c>=0&&c<W;
  const cell=(r,c,part)=>({row:rows[r],day:days[c],pana:String(rows[r][days[c]+' '+part]??'').trim(),ank:ankOf(rows[r][days[c]+' '+part]),r,c});
  const cards=[];
