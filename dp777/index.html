@@ -3305,7 +3305,9 @@ function buildOpenClosePanaLogic(rows,days){
   const row=rows[r]&&typeof rows[r]==='object'?rows[r]:{};
   const jodi=String(row[days[c]+' Jodi']??'').trim();
   const digit=part==='Open'?jodi[0]:jodi[1];
-  return {row,day:days[c],jodi,digit:/^\\d$/.test(digit||'')?Number(digit):null,r,c};
+  const publishedPana=row[days[c]+' '+part];
+  const resolved=/^\\d$/.test(digit||'')?Number(digit):ankOf(publishedPana);
+  return {row,day:days[c],jodi,digit:resolved,r,c};
  };
  const cards=[];
  for(const part of ['Open','Close']){
