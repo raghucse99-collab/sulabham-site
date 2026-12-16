@@ -24,6 +24,13 @@
       "source_label": "RAJDHANI DAY",
       "result_changed_at": "2026-12-16T10:13:48+00:00"
     },
+    "kalyan": {
+      "name": "Kalyan",
+      "result": "468-8",
+      "source": "https://dpbossss.com/",
+      "source_label": "KALYAN",
+      "result_changed_at": "2026-12-16T10:33:18+00:00"
+    },
     "milan-night": {
       "name": "Milan Night",
       "result": "136-02-138",
@@ -67,9 +74,9 @@
       "result_changed_at": "2026-12-15T15:47:42+00:00"
     }
   },
-  "live_fetched_at": "2026-12-16T10:24:02+00:00",
+  "live_fetched_at": "2026-12-16T10:33:18+00:00",
   "live_source": "https://dpbossss.com/",
-  "live_status": "partial",
+  "live_status": "ok",
   "charts": {
     "kalyan-night": {
       "title": "Kalyan Night historical records",
