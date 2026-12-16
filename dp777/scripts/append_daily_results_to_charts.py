@@ -164,20 +164,29 @@ def main():
             except (ValueError, TypeError):
                 trading_date = None
             result_text = str(item.get("result", "")).strip()
-            # Only complete results with a dated observation may enter chart cells.
-            # Fill blanks/placeholders only; never overwrite an existing real value
-            # during an automatic recovery pass.
+            # Save every component as soon as it is published. In particular,
+            # an Open+Open-Ank feed such as 550-0 means Open Pana=550 only;
+            # it is NOT a Jodi and must not be held back until Close is posted.
             match = RESULT_RE.fullmatch(result_text)
-            if item and trading_date and match:
+            partial = PARTIAL_RE.fullmatch(result_text)
+            open_only = OPEN_RE.fullmatch(result_text)
+            if item and trading_date and (match or partial or open_only):
                 target_start, target_end = week_bounds(trading_date)
                 target_row = row_for_week(rows, target_start, target_end)
                 day = DAYS[trading_date.weekday()]
-                op, jodi, cl = match.groups()
-                values = {
-                    f"{day} Open": op,
-                    f"{day} Jodi": jodi.zfill(2),
-                    f"{day} Close": cl,
-                }
+                if match:
+                    op, jodi, cl = match.groups()
+                    values = {
+                        f"{day} Open": op,
+                        f"{day} Jodi": jodi.zfill(2),
+                        f"{day} Close": cl,
+                    }
+                elif partial:
+                    op, _open_ank = partial.groups()
+                    values = {f"{day} Open": op}
+                else:
+                    op = open_only.group(1)
+                    values = {f"{day} Open": op}
                 changed = False
                 for field, value in values.items():
                     existing = str(target_row.get(field, "") or "").strip()
