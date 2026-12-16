@@ -2808,6 +2808,9 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const referenceHit=mode==='pattern'&&patternMarks?.reference?.some(x=>x.row===r&&x.day===d);
     const markedPairHit=mode==='pattern'&&patternMarks?.markedPair?.some(x=>x.row===r&&x.day===d);
     const markedAnchorHit=mode==='pattern'&&patternMarks?.markedAnchor?.some(x=>x.row===r&&x.day===d);
+    const panaOpenHit=mode==='pattern'&&patternMarks?.panaOpenAnchor?.find(x=>x.row===r&&x.day===d);
+    const panaCloseHit=mode==='pattern'&&patternMarks?.panaCloseAnchor?.find(x=>x.row===r&&x.day===d);
+    const panaAnchorBadge=(panaOpenHit?'<span class="pana-anchor-badge open">O '+esc(panaOpenHit.pana)+' → '+panaOpenHit.ank+'</span>':'')+(panaCloseHit?'<span class="pana-anchor-badge close">C '+esc(panaCloseHit.pana)+' → '+panaCloseHit.ank+'</span>':'');
     const directionalHit=mode==='pattern'&&patternMarks?.directionalPath?.some(x=>x.row===r&&x.day===d);
     const totalGroups=mode==='pattern'?(patternMarks?.totalGroups||[]):[];
     const totalGroup=totalGroups.find(g=>g.some(x=>x.row===r&&x.day===d));
@@ -2848,7 +2851,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
      else if(jodi==='★'&&openDigit===''&&closeDigit!=='')displayJodi='X'+closeDigit;
     }
     const jodiMarkup=displayJodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):displayJodi.includes('X')?'<strong class="jodi-line pending-close-jodi">'+esc(displayJodi)+'</strong>':markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong></span>':totalGroupMember?'<strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong>':totalHit?'<span class="directional-total-rectangle"><strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong>';
-    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+(totalGroupMember?' total-group-member':'')+(totalGroupLinkClass?' '+totalGroupLinkClass:'')+'">'+jodiMarkup+'</td>';
+    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+(totalGroupMember?' total-group-member':'')+(totalGroupLinkClass?' '+totalGroupLinkClass:'')+(panaOpenHit?' pana-open-anchor-cell':'')+(panaCloseHit?' pana-close-anchor-cell':'')+'">'+panaAnchorBadge+jodiMarkup+'</td>';
    }
    else {
     const o=panelParts(open),c=panelParts(close);
@@ -4150,5 +4153,13 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 .directional-pending-cell{background:#eaf2ff!important;outline:3px solid #2563eb;outline-offset:-4px}
 .directional-pending{display:inline-flex!important;align-items:center;justify-content:center;width:36px;height:36px;border:3px solid #2563eb;border-radius:50%;background:#dbeafe;color:#111827!important;font-size:22px!important}
 @media(max-width:520px){.directional-sequence-card{padding:9px!important}.directional-path-circle{min-width:30px;min-height:30px;border-width:2px}}
+
+/* Open/Close Pana anchor badges within the normal weekly chart. */
+.pana-chart-logic .pana-chart-card{margin:12px 0;padding:10px;border:1px solid #d7a13a;border-radius:12px;background:#fffdf6}
+.pana-chart-logic .pana-chart-card h4{margin:0 0 6px;color:#263b7a;font-size:15px}
+.pana-anchor-cell{position:relative!important}
+.pana-anchor-badge{display:inline-block;margin:1px 1px 2px;padding:2px 4px;border:2px solid #d97706;border-radius:12px;background:#fff4cc;color:#78350f;font-size:8px;font-weight:900;line-height:1.15;white-space:nowrap}
+.pana-anchor-badge.close{border-color:#7c3aed;background:#f3e8ff;color:#5b21b6}
+.pana-open-anchor-cell,.pana-close-anchor-cell{background:#fff8e6!important}
 </style>
 </body></html>
