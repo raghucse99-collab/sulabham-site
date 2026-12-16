@@ -106,14 +106,21 @@ def row_for_week(rows, start, end):
     return row
 
 def _row_start(row):
-    dates = re.findall(r"(\d{1,2})[-/](\d{1,2})[-/](\d{2,4})", str(row.get("date", "")))
+    # Chart sources use both numeric dates (14/12/2026) and abbreviated
+    # English month dates (14-Dec-2026). Parse both before merging/sorting;
+    # treating every abbreviated date as datetime.min was mixing 2012–2026
+    # rows and breaking the Milan Day historical sequence.
+    dates = re.findall(r"(\d{1,2})[-/]([A-Za-z]{3}|\d{1,2})[-/](\d{2,4})", str(row.get("date", "")))
     if not dates:
         return datetime.min.date()
-    d, m, y = dates[0]
+    d, month_text, y = dates[0]
     year = int(y) + (2000 if int(y) < 100 else 0)
+    months = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+              "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
+    month = months.get(month_text.lower()) if month_text.isalpha() else int(month_text)
     try:
-        return datetime(year, int(m), int(d)).date()
-    except ValueError:
+        return datetime(year, month, int(d)).date()
+    except (ValueError, TypeError):
         return datetime.min.date()
 
 def _result_trading_date(stamp, market_id):
