@@ -3089,7 +3089,7 @@ async function runDirectionalJodiSearch(){
   const days=chartDaysForMarket(selected);
   const placeholder=v=>{const x=String(v??'').trim().replace(/\s/g,'');return !x||/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(x);};
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
-  const allRows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>days.some(d=>['Open','Jodi','Close'].some(part=>!placeholder(row[d+' '+part]))));
+  const allRows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>row&&typeof row==='object'&&days.some(d=>['Open','Jodi','Close'].some(part=>!placeholder(row[d+' '+part]))));
   const panaRows=allRows.slice(-20);
   const panaLogicSection=buildOpenClosePanaLogic(panaRows,days);
   if(!panaRows.length)throw new Error('No published chart rows are available.');
@@ -3285,7 +3285,7 @@ async function runDirectionalJodiSearch(){
 function buildOpenClosePanaLogic(rows,days){
  const ankOf=v=>{const x=String(v??'').trim();return /^\d{3}$/.test(x)?[...x].reduce((n,d)=>n+Number(d),0)%10:null;};
  const H=rows.length,W=days.length,at=(r,c)=>r>=0&&r<H&&c>=0&&c<W;
- const cell=(r,c,part)=>({row:rows[r],day:days[c],pana:String(rows[r][days[c]+' '+part]??'').trim(),ank:ankOf(rows[r][days[c]+' '+part]),r,c});
+ const cell=(r,c,part)=>{const row=rows[r]&&typeof rows[r]==='object'?rows[r]:{};const value=row[days[c]+' '+part];return {row,day:days[c],pana:String(value??'').trim(),ank:ankOf(value),r,c};};
  const cards=[];
  for(const part of ['Open','Close']){
   for(let r=0;r<H;r++)for(let c=0;c<W;c++){
