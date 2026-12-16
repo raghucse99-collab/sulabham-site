@@ -2811,7 +2811,9 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const markedAnchorHit=mode==='pattern'&&patternMarks?.markedAnchor?.some(x=>x.row===r&&x.day===d);
     const panaOpenHit=mode==='pattern'&&patternMarks?.panaOpenAnchor?.find(x=>x.row===r&&x.day===d);
     const panaCloseHit=mode==='pattern'&&patternMarks?.panaCloseAnchor?.find(x=>x.row===r&&x.day===d);
-    const panaAnchorBadge=(panaOpenHit?'<span class="pana-anchor-badge open">O '+esc(panaOpenHit.pana)+' → '+panaOpenHit.ank+'</span>':'')+(panaCloseHit?'<span class="pana-anchor-badge close">C '+esc(panaCloseHit.pana)+' → '+panaCloseHit.ank+'</span>':'');
+    const panaOpenMatch=mode==='pattern'&&patternMarks?.panaOpenMatch?.find(x=>x.row===r&&x.day===d);
+    const panaCloseMatch=mode==='pattern'&&patternMarks?.panaCloseMatch?.find(x=>x.row===r&&x.day===d);
+    const panaAnchorBadge=(panaOpenHit?'<span class="pana-anchor-badge open">OPEN ANCHOR '+esc(panaOpenHit.pana)+' → '+panaOpenHit.ank+'</span>':'')+(panaCloseHit?'<span class="pana-anchor-badge close">CLOSE ANCHOR '+esc(panaCloseHit.pana)+' → '+panaCloseHit.ank+'</span>':'')+(panaOpenMatch?'<span class="pana-anchor-badge match">OPEN MATCH '+esc(panaOpenMatch.pana)+' → '+panaOpenMatch.ank+'</span>':'')+(panaCloseMatch?'<span class="pana-anchor-badge match">CLOSE MATCH '+esc(panaCloseMatch.pana)+' → '+panaCloseMatch.ank+'</span>':'');
     const directionalHit=mode==='pattern'&&patternMarks?.directionalPath?.some(x=>x.row===r&&x.day===d);
     const totalGroups=mode==='pattern'?(patternMarks?.totalGroups||[]):[];
     const totalGroup=totalGroups.find(g=>g.some(x=>x.row===r&&x.day===d));
@@ -2852,7 +2854,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
      else if(jodi==='★'&&openDigit===''&&closeDigit!=='')displayJodi='X'+closeDigit;
     }
     const jodiMarkup=displayJodi==='★'?(directionalPending?'<span class="pending directional-pending">★</span>':'<span class="pending">★</span>'):displayJodi.includes('X')?'<strong class="jodi-line pending-close-jodi">'+esc(displayJodi)+'</strong>':markedAnchorHit?'<span class="marked-anchor-circle"><strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong></span>':totalGroupMember?'<strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong>':totalHit?'<span class="directional-total-rectangle"><strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong></span>':directionalHit?'<span class="directional-path-circle"><strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong></span>':'<strong class="jodi-line '+(isRedJodi(displayJodi)?'red-jodi':'')+'">'+esc(displayJodi)+'</strong>';
-    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+(totalGroupMember?' total-group-member':'')+(totalGroupLinkClass?' '+totalGroupLinkClass:'')+(panaOpenHit?' pana-open-anchor-cell':'')+(panaCloseHit?' pana-close-anchor-cell':'')+'">'+panaAnchorBadge+jodiMarkup+'</td>';
+    html+='<td class="day-cell jodi-only'+hitClass+(markedAnchorHit?' marked-anchor-cell':'')+(directionalHit?' directional-path-cell':'')+(directionalPending?' directional-pending-cell':'')+(totalGroupMember?' total-group-member':'')+(totalGroupLinkClass?' '+totalGroupLinkClass:'')+(panaOpenHit?' pana-open-anchor-cell':'')+(panaCloseHit?' pana-close-anchor-cell':'')+(panaOpenMatch||panaCloseMatch?' pana-match-cell':'')+'">'+panaAnchorBadge+jodiMarkup+'</td>';
    }
    else {
     const o=panelParts(open),c=panelParts(close);
@@ -3281,65 +3283,51 @@ async function runDirectionalJodiSearch(){
 }
 
 function buildOpenClosePanaLogic(rows,days){
- const validJodi=v=>/^\d{2}$/.test(String(v??'').trim());
- const ankOf=v=>{const x=String(v??'').trim();return /^\d{3}$/.test(x)?[...x].reduce((n,d)=>n+Number(d),0)%10:null;};
- const directions=[{name:'Horizontal',dr:0,dc:1},{name:'Vertical',dr:1,dc:0},{name:'Diagonal ↘',dr:1,dc:1},{name:'Diagonal ↙',dr:1,dc:-1}];
+ const ankOf=v=>{const x=String(v??'').trim();return /^\\d{3}$/.test(x)?[...x].reduce((n,d)=>n+Number(d),0)%10:null;};
  const H=rows.length,W=days.length,at=(r,c)=>r>=0&&r<H&&c>=0&&c<W;
- const cell=(r,c)=>({row:rows[r],day:days[c],j:String(rows[r][days[c]+' Jodi']??'').trim(),r,c});
+ const cell=(r,c,part)=>({row:rows[r],day:days[c],pana:String(rows[r][days[c]+' '+part]??'').trim(),ank:ankOf(rows[r][days[c]+' '+part]),r,c});
  const cards=[];
  for(const part of ['Open','Close']){
   for(let r=0;r<H;r++)for(let c=0;c<W;c++){
-   const pana=String(rows[r][days[c]+' '+part]??'').trim(),ank=ankOf(pana);
-   if(ank===null)continue;
-   const anchor={row:rows[r],day:days[c],r,c,pana,ank,target:(ank+5)%10};
-   const formulas=[
-    {name:part+' Direct',digit:part==='Open'?0:1,target:ank},
-    {name:part+' Opposite',digit:part==='Open'?0:1,target:anchor.target},
-    {name:'Total → '+part+' Opposite',digit:2,target:anchor.target}
-   ];
-   for(const formula of formulas){
-    const found=[];
-    for(const dir of directions)for(const size of [2,3])for(let sr=0;sr<H;sr++)for(let sc=0;sc<W;sc++){
-     const group=[];
-     for(let n=0;n<size;n++){
-      const rr=sr+n*dir.dr,cc=sc+n*dir.dc;
-      if(!at(rr,cc)){group.length=0;break;}
-      const item=cell(rr,cc);if(!validJodi(item.j)){group.length=0;break;}
-      group.push(item);
-     }
-     if(group.length!==size||group.some(x=>x.r===r&&x.c===c))continue;
-     let sum=0;
-     for(const x of group){
-      if(formula.digit===0)sum+=Number(x.j[0]);
-      else if(formula.digit===1)sum+=Number(x.j[1]);
-      else sum+=Number(x.j[0])+Number(x.j[1]);
-     }
-     if(sum%10===formula.target)found.push({group,dir:dir.name,sum:sum%10});
+   const anchorCell=cell(r,c,part);
+   if(anchorCell.ank===null)continue;
+   const anchor={...anchorCell,target:(anchorCell.ank+5)%10};
+   const matches=[];
+   // Only the requested geometry: adjacent working days in the same week,
+   // or the same weekday in adjacent running weeks. No diagonals or Jodi sums.
+   for(const dir of [{name:'Horizontal',dr:0,dc:1},{name:'Vertical',dr:1,dc:0}]){
+    for(let sr=0;sr<H;sr++)for(let sc=0;sc<W;sc++){
+     const a=cell(sr,sc,part),b=cell(sr+dir.dr,sc+dir.dc,part);
+     if(!at(sr+dir.dr,sc+dir.dc)||a.ank===null||b.ank===null)continue;
+     if((a.r===r&&a.c===c)||(b.r===r&&b.c===c))continue;
+     if((a.ank+b.ank)%10===anchor.target)matches.push({group:[a,b],dir:dir.name,sum:anchor.target});
     }
-    // Always keep the published Pana anchor visible, even before any
-    // completed matching Jodi group exists. This makes Open-only logic appear
-    // immediately instead of waiting for the Close result.
-    cards.push({part,anchor,formula,matches:found.slice(0,4)});
    }
+   cards.push({part,anchor,matches:matches.slice(0,8)});
   }
  }
- if(!cards.length)return '<section class="marked-howto"><h3>Open / Close Pana anchor charts</h3><p class="marked-small-note">No Open or Close Pana has been published in the latest 20 running weeks yet. The section will appear as soon as a Pana is published; it will not wait for both Jodi digits or Close.</p></section>';
+ if(!cards.length)return '<section class="marked-howto pana-chart-logic"><h3>Open / Close Pana ank logic</h3><p class="marked-small-note">No Open or Close Pana has been published in the latest 20 running weeks. The logic will activate as soon as a Pana is published; it does not wait for a Jodi or the other Pana.</p></section>';
  const ordered=cards.sort((a,b)=>b.anchor.r-a.anchor.r||b.anchor.c-a.anchor.c).slice(0,18);
- return '<section class="marked-howto pana-chart-logic"><h3>Open / Close Pana anchors · visual chart matches</h3>'+
-  '<p class="marked-small-note">Gold O/C badges mark the published Pana and its ank. Blue cells mark exact 2-Jodi or 3-Jodi groups matching the separate Open, Close or Total calculation against the anchor or its opposite (+5 modulo 10). Horizontal, vertical and diagonal groups are checked independently. Only published Jodis are counted.</p>'+
+ return '<section class="marked-howto pana-chart-logic"><h3>Open / Close Pana ank logic · chart matches</h3>'+
+  '<p class="marked-small-note">Rule: Pana ank = sum of its three digits, last digit. Opposite target = anchor ank + 5 (mod 10). Find TWO Open anks for an Open anchor, or TWO Close anks for a Close anchor, whose sum (mod 10) equals that target. Check horizontal adjacent working days and vertical same weekdays in adjacent running weeks only. Blue cells are the two matching Pana values; gold/purple badge is the anchor. Jodi values are not used in this calculation.</p>'+
   ordered.map((item,index)=>{
-   const a=item.anchor,marks=item.matches.map(m=>m.group).flat();
-   const uniqueMarks=[...new Map(marks.map(x=>[x.r+','+x.c,x])).values()];
-   const openMark=item.part==='Open'?[{row:a.row,day:a.day,pana:a.pana,ank:a.ank}]:[];
-   const closeMark=item.part==='Close'?[{row:a.row,day:a.day,pana:a.pana,ank:a.ank}]:[];
-   const chart=renderWeeklyChart(rows,'pattern',{markedPair:uniqueMarks,panaOpenAnchor:openMark,panaCloseAnchor:closeMark});
-   const samples=item.matches.map(m=>m.group.map(x=>x.j+' ('+x.day+')').join(' + ')+' = '+m.sum+' · '+m.dir).join('<br>');
-   return '<article class="pana-chart-card"><h4>'+(index+1)+'. '+item.part+' Pana '+esc(a.pana)+' · ank '+a.ank+' · opposite '+a.target+'</h4>'+
-    '<p class="marked-small-note"><b>'+esc(item.formula.name)+'</b> · target '+item.formula.target+' · '+item.matches.length+' matching groups</p>'+
+   const a=item.anchor,marks=item.matches.flatMap(m=>m.group);
+   const unique=[...new Map(marks.map(x=>[x.r+','+x.c,x])).values()];
+   const anchorMark={row:a.row,day:a.day,pana:a.pana,ank:a.ank};
+   const matchMarks=unique.map(x=>({row:x.row,day:x.day,pana:x.pana,ank:x.ank}));
+   const chart=renderWeeklyChart(rows,'pattern',{
+    panaOpenAnchor:item.part==='Open'?[anchorMark]:[],
+    panaCloseAnchor:item.part==='Close'?[anchorMark]:[],
+    panaOpenMatch:item.part==='Open'?matchMarks:[],
+    panaCloseMatch:item.part==='Close'?matchMarks:[]
+   });
+   const samples=item.matches.map(m=>m.group.map(x=>x.pana+' → '+x.ank+' ('+x.day+')').join(' + ')+' = '+m.sum+' · '+m.dir).join('<br>');
+   return '<article class="pana-chart-card"><h4>'+(index+1)+'. '+item.part+' Pana '+esc(a.pana)+' · ank '+a.ank+' · opposite target '+a.target+'</h4>'+
+    '<p class="marked-small-note"><b>'+(item.part==='Open'?'Open ank pair':'Close ank pair')+'</b> · target '+a.target+' · '+item.matches.length+' matching pairs</p>'+
     '<div class="pattern-full-chart marked-pair-chart"><div class="osg-week-scroll">'+chart+'</div></div>'+
-    '<p class="marked-small-note"><b>Blue highlighted matches:</b><br>'+(samples||'No completed matching group yet. The Open/Close Pana anchor is already active; pending Jodi digits are not treated as completed results.')+'</p></article>';
+    '<p class="marked-small-note"><b>Matching Pana anks:</b><br>'+(samples||'No matching pair found yet. The anchor is still shown because its Pana has been published.')+'</p></article>';
   }).join('')+
-  '<div class="marked-note">Latest 20 running weeks · separate Open and Close anchor tracks. Gold O/C badges = Pana anchors; blue cells = matching Jodi groups.</div></section>';
+  '<div class="marked-note">One chart per published Pana anchor · no Jodi arithmetic · no diagonal matches · Open and Close calculated separately.</div></section>';
 }
 async function runMarkedPairTest(){
  const market=markets.find(m=>m.id===selected)||markets[0];
@@ -4164,6 +4152,6 @@ setInterval(loadLiveChartFallbacks,30000); // Update data in memory only; never 
 .pana-anchor-cell{position:relative!important}
 .pana-anchor-badge{display:inline-block;margin:1px 1px 2px;padding:2px 4px;border:2px solid #d97706;border-radius:12px;background:#fff4cc;color:#78350f;font-size:8px;font-weight:900;line-height:1.15;white-space:nowrap}
 .pana-anchor-badge.close{border-color:#7c3aed;background:#f3e8ff;color:#5b21b6}
-.pana-open-anchor-cell,.pana-close-anchor-cell{background:#fff8e6!important}
+.pana-open-anchor-cell,.pana-close-anchor-cell{background:#fff8e6!important}.pana-match-cell{background:#dbeafe!important;outline:3px solid #2563eb;outline-offset:-3px}.pana-anchor-badge.match{border-color:#2563eb;background:#dbeafe;color:#1e3a8a}
 </style>
 </body></html>
