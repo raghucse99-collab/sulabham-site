@@ -9,9 +9,6 @@ on:
       - "dp777/scripts/append_daily_results_to_charts.py"
       - ".github/workflows/dp777-live-update.yml"
       - "dp777/index.html"
-  schedule:
-    # Run every ten minutes, offset from the busiest top-of-hour window; pushes to this workflow also trigger an immediate refresh.
-    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
