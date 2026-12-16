@@ -3084,10 +3084,10 @@ async function runDirectionalJodiSearch(){
   const placeholder=v=>{const x=String(v??'').trim().replace(/\s/g,'');return !x||/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(x);};
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
   const allRows=sortOldestFirst(collapseChartWeeks(raw)).filter(row=>days.some(d=>['Open','Jodi','Close'].some(part=>!placeholder(row[d+' '+part]))));
-  const rows=allRows.slice(-20);
-  const panaLogicSection=buildOpenClosePanaLogic(rows,days);
-  if(!rows.length)throw new Error('No published chart rows are available.');
-  const jodiRows=rows.filter(row=>days.some(d=>valid(row[d+' Jodi'])));
+  const panaRows=allRows.slice(-20);
+  const panaLogicSection=buildOpenClosePanaLogic(panaRows,days);
+  if(!panaRows.length)throw new Error('No published chart rows are available.');
+  const jodiRows=panaRows.filter(row=>days.some(d=>valid(row[d+' Jodi'])));
   if(!jodiRows.length){
    $('count').textContent='No completed Jodi anchors yet';
    $('tableArea').innerHTML='<div class="chart-title-band">'+esc((market?.name||selected).toUpperCase())+' — DIRECTIONAL JODI SEQUENCE</div><div class="empty">No completed two-digit Jodi anchors are available yet. Published Open and Close Pana anchors are shown separately below.</div>'+panaLogicSection;
