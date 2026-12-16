@@ -1104,7 +1104,16 @@ function applyLiveResultsToCharts(){
   chart.rows=collapseChartWeeks(chart.rows);
   // parseWeekStart returns an ISO date string (YYYY-MM-DD), so compare
   // it directly with currentWeekDayKey().weekStart, not a millisecond timestamp.
-  const row=chart.rows.find(r=>parseWeekStart(r.date)===today.weekStart);
+  // parseWeekStart is also used by historical sorting and returns milliseconds.
+  // Convert the chart's week-start date to ISO explicitly before matching today's week.
+  const weekStartIso=raw=>{
+   const match=String(raw||'').match(/(\\d{1,2})[-/]([A-Za-z]{3}|\\d{1,2})[-/](\\d{2,4})/i);
+   if(!match)return '';
+   const day=Number(match[1]),monthToken=match[2],yy=Number(match[3]),year=yy<100?2000+yy:yy;
+   const month=monthToken.match(/^[A-Za-z]/)?({jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12})[monthToken.slice(0,3).toLowerCase()]:Number(monthToken);
+   return year+'-'+String(month).padStart(2,'0')+'-'+String(day).padStart(2,'0');
+  };
+  const row=chart.rows.find(r=>weekStartIso(r.date)===today.weekStart);
   if(!row)continue;
   let changed=false;
   for(const [part,next] of [['Open',open],['Jodi',jodi],['Close',close]]){
@@ -3295,7 +3304,11 @@ async function runMarkedPairTest(){
  try{
   const key=chartKeyFor(selected);
   const parsed=await Promise.race([fetchData(selected),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Chart request timed out.')),22000))]);
-  const chart=parsed?.charts?.[key];
+  // Merge the freshly fetched archive into the shared chart cache, then apply
+  // timestamped partial Open/Close results before scanning this logic view.
+  data={...data,charts:{...(data.charts||{}),...(parsed?.charts||{})}};
+  applyLiveResultsToCharts();
+  const chart=data?.charts?.[key];
   if(!Array.isArray(chart?.rows)||!chart.rows.length)throw new Error('Selected archive '+key+' returned no chart rows.');
   // Use the exact weekday layout of the selected market's displayed chart.
   // Milan Night has six columns; all other charts include Sunday.
