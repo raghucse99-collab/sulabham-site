@@ -2811,7 +2811,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
     const panaValue=String(r[d+(isOpen?' Open':' Close')]??'').trim();
     const panaAnchor=(isOpen?patternMarks?.panaOpenAnchor:patternMarks?.panaCloseAnchor)?.some(x=>x.row===r&&x.day===d);
     const panaMatch=(isOpen?patternMarks?.panaOpenMatch:patternMarks?.panaCloseMatch)?.some(x=>x.row===r&&x.day===d);
-    const shown=panaValue&&!/^\\*+$/.test(panaValue)?panaValue:'★';
+        const shown=panaValue&&!/^\*+$/.test(panaValue)?panaValue:'★';
     html+='<td class="day-cell pana-value-cell'+(panaAnchor?' pana-open-anchor-cell':'')+(panaMatch?' pana-match-cell':'')+'"><strong class="pana-value-text">'+esc(shown)+'</strong></td>';
    } else if(mode==='jodi'||mode==='pattern'){
     const mainHit=mode==='pattern'&&patternMarks?.main?.some(x=>x.row===r&&x.day===d);
