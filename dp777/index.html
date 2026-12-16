@@ -3105,9 +3105,9 @@ async function runDirectionalJodiSearch(){
   if(!rows.length)throw new Error('No published chart rows are available.');
   const digitFor=(j,side)=>{
    const x=String(j??'').trim().toUpperCase();
-   if(side==='open')return /^\\d/.test(x)?Number(x[0]):null;
-   if(side==='close')return /^\\d$/.test(x[1]||'')?Number(x[1]):null;
-   return /^\\d{2}$/.test(x)?Number(x[0])*10+Number(x[1]):null;
+   if(side==='open')return /^\d/.test(x)?Number(x[0]):null;
+   if(side==='close')return /^\d$/.test(x[1]||'')?Number(x[1]):null;
+   return /^\d{2}$/.test(x)?Number(x[0])*10+Number(x[1]):null;
   };
   const hasSide=(j,side)=>digitFor(j,side)!==null;
   const jodiRows=rows.filter(row=>days.some(d=>['open','close'].some(side=>hasSide(row[d+' Jodi'],side))));
