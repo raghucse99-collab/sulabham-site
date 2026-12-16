@@ -2833,7 +2833,7 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
      return /^\d{3}$/.test(s)?String([...s].reduce((n,d)=>n+Number(d),0)%10):'';
     };
     let displayJodi=jodi;
-    if(mode==='jodi'){
+    if(mode==='jodi'||mode==='pattern'){
      const openDigit=panaDigit(raw[0]),closeDigit=panaDigit(raw[2]);
      if(jodi==='★'&&openDigit!=='')displayJodi=closeDigit!==''?openDigit+closeDigit:openDigit+'X';
      else if(jodi==='★'&&openDigit===''&&closeDigit!=='')displayJodi='X'+closeDigit;
