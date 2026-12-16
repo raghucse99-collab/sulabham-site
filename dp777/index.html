@@ -1559,7 +1559,7 @@ function renderChart(){
   ?allRows.filter(r=>String(r.date||'').trim()!=='23/10/2000 to 29/10/2000')
   :allRows;
  const displayRows=sortOldestFirst(chartRows);
- const repeatDays=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+ const repeatDays=chartDaysForMarket(selected);
  // Search offsets count actual playing weeks only. Fully closed holiday weeks
  // stay in the archive data but do not consume a Number+n gap.
  const targetSearchRowsWithSource=displayRows.map((row,index)=>({row,index}))
@@ -1588,9 +1588,7 @@ function renderChart(){
   // Milan Night plays Monday–Saturday only. Exclude Sunday completely from
   // its result sequence and gap counts, even if stray Sunday values exist.
   // Other markets retain their configured seven-day search scope for now.
-  const marketDays=selected==='milan-night'
-   ? ['Mon','Tue','Wed','Thu','Fri','Sat']
-   : ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const marketDays=chartDaysForMarket(selected);
   const valid=v=>/^\d{2}$/.test(String(v??'').trim());
   const playingRows=sortOldestFirst(allRows.filter(row=>marketDays.some(day=>valid(row[day+' Jodi']))));
   const occurrences=[];
@@ -2718,8 +2716,15 @@ function renderChart(){
  if(!rows.length){$('tableArea').innerHTML='<div class="empty"><strong>Historical records are not available in the local archive yet.</strong>The chart feed has not populated this market, so results are not being guessed.<p><a class="source" href="'+m.url+'" target="_blank" rel="noopener">Open original '+esc(m.name)+' chart ↗</a></p></div>';return;}
  let keys=Object.keys(rows[0]).filter(k=>k!=='date'&&k!=='week');if(view==='jodi'){const jk=keys.filter(k=>/jodi/i.test(k));if(jk.length)keys=jk;}const cols=['date',...keys];$('tableArea').innerHTML='<table><thead><tr>'+cols.map(k=>'<th>'+esc(k==='date'?'Date / Week':k)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+cols.map(k=>{let val=r[k]??'';let jodi=/jodi/i.test(k);return '<td class="'+(jodi?'cell-jodi':'')+'">'+esc(val||'—')+'</td>';}).join('')+'</tr>').join('')+'</tbody></table>';
 }
+function chartDaysForMarket(id){
+ const fiveDay=new Set(['main-bazar','rajdhani-night','kalyan-night']);
+ const sixDay=new Set(['time-bazar','milan-day','milan-day-archive','rajdhani-day','kalyan','milan-night']);
+ return fiveDay.has(id)?['Mon','Tue','Wed','Thu','Fri']:
+  sixDay.has(id)?['Mon','Tue','Wed','Thu','Fri','Sat']:
+  ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+}
 function renderWeeklyChart(rows,mode='panel',patternMarks=null){
- const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],sample=rows[0]||{};
+ const days=selected==='milan-night'?['Mon','Tue','Wed','Thu','Fri','Sat']:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],activeMarketDays=chartDaysForMarket(selected),sample=rows[0]||{};
  const present=days.filter(d=>Object.keys(sample).some(k=>k.startsWith(d+' ')));
  const suspectDays=new Set();
  for(let i=1;i<days.length;i++){
@@ -2741,7 +2746,10 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
   // Hide a week only when it has neither published results nor marked
   // pending cells. Directional search uses one virtual blank upcoming week;
   // retain that row in pattern cards so its future stars are actually visible.
-  const hasAnyPublishedNumber=days.some(d=>['Open','Jodi','Close'].some(part=>{
+  // Closed weekdays are not evidence that a market operated. In particular,
+  // ignore stray Sunday values for six-day markets when deciding whether a
+  // week contains any published result; fully-starred operating weeks are hidden.
+  const hasAnyPublishedNumber=activeMarketDays.some(d=>['Open','Jodi','Close'].some(part=>{
    const value=String(r[d+' '+part]??'').trim();
    const compact=value.replace(/\s/g,'');
    return compact!==''&&!/^(?:\*+|★+|☆+|—+|-+|N\/A)$/i.test(compact);
