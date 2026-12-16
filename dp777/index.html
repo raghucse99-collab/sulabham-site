@@ -1516,7 +1516,7 @@ function renderChart(){
   const digit=String($('openDigit')?.value??'0');
   const pairs=Array.from({length:10},(_,i)=>digit+String(i));
   const valid=new Set(pairs);
-  const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  const days=chartDaysForMarket(selected);
   const matched=allRows.filter(r=>days.some(d=>valid.has(String(r[d+' Jodi']??'').trim())));
   const counts=Object.fromEntries(pairs.map(p=>[p,0]));
   matched.forEach(r=>days.forEach(d=>{const v=String(r[d+' Jodi']??'').trim();if(valid.has(v))counts[v]++;}));
