@@ -1050,19 +1050,32 @@ function marketOperatingDays(m){
 function marketOperatesToday(m,today=currentWeekDayKey()){
  return marketOperatingDays(m).includes(today.day);
 }
-function liveResultFor(m){
- // Never show a result on a market's weekly closed day. On operating days,
- // accept only a result whose own publication timestamp is today in India.
- if(!marketOperatesToday(m))return null;
+function liveResultRecordFor(m){
+ // Keep the feed's calendar date in IST. A result first detected after
+ // midnight but before this market's next opening belongs to the previous
+ // operating session, not to today's card.
  if(!liveData?.latest_results)return null;
  const item=liveData.latest_results[m.id];
  const value=String(item?.result||'').trim();
  const stamp=item?.result_changed_at;
  if(!stamp)return null;
- const published=indiaDateParts(new Date(stamp));
+ const publishedDate=indiaDateParts(new Date(stamp));
  const today=indiaDateParts(new Date());
- if(!Number.isFinite(published.year)||published.year!==today.year||published.month!==today.month||published.day!==today.day)return null;
- return /^(?:OPEN:\d{3}|\d{3}-\d{1,2}(?:-\d{3})?|\d{3})$/.test(value)?value:null;
+ if(!Number.isFinite(publishedDate.year)||publishedDate.year!==today.year||publishedDate.month!==today.month||publishedDate.day!==today.day)return null;
+ if(!/^(?:OPEN:\d{3}|\d{3}-\d{1,2}(?:-\d{3})?|\d{3})$/.test(value))return null;
+ const timeParts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(stamp));
+ const hour=Number(timeParts.find(p=>p.type==='hour')?.value||0);
+ const minute=Number(timeParts.find(p=>p.type==='minute')?.value||0);
+ const publishedMinute=hour*60+minute;
+ const opening=m.open?Number(m.open.slice(0,2))*60+Number(m.open.slice(3)):0;
+ return {value,item,stamp,publishedMinute,isPreviousSession:Boolean(m.open&&publishedMinute<opening)};
+}
+function liveResultFor(m){
+ // A late-night result discovered after midnight is still yesterday's
+ // session. Do not present it as today's result on the live-results cards.
+ if(!marketOperatesToday(m))return null;
+ const record=liveResultRecordFor(m);
+ return record&&!record.isPreviousSession?record.value:null;
 }
 function collapseChartWeeks(rows){
  const out=[],positions=new Map(),placeholder=v=>!String(v??'').trim()||/^[★☆*\s—-]+$/.test(String(v).trim());
@@ -1097,7 +1110,7 @@ function applyLiveResultsToCharts(){
   return d.toISOString().slice(0,10);
  };
  for(const m of markets.filter(x=>x.showLive!==false)){
-  const value=String(liveResultFor(m)||'').trim(),key=chartKeyFor(m.id),chart=data.charts?.[key];
+  const liveRecord=liveResultRecordFor(m),value=String(liveRecord?.value||'').trim(),key=chartKeyFor(m.id),chart=data.charts?.[key];
   if(!value||!chart||!Array.isArray(chart.rows))continue;
   let open='',jodi='',close='';
   let match=value.match(/^(\d{3})-(\d{1,2})-(\d{3})$/);
@@ -1174,15 +1187,18 @@ function renderLatestResults(){
   const value=result?formatLatestResult(result):(noGameToday?'No Game Today':'Not published yet');
   const cls=result?'today-number':'today-number today-wait',timing=m.open&&m.close?m.open+' – '+m.close:'Timing not listed';
   const item=liveData?.latest_results?.[m.id],stamp=result?item?.result_changed_at:null;
-  const published=stamp?new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date(stamp))+' IST':'No result published today';
-  return '<div class="today-item"><div class="today-name">'+esc(m.name)+'</div><div class="'+cls+'">'+value+'</div><div class="today-date">Published: '+esc(published)+'</div><div class="today-timing">'+esc(timing)+'</div><div class="today-actions"><button type="button" data-market="'+m.id+'" data-view="jodi">Jodi</button><button type="button" data-market="'+m.id+'" data-view="panel">Panel</button></div></div>';
+  const published=stamp?new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date(stamp))+' IST':(noGameToday?'Market closed today':'No result for today\'s session yet');
+  const days=marketOperatingDays(m),dayLabel=days.length===7?'Mon–Sun':days.length===6?'Mon–Sat':days.length===5?'Mon–Fri':days.join('–');
+  const schedule=m.open&&m.close?dayLabel+' ('+m.open+'–'+m.close+')':'Timing not listed';
+  return '<div class="today-item"><div class="today-name">'+esc(m.name)+'</div><div class="'+cls+'">'+value+'</div><div class="today-date">Published: '+esc(published)+'</div><div class="today-timing">'+esc(schedule)+'</div><div class="today-actions"><button type="button" data-market="'+m.id+'" data-view="jodi">Jodi</button><button type="button" data-market="'+m.id+'" data-view="panel">Panel</button></div></div>';
  }).join('');
  target.innerHTML=resultMarkup;
  target.querySelectorAll('.today-actions button').forEach(b=>b.addEventListener('click',()=>openMarketChart(b.dataset.market,b.dataset.view)));
 }
 function renderMarkets(){
  $('markets').innerHTML=markets.map(m=>{
-  const timing=m.open&&m.close?m.open+' – '+m.close:'Timing not listed';
+  const days=marketOperatingDays(m),dayLabel=days.length===7?'Mon–Sun':days.length===6?'Mon–Sat':days.length===5?'Mon–Fri':days.join('–');
+  const timing=m.open&&m.close?dayLabel+' ('+m.open+'–'+m.close+')':'Timing not listed';
   return '<div class="market '+(m.id===selected?'active':'')+'" data-id="'+m.id+'"><span class="name">'+esc(m.name)+'</span><span class="sub">'+(data.charts?.[chartKeyFor(m.id)]?.rows?.length?'Historical records':'Chart data pending')+'</span><span class="market-timing">'+esc(timing)+'</span><div class="market-actions"><button type="button" data-market="'+m.id+'" data-view="jodi">Jodi</button><button type="button" data-market="'+m.id+'" data-view="panel">Panel</button></div></div>';
  }).join('');
  document.querySelectorAll('.market-actions button').forEach(b=>b.addEventListener('click',()=>{
