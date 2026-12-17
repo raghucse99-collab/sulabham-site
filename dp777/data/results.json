@@ -5,31 +5,31 @@
   "latest_results": {
     "time-bazar": {
       "name": "Time Bazar",
-      "result": "346-3",
+      "result": "346-30-677",
       "source": "https://dpbossss.com/",
       "source_label": "TIME BAZAR",
-      "result_changed_at": "2026-12-17T07:53:14+00:00"
+      "result_changed_at": "2026-12-17T14:52:02+00:00"
     },
     "milan-day": {
       "name": "Milan Day",
-      "result": "550-00-145",
+      "result": "189-87-124",
       "source": "https://dpbossss.com/",
       "source_label": "MILAN DAY",
-      "result_changed_at": "2026-12-16T11:51:17+00:00"
+      "result_changed_at": "2026-12-17T14:52:02+00:00"
     },
     "rajdhani-day": {
       "name": "Rajdhani Day",
-      "result": "136-03-670",
+      "result": "339-56-457",
       "source": "https://dpbossss.com/",
       "source_label": "RAJDHANI DAY",
-      "result_changed_at": "2026-12-16T11:51:17+00:00"
+      "result_changed_at": "2026-12-17T14:52:02+00:00"
     },
     "kalyan": {
       "name": "Kalyan",
-      "result": "468-84-789",
+      "result": "150-62-147",
       "source": "https://dpbossss.com/",
       "source_label": "KALYAN",
-      "result_changed_at": "2026-12-16T12:27:02+00:00"
+      "result_changed_at": "2026-12-17T14:52:02+00:00"
     },
     "milan-night": {
       "name": "Milan Night",
@@ -68,13 +68,13 @@
     },
     "sridevi-night": {
       "name": "Sridevi Night",
-      "result": "890-74-400",
+      "result": "499-21-489",
       "source": "https://dpbossss.com/",
       "source_label": "SRIDEVI NIGHT",
-      "result_changed_at": "2026-12-16T14:48:50+00:00"
+      "result_changed_at": "2026-12-17T14:52:02+00:00"
     }
   },
-  "live_fetched_at": "2026-12-17T07:53:14+00:00",
+  "live_fetched_at": "2026-12-17T14:52:02+00:00",
   "live_source": "https://dpbossss.com/",
   "live_status": "ok",
   "charts": {
