@@ -2,6 +2,9 @@ name: DP 777 live result refresh
 
 on:
   workflow_dispatch:
+  schedule:
+    # Refresh published results throughout the day, independently of archive updates.
+    - cron: "*/5 * * * *"
   push:
     paths:
       - "dp777/scripts/update_live_results.py"
