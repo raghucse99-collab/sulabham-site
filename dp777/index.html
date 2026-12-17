@@ -975,6 +975,13 @@ var lastIndex = 0;
 const DATA_URLS=['data/results.json','https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/results.json','https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/results.json'];
 const LIVE_DATA_URLS=['/dp777/data/latest_results.json','data/latest_results.json','https://cdn.jsdelivr.net/gh/raghucse99-collab/sulabham-site@main/dp777/data/latest_results.json','https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/dp777/data/latest_results.json'];
 let liveData={latest_results:{},live_fetched_at:null,live_source:'https://dpbossg.mobi/',live_status:'loading'};
+function updateDataStatus(){
+ const el=$('updated');if(!el)return;
+ const historical=data.updated_at?'Historical charts last changed: '+new Date(data.updated_at).toLocaleString():'Historical chart data not loaded';
+ const stamp=Date.parse(liveData?.live_fetched_at||'')||0;
+ const live=stamp?'Live results checked: '+new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',day:'2-digit',month:'short',hour12:true}).format(new Date(stamp))+' IST':'Live results check pending';
+ el.textContent=historical+' · '+live;
+}
 function chartKeyFor(id){return id==='sridevi'?'sridevi-day':id==='sridevi-night'?'sridevi':id;}
 const markets=[
  {id:'sridevi',name:'Sridevi',url:'https://khabar.bet/sridevi-matka-chart',open:'11:25',close:'12:25'},
@@ -1182,9 +1189,11 @@ function renderLatestResults(){
  const target=$('todayResults');
  if(!target)return;
  const today=currentWeekDayKey();
+ const feedStamp=Date.parse(liveData?.live_fetched_at||'')||0;
+ const feedStale=!feedStamp||Date.now()-feedStamp>15*60*1000;
  const resultMarkup=markets.filter(m=>m.showLive!==false).map(m=>{
   const noGameToday=!marketOperatesToday(m,today),result=resultForCurrentWeek(m);
-  const value=result?formatLatestResult(result):(noGameToday?'No Game Today':'Not published yet');
+  const value=result?formatLatestResult(result):(noGameToday?'No Game Today':feedStale?'Live update delayed':'Not published yet');
   const cls=result?'today-number':'today-number today-wait',timing=m.open&&m.close?m.open+' – '+m.close:'Timing not listed';
   const item=liveData?.latest_results?.[m.id],stamp=result?item?.result_changed_at:null;
   const published=stamp?new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date(stamp))+' IST':(noGameToday?'Market closed today':'No result for today\'s session yet');
@@ -3964,6 +3973,7 @@ async function refreshLiveResults(){
  const stamp=x=>Date.parse(x.live_fetched_at||x.updated_at||0)||0;
  valid.sort((a,b)=>stamp(b)-stamp(a));
  liveData=valid[0];liveData.live_status=liveData.live_status||'ok';
+ updateDataStatus();
  // Merge any per-market result that is newer than the selected feed's copy.
  for(const candidate of valid.slice(1)){
   for(const [market,item] of Object.entries(candidate.latest_results)){
@@ -4014,7 +4024,7 @@ async function loadLiveChartFallbacks(){
  // Refresh market labels after those requests finish, not just the live-result cards.
  if(data.charts?.[chartKeyFor(selected)]?.rows?.length){
   dataLoadFailed=false;
-  $('updated').textContent=data.updated_at?'Data last changed: '+new Date(data.updated_at).toLocaleString():'Historical chart data loaded';
+  updateDataStatus();
   renderMarkets();
   // Keep the current chart DOM intact. Re-rendering here closes expanded weekly details.
  }
@@ -4029,7 +4039,7 @@ async function load(){
   data={...data,updated_at:parsed.updated_at||data.updated_at,charts:{...(data.charts||{}),...parsed.charts}};
   applyLiveResultsToCharts();
   dataLoadFailed=false;
-  $('updated').textContent=data.updated_at?'Data last changed: '+new Date(data.updated_at).toLocaleString():'Historical data source has not populated records yet';
+  updateDataStatus();
  }catch(e){
   console.error('Historical chart data failed to load',e);
   dataLoadFailed=true;
