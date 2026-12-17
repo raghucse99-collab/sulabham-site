@@ -8,13 +8,14 @@ on:
       - ".github/workflows/dp777-update.yml"
   schedule:
     # Refresh frequently; GitHub Actions schedule uses UTC and may be delayed.
-    - cron: "*/5 * * * *"
+    # Historical archive refresh is hourly; the dedicated live workflow runs every 10 minutes.
+    - cron: "17 * * * *"
 
 permissions:
   contents: write
 
 concurrency:
-  group: dp777-data-refresh
+  group: dp777-historical-refresh
   cancel-in-progress: false
 
 jobs:
