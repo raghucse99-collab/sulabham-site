@@ -4,7 +4,8 @@ on:
   workflow_dispatch:
   schedule:
     # Refresh published results throughout the day, independently of archive updates.
-    - cron: "*/5 * * * *"
+    # Run away from the busiest minute boundaries; keep live results independent.
+    - cron: "2,12,22,32,42,52 * * * *"
   push:
     paths:
       - "dp777/scripts/update_live_results.py"
@@ -18,7 +19,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: dp777-data-refresh
+  group: dp777-live-only-refresh
   cancel-in-progress: false
 
 jobs:
