@@ -25,6 +25,7 @@ MARKETS = {
     "sridevi-night": ("Sridevi Night", ("SRIDEVI NIGHT",)),
 }
 RESULT_RE = re.compile(r"(?<!\d)(\d{3}\s*[-–]\s*\d{1,2}(?:\s*[-–]\s*\d{3})?)(?!\d)")
+OPEN_ONLY_RE = re.compile(r"^\\s*(?:OPEN(?:\\s+PANA)?\\s*[:=-]?\\s*)?(\\d{3})(?!\\d)", re.I)
 HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 
 def fetch_html():
@@ -83,6 +84,12 @@ def extract_results(html):
                     value = candidate
                     if candidate.count("-") == 2:
                         break
+                else:
+                    # A source may publish only the three-digit OPEN pana.
+                    # The match is restricted to text immediately after this exact heading.
+                    open_match = OPEN_ONLY_RE.match(tail)
+                    if open_match and not value:
+                        value = "OPEN:" + open_match.group(1)
 
             if value:
                 results[market_id] = {
@@ -168,17 +175,16 @@ def main():
     for market_id, item in current.items():
         prior = previous.get(market_id, {}) if isinstance(previous.get(market_id, {}), dict) else {}
         value = str(item.get("result", "")).strip()
-        if prior.get("result") and str(prior.get("result")) != value:
+        if within_market_window(market_id) and current_chart_day_is_blank(market_id) and (
+            RESULT_RE.fullmatch(value) or PARTIAL_RE.fullmatch(value) or OPEN_ONLY_RE.fullmatch(value)
+        ):
+            # A value can repeat from yesterday. If today's chart cell is blank,
+            # timestamp the first observation in today's session even if equal.
+            item["result_changed_at"] = fetched_at
+        elif prior.get("result") and str(prior.get("result")) != value:
             item["result_changed_at"] = fetched_at
         elif prior.get("result") == value and prior.get("result_changed_at"):
             item["result_changed_at"] = prior["result_changed_at"]
-        elif (RESULT_RE.fullmatch(value) or PARTIAL_RE.fullmatch(value)) and within_market_window(market_id) and current_chart_day_is_blank(market_id):
-            # If the source already displays today's result but the tracker has
-            # no timestamp (or retained yesterday's timestamp for an unchanged
-            # value), record when it was first observed during this market's
-            # current session. The blank chart cell prevents overwriting a
-            # result already recorded for today.
-            item["result_changed_at"] = fetched_at
     old["live_source"] = LIVE_URL
     old["latest_results"] = current
     old["live_fetched_at"] = fetched_at
