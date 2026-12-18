@@ -1,18 +1,9 @@
 name: DP 777 live result refresh
 
 on:
+  # Manual fallback only. Automatic five-minute refresh is centralized in
+  # dp777-update.yml to avoid two workflows racing to overwrite the live feed.
   workflow_dispatch:
-  schedule:
-    # Simple five-minute schedule; GitHub Actions requires schedules on the default branch.
-    - cron: "*/5 * * * *"
-  push:
-    paths:
-      - "dp777/scripts/update_live_results.py"
-      - "dp777/scripts/update_from_telegram.py"
-      - "dp777/scripts/append_daily_results_to_charts.py"
-      - ".github/workflows/dp777-live-update.yml"
-      - "dp777/index.html"
-
 permissions:
   contents: write
   actions: write
