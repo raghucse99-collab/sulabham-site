@@ -7,8 +7,9 @@ on:
       - "dp777/scripts/**"
       - ".github/workflows/dp777-update.yml"
   schedule:
-    # Refresh frequently; GitHub Actions schedule uses UTC and may be delayed.
-    # Historical archive refresh is hourly; the dedicated live workflow runs every 10 minutes.
+    # Live market feed: every five minutes. GitHub Actions may delay scheduled starts.
+    - cron: "*/5 * * * *"
+    # Historical archive scrape: once per hour, separate from the live refresh cadence.
     - cron: "17 * * * *"
 
 permissions:
@@ -35,6 +36,7 @@ jobs:
       - name: Fetch current published live results
         run: python dp777/scripts/update_live_results.py
       - name: Fetch historical chart records
+        if: github.event_name != 'schedule' || github.event.schedule == '17 * * * *'
         continue-on-error: true
         run: python dp777/scripts/update_results.py
       - name: Merge refreshed data with latest branch and push
