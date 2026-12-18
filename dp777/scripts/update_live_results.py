@@ -25,7 +25,7 @@ MARKETS = {
     "sridevi-night": ("Sridevi Night", ("SRIDEVI NIGHT",)),
 }
 RESULT_RE = re.compile(r"(?<!\d)(\d{3}\s*[-–]\s*\d{1,2}(?:\s*[-–]\s*\d{3})?)(?!\d)")
-OPEN_ONLY_RE = re.compile(r"^\\s*(?:OPEN(?:\\s+PANA)?\\s*[:=-]?\\s*)?(\\d{3})(?!\\d)", re.I)
+OPEN_ONLY_RE = re.compile(r"^\s*(?:OPEN(?:\s+PANA)?\s*[:=-]?\s*)?(\d{3})(?!\d)", re.I)
 HEADING_TAGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 
 def fetch_html():
