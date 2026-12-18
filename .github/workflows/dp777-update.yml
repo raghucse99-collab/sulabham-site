@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: dp777-historical-refresh
@@ -23,6 +24,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -35,6 +38,8 @@ jobs:
       # Live results must refresh even if the separate historical-chart scraper fails.
       - name: Fetch current published live results
         run: python dp777/scripts/update_live_results.py
+      - name: Supplement live results from today's public Telegram posts
+        run: python dp777/scripts/update_from_telegram.py
       - name: Fetch historical chart records
         if: github.event_name != 'schedule' || github.event.schedule == '17 * * * *'
         continue-on-error: true
@@ -176,3 +181,6 @@ jobs:
           fi
           git commit -m "Refresh DP 777 live and historical results"
           git push origin main
+          # Scheduled bot commits do not trigger Pages deployment automatically.
+          # Explicitly publish the refreshed JSON so the website receives it.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/dispatches" -f ref=main
