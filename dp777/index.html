@@ -1189,11 +1189,14 @@ function renderLatestResults(){
  const target=$('todayResults');
  if(!target)return;
  const today=currentWeekDayKey();
- const feedStamp=Date.parse(liveData?.live_fetched_at||'')||0;
- const feedStale=!feedStamp||Date.now()-feedStamp>15*60*1000;
+ const indiaParts=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+ const nowMinutes=Number(indiaParts.find(p=>p.type==='hour')?.value||0)*60+Number(indiaParts.find(p=>p.type==='minute')?.value||0);
  const resultMarkup=markets.filter(m=>m.showLive!==false).map(m=>{
   const noGameToday=!marketOperatesToday(m,today),result=resultForCurrentWeek(m);
-  const value=result?formatLatestResult(result):(noGameToday?'No Game Today':feedStale?'Live update delayed':'Not published yet');
+  const openMinutes=m.open?Number(m.open.slice(0,2))*60+Number(m.open.slice(3)):null;
+  const closeMinutes=m.close?Number(m.close.slice(0,2))*60+Number(m.close.slice(3)):null;
+  const pendingLabel=!m.open||!m.close?'Archive only':openMinutes!==null&&nowMinutes<openMinutes?'Session not started':closeMinutes!==null&&nowMinutes<=closeMinutes+30?'Waiting for result': 'Result update delayed';
+  const value=result?formatLatestResult(result):(noGameToday?'No Game Today':pendingLabel);
   const cls=result?'today-number':'today-number today-wait',timing=m.open&&m.close?m.open+' – '+m.close:'Timing not listed';
   const item=liveData?.latest_results?.[m.id],stamp=result?item?.result_changed_at:null;
   const published=stamp?new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true}).format(new Date(stamp))+' IST':(noGameToday?'Market closed today':'No result for today\'s session yet');
