@@ -2413,9 +2413,13 @@ function renderChart(){
   }).join('');
   const section=(title,subtitle,list)=>'<section class="repeat-live-section"><h3>'+title+'</h3><p>'+subtitle+'</p>'+(list.length?renderCards(list):'<div class="empty">No confirmed chains in this category.</div>')+'</section>';
   const noCurrent=!thisWeekPatterns.length?'<div class="empty"><strong>ఈ వారం చార్ట్‌లో ఈ నమూనాకు సంబంధించిన జోడి ఇంకా కనిపించలేదు.</strong>'+(chartFresh?'NEXT లక్ష్యాలు తాజా చార్ట్ ఫలితాల ఆధారంగా మాత్రమే చూపబడతాయి.':'లైవ్ / NEXT లక్ష్యాలు నిలిపివేశాం; చార్ట్ డేటా పాతది. కొత్త ఫలితాలు వచ్చిన తర్వాత మళ్లీ లెక్కించబడతాయి.')+'</div>':'';
-  const oneSectionPatterns=[...new Map([...thisWeekPatterns,...ongoingPatterns,...historicalPatterns].map(p=>[patternIdentity(p),p])).values()]
-   .sort((a,b)=>Number(laterChartHits(b).length>0)-Number(laterChartHits(a).length>0)||remainingFilteredResults(a)-remainingFilteredResults(b)||b.steps.length-a.steps.length);
-  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(numberNLabel)+' · '+esc(m?.name||selected).toUpperCase()+' · LINKED JODI RESULTS</h3><p class="repeat-explain"><strong>Active formula: '+esc(numberNLabel)+'</strong>. అన్ని సరిపోలిన నమూనాలు ఒకే చోట చూపబడతాయి. ప్రతి నమూనాలో ఇప్పటికే వచ్చిన లింక్ జోడీలు, తదుపరి గ్యాప్ మరియు మిగిలిన Number+n ఫిల్టర్ ఫలితాలు చూపబడతాయి. కొత్త ఫలితం ప్రచురితమైన తర్వాత మాత్రమే దాన్ని confirmed గా చూపిస్తాం. ఇవి చార్ట్‌లోని గత నమూనాల గణాంకాలు మాత్రమే; భవిష్యత్ ఫలితాల హామీ కావు.</p>'+(oneSectionPatterns.length?renderCards(oneSectionPatterns):'<div class="empty">ఈ Number+n ఫార్ములాకు సరిపోలిన నమూనాలు లేవు.</div>')+(oneSectionPatterns.length>300?'<p>Showing up to 300 patterns.</p>':'')+'</div>';
+  // Show only still-viable patterns: the expected next link must remain
+  // ahead in the Number+n filtered-result stream, and no later chart row may
+  // already contain a linked Jodi (which means the candidate has reappeared
+  // or its expected step has passed). Failed/expired historical chains stay hidden.
+  const oneSectionPatterns=[...new Map(viablePatterns.map(p=>[patternIdentity(p),p])).values()]
+   .sort((a,b)=>remainingFilteredResults(a)-remainingFilteredResults(b)||b.steps.length-a.steps.length);
+  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(numberNLabel)+' · '+esc(m?.name||selected).toUpperCase()+' · LINKED JODI RESULTS</h3><p class="repeat-explain"><strong>Active formula: '+esc(numberNLabel)+'</strong>. తదుపరి లింక్ ఇంకా రావాల్సి ఉన్న running మరియు future అవకాశాలు మాత్రమే చూపబడతాయి. తదుపరి అవసరమైన దశ విఫలమైన లేదా గడువు దాటిన నమూనాలు చూపబడవు. ప్రతి నమూనాలో తదుపరి గ్యాప్ మరియు మిగిలిన Number+n ఫిల్టర్ ఫలితాలు చూపబడతాయి. కొత్త ఫలితం ప్రచురితమైన తర్వాత మాత్రమే దాన్ని confirmed గా చూపిస్తాం. ఇవి చార్ట్‌లోని గత నమూనాల గణాంకాలు మాత్రమే; భవిష్యత్ ఫలితాల హామీ కావు.</p>'+(oneSectionPatterns.length?renderCards(oneSectionPatterns):'<div class="empty">ఈ Number+n ఫార్ములాకు సరిపోలిన నమూనాలు లేవు.</div>')+(oneSectionPatterns.length>300?'<p>Showing up to 300 patterns.</p>':'')+'</div>';
   return;
  }
 
