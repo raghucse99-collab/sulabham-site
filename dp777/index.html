@@ -2313,15 +2313,15 @@ function renderChart(){
   // Check every real chart week AFTER the chain ended. If any actual linked
   // Jodi has already appeared later, it cannot remain a future/watch target.
   const laterChartHitsForPattern=p=>{
-   const endRow=filteredRows[chainEnd(p)]?.row,endWeek=parseWeekStart(endRow?.date);
-   if(!endWeek)return [];
    const linkedJodis=linkedJodisForPattern(p);
-   // Only a result published in the CURRENT calendar week can close/reclassify
-   // a running watch. An old reappearance in an unrelated historical week
-   // must not hide a still-running Number+n sequence in the archive.
-   return allRows.flatMap(row=>{
+   // Scan the actual current-week chart row(s), including the row where the
+   // final historical link itself was published. A final link can land in
+   // the current week (e.g. Sunday 60) and must be surfaced as THIS WEEK,
+   // not left inside the collapsed archive merely because it is not in a
+   // later week than the chain's final row.
+   return currentWeekChartRows.flatMap(row=>{
     const rowWeek=parseWeekStart(row.date);
-    if(!rowWeek||rowWeek<=endWeek||rowWeek!==currentWeekStart)return [];
+    if(!rowWeek||rowWeek!==currentWeekStart)return [];
     return days.flatMap(day=>{
      const jodi=String(row[day+' Jodi']??'').trim();
      return valid(jodi)&&linkedJodis.has(jodi)?[{jodi,day,date:row.date||''}]:[];
@@ -2370,7 +2370,7 @@ function renderChart(){
   const completedThisWeekPatterns=chartFresh?latestPatterns.filter(p=>remainingFilteredResults(p)>0&&chainEndedThisWeek(p)&&laterChartHits(p).length===0):[];
   // Already-seen linked Jodis are explicitly separated from future targets,
   // even when they appeared in a later historical week rather than this week.
-  const reappearedThisWeekPatterns=chartFresh?latestPatterns.filter(p=>!chainEndedThisWeek(p)&&laterChartHits(p).length>0):[];
+  const reappearedThisWeekPatterns=chartFresh?latestPatterns.filter(p=>laterChartHits(p).length>0):[];
   const viablePatterns=chartFresh?latestPatterns.filter(p=>remainingFilteredResults(p)>0&&laterChartHits(p).length===0):[];
   const thisWeekPatterns=[...completedThisWeekPatterns,...reappearedThisWeekPatterns];
   const thisWeekPatternIds=new Set(thisWeekPatterns.map(patternIdentity));
