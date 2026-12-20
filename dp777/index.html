@@ -2345,8 +2345,14 @@ function renderChart(){
   // next systematic gap is still ahead in the Number+n filtered-result stream.
   // Once that expected gap has passed without a matching link, it is expired
   // and belongs only in the historical archive ("గత నమూనాలు").
-  const latestFilteredIndex=filteredRows.length-1;
-  const remainingFilteredResults=p=>nextGapFor(p)-(latestFilteredIndex-chainEnd(p));
+  // Anchor the countdown to the latest Number+n selected result that has
+  // actually occurred by the current calendar week, not simply the last row
+  // in the loaded array. This makes the present position explicit.
+  const currentFilteredIndex=filteredRows.reduce((latest,item,index)=>{
+   const week=weekStartForFilteredRow(index);
+   return week&&week<=currentWeekStart?index:latest;
+  },-1);
+  const remainingFilteredResults=p=>nextGapFor(p)-(currentFilteredIndex-chainEnd(p));
   const patternIdentity=p=>p.start+':'+p.duplicate+':'+p.mode+':'+p.steps.map(step=>step.from+'>'+step.to+':'+step.jodi+':'+step.gap).join('|');
   const latestEndByRule=new Map();
   patterns.forEach(p=>{
@@ -2408,8 +2414,13 @@ function renderChart(){
     const item=filteredRows[ix],r=item.row;
     return '<tr><td class="repeat-week-date"><b>Result '+(ix+1)+'</b><small>Chart row '+(item.sourceIndex+1)+'<br>'+esc(r.date||'')+'</small></td>'+days.map(d=>{const v=String(r[d+' Jodi']??'').trim(),hit=marks.get(ix)?.has(v);return '<td class="'+(hit?'repeat-hit':'')+'">'+(valid(v)?(hit?'<strong>'+esc(v)+'</strong>':esc(v)):'·')+'</td>';}).join('')+'</tr>';
    }).join('')+'</tbody></table></div>';
-   const remaining=remainingFilteredResults(p);
-   return '<section class="repeat-pattern-card"><div class="repeat-card-head"><strong>#'+(n+1)+' · '+esc(numberNLabel)+' · DUPLICATE → LINKED JODIS</strong><span>'+(p.mode==='same'?'ఒకే గ్యాప్':'క్రమంగా +1 గ్యాప్‌లు')+' · '+p.steps.map(x=>x.gap).join(' → ')+' · NEXT '+nextGapFor(p)+(remaining>0?' · '+remaining+' FILTERED RESULTS LEFT':'')+'</span></div><div class="repeat-watch"><b>ప్రారంభ డూప్లికేట్ జోడి</b><div><strong>'+esc(p.duplicate)+'</strong></div><small>'+esc(numberNLabel)+' · Starting filtered result row '+(p.start+1)+' · '+esc(filteredRows[p.start].row.date||'')+'</small><div class="repeat-pending-note"><b>తదుపరి లింక్ ఇంకా ప్రచురించబడలేదు</b><small>తదుపరి Number+n ఫిల్టర్ ఫలితం వచ్చే వరకు ఇది RUNNING / WATCH స్థితిలో ఉంటుంది. ఫలితం వచ్చిన తర్వాత మాత్రమే జోడి నిర్ధారించబడుతుంది.</small></div></div><div class="repeat-steps">'+links+'</div>'+currentHitBox+currentWeekTable+'<details class="repeat-history"><summary>సరిపోలిన వారపు వరుసలు చూపించు</summary>'+table+'</details></section>';
+   const remaining=remainingFilteredResults(p),elapsed=Math.max(0,currentFilteredIndex-chainEnd(p)),expectedIndex=chainEnd(p)+nextGapFor(p);
+   const currentItem=currentFilteredIndex>=0?filteredRows[currentFilteredIndex]:null;
+   const betweenRows=currentFilteredIndex>=0?filteredRows.slice(currentFilteredIndex+1,Math.min(expectedIndex,filteredRows.length)): [];
+   const expectedItem=filteredRows[expectedIndex]||null;
+   const betweenText=betweenRows.length?betweenRows.map((item,i)=>'పెండింగ్ '+(i+1)+': '+(item.row.date||'తేదీ లేదు')).join(' · '):(remaining>1?'మధ్యలోని ఫిల్టర్ ఫలితాలు ఇంకా ప్రచురించబడలేదు.':'మధ్యలో పెండింగ్ వరుస లేదు; తదుపరి ఫిల్టర్ ఫలితమే లక్ష్య దశ.');
+   const positionBox='<div class="repeat-pending-note"><b>ప్రస్తుత స్థానం · PRESENT RUNNING POSITION</b><small>'+(currentItem?'ఇప్పటి వరకు వచ్చిన చివరి Number+n ఫిల్టర్ వరుస: #'+(currentFilteredIndex+1)+' · '+esc(currentItem.row.date||''):'ప్రస్తుత తేదీ వరకు Number+n ఫిల్టర్ వరుస అందుబాటులో లేదు.')+'</small><b>తదుపరి లింక్‌కు ఇంకా '+remaining+' ఫిల్టర్ ఫలితం(లు)</b><small>చైన్ చివరి లింక్ తర్వాత గడిచినవి: '+elapsed+' / అవసరమైన గ్యాప్: '+nextGapFor(p)+'. '+betweenText+'</small><small>తదుపరి లక్ష్య స్థానం: Number+n ఫిల్టర్ వరుస #'+(expectedIndex+1)+(expectedItem?' · '+esc(expectedItem.row.date||''):' · ఇంకా ప్రచురించాల్సి ఉంది')+'</small></div>';
+   return '<section class="repeat-pattern-card"><div class="repeat-card-head"><strong>#'+(n+1)+' · '+esc(numberNLabel)+' · DUPLICATE → LINKED JODIS</strong><span>'+(p.mode==='same'?'ఒకే గ్యాప్':'క్రమంగా +1 గ్యాప్‌లు')+' · గ్యాప్‌లు '+p.steps.map(x=>x.gap).join(' → ')+' · NEXT '+nextGapFor(p)+'</span></div><div class="repeat-watch"><b>ప్రారంభ డూప్లికేట్ జోడి</b><div><strong>'+esc(p.duplicate)+'</strong></div><small>'+esc(numberNLabel)+' · Starting filtered result row '+(p.start+1)+' · '+esc(filteredRows[p.start].row.date||'')+'</small>'+positionBox+'</div><div class="repeat-steps">'+links+'</div>'+currentHitBox+currentWeekTable+'<details class="repeat-history"><summary>సరిపోలిన వారపు వరుసలు చూపించు</summary>'+table+'</details></section>';
   }).join('');
   const section=(title,subtitle,list)=>'<section class="repeat-live-section"><h3>'+title+'</h3><p>'+subtitle+'</p>'+(list.length?renderCards(list):'<div class="empty">No confirmed chains in this category.</div>')+'</section>';
   const noCurrent=!thisWeekPatterns.length?'<div class="empty"><strong>ఈ వారం చార్ట్‌లో ఈ నమూనాకు సంబంధించిన జోడి ఇంకా కనిపించలేదు.</strong>'+(chartFresh?'NEXT లక్ష్యాలు తాజా చార్ట్ ఫలితాల ఆధారంగా మాత్రమే చూపబడతాయి.':'లైవ్ / NEXT లక్ష్యాలు నిలిపివేశాం; చార్ట్ డేటా పాతది. కొత్త ఫలితాలు వచ్చిన తర్వాత మళ్లీ లెక్కించబడతాయి.')+'</div>':'';
@@ -2419,7 +2430,7 @@ function renderChart(){
   // or its expected step has passed). Failed/expired historical chains stay hidden.
   const oneSectionPatterns=[...new Map(viablePatterns.map(p=>[patternIdentity(p),p])).values()]
    .sort((a,b)=>remainingFilteredResults(a)-remainingFilteredResults(b)||b.steps.length-a.steps.length);
-  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(numberNLabel)+' · '+esc(m?.name||selected).toUpperCase()+' · LINKED JODI RESULTS</h3><p class="repeat-explain"><strong>Active formula: '+esc(numberNLabel)+'</strong>. తదుపరి లింక్ ఇంకా రావాల్సి ఉన్న running మరియు future అవకాశాలు మాత్రమే చూపబడతాయి. తదుపరి అవసరమైన దశ విఫలమైన లేదా గడువు దాటిన నమూనాలు చూపబడవు. ప్రతి నమూనాలో తదుపరి గ్యాప్ మరియు మిగిలిన Number+n ఫిల్టర్ ఫలితాలు చూపబడతాయి. కొత్త ఫలితం ప్రచురితమైన తర్వాత మాత్రమే దాన్ని confirmed గా చూపిస్తాం. ఇవి చార్ట్‌లోని గత నమూనాల గణాంకాలు మాత్రమే; భవిష్యత్ ఫలితాల హామీ కావు.</p>'+(oneSectionPatterns.length?renderCards(oneSectionPatterns):'<div class="empty">ఈ Number+n ఫార్ములాకు సరిపోలిన నమూనాలు లేవు.</div>')+(oneSectionPatterns.length>300?'<p>Showing up to 300 patterns.</p>':'')+'</div>';
+  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(numberNLabel)+' · '+esc(m?.name||selected).toUpperCase()+' · LINKED JODI RESULTS</h3><p class="repeat-explain"><strong>Active formula: '+esc(numberNLabel)+'</strong>. ప్రస్తుత వారం వరకు వచ్చిన చివరి Number+n ఫిల్టర్ వరుసను PRESENT POSITION గా చూపిస్తాం. అక్కడి నుంచి తదుపరి లింక్‌కు ఇంకా ఎన్ని ఫిల్టర్ ఫలితాలు మిగిలాయో, మధ్యలో ఉన్న వరుసలు ఏవో, తదుపరి లక్ష్య వరుస ఏదో చూపిస్తాం. తదుపరి అవసరమైన దశ విఫలమైన లేదా గడువు దాటిన నమూనాలు చూపబడవు. కొత్త ఫలితం ప్రచురితమైన తర్వాత మాత్రమే దాన్ని confirmed గా చూపిస్తాం. ఇవి చార్ట్‌లోని గత నమూనాల గణాంకాలు మాత్రమే; భవిష్యత్ ఫలితాల హామీ కావు.</p>'+(oneSectionPatterns.length?renderCards(oneSectionPatterns):'<div class="empty">ఈ Number+n ఫార్ములాకు సరిపోలిన నమూనాలు లేవు.</div>')+(oneSectionPatterns.length>300?'<p>Showing up to 300 patterns.</p>':'')+'</div>';
   return;
  }
 
