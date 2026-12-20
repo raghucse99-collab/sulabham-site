@@ -2303,15 +2303,15 @@ function renderChart(){
   // filtered playing-week row even though that future row is not published yet.
   // Keep this as a visible pending anchor; do not misclassify it as a failed
   // linked chain merely because targetJodiSearch has no later row to select.
-  const currentTargetPending=targetSearch.targetIndexes.flatMap(index=>{
+  const currentTargetPending=targetSearch.targetIndexes
+   .slice().sort((a,b)=>b-a).flatMap(index=>{
    const row=targetSearchRows[index];
    if(!row)return [];
    const nextIndex=index+targetSearch.offset;
-   // The anchor may be in the immediately previous completed week while its
-   // +N destination is the current running week. Compare the destination's
-   // calendar position, not only the anchor's week, or Monday transitions
-   // incorrectly hide a valid pending target.
-   if(nextIndex<targetSearchRows.length||index!==targetSearchRows.length-1)return [];
+   // Only the latest still-unfollowed target can be a live pending anchor.
+   // The next selected playing-week row must not exist yet; otherwise its
+   // published result has already supplied the Number+n step.
+   if(nextIndex<targetSearchRows.length)return [];
    const anchorWeek=mondayDateKey(parseWeekStart(row.date));
    const currentWeekTime=Date.parse(String(currentWeekStart)+'T00:00:00Z');
    const anchorWeekTime=Date.parse(String(anchorWeek)+'T00:00:00Z');
@@ -2320,7 +2320,7 @@ function renderChart(){
    const pendingCount=Math.max(1,nextIndex-targetSearchRows.length+1);
    const hitDays=analysisDays.filter(day=>String(row[day+' Jodi']??'').trim()===targetSearch.target);
    return [{row,index,pendingCount,hitDays,nextIndex,anchorWeek,weeksBehind}];
-  }).sort((a,b)=>b.index-a.index);
+  }).slice(0,1);
   // Merge today's latest published partial/full Jodi into the current-week row.
   // The live feed may publish Open+Jodi before Close, while the archive waits
   // for a complete panel; the current-week matcher must still see that Jodi.
