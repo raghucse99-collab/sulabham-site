@@ -2299,6 +2299,19 @@ function renderChart(){
   // Match the chart's literal DD/MM/YYYY week label as well as parsed dates.
   // This avoids a date-parser mismatch hiding a completed chain in history.
   const currentWeekChartRows=allRows.filter(row=>rowStartsThisWeek(row)||parseWeekStart(row.date)===currentWeekStart).map(row=>({...row}));
+  // A target Jodi in the current chart week can be waiting for its +N
+  // filtered playing-week row even though that future row is not published yet.
+  // Keep this as a visible pending anchor; do not misclassify it as a failed
+  // linked chain merely because targetJodiSearch has no later row to select.
+  const currentTargetPending=targetSearch.targetIndexes.flatMap(index=>{
+   const row=targetSearchRows[index];
+   if(!row||mondayDateKey(parseWeekStart(row.date))!==currentWeekStart)return [];
+   const nextIndex=index+targetSearch.offset;
+   if(nextIndex<targetSearchRows.length)return [];
+   const pendingCount=Math.max(1,nextIndex-targetSearchRows.length+1);
+   const hitDays=analysisDays.filter(day=>String(row[day+' Jodi']??'').trim()===targetSearch.target);
+   return [{row,index,pendingCount,hitDays,nextIndex}];
+  }).sort((a,b)=>b.index-a.index);
   // Merge today's latest published partial/full Jodi into the current-week row.
   // The live feed may publish Open+Jodi before Close, while the archive waits
   // for a complete panel; the current-week matcher must still see that Jodi.
@@ -2430,7 +2443,8 @@ function renderChart(){
   // or its expected step has passed). Failed/expired historical chains stay hidden.
   const oneSectionPatterns=[...new Map(viablePatterns.map(p=>[patternIdentity(p),p])).values()]
    .sort((a,b)=>remainingFilteredResults(a)-remainingFilteredResults(b)||b.steps.length-a.steps.length);
-  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(numberNLabel)+' · '+esc(m?.name||selected).toUpperCase()+' · LINKED JODI RESULTS</h3><p class="repeat-explain"><strong>Active formula: '+esc(numberNLabel)+'</strong>. ప్రస్తుత వారం వరకు వచ్చిన చివరి Number+n ఫిల్టర్ వరుసను PRESENT POSITION గా చూపిస్తాం. అక్కడి నుంచి తదుపరి లింక్‌కు ఇంకా ఎన్ని ఫిల్టర్ ఫలితాలు మిగిలాయో, మధ్యలో ఉన్న వరుసలు ఏవో, తదుపరి లక్ష్య వరుస ఏదో చూపిస్తాం. తదుపరి అవసరమైన దశ విఫలమైన లేదా గడువు దాటిన నమూనాలు చూపబడవు. కొత్త ఫలితం ప్రచురితమైన తర్వాత మాత్రమే దాన్ని confirmed గా చూపిస్తాం. ఇవి చార్ట్‌లోని గత నమూనాల గణాంకాలు మాత్రమే; భవిష్యత్ ఫలితాల హామీ కావు.</p>'+(oneSectionPatterns.length?renderCards(oneSectionPatterns):'<div class="empty">ఈ Number+n ఫార్ములాకు సరిపోలిన నమూనాలు లేవు.</div>')+(oneSectionPatterns.length>300?'<p>Showing up to 300 patterns.</p>':'')+'</div>';
+  const pendingTargetHtml=currentTargetPending.map(item=>'<div class="repeat-watch"><b>ప్రస్తుత వారం TARGET · '+esc(targetSearch.target)+' · '+esc(numberNLabel)+'</b><small>ప్రస్తుత చార్ట్ వారం: '+esc(item.row.date||'')+' · '+esc(item.hitDays.join(', ')||'Target found')+'</small><div class="repeat-pending-note"><b>తదుపరి '+item.pendingCount+' Number+n ఫిల్టర్ ఫలితం(లు) ఇంకా రావాలి</b><small>ఈ వారం '+esc(targetSearch.target)+' కనిపించింది. Offset +'+targetSearch.offset+' ప్రకారం తదుపరి అవసరమైన playing-week row ఇంకా ప్రచురించబడలేదు. అది వచ్చిన తర్వాత మాత్రమే linked Jodi chain లెక్కించబడుతుంది.</small><small>స్థితి: RUNNING / WAITING · ఇది అంచనా జోడి కాదు.</small></div></div>').join('');
+  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(numberNLabel)+' · '+esc(m?.name||selected).toUpperCase()+' · LINKED JODI RESULTS</h3><p class="repeat-explain"><strong>Active formula: '+esc(numberNLabel)+'</strong>. ప్రస్తుత వారం target కనిపించినా, దాని తర్వాతి Number+n filtered playing-week row ఇంకా ప్రచురించబడకపోతే దాన్ని RUNNING / WAITING గా చూపిస్తాం. ప్రస్తుత స్థానం, మిగిలిన ఫిల్టర్ ఫలితాలు, మధ్యలోని వరుసలు మరియు తదుపరి లక్ష్యాన్ని చూపిస్తాం. విఫలమైన లేదా గడువు దాటిన patterns చూపించము. కొత్త ఫలితం ప్రచురితమైన తర్వాత మాత్రమే linked Jodi chain ను నిర్ధారిస్తాం. ఇది చారిత్రక చార్ట్ విశ్లేషణ మాత్రమే; భవిష్యత్ ఫలితాల హామీ కాదు.</p>'+(oneSectionPatterns.length?renderCards(oneSectionPatterns):'')+pendingTargetHtml+(!oneSectionPatterns.length&&!currentTargetPending.length?'<div class="empty">ఈ Number+n ఫార్ములాకు ప్రస్తుతం running pattern లేదా ప్రచురణ కోసం వేచి ఉన్న target లేదు.</div>':'')+(oneSectionPatterns.length>300?'<p>Showing up to 300 patterns.</p>':'')+'</div>';
   return;
  }
 
