@@ -2732,10 +2732,11 @@ function renderChart(){
   // whenever the archive contains a closed/holiday week.
   const picked=targetSearch.selectedIndexes.map(i=>targetSearchRows[i]).filter(r=>r&&(yr==='all'||String(r.date||'').includes(yr)));
   const targetCount=targetSearch.targetIndexes.filter(i=>yr==='all'||String(targetSearchRows[i]?.date||'').includes(yr)).length;
-  $('count').textContent=picked.length+' selected weeks';
-  stats.hidden=false;stats.textContent='Target '+targetSearch.target+' · target weeks '+targetCount+' · unique selected weeks '+picked.length;
+  const numberNLabel='Number+n '+String(targetSearch.target).padStart(2,'0')+'+'+targetSearch.offset;
+  $('count').textContent=numberNLabel+' · '+picked.length+' selected weeks';
+  stats.hidden=false;stats.textContent=numberNLabel+' · target weeks '+targetCount+' · unique selected weeks '+picked.length;
   if(view==='source'||view==='guess')view='jodi';
-  $('tableArea').innerHTML=picked.length?'<div class="chart-title-band">'+esc(m.name.toUpperCase())+' TARGET JODI SEARCH</div><div class="chart-hint">Target '+esc(targetSearch.target)+' · offset +'+targetSearch.offset+' · Jodi numbers only · Monday–Sunday order preserved.</div>'+'<div class="search-result-chart">'+renderWeeklyChart(picked,'jodi')+'</div>':'<div class="empty"><strong>No weeks selected.</strong>No target matches or no following rows were available for this offset.</div>';
+  $('tableArea').innerHTML=picked.length?'<div class="chart-title-band">'+esc(m.name.toUpperCase())+' · '+esc(numberNLabel.toUpperCase())+' TARGET JODI SEARCH</div><div class="chart-hint"><strong>Chart formula: '+esc(numberNLabel)+'</strong> · Target '+esc(targetSearch.target)+' · offset +'+targetSearch.offset+' · Jodi numbers only · Monday–Sunday order preserved.</div>'+'<div class="search-result-chart">'+renderWeeklyChart(picked,'jodi')+'</div>':'<div class="empty"><strong>No weeks selected for '+esc(numberNLabel)+'.</strong>No target matches or no following rows were available for this offset.</div>';
   return;
  }
  stats.hidden=true;
