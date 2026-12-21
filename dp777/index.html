@@ -2303,24 +2303,22 @@ function renderChart(){
   // filtered playing-week row even though that future row is not published yet.
   // Keep this as a visible pending anchor; do not misclassify it as a failed
   // linked chain merely because targetJodiSearch has no later row to select.
-  const currentTargetPending=targetSearch.targetIndexes
-   .slice().sort((a,b)=>b-a).flatMap(index=>{
+  const currentTargetPending=(()=>{
+   // The latest target occurrence is pending whenever its +N destination
+   // lies beyond the last published playing-week row. Do not require its
+   // anchor date to equal the current calendar week: holidays, delayed
+   // publication and partial live rows can shift the calendar boundary.
+   const index=targetSearch.targetIndexes.length
+    ?Math.max(...targetSearch.targetIndexes):-1;
+   if(index<0)return [];
    const row=targetSearchRows[index];
    if(!row)return [];
    const nextIndex=index+targetSearch.offset;
-   // Only the latest still-unfollowed target can be a live pending anchor.
-   // The next selected playing-week row must not exist yet; otherwise its
-   // published result has already supplied the Number+n step.
    if(nextIndex<targetSearchRows.length)return [];
-   const anchorWeek=mondayDateKey(parseWeekStart(row.date));
-   const currentWeekTime=Date.parse(String(currentWeekStart)+'T00:00:00Z');
-   const anchorWeekTime=Date.parse(String(anchorWeek)+'T00:00:00Z');
-   const weeksBehind=Math.round((currentWeekTime-anchorWeekTime)/604800000);
-   if(!Number.isFinite(weeksBehind)||weeksBehind<0||weeksBehind>1)return [];
-   const pendingCount=Math.max(1,nextIndex-targetSearchRows.length+1);
+   const pendingCount=nextIndex-targetSearchRows.length+1;
    const hitDays=analysisDays.filter(day=>String(row[day+' Jodi']??'').trim()===targetSearch.target);
-   return [{row,index,pendingCount,hitDays,nextIndex,anchorWeek,weeksBehind}];
-  }).slice(0,1);
+   return [{row,index,pendingCount,hitDays,nextIndex}];
+  })();
   // Merge today's latest published partial/full Jodi into the current-week row.
   // The live feed may publish Open+Jodi before Close, while the archive waits
   // for a complete panel; the current-week matcher must still see that Jodi.
