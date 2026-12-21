@@ -2304,9 +2304,6 @@ function renderChart(){
   // Keep this as a visible pending anchor; do not misclassify it as a failed
   // linked chain merely because targetJodiSearch has no later row to select.
   const currentTargetPending=(()=>{
-   // A partially published current-week row is already present in the JSON,
-   // but it is not a completed Number+n destination yet. Treat it as RUNNING
-   // until the market week closes or the target Jodi appears in that row.
    const index=targetSearch.targetIndexes.length
     ?Math.max(...targetSearch.targetIndexes):-1;
    if(index<0)return [];
@@ -2317,14 +2314,21 @@ function renderChart(){
    const currentWeekKey=currentWeekDayKey().weekStart;
    const destinationWeek=destinationRow?parseWeekStart(destinationRow.date):'';
    const destinationIsCurrentWeek=!!destinationRow&&destinationWeek===currentWeekKey;
-   // If the next filtered row is an older, already completed week, this
-   // candidate failed and must not be shown. If it is the current partial
-   // week, keep it visible as running even though that row already exists.
-   if(nextIndex<targetSearchRows.length&&!destinationIsCurrentWeek)return [];
-   if(destinationIsCurrentWeek&&analysisDays.some(day=>String(destinationRow[day+' Jodi']??'').trim()===targetSearch.target))return [];
+   const publishedDays=destinationRow?repeatDays.filter(day=>/^\\d{2}$/.test(String(destinationRow[day+' Jodi']??'').trim())):[];
+   // A latest archive row with only some weekday results is a live partial
+   // playing week. Do not depend on the device/calendar date matching its
+   // date label: the current chart feed may be ahead/behind that clock.
+   const destinationIsLatestPartialWeek=!!destinationRow&&
+    nextIndex===targetSearchRows.length-1&&publishedDays.length>0&&publishedDays.length<repeatDays.length;
+   const destinationIsRunning=destinationIsCurrentWeek||destinationIsLatestPartialWeek;
+   // A completed destination week without the target is a failed step.
+   if(nextIndex<targetSearchRows.length&&!destinationIsRunning)return [];
+   // If the target has already appeared in the destination week, the step is
+   // complete; it must be shown as a confirmed match, not pending.
+   if(destinationIsRunning&&analysisDays.some(day=>String(destinationRow[day+' Jodi']??'').trim()===targetSearch.target))return [];
    const pendingCount=Math.max(1,nextIndex-targetSearchRows.length+1);
    const hitDays=analysisDays.filter(day=>String(row[day+' Jodi']??'').trim()===targetSearch.target);
-   return [{row,index,pendingCount,hitDays,nextIndex,destinationRow,destinationIsCurrentWeek}];
+   return [{row,index,pendingCount,hitDays,nextIndex,destinationRow,destinationIsCurrentWeek,destinationIsLatestPartialWeek}];
   })();
   // Merge today's latest published partial/full Jodi into the current-week row.
   // The live feed may publish Open+Jodi before Close, while the archive waits
@@ -2457,7 +2461,7 @@ function renderChart(){
   // or its expected step has passed). Failed/expired historical chains stay hidden.
   const oneSectionPatterns=[...new Map(viablePatterns.map(p=>[patternIdentity(p),p])).values()]
    .sort((a,b)=>remainingFilteredResults(a)-remainingFilteredResults(b)||b.steps.length-a.steps.length);
-  const pendingTargetHtml=currentTargetPending.map(item=>'<div class="repeat-watch"><b>Number+n '+esc(numberNLabel)+' · TARGET '+esc(targetSearch.target)+'</b><small>Anchor week: '+esc(item.row.date||'')+' · '+esc(item.hitDays.join(', ')||'Target found')+'</small><div class="repeat-pending-note"><b>'+(item.destinationIsCurrentWeek?'PRESENT WEEK · RUNNING / WAITING':'NEXT PLAYING WEEK · WAITING')+' · '+item.pendingCount+' pending filtered result</b><small>+ '+targetSearch.offset+' playing-week step destination: '+esc(item.destinationRow?.date||'Next unpublished playing week')+'. This week is not treated as completed until its market results are published.</small><small>Status: RUNNING / WAITING · no future Jodi is predicted.</small></div></div>').join('');
+  const pendingTargetHtml=currentTargetPending.map(item=>'<div class="repeat-watch"><b>Number+n '+esc(numberNLabel)+' · TARGET '+esc(targetSearch.target)+'</b><small>Anchor week: '+esc(item.row.date||'')+' · '+esc(item.hitDays.join(', ')||'Target found')+'</small><div class="repeat-pending-note"><b>'+(item.destinationIsCurrentWeek||item.destinationIsLatestPartialWeek?'PRESENT WEEK · RUNNING / WAITING':'NEXT PLAYING WEEK · WAITING')+' · '+item.pendingCount+' pending filtered result</b><small>+ '+targetSearch.offset+' playing-week step destination: '+esc(item.destinationRow?.date||'Next unpublished playing week')+'. This week is not treated as completed until its market results are published.</small><small>Status: RUNNING / WAITING · no future Jodi is predicted.</small></div></div>').join('');
   $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(numberNLabel)+' · '+esc(m?.name||selected).toUpperCase()+' · LINKED JODI RESULTS</h3><p class="repeat-explain"><strong>Active formula: '+esc(numberNLabel)+'</strong>. ప్రస్తుత వారం target కనిపించినా, దాని తర్వాతి Number+n filtered playing-week row ఇంకా ప్రచురించబడకపోతే దాన్ని RUNNING / WAITING గా చూపిస్తాం. ప్రస్తుత స్థానం, మిగిలిన ఫిల్టర్ ఫలితాలు, మధ్యలోని వరుసలు మరియు తదుపరి లక్ష్యాన్ని చూపిస్తాం. విఫలమైన లేదా గడువు దాటిన patterns చూపించము. కొత్త ఫలితం ప్రచురితమైన తర్వాత మాత్రమే linked Jodi chain ను నిర్ధారిస్తాం. ఇది చారిత్రక చార్ట్ విశ్లేషణ మాత్రమే; భవిష్యత్ ఫలితాల హామీ కాదు.</p>'+(oneSectionPatterns.length?renderCards(oneSectionPatterns):'')+pendingTargetHtml+(!oneSectionPatterns.length&&!currentTargetPending.length?'<div class="empty">ఈ Number+n ఫార్ములాకు ప్రస్తుతం running pattern లేదా ప్రచురణ కోసం వేచి ఉన్న target లేదు.</div>':'')+(oneSectionPatterns.length>300?'<p>Showing up to 300 patterns.</p>':'')+'</div>';
   return;
  }
