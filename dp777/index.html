@@ -2286,7 +2286,7 @@ function renderChart(){
   const currentWeekStart=currentWeekDayKey().weekStart;
   const weekStartForFilteredRow=index=>{
    const item=filteredRows[index];
-   return mondayDateKey(item?parseWeekStart(item.row.date):'');
+   return item?parseWeekStart(item.row.date):'';
   };
   const chainEnd=p=>p.steps[p.steps.length-1].to;
   const nextGapFor=p=>p.mode==='same'?p.steps[0].gap:p.steps[p.steps.length-1].gap+1;
