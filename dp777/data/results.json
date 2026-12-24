@@ -51,10 +51,8 @@
     "main-bazar": {
       "name": "Main Bazar",
       "result": "458-78-170",
-      "source": "https://t.me/s/KMFAMILYRESULTS",
-      "source_label": "Telegram @KMFAMILYRESULTS",
-      "telegram_message_url": "https://t.me/KMFAMILYRESULTS/31888",
-      "telegram_posted_at": "2026-12-23T18:40:25+00:00"
+      "source": "https://dpbossss.com/",
+      "source_label": "MAIN BAZAR"
     },
     "sridevi": {
       "name": "Sridevi",
@@ -70,9 +68,9 @@
       "source_label": "SRIDEVI NIGHT"
     }
   },
-  "live_fetched_at": "2026-12-23T22:57:25+00:00",
-  "live_source": "https://t.me/s/KMFAMILYRESULTS",
-  "live_status": "telegram-updated",
+  "live_fetched_at": "2026-12-24T00:46:55+00:00",
+  "live_source": "https://dpbossss.com/",
+  "live_status": "ok",
   "charts": {
     "milan-night": {
       "title": "Milan Night historical records",
