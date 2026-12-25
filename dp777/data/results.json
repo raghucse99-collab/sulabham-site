@@ -6,34 +6,29 @@
     "time-bazar": {
       "name": "Time Bazar",
       "result": "290-14-130",
-      "source": "https://t.me/s/KMFAMILYRESULTS",
-      "source_label": "Telegram @KMFAMILYRESULTS",
-      "telegram_message_url": "https://t.me/KMFAMILYRESULTS/31927",
-      "telegram_posted_at": "2026-12-25T08:41:52+00:00"
+      "source": "https://dpbossss.com/",
+      "source_label": "TIME BAZAR"
     },
     "milan-day": {
       "name": "Milan Day",
-      "result": "899-6",
-      "source": "https://t.me/s/KMFAMILYRESULTS",
-      "source_label": "Telegram @KMFAMILYRESULTS",
-      "telegram_message_url": "https://t.me/KMFAMILYRESULTS/31929",
-      "telegram_posted_at": "2026-12-25T09:43:09+00:00"
+      "result": "899-66-178",
+      "source": "https://dpbossss.com/",
+      "source_label": "MILAN DAY",
+      "result_changed_at": "2026-12-25T12:39:45+00:00"
     },
     "rajdhani-day": {
       "name": "Rajdhani Day",
-      "result": "479-0",
-      "source": "https://t.me/s/KMFAMILYRESULTS",
-      "source_label": "Telegram @KMFAMILYRESULTS",
-      "telegram_message_url": "https://t.me/KMFAMILYRESULTS/31930",
-      "telegram_posted_at": "2026-12-25T09:51:10+00:00"
+      "result": "479-00-235",
+      "source": "https://dpbossss.com/",
+      "source_label": "RAJDHANI DAY",
+      "result_changed_at": "2026-12-25T12:39:45+00:00"
     },
     "kalyan": {
       "name": "Kalyan",
-      "result": "367-6",
-      "source": "https://t.me/s/KMFAMILYRESULTS",
-      "source_label": "Telegram @KMFAMILYRESULTS",
-      "telegram_message_url": "https://t.me/KMFAMILYRESULTS/31932",
-      "telegram_posted_at": "2026-12-25T10:28:10+00:00"
+      "result": "367-62-237",
+      "source": "https://dpbossss.com/",
+      "source_label": "KALYAN",
+      "result_changed_at": "2026-12-25T12:39:45+00:00"
     },
     "milan-night": {
       "name": "Milan Night",
@@ -58,10 +53,8 @@
     "main-bazar": {
       "name": "Main Bazar",
       "result": "500-57-115",
-      "source": "https://t.me/s/KMFAMILYRESULTS",
-      "source_label": "Telegram @KMFAMILYRESULTS",
-      "telegram_message_url": "https://t.me/KMFAMILYRESULTS/31921",
-      "telegram_posted_at": "2026-12-24T18:40:40+00:00"
+      "source": "https://dpbossss.com/",
+      "source_label": "MAIN BAZAR"
     },
     "sridevi": {
       "name": "Sridevi",
@@ -77,9 +70,9 @@
       "source_label": "SRIDEVI NIGHT"
     }
   },
-  "live_fetched_at": "2026-12-25T10:34:04+00:00",
-  "live_source": "https://t.me/s/KMFAMILYRESULTS",
-  "live_status": "telegram-updated",
+  "live_fetched_at": "2026-12-25T12:39:45+00:00",
+  "live_source": "https://dpbossss.com/",
+  "live_status": "ok",
   "charts": {
     "rajdhani-night": {
       "title": "Rajdhani Night historical records",
