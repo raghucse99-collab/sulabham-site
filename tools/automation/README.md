@@ -1,12 +1,12 @@
 # Sulabham automation setup
 
-This automation is intentionally review-first. It creates content on a separate review branch and opens/updates a pull request; it does not push generated content to `main` or publish the live site by itself.
+This automation is intentionally review-first. It creates content on a separate review branch and opens a pull request; it does not push generated content to `main` or publish the live site by itself.
 
 ## Required GitHub Actions secrets
 
 Add these under **Repository → Settings → Secrets and variables → Actions → New repository secret**:
 
-- `OPENAI_API_KEY`: an OpenAI API key from the OpenAI Platform. ChatGPT subscriptions and API billing are separate.
+- `GEMINI_API_KEY`: a Google AI Studio Gemini API key. The workflow uses Gemini 2.5 Flash.
 - `TAVILY_API_KEY`: a Tavily Search API key used to discover and retrieve current source material.
 
 Never put either key in a file, commit, workflow input, issue, or chat message. Do not reuse a key that has been exposed publicly.
@@ -35,4 +35,4 @@ Weekly content is generated only after the week's daily files are present and va
 
 ## Current status
 
-This document records the required setup and safeguards. Automation is not active until the workflow implementation is reviewed, the secrets are configured, and the pull request is approved and merged.
+The Gemini provider migration is proposed on a separate pull request. API-backed end-to-end tests must pass before scheduled automation can be considered active. Generated content remains review-only and is never published automatically.
