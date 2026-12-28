@@ -117,7 +117,7 @@ Each item: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,u
 mcq:{q:{en,te},st:[{en,te}],o:[four {en,te}],a:0-3,why:{en,te}},
 tag:{en,te}, title:{en,te}, line:{en,te},
 easy: array of 2-3 objects each exactly {en:"English paragraph",te:"Telugu paragraph"},
-facts: array of 4-7 objects each {en,te}, refs:[{t,u}] exact supplied https URLs,
+facts: array of 4-7 two-element arrays, each [ {en:fact label English,te:fact label Telugu}, {en:fact value English,te:fact value Telugu} ], matching the validator's [bilingual key, bilingual value] structure; refs:[{t,u}] exact supplied https URLs,
 pics: at least one valid educational visual from daily README.
 Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported.
 Every word topic and quiz topic must match an item id. Quiz: topic, q:{en,te}, st:[{en,te}],
