@@ -1,0 +1,76 @@
+name: Sulabham current-affairs draft research
+
+on:
+  schedule:
+    - cron: "15 2 * * *"   # 07:45 Asia/Kolkata
+    - cron: "20 13 * * *"  # 18:50 Asia/Kolkata
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Which edition to prepare
+        type: choice
+        options: [morning, evening]
+        required: true
+      date:
+        description: Date in YYYY-MM-DD (leave blank for today in India)
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sulabham-current-affairs-draft
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set task and India date
+        id: vars
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            TASK="${{ inputs.task }}"
+            DATE="${{ inputs.date }}"
+          elif [[ "${{ github.event.schedule }}" == "15 2 * * *" ]]; then
+            TASK=morning
+            DATE=""
+          else
+            TASK=evening
+            DATE=""
+          fi
+          if [[ -z "$DATE" ]]; then
+            DATE="$(TZ=Asia/Kolkata date +%F)"
+          fi
+          python -c 'import datetime,sys; datetime.date.fromisoformat(sys.argv[1])' "$DATE"
+          echo "task=$TASK" >> "$GITHUB_OUTPUT"
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Research and draft bilingual JSON
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: |
+          python tools/automation/draft_current_affairs.py \
+            --task "${{ steps.vars.outputs.task }}" \
+            --date "${{ steps.vars.outputs.date }}" \
+            --out "/tmp/sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}.json"
+
+      - name: Upload draft for owner review
+        uses: actions/upload-artifact@v4
+        with:
+          name: sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}
+          path: /tmp/sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}.json
+          retention-days: 3
+          if-no-files-found: error
