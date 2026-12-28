@@ -11,7 +11,8 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
 
 concurrency:
   group: sulabham-weekly-review
@@ -63,6 +64,23 @@ jobs:
           mkdir -p caw
           cp "/tmp/sulabham-week-${{ steps.vars.outputs.week }}.json" "caw/${{ steps.vars.outputs.week }}.json"
           python tools/cad/make_week.py "caw/${{ steps.vars.outputs.week }}.json"
+
+
+      - name: Open weekly review pull request (never publish directly)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WEEK_ID: ${{ steps.vars.outputs.week }}
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BRANCH="content-review/weekly-${WEEK_ID}"
+          git switch --create "$BRANCH"
+          git add "caw/${WEEK_ID}.json" caw/index.json "cards/caw/${WEEK_ID}/"
+          git diff --cached --quiet && { echo "No weekly changes to propose."; exit 0; }
+          git commit -m "Weekly current affairs: ${WEEK_ID}"
+          git push --set-upstream origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "Review weekly current affairs: ${WEEK_ID}" --body "Automated weekly revision draft. The existing weekly validator and poster renderer passed. Review all 25 questions, answers, bilingual text and weekly coverage. Nothing is published until manually merged."
 
       - name: Upload weekly review package
         uses: actions/upload-artifact@v4
