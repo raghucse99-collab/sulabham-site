@@ -8,21 +8,21 @@
     {
       "w": "Stone Policy",
       "en": "Andhra Pradesh plans a comprehensive stone policy for February 2027 to move from raw mineral supply to value-added processing and branding.",
-      "te": "ముడి ఖనిజ సరఫరా నుండి విలువ ఆధారిత ప్రాసెసింగ్ మరియు బ్రాండింగ్‌కు మారడానికి ఆంధ్రప్రదేశ్ ఫిబ్రవరి 2027 నాటికి సమగ్ర స్టోన్ పాలసీని ప్రణాళిక చేస్తోంది.",
+      "te": "ముడి ఖనిజాల సరఫరా నుంచి విలువ ఆధారిత ప్రాసెసింగ్, బ్రాండింగ్ వైపు మారేందుకు ఆంధ్రప్రదేశ్ ప్రభుత్వం ఫిబ్రవరి 2027లో సమగ్ర స్టోన్ పాలసీని ప్రకటించే అవకాశం ఉంది.",
       "ex": "AP Principal Secretary (Mines) Mukesh Kumar Meena announced the policy initiative.",
       "topic": "ap_stone_policy"
     },
     {
       "w": "Tribal Homestays",
       "en": "The Ministry of Tourism approved 495 tribal homestays across eight states, including the Maredumili cluster in Andhra Pradesh.",
-      "te": "పర్యాటక మంత్రిత్వ శాఖ ఆంధ్రప్రదేశ్ లోని మారేడుమిల్లి క్లస్టర్‌తో సహా ఎనిమిది రాష్ట్రాల్లో 495 గిరిజన హోమ్‌స్టేలను ఆమోదించింది.",
+      "te": "ధర్తీ ఆబా జనజాతీయ గ్రామ ఉత్కర్ష్ అభియాన్ కింద ఆంధ్రప్రదేశ్‌లోని మారేడుమిల్లి క్లస్టర్‌తో సహా ఎనిమిది రాష్ట్రాల్లో 495 గిరిజన హోమ్‌స్టేలకు కేంద్ర పర్యాటక మంత్రిత్వ శాఖ ఆమోదం తెలిపింది.",
       "ex": "Sanctioned under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DAJGUA).",
       "topic": "tribal_homestays"
     },
     {
       "w": "Ramsar Sites",
       "en": "India's tally of Ramsar-recognized wetlands reached 103 following recent conservation achievements highlighted in Mann Ki Baat.",
-      "te": "మన్ కీ బాత్‌లో హైలైట్ చేసిన ఇటీవలి సంరక్షణ విజయాల నేపథ్యంలో భారతదేశ రామ్సర్-గుర్తింపు పొందిన చిత్తడి నేలల సంఖ్య 103కి చేరుకుంది.",
+      "te": "2026లో ఏడు కొత్త రామ్సర్ ప్రదేశాలు చేరడంతో భారతదేశంలోని రామ్సర్ ప్రదేశాల సంఖ్య 103కు చేరిందని 141వ మన్ కీ బాత్‌లో ప్రధాని తెలిపారు.",
       "ex": "PM Modi highlighted wetland conservation during the 141st episode.",
       "topic": "ramsar_wetlands"
     },
@@ -36,7 +36,7 @@
     {
       "w": "Delhi Laws Act",
       "en": "The President assented to the Delhi Laws Amendment Act 2026, extending protection for unauthorised developments until December 2030.",
-      "te": "అధికారిక అనుమతి లేని అభివృద్ధికి డిసెంబర్ 2030 వరకు రక్షణను పొడిగిస్తూ ఢిల్లీ లాస్ అమెండ్‌మెంట్ యాక్ట్ 2026పై రాష్ట్రపతి ఆమోదం తెలిపారు.",
+      "te": "అనధికార నిర్మాణాలకు సంబంధించిన నిర్దిష్ట వర్గాలపై శిక్షాత్మక చర్యల నుంచి రక్షణను 2030 డిసెంబర్ 31 వరకు పొడిగిస్తూ ఢిల్లీ చట్ట సవరణ బిల్లుకు రాష్ట్రపతి ఆమోదం తెలిపారు.",
       "ex": "Officially titled the NCT of Delhi Laws (Special Provisions) Second Amendment Act, 2026.",
       "topic": "delhi_laws_act"
     }
@@ -88,7 +88,7 @@
       },
       "title": {
         "en": "AP Plans Comprehensive Stone Policy for Value Addition and Exports",
-        "te": "విలువ జోడ்ப்பு మరియు ఎగుమతుల కోసం సమగ్ర స్టోన్ పాలసీని ప్లాన్ చేస్తున్న ఏపీ"
+        "te": "విలువ జోడింపు, ఎగుమతుల కోసం సమగ్ర స్టోన్ పాలసీని రూపొందిస్తున్న ఆంధ్రప్రదేశ్"
       },
       "line": {
         "en": "Shifting focus from raw stone supply to cutting, processing, branding, and export-oriented zones.",
@@ -138,8 +138,8 @@
       ],
       "refs": [
         {
-          "t": "APPSC Current Affairs December 28 2026",
-          "u": "https://kpiasacademy.com/appsc-current-affairs-december-28th-2026"
+          "t": "Amaravati Patrika — AP Stone Policy expected in February 2027",
+          "u": "https://amaravatipatrika.in/article/andhra-pradesh-stone-policy-february-2027/"
         }
       ],
       "pics": [
@@ -191,7 +191,7 @@
       },
       "mains": {
         "en": "Examine how a comprehensive stone policy can transform Andhra Pradesh's mineral economy from raw exports to high-value finished products.",
-        "te": "సమగ్ర స్టోన్ పాలసీ ఆంధ్రప్రదేశ్ ఖనిజ ఆర్థిక వ్యవస్థను ముడి ఎగుమతుల నుండి అధిక-విలువైన సిద్ధ产品 ఉత్పత్తులుగా ఎలా మారుస్తుందో పరిశీలించండి."
+        "te": "సమగ్ర స్టోన్ పాలసీ ద్వారా ఆంధ్రప్రదేశ్ ఖనిజ రంగాన్ని ముడి రాయి ఎగుమతుల నుంచి అధిక విలువ కలిగిన ప్రాసెస్ చేసిన ఉత్పత్తుల ఎగుమతుల వైపు ఎలా మళ్లించవచ్చో విశ్లేషించండి."
       },
       "src": {
         "en": "KPIAS Academy APPSC Daily Current Affairs",
@@ -211,7 +211,7 @@
         "st": [
           {
             "en": "The initiative is implemented under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DAJGUA).",
-            "te": "ఈ చొరవ ధర్తీ ఆబా जनजातीय గ్రామత్కర్ష్ అభియాన్ (DAJGUA) కింద అమలు చేయబడుతోంది."
+            "te": "ఈ కార్యక్రమం ధర్తీ ఆబా జనజాతీయ గ్రామ ఉత్కర్ష్ అభియాన్ (DA-JGUA) కింద అమలవుతుంది."
           }
         ],
         "o": [
@@ -294,8 +294,8 @@
       ],
       "refs": [
         {
-          "t": "Indian Masterminds - Centre Approves Tribal Homestays",
-          "u": "https://indianmasterminds.com/news/centre-approved-2453-crore-495-tribal-homestays-eight-states-262047"
+          "t": "PIB — Year End Review 2026, Ministry of Tourism",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352891&lang=1&reg=3"
         }
       ],
       "pics": [
@@ -324,7 +324,7 @@
               "i": "🏘️",
               "t": {
                 "en": "Up to ₹5 Lakh for Community Needs",
-                "te": "קהילה అవసరాలకు ₹5 లక్షల వరకు"
+                "te": "గ్రామ సమాజ అవసరాలకు ₹5 లక్షల వరకు"
               }
             }
           ]
@@ -360,7 +360,7 @@
         "st": [
           {
             "en": "The Ramsar Convention was adopted in Ramsar, Iran, in 1971.",
-            "te": "రామ్సర్ కన్వెన్షన్ 1971లో ఇరాన్‌లోని రామ్సర్‌లో ఆమోదించబడింది."
+            "te": "రామ్సర్ కన్వెన్షన్ 1971 ఫిబ్రవరి 2న ఇరాన్‌లోని రామ్సర్‌లో ఆమోదించబడింది."
           }
         ],
         "o": [
@@ -443,8 +443,8 @@
       ],
       "refs": [
         {
-          "t": "Testbook Current Affairs December 28 2026",
-          "u": "https://testbook.com/prep/current-affairs-28-december-2026"
+          "t": "PIB — 141st Mann Ki Baat, 27 December 2026",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355621&lang=1&reg=6"
         }
       ],
       "pics": [
@@ -592,8 +592,8 @@
       ],
       "refs": [
         {
-          "t": "Testbook Current Affairs December 28 2026",
-          "u": "https://testbook.com/prep/current-affairs-28-december-2026"
+          "t": "PIB — Sixth National Conference of Chief Secretaries",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PMO=3&PRID=2355742&lang=1&reg=1"
         }
       ],
       "pics": [
@@ -658,7 +658,7 @@
         "st": [
           {
             "en": "The legislation is officially titled the NCT of Delhi Laws (Special Provisions) Second Amendment Act, 2026.",
-            "te": "ఈ చట్టం అధికారికంగా NCT ఆఫ్ ఢిల్లీ లాస్ (స్పెషల్ ప్రొవిజన్స్) సెకండ్ అమెండ్‌మెంట్ యాక్ట్, 2026గా పేరు పెట్టబడింది."
+            "te": "ఈ చట్టం అధికారిక పేరు నేషనల్ క్యాపిటల్ టెరిటరీ ఆఫ్ ఢిల్లీ చట్టాలు (ప్రత్యేక నిబంధనలు) రెండవ సవరణ చట్టం, 2026."
           }
         ],
         "o": [
@@ -700,7 +700,7 @@
       "easy": [
         {
           "en": "The National Capital Territory of Delhi Laws (Special Provisions) Second Amendment Act, 2026 provides necessary legal continuity and protection against punitive action for un-regularised developments.",
-          "te": "నేషనల్ కేపిటల్ టెర్రిటరీ ఆఫ్ ఢిల్లీ లాస్ (స్పెషల్ ప్రొవిజన్స్) సెకండ్ అమెండ్‌మెంట్ యాక్ట్, 2026 క్రమబద్ధీకరించని అభివృద్ధికి వ్యతిరేకంగా అవసరమైన చట్టపరమైన ধারাবাহিকతను మరియు రక్షణను అందిస్తుంది."
+          "te": "నేషనల్ క్యాపిటల్ టెరిటరీ ఆఫ్ ఢిల్లీ చట్టాలు (ప్రత్యేక నిబంధనలు) రెండవ సవరణ చట్టం, 2026 నిర్దిష్ట అనధికార నిర్మాణాలపై శిక్షాత్మక చర్యల నుంచి తాత్కాలిక రక్షణను కొనసాగిస్తుంది."
         },
         {
           "en": "Presidential assent under Article 111 transforms a passed parliamentary bill into an enforceable statute.",
@@ -741,8 +741,8 @@
       ],
       "refs": [
         {
-          "t": "Testbook Current Affairs December 28 2026",
-          "u": "https://testbook.com/prep/current-affairs-28-december-2026"
+          "t": "Akashvani News — Delhi Laws Amendment Act, 27 December 2026",
+          "u": "https://newsonair.gov.in/category/national/"
         }
       ],
       "pics": [
@@ -1052,7 +1052,7 @@
       "topic": "chief_secretaries_conf",
       "q": {
         "en": "Which Indian constitutional article provides for the establishment of an Inter-State Council to foster cooperative federalism?",
-        "te": "सहకార సమాఖ్య విధానాన్ని పెంపొందించడానికి అంతర్-రాష్ట్ర మండలి ఏర్పాటును ఏ భారతీయ రాజ్యాంగ ఆర్టికల్ అందిస్తుంది?"
+        "te": "సహకార సమాఖ్య విధానాన్ని ప్రోత్సహించేందుకు అంతర్‌రాష్ట్ర మండలి ఏర్పాటుకు ఏ రాజ్యాంగ అధికరణం అవకాశం కల్పిస్తుంది?"
       },
       "st": [
         {
