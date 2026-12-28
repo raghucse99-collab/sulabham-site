@@ -1,0 +1,32 @@
+name: Supabase staging validation
+on:
+  pull_request:
+    paths:
+      - "supabase/**"
+      - ".github/workflows/supabase-staging-check.yml"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Validate Edge Function TypeScript
+        run: |
+          deno check supabase/functions/_shared/security.ts
+          deno check supabase/functions/redeem-access-code/index.ts
+          deno check supabase/functions/admin-create-code-batch/index.ts
+          deno check supabase/functions/create-checkout/index.ts
+          deno check supabase/functions/payment-webhook/index.ts
+      - name: Start local Supabase database
+        run: supabase start -x studio,imgproxy,edge-runtime,logflare,vector
+      - name: Apply all migrations to disposable local database
+        run: supabase db reset
+      - name: Run database security tests
+        run: supabase test db
