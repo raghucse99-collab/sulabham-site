@@ -50,7 +50,7 @@ jobs:
 
       - name: Draft 25-question weekly revision
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python tools/automation/draft_weekly.py \
             --week "${{ steps.vars.outputs.week }}" \
