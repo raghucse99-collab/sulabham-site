@@ -35,11 +35,16 @@ jobs:
       - name: Set task and India date
         id: vars
         shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_TASK: ${{ inputs.task }}
+          INPUT_DATE: ${{ inputs.date }}
         run: |
-          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            TASK="${{ inputs.task }}"
-            DATE="${{ inputs.date }}"
-          elif [[ "${{ github.event.schedule }}" == "15 2 * * *" ]]; then
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            TASK="$INPUT_TASK"
+            DATE="$INPUT_DATE"
+          elif [[ "$SCHEDULE" == "15 2 * * *" ]]; then
             TASK=morning
             DATE=""
           else
@@ -88,17 +93,18 @@ jobs:
           cp "/tmp/sulabham-evening-${{ steps.vars.outputs.date }}.json" "cad/${{ steps.vars.outputs.date }}.json"
           python tools/cad/make_cad.py "cad/${{ steps.vars.outputs.date }}.json"
 
-
       - name: Open a review pull request (never publish directly)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TASK: ${{ steps.vars.outputs.task }}
           EDITION_DATE: ${{ steps.vars.outputs.date }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          BRANCH="content-review/${TASK}-${EDITION_DATE}"
+          BRANCH="content-review/${TASK}-${EDITION_DATE}-run-${RUN_ID}-${RUN_ATTEMPT}"
           git switch --create "$BRANCH"
           if [[ "$TASK" == "morning" ]]; then
             git add "days/${EDITION_DATE}.json" "days/index.json" "cards/${EDITION_DATE}/"
@@ -115,7 +121,7 @@ jobs:
       - name: Upload validated draft and preview cards
         uses: actions/upload-artifact@v4
         with:
-          name: sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}
+          name: sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             days/${{ steps.vars.outputs.date }}.json
             cad/${{ steps.vars.outputs.date }}.json
