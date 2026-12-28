@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Research-backed content drafting for Sulabham. Does not publish or commit anything.
 
-The script gathers source material with Tavily, asks OpenAI for a JSON draft, and
+The script gathers source material with Tavily, asks Gemini for a JSON draft, and
 writes it only to a local output file. Existing site validators remain the gate.
 """
 import argparse
@@ -9,17 +9,16 @@ import datetime as dt
 import json
 import os
 import re
-import sys
 import urllib.error
 import urllib.request
 from zoneinfo import ZoneInfo
 
 API_TAVILY = "https://api.tavily.com/search"
-API_OPENAI = "https://api.openai.com/v1/responses"
+API_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
 
 def post_json(url, payload, headers):
     data = json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(url, data=data, headers={**headers, "Content-Type":"application/json"})
+    req = urllib.request.Request(url, data=data, headers={**headers, "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=90) as res:
             return json.loads(res.read().decode("utf-8"))
@@ -46,7 +45,7 @@ def research(query, key):
             })
     return items
 
-def openai_json(prompt, sources, key):
+def gemini_json(prompt, sources, key):
     instructions = (
         "You are the research and editorial assistant for Sulabham, an Andhra Pradesh "
         "exam-learning website. Use ONLY the source extracts provided. Do not infer missing "
@@ -56,24 +55,29 @@ def openai_json(prompt, sources, key):
         "Return valid JSON only, no markdown."
     )
     payload = {
-        "model": "gpt-4.1-mini",
-        "instructions": instructions,
-        "input": prompt + "\n\nSOURCE EXTRACTS:\n" + json.dumps(sources, ensure_ascii=False),
-        "max_output_tokens": 14000
+        "systemInstruction": {"parts": [{"text": instructions}]},
+        "contents": [{"role": "user", "parts": [{
+            "text": prompt + "\n\nSOURCE EXTRACTS:\n" + json.dumps(sources, ensure_ascii=False)
+        }]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "maxOutputTokens": 14000,
+            "temperature": 0.2
+        }
     }
-    result = post_json(API_OPENAI, payload, {"Authorization": "Bearer " + key})
-    text = result.get("output_text")
+    result = post_json(API_GEMINI, payload, {"x-goog-api-key": key})
+    candidates = result.get("candidates", [])
+    if not candidates:
+        raise RuntimeError("Gemini returned no candidate text; check API quota and safety feedback.")
+    parts = candidates[0].get("content", {}).get("parts", [])
+    text = "\n".join(part.get("text", "") for part in parts if part.get("text"))
     if not text:
-        parts = []
-        for block in result.get("output", []):
-            for item in block.get("content", []):
-                if item.get("type") == "output_text":
-                    parts.append(item.get("text", ""))
-        text = "\n".join(parts)
-    if not text:
-        raise RuntimeError("OpenAI returned no structured text.")
+        raise RuntimeError("Gemini returned no structured text.")
     text = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", text.strip())
-    return json.loads(text)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError as exc:
+        raise RuntimeError("Gemini response was not valid JSON.") from exc
 
 def main():
     ap = argparse.ArgumentParser()
@@ -82,9 +86,9 @@ def main():
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
     tavily = os.environ.get("TAVILY_API_KEY")
-    openai = os.environ.get("OPENAI_API_KEY")
-    if not tavily or not openai:
-        raise SystemExit("Missing TAVILY_API_KEY or OPENAI_API_KEY Actions secret.")
+    gemini = os.environ.get("GEMINI_API_KEY")
+    if not tavily or not gemini:
+        raise SystemExit("Missing GEMINI_API_KEY or TAVILY_API_KEY Actions secret.")
     day = dt.date.fromisoformat(args.date)
     existing_path = os.path.join("days" if args.task == "morning" else "cad", args.date + ".json")
     if os.path.exists(existing_path):
@@ -122,7 +126,7 @@ Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported. Ev
 must match an item id. Quiz objects: topic, q:{en,te}, st:[{en,te}], o:[four {en,te}], a: integer 0-3,
 why:{en,te}. Use original statement-based/application questions; explain the correct answer and trap; spread
 answers a-d. Do not invent anniversaries, official themes, coordinates, statistics or previous-year questions.
-If sources cannot support the full edition, return an error object rather than padding or inventing."""
+If sources cannot support the full edition, return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
     sources = []
     for query in queries:
         sources.extend(research(query, tavily))
@@ -131,7 +135,7 @@ If sources cannot support the full edition, return an error object rather than p
         unique[source["url"]] = source
     if len(unique) < 5:
         raise SystemExit("Not enough source pages with retrieved content; stopping without a draft.")
-    draft = openai_json(prompt, list(unique.values())[:24], openai)
+    draft = gemini_json(prompt, list(unique.values())[:24], gemini)
     if draft.get("error"):
         raise SystemExit("Draft stopped safely: " + draft.get("reason", draft["error"]))
     if draft.get("date") != args.date:
