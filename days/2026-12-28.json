@@ -21,9 +21,9 @@
     },
     {
       "w": "Ramsar Sites",
-      "en": "India's tally of Ramsar-recognized wetlands reached 103 following recent conservation achievements highlighted in Mann Ki Baat.",
-      "te": "2026లో ఏడు కొత్త రామ్సర్ ప్రదేశాలు చేరడంతో భారతదేశంలోని రామ్సర్ ప్రదేశాల సంఖ్య 103కు చేరిందని 141వ మన్ కీ బాత్‌లో ప్రధాని తెలిపారు.",
-      "ex": "PM Modi highlighted wetland conservation during the 141st episode.",
+      "en": "India's tally of Ramsar-recognized wetlands reached 103 after Sukhna Wetland and Sauj Jheel were added in October 2026.",
+      "te": "2026 అక్టోబర్ 15న సుఖ్నా వెట్‌ల్యాండ్, సౌజ్ ఝీల్ చేరడంతో భారతదేశ రామ్సర్ ప్రదేశాల సంఖ్య 103కు చేరింది.",
+      "ex": "The Ministry of Environment announced the additions on 15 October 2026.",
       "topic": "ramsar_wetlands"
     },
     {
@@ -354,8 +354,8 @@
       "icon": "globe",
       "mcq": {
         "q": {
-          "en": "According to the 141st episode of Mann Ki Baat in December 2026, what is India's total number of Ramsar sites?",
-          "te": "డిసెంబర్ 2026లో మన్ కీ బాత్ 141వ ఎపిసోడ్ ప్రకారం, భారతదేశంలోని రామ్సర్ సైట్ల మొత్తం సంఖ్య ఎంత?"
+          "en": "After the October 2026 additions, what is India's total number of Ramsar sites?",
+          "te": "2026 అక్టోబర్‌లో కొత్త ప్రదేశాలు చేరిన తర్వాత భారతదేశంలోని రామ్సర్ ప్రదేశాల సంఖ్య ఎంత?"
         },
         "st": [
           {
@@ -384,7 +384,7 @@
         "a": 2,
         "why": {
           "en": "Prime Minister Narendra Modi highlighted during Mann Ki Baat that India's Ramsar site count has reached 103.",
-          "te": "భారతదేశంలో రామ్సర్ గుర్తింపు పొందిన ప్రదేశాల సంఖ్య 103కు చేరిందని ప్రధాని నరేంద్ర మోదీ మన్ కీ బాత్‌లో తెలిపారు."
+          "te": "2026 అక్టోబర్ 15న భారతదేశ రామ్సర్ ప్రదేశాల సంఖ్య 103కు చేరినట్లు పర్యావరణ మంత్రిత్వ శాఖ ప్రకటించింది."
         }
       },
       "tag": {
@@ -443,8 +443,8 @@
       ],
       "refs": [
         {
-          "t": "PIB — 141st Mann Ki Baat, 27 December 2026",
-          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355621&lang=1&reg=1"
+          "t": "PIB — India’s Ramsar Site tally reaches 103, 15 October 2026, 27 December 2026",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324120&lang=1&reg=1"
         }
       ],
       "pics": [
@@ -943,13 +943,13 @@
     {
       "topic": "ramsar_wetlands",
       "q": {
-        "en": "According to official announcements in December 2026, what is India's total number of Ramsar wetland sites?",
-        "te": "డిసెంబర్ 2026 అధికారిక ప్రకటనల ప్రకారం, భారతదేశంలోని రామ్సర్ చిత్తడి నేల సైట్ల మొత్తం సంఖ్య ఎంత?"
+        "en": "Following the October 2026 additions, what is India's total number of Ramsar wetland sites?",
+        "te": "2026 అక్టోబర్‌లో కొత్త ప్రదేశాలు చేరిన తర్వాత భారతదేశంలోని రామ్సర్ చిత్తడి నేలల సంఖ్య ఎంత?"
       },
       "st": [
         {
-          "en": "India added seven new wetlands during 2026.",
-          "te": "భారతదేశం 2026లో ఏడు కొత్త చిత్తడి నేలలను జోడించింది."
+          "en": "Sukhna Wetland and Sauj Jheel were the latest additions announced on 15 October 2026.",
+          "te": "2026 అక్టోబర్ 15న సుఖ్నా వెట్‌ల్యాండ్, సౌజ్ ఝీల్ కొత్తగా రామ్సర్ గుర్తింపు పొందాయి."
         }
       ],
       "o": [
