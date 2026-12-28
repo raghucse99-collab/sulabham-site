@@ -109,6 +109,20 @@ If sources cannot support the full edition, return an error object rather than p
     draft=gemini_json(prompt,list(unique.values())[:24],gemini)
     if draft.get("error"): raise SystemExit("Draft stopped safely: "+draft.get("reason",draft["error"]))
     if draft.get("date") != args.date: raise SystemExit("Generated date does not match requested date.")
+    # Verify the model's weekday labels against Python's deterministic calendar.
+    expected_day_en = day.strftime("%A")
+    expected_day_te = {
+        "Monday": "సోమవారం", "Tuesday": "మంగళవారం", "Wednesday": "బుధవారం",
+        "Thursday": "గురువారం", "Friday": "శుక్రవారం", "Saturday": "శనివారం",
+        "Sunday": "ఆదివారం"
+    }[expected_day_en]
+    generated_day = draft.get("day")
+    expected_en_label = f"{expected_day_en}, {day.strftime('%B')} {day.day}, {day.year}"
+    if not isinstance(generated_day, dict) or generated_day.get("en", "").strip() != expected_en_label:
+        received = generated_day.get("en") if isinstance(generated_day, dict) else None
+        raise SystemExit(f"Generated English weekday/date mismatch: expected {expected_en_label!r}; received {received!r}.")
+    if not generated_day.get("te", "").strip().startswith(expected_day_te):
+        raise SystemExit(f"Generated Telugu weekday mismatch: expected {expected_day_te!r}; received {generated_day.get('te')!r}.")
     os.makedirs(os.path.dirname(os.path.abspath(args.out)),exist_ok=True)
     with open(args.out,"w",encoding="utf-8") as f: json.dump(draft,f,ensure_ascii=False,indent=2)
     print(f"Draft saved to {args.out}; it has not been published.")
