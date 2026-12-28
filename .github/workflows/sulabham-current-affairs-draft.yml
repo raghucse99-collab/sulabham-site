@@ -17,7 +17,8 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
 
 concurrency:
   group: sulabham-current-affairs-draft
@@ -86,6 +87,30 @@ jobs:
           mkdir -p cad
           cp "/tmp/sulabham-evening-${{ steps.vars.outputs.date }}.json" "cad/${{ steps.vars.outputs.date }}.json"
           python tools/cad/make_cad.py "cad/${{ steps.vars.outputs.date }}.json"
+
+
+      - name: Open a review pull request (never publish directly)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TASK: ${{ steps.vars.outputs.task }}
+          EDITION_DATE: ${{ steps.vars.outputs.date }}
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BRANCH="content-review/${TASK}-${EDITION_DATE}"
+          git switch --create "$BRANCH"
+          if [[ "$TASK" == "morning" ]]; then
+            git add "days/${EDITION_DATE}.json" "days/index.json" "cards/${EDITION_DATE}/"
+            TITLE="Review Today edition: ${EDITION_DATE}"
+          else
+            git add "cad/${EDITION_DATE}.json" "cad/index.json" "cards/cad/${EDITION_DATE}/"
+            TITLE="Review Daily Current Affairs: ${EDITION_DATE}"
+          fi
+          git diff --cached --quiet && { echo "No generated changes to propose."; exit 0; }
+          git commit -m "$TITLE"
+          git push --set-upstream origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "Automated bilingual draft for owner review. Existing validators and poster rendering passed. Please inspect facts, source URLs, Telugu translation, questions and cards. This PR does not publish until manually merged."
 
       - name: Upload validated draft and preview cards
         uses: actions/upload-artifact@v4
