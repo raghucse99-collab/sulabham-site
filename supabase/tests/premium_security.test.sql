@@ -1,0 +1,14 @@
+begin;
+select plan(10);
+select ok((select relrowsecurity from pg_class where oid='public.profiles'::regclass), 'profiles has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.products'::regclass), 'products has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.orders'::regclass), 'orders has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.payments'::regclass), 'payments has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.entitlements'::regclass), 'entitlements has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.access_codes'::regclass), 'access_codes has RLS');
+select ok(not has_function_privilege('anon','public.grant_entitlement_from_verified_payment(uuid,text,text,text,integer,text,text)','EXECUTE'), 'anon cannot grant payment entitlement');
+select ok(not has_function_privilege('authenticated','public.grant_entitlement_from_verified_payment(uuid,text,text,text,integer,text,text)','EXECUTE'), 'authenticated cannot grant payment entitlement');
+select ok(has_function_privilege('service_role','public.grant_entitlement_from_verified_payment(uuid,text,text,text,integer,text,text)','EXECUTE'), 'service role can call verified-payment RPC');
+select ok(not has_function_privilege('authenticated','public.redeem_access_code_hash(uuid,text)','EXECUTE'), 'browser user cannot call code redemption RPC directly');
+select * from finish();
+rollback;
