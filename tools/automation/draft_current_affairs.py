@@ -93,7 +93,7 @@ def main():
             f"India environment science technology international relations news {day.isoformat()}",
             f"India official reports indices appointments awards major sports news {day.isoformat()}"
         ]
-        prompt = f"""Create a draft Sulabham evening current-affairs JSON for {day.isoformat()}.
+        prompt = """Create a draft Sulabham evening current-affairs JSON for DATE.
 Follow tools/cad/README.md and tools/CONTENT_STANDARD.md exactly. Return date, day:{en,te}, items (6-12, target 8-10), and quiz (exactly 10).
 Each item: unique id; cat from ap,polity,economy,schemes,reports,ir,science,env,defence,health,awards,sports,days;
 title:{en,te}; pts: 2-5 bilingual objects; optional facts as bilingual key/value pairs; exam:{en,te};
@@ -101,7 +101,7 @@ pics using supported daily README visual types and verified data; refs:[{t,u}] w
 All claims must be supported by retrieved extracts; AP topics first. Quiz objects: topic=item id, q:{en,te},
 st:[{en,te}], o:[four {en,te}], a: integer 0-3, why:{en,te}. Original APPSC-pattern questions only;
 spread answers a-d and explain the correct answer and main trap. If fewer than 6 distinct items are supported,
-return an error object rather than padding or inventing."""
+return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
     else:
         queries = [
             f"Andhra Pradesh important news government schemes policy {day.isoformat()}",
@@ -109,7 +109,7 @@ return an error object rather than padding or inventing."""
             f"India explained current affairs polity economy environment science {day.isoformat()}",
             f"APPSC relevant India international relations reports judgments {day.isoformat()}"
         ]
-        prompt = f"""Create a draft Sulabham morning Today JSON for {day.isoformat()}.
+        prompt = """Create a draft Sulabham morning Today JSON for DATE.
 Follow tools/daily/README.md and tools/CONTENT_STANDARD.md exactly. Return date, day:{en,te},
 words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article),
 and quiz (exactly 10). Each item must include: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
