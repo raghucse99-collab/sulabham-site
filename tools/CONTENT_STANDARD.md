@@ -99,3 +99,52 @@ easy what→why→how explanation, AP/static link chain, a picture where it help
 - [ ] Not overloaded; Essential / Conceptual / Advanced marked (packs).
 - [ ] Functionality: generator runs, posters not cut off, page opens on a phone, quiz/score/unlock work, links work.
 - [ ] Regional balance across AP.
+
+## 8. Daily current-affairs learning quality gate (mandatory)
+
+Every morning and evening edition must teach, connect, and test — not merely list headlines.
+
+### A. Five vocabulary words (morning)
+- Exactly five useful words drawn from the day's verified news/editorials; prefer words students can reuse in answers and discussions.
+- Give a plain-English meaning, natural Telugu meaning, a short original example sentence grounded in the day's topic, and the relevant topic ID.
+- Avoid obscure words, duplicate meanings, and words already used recently where a history file is available.
+- Explain common collocations or a useful synonym only when it improves understanding.
+
+### B. Today's importance
+- Select 2–3 genuinely significant anniversaries or observances. Verify dates and biographical claims from reliable sources.
+- Explain why the person/event matters, not only the birth/death date. Add a concise chronology and 2–4 exam-useful facts.
+- Use a timeline for a person's life or a historical sequence. Do not label a person as a mediator/architect of an event unless sources substantiate the exact role.
+- For observances, include the official current-year theme only when an authoritative source confirms it.
+
+### C. News and editorial explainers
+For each selected topic, cover the following where evidence allows:
+1. What happened / what is proposed — clearly distinguish proposal, Bill, Act, judgment, policy and implementation.
+2. Background — the existing law, institution, scheme or problem.
+3. How it works — explain the mechanism in simple steps.
+4. Why it matters — consequences for citizens, states, institutions or the economy.
+5. APPSC connections — relevant Constitution Articles, Acts, institutions, reports, geography or syllabus themes.
+6. What to watch / limitations — implementation questions, legal uncertainty, criticism or unresolved issues, neutrally stated and sourced.
+7. A concise takeaway suitable for revision.
+
+Editorials must be treated as arguments, not as settled facts. Identify the author's central argument, supporting reasons, counterpoint/limitation, and the underlying static-GK connection. Never reproduce long passages or present an editorial opinion as government policy.
+
+### D. Link chain and visual choice
+- Build at least one meaningful link chain per major topic: current event → background/static concept → APPSC syllabus connection → likely question angle.
+- Choose a visual only when it explains chronology, geography, a process, comparison or structure. Use a timeline for chronology, map for locations, flow for process, compare for alternatives, mindmap for branches. Do not add decorative or inaccurate visuals.
+- Every visual must have correct labels and bilingual terms and remain legible on a phone. Use official boundaries for India maps.
+
+### E. Quiz and retrieval
+- Ten original questions per daily edition, aligned to the source material and APPSC pattern.
+- Prefer statement-based, match, chronology, application and incorrect-pair formats. Include a plausible trap.
+- Explain why the correct option is correct and why each distractor is wrong; do not provide only an answer letter.
+- At least one closed-book recall prompt per major topic. Keep answer keys separate from prompts where the interface supports it.
+
+### F. Sources and factual integrity
+- Read each cited page before using it. Prefer official primary sources for laws, schemes, data and themes; use credible independent reporting for context and analysis.
+- Attach exact source URLs to the claims they support. Do not cite a search-result snippet as if it were a page read.
+- Never invent dates, numbers, quotes, editorial positions, criticism, previous-question claims or source links.
+- If a topic cannot be verified adequately, omit it or state the uncertainty explicitly. A smaller accurate edition is better than padded content.
+- Review English and Telugu side by side: identical facts, dates, numbers, caveats and meaning.
+
+### G. Final editorial checklist
+Before publishing, confirm: factual accuracy; current date; source quality; AP-first relevance; no duplicate topics; clear explanation from basics; static-GK link; meaningful visual; natural Telugu; five useful words (morning); ten valid questions; explanations and traps; mobile readability; no unsupported claims. If a critical check fails, stop publication and report the exact failure.
