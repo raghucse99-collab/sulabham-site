@@ -53,7 +53,7 @@ def gemini_json(prompt, sources, key):
     payload = {
         "systemInstruction": {"parts": [{"text": instructions}]},
         "contents": [{"role": "user", "parts": [{"text": prompt + "\n\nSOURCE EXTRACTS:\n" + json.dumps(sources, ensure_ascii=False)}]}],
-        "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 14000, "temperature": 0.2}
+        "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 14000}
     }
     result = post_json(API_GEMINI, payload, {"x-goog-api-key": key})
     candidates = result.get("candidates", [])
