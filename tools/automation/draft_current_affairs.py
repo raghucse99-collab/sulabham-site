@@ -2,6 +2,7 @@
 """Research-backed content drafting for Sulabham. Drafts only; validators remain the gate."""
 import argparse
 import datetime as dt
+import difflib
 import json
 import os
 import re
@@ -163,6 +164,39 @@ If sources cannot support the full edition, return an error object rather than p
         raise SystemExit("Draft stopped safely: " + draft.get("reason", draft["error"]))
     if draft.get("date") != args.date:
         raise SystemExit("Generated date does not match requested date.")
+    # Resolve invalid model-generated word topics only when a clear textual match exists.
+    if args.task == "morning" and isinstance(draft.get("items"), list):
+        items = draft["items"]
+        valid_ids = {str(item.get("id", "")) for item in items}
+        for index, word in enumerate(draft.get("words", [])):
+            topic = str(word.get("topic", "")).strip()
+            if topic in valid_ids:
+                continue
+            topic_norm = re.sub(r"[^a-z0-9]+", " ", topic.lower()).strip()
+            scored = []
+            for item in items:
+                item_id = str(item.get("id", ""))
+                labels = [item_id]
+                for field in ("title", "tag", "line"):
+                    value = item.get(field, {})
+                    if isinstance(value, dict):
+                        labels.extend(str(value.get(lang, "")) for lang in ("en", "te"))
+                    elif isinstance(value, str):
+                        labels.append(value)
+                normalized = [re.sub(r"[^a-z0-9]+", " ", x.lower()).strip()
+                              for x in labels if x]
+                score = max((difflib.SequenceMatcher(None, topic_norm, x).ratio()
+                             for x in normalized if x), default=0)
+                if topic_norm and any(topic_norm in x or x in topic_norm
+                                      for x in normalized if x):
+                    score = max(score, 0.85)
+                scored.append((score, item_id))
+            scored.sort(reverse=True)
+            if scored and scored[0][0] >= 0.55 and (len(scored) == 1 or scored[0][0] - scored[1][0] >= 0.08):
+                print(f"Resolved words[{index}] topic {topic!r} to item {scored[0][1]!r}.")
+                word["topic"] = scored[0][1]
+            else:
+                raise SystemExit(f"Word {index + 1} topic {topic!r} does not clearly match an item ID; stopping rather than attaching it to an unrelated topic.")
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(draft, f, ensure_ascii=False, indent=2)
