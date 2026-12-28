@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Research-backed content drafting for Sulabham. Does not publish or commit anything.
-
-The script gathers source material with Tavily, asks Gemini for a JSON draft, and
-writes it only to a local output file. Existing site validators remain the gate.
-"""
+"""Research-backed content drafting for Sulabham. Drafts only; validators remain the gate."""
 import argparse
 import datetime as dt
 import json
@@ -18,8 +14,8 @@ API_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5
 
 
 def post_json(url, payload, headers):
-    data = json.dumps(payload).encode("utf-8")
-    req = urllib.request.Request(url, data=data, headers={**headers, "Content-Type": "application/json"})
+    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"),
+                                 headers={**headers, "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=90) as res:
             return json.loads(res.read().decode("utf-8"))
@@ -31,7 +27,7 @@ def post_json(url, payload, headers):
 def research(query, key):
     result = post_json(API_TAVILY, {
         "api_key": key, "query": query, "search_depth": "advanced",
-        "max_results": 6, "include_answer": False,
+        "max_results": 5, "include_answer": False,
         "include_raw_content": True, "include_images": False
     }, {})
     items = []
@@ -39,38 +35,43 @@ def research(query, key):
         url = hit.get("url", "")
         raw = hit.get("raw_content") or hit.get("content") or ""
         if url.startswith("https://") and raw.strip():
-            items.append({"title": hit.get("title", ""), "url": url, "content": raw[:9000], "published_date": hit.get("published_date")})
+            items.append({"title": hit.get("title", ""), "url": url,
+                          "content": raw[:4500],
+                          "published_date": hit.get("published_date")})
     return items
 
 
 def gemini_json(prompt, sources, key):
     instructions = (
-        "You are the research and editorial assistant for Sulabham, an Andhra Pradesh "
-        "exam-learning website. Use ONLY the source extracts provided. Do not infer missing "
-        "facts, dates, statistics, quotations or official themes. If evidence is insufficient, "
-        "return an error object with reason. All text must be bilingual English and natural Telugu "
-        "with identical meaning. For every field described as bilingual, return an object with "
-        "exactly the required en and te string fields, not a plain string or array of strings. "
-        "Every reference URL must exactly match a supplied source URL. Return valid JSON only, no markdown."
+        "You are Sulabham's APPSC exam editorial assistant. Use ONLY supplied source extracts. "
+        "Never invent facts, dates, statistics, themes or citations. If evidence is insufficient, "
+        "return a small JSON error object with reason. All required bilingual fields must be JSON "
+        "objects containing nonempty en and te strings. Return one complete valid JSON object only. "
+        "Keep prose concise while satisfying every requested count and field. Do not use markdown."
     )
     payload = {
         "systemInstruction": {"parts": [{"text": instructions}]},
-        "contents": [{"role": "user", "parts": [{"text": prompt + "\n\nSOURCE EXTRACTS:\n" + json.dumps(sources, ensure_ascii=False)}]}],
-        "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 14000}
+        "contents": [{"role": "user", "parts": [{"text": prompt + "\n\nSOURCE EXTRACTS:\n" +
+                    json.dumps(sources, ensure_ascii=False)}]}],
+        "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 24000}
     }
     result = post_json(API_GEMINI, payload, {"x-goog-api-key": key})
     candidates = result.get("candidates", [])
     if not candidates:
-        raise RuntimeError("Gemini returned no candidate text; check API quota and safety feedback.")
-    parts = candidates[0].get("content", {}).get("parts", [])
-    text = "\n".join(part.get("text", "") for part in parts if part.get("text"))
+        raise RuntimeError("Gemini returned no candidate text; check quota and safety feedback.")
+    candidate = candidates[0]
+    parts = candidate.get("content", {}).get("parts", [])
+    text = "\n".join(part.get("text", "") for part in parts if part.get("text")).strip()
     if not text:
         raise RuntimeError("Gemini returned no structured text.")
-    text = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", text.strip())
+    text = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", text)
     try:
         return json.loads(text)
     except json.JSONDecodeError as exc:
-        raise RuntimeError("Gemini response was not valid JSON.") from exc
+        reason = candidate.get("finishReason", "unknown")
+        if reason == "MAX_TOKENS":
+            raise RuntimeError("Gemini output reached its token limit; compact retry required.") from exc
+        raise RuntimeError(f"Gemini returned malformed JSON (finishReason={reason}, line={exc.lineno}, column={exc.colno}).") from exc
 
 
 def main():
@@ -95,14 +96,13 @@ def main():
             f"India official reports indices appointments awards major sports news {day.isoformat()}"
         ]
         prompt = """Create a draft Sulabham evening current-affairs JSON for DATE.
-Follow tools/cad/README.md and tools/CONTENT_STANDARD.md exactly. Return date, day:{en,te}, items (6-12, target 8-10), and quiz (exactly 10).
+Follow tools/cad/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te}, items (6-12, target 8-10), quiz (exactly 10).
 Each item: unique id; cat from ap,polity,economy,schemes,reports,ir,science,env,defence,health,awards,sports,days;
-title:{en,te}; pts: 2-5 bilingual objects; optional facts as bilingual key/value pairs; exam:{en,te};
-pics using supported daily README visual types and verified data; refs:[{t,u}] where u is the exact https URL of a retrieved source.
-All claims must be supported by retrieved extracts; AP topics first. Quiz objects: topic=item id, q:{en,te},
-st:[{en,te}], o:[four {en,te}], a: integer 0-3, why:{en,te}. Original APPSC-pattern questions only;
-spread answers a-d and explain the correct answer and main trap. If fewer than 6 distinct items are supported,
-return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
+title:{en,te}; pts: 2-5 concise bilingual objects; optional facts as bilingual key/value pairs; exam:{en,te};
+pics using supported daily README visual types; refs:[{t,u}] with exact supplied https URLs.
+All claims must be supported by extracts; AP topics first. Quiz: topic=item id, q:{en,te}, st:[{en,te}],
+o:[four {en,te}], a: integer 0-3, why:{en,te}. Original APPSC-pattern questions; spread answers a-d.
+If fewer than 6 distinct items are supported, return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
     else:
         queries = [
             f"Andhra Pradesh important news government schemes policy {day.isoformat()}",
@@ -111,29 +111,26 @@ return an error object rather than padding or inventing.""".replace("DATE", day.
             f"APPSC relevant India international relations reports judgments {day.isoformat()}"
         ]
         prompt = """Create a draft Sulabham morning Today JSON for DATE.
-Follow tools/daily/README.md and tools/CONTENT_STANDARD.md exactly. Return date, day:{en,te},
-words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article),
-and quiz (exactly 10). Each item must include: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
+Follow tools/daily/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te},
+words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article), quiz (exactly 10).
+Each item: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
 mcq:{q:{en,te},st:[{en,te}],o:[four {en,te}],a:0-3,why:{en,te}},
 tag:{en,te}, title:{en,te}, line:{en,te},
-easy: an array of 2-3 objects, EACH exactly {en:"English paragraph",te:"Telugu paragraph"}.
-Do not return easy as plain strings, a single object, or an array of strings.
-facts: an array of 4-7 bilingual objects, each with en and te fields;
-refs:[{t,u}] with exact retrieved https URLs, and pics (at least one valid educational visual from daily README).
-Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported. Every word topic and quiz topic
-must match an item id. Quiz objects: topic, q:{en,te}, st:[{en,te}], o:[four {en,te}], a: integer 0-3,
-why:{en,te}. Use original statement-based/application questions; explain the correct answer and trap; spread
-answers a-d. Do not invent anniversaries, official themes, coordinates, statistics or previous-year questions.
-If sources cannot support the full edition, return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
+easy: array of 2-3 objects each exactly {en:"English paragraph",te:"Telugu paragraph"},
+facts: array of 4-7 objects each {en,te}, refs:[{t,u}] exact supplied https URLs,
+pics: at least one valid educational visual from daily README.
+Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported.
+Every word topic and quiz topic must match an item id. Quiz: topic, q:{en,te}, st:[{en,te}],
+o:[four {en,te}], a: integer 0-3, why:{en,te}. Use original statement/application questions,
+explain answer and trap, spread answers a-d. Keep every explanation concise. Never invent.
+If sources cannot support the full edition, return an error object rather than padding.""".replace("DATE", day.isoformat())
     sources = []
     for query in queries:
         sources.extend(research(query, tavily))
-    unique = {}
-    for source in sources:
-        unique[source["url"]] = source
+    unique = {source["url"]: source for source in sources}
     if len(unique) < 5:
         raise SystemExit("Not enough source pages with retrieved content; stopping without a draft.")
-    draft = gemini_json(prompt, list(unique.values())[:24], gemini)
+    draft = gemini_json(prompt, list(unique.values())[:16], gemini)
     if draft.get("error"):
         raise SystemExit("Draft stopped safely: " + draft.get("reason", draft["error"]))
     if draft.get("date") != args.date:
