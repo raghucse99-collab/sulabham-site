@@ -1,39 +1,22 @@
-name: Sulabham current-affairs automation (review only)
+name: Sulabham current-affairs automation (setup check only)
 
 on:
   workflow_dispatch:
     inputs:
       task:
-        description: Which scheduled content task should be prepared?
+        description: Setup check only — content generation is not enabled yet.
         required: true
         type: choice
         options:
-          - morning
-          - evening
-          - weekly
-  schedule:
-    - cron: "15 2 * * *"   # 07:45 IST — morning Today
-    - cron: "20 13 * * *"  # 18:50 IST — evening Current Affairs
-    - cron: "45 13 * * 0"  # 19:15 IST Sunday — weekly revision
+          - setup-check
 
 permissions:
-  contents: write
-  pull-requests: write
-
-concurrency:
-  group: sulabham-current-affairs
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  prepare:
+  setup-check:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 0
-
       - name: Confirm required secrets are configured
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -42,10 +25,4 @@ jobs:
           test -n "$OPENAI_API_KEY" || { echo "::error::Add OPENAI_API_KEY in repository Actions secrets."; exit 1; }
           test -n "$TAVILY_API_KEY" || { echo "::error::Add TAVILY_API_KEY in repository Actions secrets."; exit 1; }
           echo "Required credentials are present (values are not displayed)."
-
-      - name: Explain the protected review gate
-        run: |
-          echo "Credential check passed."
-          echo "Content generation is deliberately not enabled in this scaffold."
-          echo "The existing site and DP 777 remain unchanged."
-          echo "Do not enable automatic publishing without validating generation, source retrieval, render tests, and paid-content safeguards."
+          echo "This is only a setup check. No content is generated or published."
