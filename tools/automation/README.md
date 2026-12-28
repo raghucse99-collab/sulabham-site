@@ -6,7 +6,7 @@ This automation is intentionally review-first. It creates content on a separate 
 
 Add these under **Repository → Settings → Secrets and variables → Actions → New repository secret**:
 
-- `GEMINI_API_KEY`: a Google AI Studio Gemini API key. The workflow uses Gemini 2.5 Flash.
+- `GEMINI_API_KEY`: a Google AI Studio Gemini API key. The workflow uses the current `gemini-3.5-flash-lite` model.
 - `TAVILY_API_KEY`: a Tavily Search API key used to discover and retrieve current source material.
 
 Never put either key in a file, commit, workflow input, issue, or chat message. Do not reuse a key that has been exposed publicly.
