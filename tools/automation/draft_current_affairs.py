@@ -95,11 +95,31 @@ def gemini_json(prompt, sources, key):
     text = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", text)
     try:
         return json.loads(text)
-    except json.JSONDecodeError as exc:
-        reason = candidate.get("finishReason", "unknown")
-        if reason == "MAX_TOKENS":
-            raise RuntimeError("Gemini output reached its token limit; compact retry required.") from exc
-        raise RuntimeError(f"Gemini returned malformed JSON (finishReason={reason}, line={exc.lineno}, column={exc.colno}).") from exc
+    except json.JSONDecodeError as first_error:
+        # One syntax-only repair pass: preserve all facts and wording, fix JSON structure only.
+        repair_payload = {
+            "systemInstruction": {"parts": [{"text":
+                "You are a strict JSON syntax repair tool. Return exactly one valid JSON object. "
+                "Preserve every value, fact, URL, English sentence and Telugu sentence exactly. "
+                "Do not add, remove, summarize, translate or invent content. Repair only syntax, "
+                "quotes, commas, brackets and escaping. No markdown fences or commentary."}]},
+            "contents": [{"role": "user", "parts": [{"text":
+                "Repair this malformed JSON without changing its content:\\n" + text}]}],
+            "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 24000}
+        }
+        repaired = post_json(API_GEMINI, repair_payload, {"x-goog-api-key": key})
+        repaired_candidates = repaired.get("candidates", [])
+        repaired_parts = repaired_candidates[0].get("content", {}).get("parts", []) if repaired_candidates else []
+        repaired_text = "\\n".join(p.get("text", "") for p in repaired_parts if p.get("text")).strip()
+        repaired_text = re.sub(r"^\\s*```(?:json)?\\s*|\\s*```$", "", repaired_text)
+        try:
+            return json.loads(repaired_text)
+        except json.JSONDecodeError as exc:
+            reason = candidate.get("finishReason", "unknown")
+            raise RuntimeError(
+                f"Gemini returned malformed JSON after one syntax-repair attempt "
+                f"(finishReason={reason}, original line={first_error.lineno}, repair line={exc.lineno})."
+            ) from exc
 
 
 def main():
