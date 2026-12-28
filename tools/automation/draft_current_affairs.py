@@ -129,7 +129,12 @@ title:{en,te}; pts: 2-5 concise bilingual objects; optional facts as bilingual k
 pics using supported daily README visual types; refs:[{t,u}] with exact supplied https URLs.
 All claims must be supported by extracts; AP topics first. Quiz: topic=item id, q:{en,te}, st:[{en,te}],
 o:[four {en,te}], a: integer 0-3, why:{en,te}. Original APPSC-pattern questions; spread answers a-d.
-If fewer than 6 distinct items are supported, return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
+For each item, explain what happened, background, mechanism, why it matters, APPSC static link,
+and a sourced limitation/implementation issue where relevant. Distinguish a proposal/Bill/Act/judgment and
+implementation status. Add a short current-event → static concept → syllabus → question link chain.
+Editorial arguments must be attributed and balanced. Quiz explanations must explain the correct answer,
+the distractor logic and the trap. Keep English/Telugu facts identical. If fewer than 6 distinct items are
+supported, return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
     else:
         queries = [
             f"Andhra Pradesh important news government schemes policy {day.isoformat()}",
@@ -148,9 +153,14 @@ facts: array of 4-7 two-element arrays, each [ {en:fact label English,te:fact la
 pics: an array containing at least one OBJECT (never a string). Use this exact valid flow shape: [{"type":"flow","h":{"en":"Process title","te":"ప్రక్రియ శీర్షిక"},"items":[{"i":"🌱","t":{"en":"Step one","te":"మొదటి దశ"}},{"i":"💧","t":{"en":"Step two","te":"రెండవ దశ"}}]}]. Each pic must be a JSON object with type timeline, flow, compare, dots, bars, map, or mindmap and the required fields from tools/daily/README.md. For flow, h and each items[].t must be bilingual objects {en,te}; items[].i is one emoji. Never return a bare string in pics.
 Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported.
 Every word topic and quiz topic must match an item id. Quiz: topic, q:{en,te}, st:[{en,te}],
-o:[four {en,te}], a: integer 0-3, why:{en,te}. Use original statement/application questions,
-explain answer and trap, spread answers a-d. Keep every explanation concise. Never invent.
-If sources cannot support the full edition, return an error object rather than padding.""".replace("DATE", day.isoformat())
+o:[four {en,te}], a: integer 0-3, why:{en,te}. Use original APPSC statement/application questions,
+explain why the correct option is right AND why each distractor is wrong; name the trap; spread answers a-d.
+For each of the 3 article items, explain what happened, background, how it works, why it matters,
+the APPSC static-syllabus link and one limitation/unresolved question where sourced. Distinguish proposals,
+Bills, Acts, judgments and implementation. For the 2 day/person items, include verified significance,
+a concise timeline and exam-useful facts. Editorial arguments must be attributed and balanced, never stated as fact.
+Create meaningful current-event → static concept → syllabus → question link chains. All English/Telugu facts
+must match. Never invent. If sources cannot support the full edition, return an error object rather than padding.""".replace("DATE", day.isoformat())
     sources = []
     for query in queries:
         sources.extend(research(query, tavily))
