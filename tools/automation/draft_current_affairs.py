@@ -10,14 +10,14 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 API_TAVILY = "https://api.tavily.com/search"
-API_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-API_GEMINI_FALLBACK = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
+API_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
+API_GEMINI_FALLBACK = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
 
 
 def post_json(url, payload, headers):
     """POST JSON with bounded retries for transient provider/network failures."""
     retryable_statuses = {408, 429, 500, 502, 503, 504}
-    max_attempts = 4
+    max_attempts = 2
     last_error = None
     for attempt in range(1, max_attempts + 1):
         req = urllib.request.Request(
@@ -25,7 +25,7 @@ def post_json(url, payload, headers):
             headers={**headers, "Content-Type": "application/json"}
         )
         try:
-            with urllib.request.urlopen(req, timeout=90) as res:
+            with urllib.request.urlopen(req, timeout=150) as res:
                 return json.loads(res.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
             body = exc.read().decode("utf-8", "replace")[:1200]
@@ -36,8 +36,8 @@ def post_json(url, payload, headers):
             last_error = RuntimeError(f"Temporary API network failure: {exc}")
             if attempt == max_attempts:
                 raise last_error from exc
-        # Bounded exponential backoff: 5s, 10s, 20s.
-        delay = 5 * (2 ** (attempt - 1))
+        # Short bounded backoff: 4 seconds. Switch to the alternate model after two failures.
+        delay = 4
         print(f"Temporary API failure; retrying in {delay}s (attempt {attempt + 1}/{max_attempts}).")
         import time
         time.sleep(delay)
@@ -77,12 +77,23 @@ def gemini_json(prompt, sources, key):
     }
     try:
         result = post_json(API_GEMINI, payload, {"x-goog-api-key": key})
-    except RuntimeError as exc:
-        # Switch models only after the primary model exhausts its bounded 503 retries.
-        if "503" not in str(exc) and "UNAVAILABLE" not in str(exc):
+    except RuntimeError as primary_error:
+        # A model overload or network timeout is transient; try the other GA model.
+        message = str(primary_error).lower()
+        transient = any(token in message for token in (
+            "503", "unavailable", "429", "502", "504", "timed out",
+            "temporary api network failure"
+        ))
+        if not transient:
             raise
-        print("Primary Gemini model remains unavailable; trying Gemini 3.8 Flash.")
-        result = post_json(API_GEMINI_FALLBACK, payload, {"x-goog-api-key": key})
+        print("Gemini 3.8 Flash unavailable; trying Gemini 3.5 Flash-Lite.")
+        try:
+            result = post_json(API_GEMINI_FALLBACK, payload, {"x-goog-api-key": key})
+        except RuntimeError as fallback_error:
+            raise RuntimeError(
+                "Both Gemini models failed. Primary: " + str(primary_error)[:500] +
+                " | Fallback: " + str(fallback_error)[:500]
+            ) from fallback_error
     candidates = result.get("candidates", [])
     if not candidates:
         raise RuntimeError("Gemini returned no candidate text; check quota and safety feedback.")
