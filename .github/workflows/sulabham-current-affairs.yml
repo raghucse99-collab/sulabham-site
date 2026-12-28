@@ -1,0 +1,28 @@
+name: Sulabham current-affairs automation (setup check only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Setup check only — content generation is not enabled yet.
+        required: true
+        type: choice
+        options:
+          - setup-check
+
+permissions:
+  contents: read
+
+jobs:
+  setup-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm required secrets are configured
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: |
+          test -n "$OPENAI_API_KEY" || { echo "::error::Add OPENAI_API_KEY in repository Actions secrets."; exit 1; }
+          test -n "$TAVILY_API_KEY" || { echo "::error::Add TAVILY_API_KEY in repository Actions secrets."; exit 1; }
+          echo "Required credentials are present (values are not displayed)."
+          echo "This is only a setup check. No content is generated or published."
