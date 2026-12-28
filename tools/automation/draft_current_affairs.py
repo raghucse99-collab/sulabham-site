@@ -145,7 +145,7 @@ mcq:{q:{en,te},st:[{en,te}],o:[four {en,te}],a:0-3,why:{en,te}},
 tag:{en,te}, title:{en,te}, line:{en,te},
 easy: array of 2-3 objects each exactly {en:"English paragraph",te:"Telugu paragraph"},
 facts: array of 4-7 two-element arrays, each [ {en:fact label English,te:fact label Telugu}, {en:fact value English,te:fact value Telugu} ], matching the validator's [bilingual key, bilingual value] structure; refs:[{t,u}] exact supplied https URLs,
-pics: at least one valid educational visual from daily README.
+pics: an array containing at least one OBJECT (never a string). Use this exact valid flow shape: [{"type":"flow","h":{"en":"Process title","te":"ప్రక్రియ శీర్షిక"},"items":[{"i":"🌱","t":{"en":"Step one","te":"మొదటి దశ"}},{"i":"💧","t":{"en":"Step two","te":"రెండవ దశ"}}]}]. Each pic must be a JSON object with type timeline, flow, compare, dots, bars, map, or mindmap and the required fields from tools/daily/README.md. For flow, h and each items[].t must be bilingual objects {en,te}; items[].i is one emoji. Never return a bare string in pics.
 Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported.
 Every word topic and quiz topic must match an item id. Quiz: topic, q:{en,te}, st:[{en,te}],
 o:[four {en,te}], a: integer 0-3, why:{en,te}. Use original statement/application questions,
