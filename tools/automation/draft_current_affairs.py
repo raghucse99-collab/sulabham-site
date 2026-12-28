@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 
 API_TAVILY = "https://api.tavily.com/search"
 API_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+API_GEMINI_FALLBACK = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
 
 
 def post_json(url, payload, headers):
@@ -74,7 +75,14 @@ def gemini_json(prompt, sources, key):
                     json.dumps(sources, ensure_ascii=False)}]}],
         "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 24000}
     }
-    result = post_json(API_GEMINI, payload, {"x-goog-api-key": key})
+    try:
+        result = post_json(API_GEMINI, payload, {"x-goog-api-key": key})
+    except RuntimeError as exc:
+        # Switch models only after the primary model exhausts its bounded 503 retries.
+        if "503" not in str(exc) and "UNAVAILABLE" not in str(exc):
+            raise
+        print("Primary Gemini model remains unavailable; trying Gemini 3.8 Flash.")
+        result = post_json(API_GEMINI_FALLBACK, payload, {"x-goog-api-key": key})
     candidates = result.get("candidates", [])
     if not candidates:
         raise RuntimeError("Gemini returned no candidate text; check quota and safety feedback.")
