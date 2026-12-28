@@ -1,0 +1,131 @@
+name: Sulabham current-affairs draft research
+
+on:
+  schedule:
+    - cron: "15 2 * * *"   # 07:45 Asia/Kolkata
+    - cron: "20 13 * * *"  # 18:50 Asia/Kolkata
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Which edition to prepare
+        type: choice
+        options: [morning, evening]
+        required: true
+      date:
+        description: Date in YYYY-MM-DD (leave blank for today in India)
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sulabham-current-affairs-draft
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set task and India date
+        id: vars
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_TASK: ${{ inputs.task }}
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            TASK="$INPUT_TASK"
+            DATE="$INPUT_DATE"
+          elif [[ "$SCHEDULE" == "15 2 * * *" ]]; then
+            TASK=morning
+            DATE=""
+          else
+            TASK=evening
+            DATE=""
+          fi
+          if [[ -z "$DATE" ]]; then
+            DATE="$(TZ=Asia/Kolkata date +%F)"
+          fi
+          python -c 'import datetime,sys; datetime.date.fromisoformat(sys.argv[1])' "$DATE"
+          echo "task=$TASK" >> "$GITHUB_OUTPUT"
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Research and draft bilingual JSON
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: |
+          python tools/automation/draft_current_affairs.py \
+            --task "${{ steps.vars.outputs.task }}" \
+            --date "${{ steps.vars.outputs.date }}" \
+            --out "/tmp/sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}.json"
+
+      - name: Install rendering dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright Pillow
+          python -m playwright install --with-deps chromium
+
+      - name: Validate and render morning edition
+        if: steps.vars.outputs.task == 'morning'
+        run: |
+          mkdir -p days
+          cp "/tmp/sulabham-morning-${{ steps.vars.outputs.date }}.json" "days/${{ steps.vars.outputs.date }}.json"
+          python tools/daily/make_day.py "days/${{ steps.vars.outputs.date }}.json"
+
+      - name: Validate and render evening edition
+        if: steps.vars.outputs.task == 'evening'
+        run: |
+          mkdir -p cad
+          cp "/tmp/sulabham-evening-${{ steps.vars.outputs.date }}.json" "cad/${{ steps.vars.outputs.date }}.json"
+          python tools/cad/make_cad.py "cad/${{ steps.vars.outputs.date }}.json"
+
+      - name: Open a review pull request (never publish directly)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TASK: ${{ steps.vars.outputs.task }}
+          EDITION_DATE: ${{ steps.vars.outputs.date }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BRANCH="content-review/${TASK}-${EDITION_DATE}-run-${RUN_ID}-${RUN_ATTEMPT}"
+          git switch --create "$BRANCH"
+          if [[ "$TASK" == "morning" ]]; then
+            git add "days/${EDITION_DATE}.json" "days/index.json" "cards/${EDITION_DATE}/"
+            TITLE="Review Today edition: ${EDITION_DATE}"
+          else
+            git add "cad/${EDITION_DATE}.json" "cad/index.json" "cards/cad/${EDITION_DATE}/"
+            TITLE="Review Daily Current Affairs: ${EDITION_DATE}"
+          fi
+          git diff --cached --quiet && { echo "No generated changes to propose."; exit 0; }
+          git commit -m "$TITLE"
+          git push --set-upstream origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "Automated bilingual draft for owner review. Existing validators and poster rendering passed. Please inspect facts, source URLs, Telugu translation, questions and cards. This PR does not publish until manually merged."
+
+      - name: Upload validated draft and preview cards
+        uses: actions/upload-artifact@v4
+        with:
+          name: sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            days/${{ steps.vars.outputs.date }}.json
+            cad/${{ steps.vars.outputs.date }}.json
+            cards/${{ steps.vars.outputs.date }}/
+            cards/cad/${{ steps.vars.outputs.date }}/
+          retention-days: 3
+          if-no-files-found: error
