@@ -15,6 +15,12 @@ on:
         description: Date in YYYY-MM-DD (leave blank for today in India)
         required: false
         type: string
+      mode:
+        description: Draft new content or render the existing JSON on this branch
+        type: choice
+        options: [draft, render_existing]
+        default: draft
+        required: true
 
 permissions:
   contents: write
@@ -40,6 +46,7 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_TASK: ${{ inputs.task }}
           INPUT_DATE: ${{ inputs.date }}
+          INPUT_MODE: ${{ inputs.mode }}
         run: |
           if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
             TASK="$INPUT_TASK"
@@ -56,7 +63,9 @@ jobs:
           fi
           python -c 'import datetime,sys; datetime.date.fromisoformat(sys.argv[1])' "$DATE"
           echo "task=$TASK" >> "$GITHUB_OUTPUT"
+          MODE="${INPUT_MODE:-draft}"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -64,14 +73,21 @@ jobs:
           python-version: "3.11"
 
       - name: Research and draft bilingual JSON
+        if: steps.vars.outputs.mode != 'render_existing'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
+          REPLACE_FLAG=""
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            REPLACE_FLAG="--replace-existing"
+          fi
           python tools/automation/draft_current_affairs.py \
             --task "${{ steps.vars.outputs.task }}" \
             --date "${{ steps.vars.outputs.date }}" \
-            --out "/tmp/sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}.json"
+            --out "/tmp/sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}.json" \
+            $REPLACE_FLAG
 
       - name: Install rendering dependencies
         run: |
@@ -83,14 +99,18 @@ jobs:
         if: steps.vars.outputs.task == 'morning'
         run: |
           mkdir -p days
-          cp "/tmp/sulabham-morning-${{ steps.vars.outputs.date }}.json" "days/${{ steps.vars.outputs.date }}.json"
+          if [[ "${{ steps.vars.outputs.mode }}" != "render_existing" ]]; then
+            cp "/tmp/sulabham-morning-${{ steps.vars.outputs.date }}.json" "days/${{ steps.vars.outputs.date }}.json"
+          fi
           python tools/daily/make_day.py "days/${{ steps.vars.outputs.date }}.json"
 
       - name: Validate and render evening edition
         if: steps.vars.outputs.task == 'evening'
         run: |
           mkdir -p cad
-          cp "/tmp/sulabham-evening-${{ steps.vars.outputs.date }}.json" "cad/${{ steps.vars.outputs.date }}.json"
+          if [[ "${{ steps.vars.outputs.mode }}" != "render_existing" ]]; then
+            cp "/tmp/sulabham-evening-${{ steps.vars.outputs.date }}.json" "cad/${{ steps.vars.outputs.date }}.json"
+          fi
           python tools/cad/make_cad.py "cad/${{ steps.vars.outputs.date }}.json"
 
       - name: Open a review pull request (never publish directly)
