@@ -24,7 +24,14 @@ def main():
         data = json.load(open(path, encoding="utf-8"))
         if data.get("date") != day.isoformat():
             raise SystemExit(f"Date mismatch in {path}")
-        records.append({"date": day.isoformat(), "day": data.get("day"), "items": data.get("items", [])})
+        morning_path = os.path.join("days", day.isoformat() + ".json")
+        morning = []
+        if os.path.isfile(morning_path):
+            morning_data = json.load(open(morning_path, encoding="utf-8"))
+            if morning_data.get("date") != day.isoformat():
+                raise SystemExit(f"Date mismatch in {morning_path}")
+            morning = [x for x in morning_data.get("items", []) if x.get("kind") == "article"]
+        records.append({"date": day.isoformat(), "day": data.get("day"), "items": data.get("items", []), "morning_articles": morning})
     # Do not silently create a partial weekly test: all seven daily editions are required.
     if missing:
         raise SystemExit("Weekly generation stopped; missing committed daily files: " + ", ".join(missing))
@@ -39,7 +46,7 @@ Use only the following committed daily source data; source facts must remain fai
 {json.dumps(records, ensure_ascii=False)}"""
     key = os.environ.get("OPENAI_API_KEY")
     if not key: raise SystemExit("Missing OPENAI_API_KEY Actions secret.")
-    result = openai_json(prompt, [], key)
+    result = openai_json(prompt, records, key)
     if result.get("error"): raise SystemExit("Weekly draft stopped: " + str(result.get("reason", result["error"])))
     if result.get("id") != wid: raise SystemExit("Generated weekly id mismatch.")
     if not 4 <= len(result.get("rev", [])) <= 10: raise SystemExit("Weekly revision must contain 4-10 points.")
