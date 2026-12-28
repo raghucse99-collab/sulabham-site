@@ -94,15 +94,14 @@ def main():
             f"India official reports indices appointments awards major sports news {day.isoformat()}"
         ]
         prompt = f"""Create a draft Sulabham evening current-affairs JSON for {day.isoformat()}.
-Follow tools/cad/README.md and tools/CONTENT_STANDARD.md. Output:
-{{"date":"{day.isoformat()}","day":{{"en":"...","te":"..."}},"items":[6 to 10 items],"quiz":[10 questions]}}.
-Each item: id, cat (one of ap,polity,economy,schemes,reports,ir,science,env,defence,health,awards,sports,days),
-bilingual title, 2-5 bilingual pts, optional bilingual facts rows, bilingual exam point, refs array with exact supplied
-source title/url. Put AP items first. Each item must have at least one source actually represented in extracts.
-Each quiz question: topic=item id, bilingual q, st array of bilingual statements, o array of exactly four bilingual options,
-a integer 0-3, bilingual why. Questions must be original APPSC pattern and based only on the items.
-Return {"date","day","items","quiz"} only. If fewer than 6 well-supported distinct items exist, return
-{{"error":"insufficient_verified_sources","reason":"..."}} rather than padding or inventing."""
+Follow tools/cad/README.md and tools/CONTENT_STANDARD.md exactly. Return date, day:{en,te}, items (6-12, target 8-10), and quiz (exactly 10).
+Each item: unique id; cat from ap,polity,economy,schemes,reports,ir,science,env,defence,health,awards,sports,days;
+title:{en,te}; pts: 2-5 bilingual objects; optional facts as bilingual key/value pairs; exam:{en,te};
+pics using supported daily README visual types and verified data; refs:[{t,u}] where u is the exact https URL of a retrieved source.
+All claims must be supported by retrieved extracts; AP topics first. Quiz objects: topic=item id, q:{en,te},
+st:[{en,te}], o:[four {en,te}], a: integer 0-3, why:{en,te}. Original APPSC-pattern questions only;
+spread answers a-d and explain the correct answer and main trap. If fewer than 6 distinct items are supported,
+return an error object rather than padding or inventing."""
     else:
         queries = [
             f"Andhra Pradesh important news government schemes policy {day.isoformat()}",
@@ -111,12 +110,16 @@ Return {"date","day","items","quiz"} only. If fewer than 6 well-supported distin
             f"APPSC relevant India international relations reports judgments {day.isoformat()}"
         ]
         prompt = f"""Create a draft Sulabham morning Today JSON for {day.isoformat()}.
-Follow tools/daily/README.md and tools/CONTENT_STANDARD.md. Output must match the schema there:
-date, bilingual day, exactly five words, items with 2-3 kind=day entries and 3 kind=article entries,
-and exactly 10 quiz questions. Every item needs bilingual fields, at least one useful educational pic,
-and refs containing exact supplied source URLs. Do not invent anniversaries or official themes.
-Every fact must be explicitly supported by the source extracts. Each quiz topic must match an item id.
-If sources do not support all required content, return an error object instead of filling gaps."""
+Follow tools/daily/README.md and tools/CONTENT_STANDARD.md exactly. Return date, day:{en,te},
+words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article),
+and quiz (exactly 10). Each item must include: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
+tag:{en,te}, title:{en,te}, line:{en,te}, easy (2-3 bilingual paragraphs), facts (4-7 bilingual key/value pairs),
+refs:[{t,u}] with exact retrieved https URLs, and pics (at least one valid educational visual from daily README).
+Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported. Every word topic and quiz topic
+must match an item id. Quiz objects: topic, q:{en,te}, st:[{en,te}], o:[four {en,te}], a: integer 0-3,
+why:{en,te}. Use original statement-based/application questions; explain the correct answer and trap; spread
+answers a-d. Do not invent anniversaries, official themes, coordinates, statistics or previous-year questions.
+If sources cannot support the full edition, return an error object rather than padding or inventing."""
     sources = []
     for query in queries:
         sources.extend(research(query, tavily))
