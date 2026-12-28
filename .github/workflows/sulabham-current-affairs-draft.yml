@@ -65,7 +65,7 @@ jobs:
 
       - name: Research and draft bilingual JSON
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
         run: |
           python tools/automation/draft_current_affairs.py \
