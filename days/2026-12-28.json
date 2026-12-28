@@ -1,0 +1,1188 @@
+{
+  "date": "2026-12-28",
+  "day": {
+    "en": "Sunday, December 28, 2026",
+    "te": "ఆదివారం, డిసెంబర్ 28, 2026"
+  },
+  "words": [
+    {
+      "w": "PM-KUSUM",
+      "en": "Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan",
+      "te": "ప్రధాన మంత్రి కిసాన్ ఉర్జా సురక్ష ఏవం ఉత్తాన్ మహాభియాన్",
+      "ex": "Andhra Pradesh is setting up 18 solar power plants under the PM-KUSUM scheme.",
+      "topic": "item1"
+    },
+    {
+      "w": "DAJGUA",
+      "en": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan",
+      "te": "ధర్తి ఆబా జనజాతి గ్రామ ఉత్కర్ష్ అభియాన్",
+      "ex": "Tribal homestays are developed under DAJGUA as a sub-scheme of Swadesh Darshan 2.0.",
+      "topic": "item2"
+    },
+    {
+      "w": "Wetland",
+      "en": "Land areas saturated with water, supporting specific biodiversity and recognized internationally",
+      "te": "నీటితో సంతృప్తమైన భూభాగాలు, ఇవి జీవవైవిధ్యాన్ని కలిగి అంతర్జాతీయంగా గుర్తింపు పొందుతాయి",
+      "ex": "India's Ramsar site count reached 103 wetlands in 2026.",
+      "topic": "item3"
+    },
+    {
+      "w": "Chief Secretaries",
+      "en": "The senior-most administrative officers heading state civil services",
+      "te": "రాష్ట్ర సివిల్ సర్వీస్‌లకు నాయకత్వం వహించే అత్యున్నత స్థాయి పరిపాలనా అధికారులు",
+      "ex": "The sixth National Conference of Chief Secretaries concluded in New Delhi.",
+      "topic": "item4"
+    },
+    {
+      "w": "Ratan Tata",
+      "en": "Renowned Indian industrialist and philanthropist",
+      "te": "ప్రసిద్ధ భారతీయ పారిశ్రామికవేత్త మరియు దాత",
+      "ex": "December 28 marks the birth anniversary of industrialist and philanthropist Ratan Tata.",
+      "topic": "item5"
+    }
+  ],
+  "items": [
+    {
+      "id": "item1",
+      "kind": "article",
+      "color": "#1b4332",
+      "icon": "leaf",
+      "mcq": {
+        "q": {
+          "en": "What is the total capacity of the 18 solar power plants being established in Markapuram district under PM-KUSUM?",
+          "te": "PM-KUSUM కింద మార్కాపురం జిల్లాలో ఏర్పాటు చేస్తున్న 18 సౌర విద్యుత్ కేంద్రాల మొత్తం సామర్థ్యం ఎంత?"
+        },
+        "st": [
+          {
+            "en": "Andhra Pradesh is establishing 18 solar power plants with a total capacity of 71.5 MW in Markapuram district.",
+            "te": "ఆంధ్రప్రదేశ్ మార్కాపురం జిల్లాలో 71.5 మెగావాట్ల మొత్తం సామర్థ్యంతో 18 సౌర విద్యుత్ ప్లాంట్లను ఏర్పాటు చేస్తోంది."
+          },
+          {
+            "en": "The initiative is designed to provide daytime power to agricultural consumers and reduce conventional energy dependence.",
+            "te": "వ్యవసాయ వినియోగదారులకు పగటిపూట విద్యుత్ సరఫరా చేయడానికి మరియు సాంప్రదాయ ఇంధన ఆధారపడటాన్ని తగ్గించడానికి ఈ చొరవ రూపొందించబడింది."
+          }
+        ],
+        "o": [
+          {
+            "en": "50.0 MW",
+            "te": "50.0 మెగావాట్లు"
+          },
+          {
+            "en": "71.5 MW",
+            "te": "71.5 మెగావాట్లు"
+          },
+          {
+            "en": "100.0 MW",
+            "te": "100.0 మెగావాట్లు"
+          },
+          {
+            "en": "48.5 MW",
+            "te": "48.5 మెగావాట్లు"
+          }
+        ],
+        "a": 1,
+        "why": {
+          "en": "Energy Minister G Ravi Kumar stated that 18 solar power plants with a combined capacity of 71.5 MW are being set up in Markapuram district at Rs 283.86 crore under PM-KUSUM.",
+          "te": "శక్తి మంత్రి జి రవి కుమార్ ప్రకారం, PM-KUSUM కింద రూ. 283.86 కోట్ల వ్యయంతో మార్కాపురం జిల్లాలో 71.5 మెగావాట్ల సామర్థ్యంతో 18 సౌర విద్యుత్ ప్లాంట్లను ఏర్పాటు చేస్తున్నారు."
+        }
+      },
+      "tag": {
+        "en": "Renewable Energy",
+        "te": "పునరుత్పాదక శక్తి"
+      },
+      "title": {
+        "en": "Andhra Plans 18 Solar Power Plants in Markapuram",
+        "te": "మార్కాపురంలో 18 సోలార్ ప్లాంట్లను ప్లాన్ చేసిన ఆంధ్రప్రదేశ్"
+      },
+      "line": {
+        "en": "Establishing 71.5 MW solar plants under PM-KUSUM to supply daytime power to farmers.",
+        "te": "రైతులకు పగటిపూట విద్యుత్ అందించడానికి PM-KUSUM కింద 71.5 మెగావాట్ల సోలార్ ప్లాంట్ల ఏర్పాటు."
+      },
+      "easy": [
+        {
+          "en": "The Andhra Pradesh government is setting up 18 solar power plants with a combined capacity of 71.5 MW in Markapuram district at an estimated cost of over Rs 283.86 crore under the PM-KUSUM scheme.",
+          "te": "ఆంధ్రప్రదేశ్ ప్రభుత్వం PM-KUSUM పథకం కింద దాదాపు రూ. 283.86 కోట్ల అంచనా వ్యయంతో మార్కాపురం జిల్లాలో 71.5 మెగావాట్ల సంయుక్త సామర్థ్యంతో 18 సౌర విద్యుత్ ప్లాంట్లను ఏర్పాటు చేస్తోంది."
+        },
+        {
+          "en": "The initiative aims to ensure quality daytime electricity supply to agricultural consumers and promote sustainable farming practices across 48 agricultural 11 kV feeders.",
+          "te": "వ్యవసాయ వినియోగదారులకు నాణ్యమైన పగటిపూట విద్యుత్ సరఫరాను உறுதி చేయడం మరియు 48 వ్యవసాయ 11 కేవీ ఫీడర్లలో సుస్థిర వ్యవసాయ పద్ధతులను ప్రోత్సహించడం ఈ చొరవ లక్ష్యం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Scheme",
+            "te": "పథకం"
+          },
+          {
+            "en": "PM-KUSUM",
+            "te": "పీఎం-కుసుమ్"
+          }
+        ],
+        [
+          {
+            "en": "District",
+            "te": "జిల్లా"
+          },
+          {
+            "en": "Markapuram",
+            "te": "మార్కాపురం"
+          }
+        ],
+        [
+          {
+            "en": "Total Capacity",
+            "te": "మొత్తం సామర్థ్యం"
+          },
+          {
+            "en": "71.5 MW",
+            "te": "71.5 మెగావాట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Estimated Cost",
+            "te": "అంచనా వ్యయం"
+          },
+          {
+            "en": "Rs 283.86 Crore",
+            "te": "రూ. 283.86 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Metro India News",
+          "u": "https://www.metroindia.net/news/articlenews/andhra-plans-solar-power-plants-in-markapuram-dist-48393"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "PM-KUSUM Solar Plant Implementation",
+            "te": "పీఎం-కుసుమ్ సోలార్ ప్లాంట్ అమలు"
+          },
+          "items": [
+            {
+              "i": "🌱",
+              "t": {
+                "en": "Setting up 18 solar plants across Markapuram district",
+                "te": "మార్కాపురం జిల్లా వ్యాప్తంగా 18 సోలార్ ప్లాంట్ల ఏర్పాటు"
+              }
+            },
+            {
+              "i": "⚡",
+              "t": {
+                "en": "Providing quality daytime electricity to agricultural pump sets",
+                "te": "వ్యవసాయ పంప్ సెట్లకు నాణ్యమైన పగటిపూట విద్యుత్ అందించడం"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing the 6.5 MW Tripurantakam plant capacity with the total 71.5 MW district capacity.",
+        "te": "త్రిపురాంతకం ప్లాంట్ సామర్థ్యం 6.5 మెగావాట్లను మొత్తం జిల్లా సామర్థ్యం 71.5 మెగావాట్లతో గందరగోళానికి గురికావడం."
+      },
+      "tip": {
+        "en": "Note both the individual plant investment figures and the overall project outlay for APPSC economy questions.",
+        "te": "ఏపీపీఎస్సీ ఆర్థిక ప్రశ్నల కోసం వ్యక్తిगत ప్లాంట్ పెట్టుబడి గణాంకాలు మరియు మొత్తం ప్రాజెక్ట్ వ్యయాన్ని గమనించండి."
+      },
+      "mains": {
+        "en": "Discuss the significance of decentralized renewable energy schemes like PM-KUSUM in transforming rural agricultural power infrastructure in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో గ్రామీణ వ్యవసాయ విద్యుత్ మౌలిక సదుపాయాలను మార్చడంలో PM-KUSUM వంటి వికేంద్రీకృత పునరుత్పాదక శక్తి పథకాల ప్రాముఖ్యతను చర్చించండి."
+      },
+      "src": {
+        "en": "Metro India News, 28 December 2026",
+        "te": "మెట్రో ఇండియా న్యూస్, 28 డిసెంబర్ 2026"
+      }
+    },
+    {
+      "id": "item2",
+      "kind": "article",
+      "color": "#4a5759",
+      "icon": "ghats",
+      "mcq": {
+        "q": {
+          "en": "Under which sub-scheme of Swadesh Darshan 2.0 is the tribal homestays development initiative implemented?",
+          "te": "స్వదేశ్ దర్శన్ 2.0 యొక్క ఏ ఉప-పథకం కింద గిరిజన హోమ్‌స్టేల అభివృద్ధి చొరవ అమలు చేయబడుతోంది?"
+        },
+        "st": [
+          {
+            "en": "The Ministry of Tourism sanctioned projects for tribal homestays across eight states and regions.",
+            "te": "పర్యాటక మంత్రిత్వ శాఖ ఎనిమిది రాష్ట్రాలు మరియు ప్రాంతాలలో గిరిజన హోమ్‌స్టేల కోసం ప్రాజెక్ట్‌లను ఆమోదించింది."
+          },
+          {
+            "en": "Andhra Pradesh received funding for 33 tribal homestays in the Maredumili cluster.",
+            "te": "మారేడుమిల్లి క్లస్టర్‌లో 33 గిరిజన హోమ్‌స్టేల కోసం ఆంధ్రప్రదేశ్‌కు నిధులు లభించాయి."
+          }
+        ],
+        "o": [
+          {
+            "en": "PRASHAD Scheme",
+            "te": "ప్రసాద్ పథకం"
+          },
+          {
+            "en": "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan",
+            "te": "ధర్తి ఆబా జనజాతి గ్రామ ఉత్కర్ష్ అభియాన్"
+          },
+          {
+            "en": "National Tribal Tourism Mission",
+            "te": "జాతీయ గిరిజన పర్యాటக మిషన్"
+          },
+          {
+            "en": "Ek Bharat Shreshtha Bharat",
+            "te": "ఏక్ భారత్ శ్రేష్ఠ భారత్"
+          }
+        ],
+        "a": 1,
+        "why": {
+          "en": "The initiative is implemented under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (DAJGUA), a sub-scheme of Swadesh Darshan 2.0.",
+          "te": "ఈ చొరవ స్వదేశ్ దర్శన్ 2.0 యొక్క ఉప-పథకమైన ధర్తి ఆబా జనజాతి గ్రామ ఉత్కర్ష్ అభియాన్ (DAJGUA) కింద అమలు చేయబడుతోంది."
+        }
+      },
+      "tag": {
+        "en": "Tourism Development",
+        "te": "పర్యాటక అభివృద్ధి"
+      },
+      "title": {
+        "en": "Centre Approves Tribal Homestays Under Tourism Scheme",
+        "te": "పర్యాటక పథకం కింద గిరిజన హోమ్‌స్టేలను ఆమోదించిన కేంద్రం"
+      },
+      "line": {
+        "en": "Sanctioned ₹24.53 crore for 495 tribal homestays across eight states, including Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌తో సహా ఎనిమిది రాష్ట్రాల్లో 495 గిరిజన హోమ్‌స్టేల కోసం రూ. 24.53 కోట్లు మంజూరు చేయబడ్డాయి."
+      },
+      "easy": [
+        {
+          "en": "The Ministry of Tourism has sanctioned eight projects worth ₹24.53 crore for developing 495 tribal homestays under the Dharti Aaba Janjatiya Gram Utkarsh Abhiyan.",
+          "te": "ధర్తి ఆబా జనజాతి గ్రామ ఉత్కర్ష్ అభియాన్ కింద 495 గిరిజన హోమ్‌స్టేల అభివృద్ధి కోసం పర్యాటక మంత్రిత్వ శాఖ రూ. 24.53 కోట్ల విలువైన ఎనిమిది ప్రాజెక్ట్‌లను ఆమోదించింది."
+        },
+        {
+          "en": "In Andhra Pradesh, ₹1.23 crore has been sanctioned for 33 tribal homestays in the Maredumili cluster to boost community-based tourism and local livelihoods.",
+          "te": "ఆంధ్రప్రదేశ్‌లో, కమ్యూనిటీ ఆధారిత పర్యాటకం మరియు స్థానిక జీవనోపాధిని పెంచడానికి మారేడుమిల్లి క్లస్టర్‌లో 33 గిరిజన హోమ్‌స్టేల కోసం రూ. 1.23 కోట్లు మంజూరు చేయబడ్డాయి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Total Sanction",
+            "te": "మొత్తం మంజూరు"
+          },
+          {
+            "en": "₹24.53 Crore",
+            "te": "రూ. 24.53 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Total Homestays",
+            "te": "మొత్తం హోమ్‌స్టేలు"
+          },
+          {
+            "en": "495 Units",
+            "te": "495 యూనిట్లు"
+          }
+        ],
+        [
+          {
+            "en": "AP Allocation",
+            "te": "ఏపీ కేటాయింపు"
+          },
+          {
+            "en": "₹1.23 Crore (33 Homestays in Maredumili)",
+            "te": "రూ. 1.23 కోట్లు (మారేడుమిల్లిలో 33 హోమ్‌స్టేలు)"
+          }
+        ],
+        [
+          {
+            "en": "Parent Scheme",
+            "te": "మాతృ పథకం"
+          },
+          {
+            "en": "Swadesh Darshan 2.0 / DAJGUA",
+            "te": "స్వదేశ్ దర్శన్ 2.0 / డీఏజేజీయూఏ"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Indian Masterminds",
+          "u": "https://indianmasterminds.com/news/centre-approves-2453-crore-495-tribal-homestays-eight-states-262047"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Tribal Homestay Financial Support",
+            "te": "గిరిజన హోమ్‌స్టే ఆర్థిక సహాయం"
+          },
+          "items": [
+            {
+              "i": "🏡",
+              "t": {
+                "en": "Up to ₹5 lakh per household for constructing two new rooms",
+                "te": "రెండు కొత్త గదుల నిర్మాణానికి కుటుంబానికి రూ. 5 లక్షల వరకు"
+              }
+            },
+            {
+              "i": "🛠️",
+              "t": {
+                "en": "Up to ₹3 lakh per household for renovating existing rooms",
+                "te": "ఉన్న గదుల పునరుద్ధరణకు కుటుంబానికి రూ. 3 లక్షల వరకు"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Assuming the scheme applies nationwide to all districts instead of specific approved clusters.",
+        "te": "ఈ పథకం నిర్దిష్ట ఆమోదించబడిన క్లస్టర్లకు బదులుగా దేశవ్యాప్తంగా అన్ని జిల్లాలకు వర్తిస్తుందని భావించడం."
+      },
+      "tip": {
+        "en": "Remember Maredumili cluster in Andhra Pradesh and the funding limits per household.",
+        "te": "ఆంధ్రప్రదేశ్‌లోని మారేడుమిల్లి క్లస్టర్ మరియు కుటుంబానికి నిధుల పరిమితులను గుర్తుంచుకోండి."
+      },
+      "mains": {
+        "en": "Examine how community-based tribal tourism initiatives can foster sustainable economic development while preserving indigenous culture.",
+        "te": "కమ్యూనిటీ ఆధారిత గిరిజన పర్యాటక కార్యక్రమాలు స్వదేశీ సంస్కృతిని పరిరక్షిస్తూ సుస్థిర ఆర్థిక అభివృద్ధిని ఎలా పెంపొందించగలవో పరీక్షించండి."
+      },
+      "src": {
+        "en": "Indian Masterminds, 28 December 2026",
+        "te": "ఇండియన్ మాస్టర్‌మైండ్స్, 28 డిసెంబర్ 2026"
+      }
+    },
+    {
+      "id": "item3",
+      "kind": "article",
+      "color": "#386641",
+      "icon": "shield",
+      "mcq": {
+        "q": {
+          "en": "What was India's total count of Ramsar sites highlighted during the 141st episode of Mann Ki Baat in December 2026?",
+          "te": "డిసెంబర్ 2026లో 'మన్ కీ బాత్' 141వ ఎపిసోడ్‌లో ప్రస్తావించబడిన భారతదేశంలోని రామ్‌సార్ సైట్ల మొత్తం సంఖ్య ఎంత?"
+        },
+        "st": [
+          {
+            "en": "Prime Minister Narendra Modi highlighted India's wetland conservation achievements in Mann Ki Baat.",
+            "te": "ప్రధాని నరేంద్ర మోదీ మన్ కీ బాత్‌లో భారతదేశ తడిభూముల పరిరక్షణ విజయాలను హైలైట్ చేశారు."
+          },
+          {
+            "en": "Seven new wetlands received Ramsar recognition during 2026.",
+            "te": "2026 సంవత్సరంలో ఏడు కొత్త తడిభూమ లు రామ్‌సార్ గుర్తింపు పొందాయి."
+          }
+        ],
+        "o": [
+          {
+            "en": "75",
+            "te": "75"
+          },
+          {
+            "en": "85",
+            "te": "85"
+          },
+          {
+            "en": "103",
+            "te": "103"
+          },
+          {
+            "en": "120",
+            "te": "120"
+          }
+        ],
+        "a": 2,
+        "why": {
+          "en": "According to the address in the 141st episode of Mann Ki Baat on 27 December 2026, India's Ramsar site count reached 103.",
+          "te": "27 డిసెంబర్ 2026న ప్రసారమైన మన్ కీ బాత్ 141వ ఎపిసోడ్ ప్రసంగం ప్రకారం, భారతదేశ రామ్‌సార్ సైట్ల సంఖ్య 103కి చేరుకుంది."
+        }
+      },
+      "tag": {
+        "en": "Environment & Ecology",
+        "te": "పర్యావరణం & ఆవరణ వ్యవస్థ"
+      },
+      "title": {
+        "en": "India Reaches 103 Ramsar Sites in 2026",
+        "te": "2026 నాటికి 103 రామ్‌సార్ సైట్లకు చేరుకున్న భారతదేశం"
+      },
+      "line": {
+        "en": "Prime Minister highlights wetland conservation milestones during Mann Ki Baat.",
+        "te": "మన్ కీ బాత్ సందర్భంగా తడిభూముల పరిరక్షణ మైలురాళ్లను హైలైట్ చేసిన ప్రధాన మంత్రి."
+      },
+      "easy": [
+        {
+          "en": "Prime Minister Narendra Modi highlighted India's wetland conservation achievements during the 141st episode of Mann Ki Baat, noting that India's Ramsar site count has reached 103.",
+          "te": "ప్రధాని నరేంద్ర మోదీ మన్ కీ బాత్ 141వ ఎపిసోడ్‌లో భారతదేశ తడిభూముల పరిరక్షణ విజయాలను హైలైట్ చేస్తూ, భారతదేశ రామ్‌సార్ సైట్ల సంఖ్య 103కి చేరుకుందని పేర్కొన్నారు."
+        },
+        {
+          "en": "Seven new wetlands received Ramsar recognition during 2026, reinforcing India's commitment to international biodiversity and water conservation standards.",
+          "te": "2026 సంవత్సరంలో ఏడు కొత్త తడిభూమ లు రామ్‌సార్ గుర్తింపు పొందాయి, ఇది అంతర్జాతీయ జీవవైవిధ్యం మరియు నీటి సంరక్షణ ప్రమాయాలకు భారతదేశ నిబద్ధతను బలపరిచింది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Total Ramsar Sites",
+            "te": "మొత్తం రామ్‌సార్ సైట్లు"
+          },
+          {
+            "en": "103 Sites",
+            "te": "103 సైట్లు"
+          }
+        ],
+        [
+          {
+            "en": "New Additions in 2026",
+            "te": "2026లో కొత్త చేర్పులు"
+          },
+          {
+            "en": "7 Wetlands",
+            "te": "7 తడిభూములు"
+          }
+        ],
+        [
+          {
+            "en": "Program Reference",
+            "te": "కార్యక్రమ సూచన"
+          },
+          {
+            "en": "Mann Ki Baat Episode 141",
+            "te": "మన్ కీ బాత్ ఎపిసోడ్ 141"
+          }
+        ],
+        [
+          {
+            "en": "First Ramsar Sites in India",
+            "te": "భారతదేశంలో మొదటి రామ్‌సార్ సైట్లు"
+          },
+          {
+            "en": "Chilika Lake & Keoladeo National Park (1981)",
+            "te": "చిలికా సరస్సు & క్యోలాడియో జాతీయ ఉద్యానవనం (1981)"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Testbook Current Affairs",
+          "u": "https://testbook.com/prep/current-affairs-28-december-2026"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Wetland Conservation Progress",
+            "te": "తడిభూముల పరిరక్షణ పురోగతి"
+          },
+          "items": [
+            {
+              "i": "💧",
+              "t": {
+                "en": "Designation of 7 new wetlands as Ramsar sites in 2026",
+                "te": "2026లో 7 కొత్త తడిభూములకు రామ్‌సార్ హోదా"
+              }
+            },
+            {
+              "i": "🌍",
+              "t": {
+                "en": "Total national count reaching 103 internationally important wetlands",
+                "te": "అంతర్జాతీయంగా ముఖ్యమైన 103 తడిభూములకు చేరిన జాతీయ సంఖ్య"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing older Ramsar site figures (such as 75) with the updated 2026 count of 103.",
+        "te": "పాత రామ్‌సార్ సైట్ల గణాంకాలను (75 వంటివి) నవీకరించబడిన 2026 గణాంకం 103తో గందరగోళానికి గురికావడం."
+      },
+      "tip": {
+        "en": "Keep track of environmental updates announced via Mann Ki Baat for UPSC and APPSC environment questions.",
+        "te": "యూపీఎస్సీ మరియు ఏపీపీఎస్సీ పర్యావరణ ప్రశ్నల కోసం మన్ కీ బాత్ ద్వారా ప్రకటించిన పర్యావరణ నవీకరణలను గమనించండి."
+      },
+      "mains": {
+        "en": "Examine the ecological significance of Ramsar wetland sites in maintaining hydrological cycles and biodiversity in India.",
+        "te": "భారతదేశంలో జల చక్రాలు మరియు జీవవైవిధ్యాన్ని నిర్వహించడంలో రామ్‌సార్ తడిభూముల పర్యావరణ ప్రాముఖ్యతను పరీక్షించండి."
+      },
+      "src": {
+        "en": "Testbook Current Affairs, 28 December 2026",
+        "te": "టెస్ట్‌బుక్ కరెంట్ అఫైర్స్, 28 డిసెంబర్ 2026"
+      }
+    },
+    {
+      "id": "item4",
+      "kind": "article",
+      "color": "#22223b",
+      "icon": "law",
+      "mcq": {
+        "q": {
+          "en": "Where was the sixth National Conference of Chief Secretaries held in December 2026?",
+          "te": "డిసెంబర్ 2026లో ఆరవ ప్రధాన కార్యదర్శుల జాతీయ సదస్సు ఎక్కడ నిర్వహించబడింది?"
+        },
+        "st": [
+          {
+            "en": "Prime Minister Narendra Modi chaired the sixth National Conference of Chief Secretaries.",
+            "te": "ప్రధాని నరేంద్ర మోదీ ఆరవ ప్రధాన కార్యదర్శుల జాతీయ సదస్సుకు అధ్యక్షత వహించారు."
+          },
+          {
+            "en": "The conference focused on economic growth, administrative reforms and Centre-State cooperation.",
+            "te": "ఈ సదస్సు ఆర్థిక వృద్ధి, పరిపాలనా సంస్కరణలు మరియు కేంద్ర-రాష్ట్ర సహకారంపై దృష్టి సారించింది."
+          }
+        ],
+        "o": [
+          {
+            "en": "Hyderabad",
+            "te": "హైదరాబాద్"
+          },
+          {
+            "en": "Bengaluru",
+            "te": "బెంగళూరు"
+          },
+          {
+            "en": "New Delhi",
+            "te": "న్యూఢిల్లీ"
+          },
+          {
+            "en": "Dharamshala",
+            "te": "ధరశాల"
+          }
+        ],
+        "a": 2,
+        "why": {
+          "en": "Prime Minister Narendra Modi chaired the sixth National Conference of Chief Secretaries on 26 and 27 December 2026 in New Delhi.",
+          "te": "ప్రధాని నరేంద్ర మోదీ 26 మరియు 27 డిసెంబర్ 2026న న్యూఢిల్లీలో ఆరవ ప్రధాన కార్యదర్శుల జాతీయ సదస్సుకు అధ్యక్షత వహించారు."
+        }
+      },
+      "tag": {
+        "en": "Indian Polity & Governance",
+        "te": "భారత రాజ్యాంగం & పాలన"
+      },
+      "title": {
+        "en": "Sixth National Conference of Chief Secretaries Concludes",
+        "te": "ముగిసిన ఆరవ ప్రధాన కార్యదర్శుల జాతీయ సదస్సు"
+      },
+      "line": {
+        "en": "PM Modi chairs New Delhi conference focusing on Viksit Bharat 2047 and cooperative federalism.",
+        "te": "విక్షిత్ భారత్ 2047 మరియు సహకార సమాఖ్య విధానంపై దృష్టి సారించి న్యూఢిల్లీ సదస్సుకు అధ్యక్షత వహించిన ప్రధాని మోదీ."
+      },
+      "easy": [
+        {
+          "en": "Prime Minister Narendra Modi chaired the sixth National Conference of Chief Secretaries in New Delhi, focusing on economic growth, administrative reforms, and cooperative federalism.",
+          "te": "ప్రధాని నరేంద్ర మోదీ న్యూఢిల్లీలో ఆరవ ప్రధాన కార్యదర్శుల జాతీయ సదస్సుకు అధ్యక్షత వహించారు, ఇది ఆర్థిక వృద్ధి, పరిపాలనా సంస్కరణలు మరియు సహకార సమాఖ్య విధానంపై దృష్టి సారించింది."
+        },
+        {
+          "en": "States were encouraged to develop international-standard tourism destinations, adopt district-level export strategies, and work towards the USD 1 trillion export milestone.",
+          "te": "అంతర్జాతీయ స్థాయి పర్యాటక గమ్యస్థానాలను అభివృద్ధి చేయడానికి, జిల్లా స్థాయి ఎగుమతి వ్యూహాలను అనుసరించడానికి మరియు 1 ట్రిలియన్ డాలర్ల ఎగుమతి మైలురాయిని సాధించడానికి రాష్ట్రాలను ప్రోత్సహించారు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Event",
+            "te": "కార్యక్రమం"
+          },
+          {
+            "en": "6th National Conference of Chief Secretaries",
+            "te": "6వ ప్రధాన కార్యదర్శుల జాతీయ సదస్సు"
+          }
+        ],
+        [
+          {
+            "en": "Location",
+            "te": "ప్రాంతం"
+          },
+          {
+            "en": "New Delhi",
+            "te": "న్యూఢిల్లీ"
+          }
+        ],
+        [
+          {
+            "en": "First Edition Held",
+            "te": "మొదటి ఎడిషన్ నిర్వహణ"
+          },
+          {
+            "en": "Dharamshala, Himachal Pradesh (June 2022)",
+            "te": "ధరశాల, హిమాచల్ ప్రదేశ్ (జూన్ 2022)"
+          }
+        ],
+        [
+          {
+            "en": "Constitutional Provision",
+            "te": "రాజ్యాంగ నిబంధన"
+          },
+          {
+            "en": "Article 263 (Inter-State Council)",
+            "te": "అధికరణ 263 (అంతర్-రాష్ట్ర మండలి)"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Testbook Current Affairs",
+          "u": "https://testbook.com/prep/current-affairs-28-december-2026"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Conference Objectives & Priorities",
+            "te": "సదస్సు ఉద్దేశ్యాలు & ప్రాధాన్యతలు"
+          },
+          "items": [
+            {
+              "i": "📊",
+              "t": {
+                "en": "Achieving development objectives of Viksit Bharat 2047",
+                "te": "విక్షిత్ భారత్ 2047 అభివృద్ధి లక్ష్యాలను సాధించడం"
+              }
+            },
+            {
+              "i": "🤝",
+              "t": {
+                "en": "Strengthening Centre-State cooperative federalism",
+                "te": "కేంద్ర-రాష్ట్ర సహకార సమాఖ్య విధానాన్ని బలపరచడం"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing the location of the 6th conference (New Delhi) with the inaugural edition (Dharamshala).",
+        "te": "6వ సదస్సు నిర్వహించిన ప్రదేశాన్ని (న్యూఢిల్లీ) ప్రారంభ సదస్సు (ధరశాల) తో గందరగోళానికి గురికావడం."
+      },
+      "tip": {
+        "en": "Remember NITI Aayog's role and cooperative federalism principles for polity mains.",
+        "te": "పాలీ మెయిన్స్ కోసం నీతి ఆయోగ్ పాత్ర మరియు సహకార సమాఖ్య సూత్రాలను గుర్తుంచుకోండి."
+      },
+      "mains": {
+        "en": "Analyze how platforms like the National Conference of Chief Secretaries enhance administrative efficiency and cooperative federalism in India.",
+        "te": "ప్రధాన కార్యదర్శుల జాతీయ సదస్సు వంటి వేదికలు భారతదేశంలో పరిపాలనా సామర్థ్యాన్ని మరియు సహకార సమాఖ్య విధానాన్ని ఎలా పెంపొందిస్తాయో విశ్లేషించండి."
+      },
+      "src": {
+        "en": "Testbook Current Affairs, 28 December 2026",
+        "te": "టెస్ట్‌బుక్ కరెంట్ అఫైర్స్, 28 డిసెంబర్ 2026"
+      }
+    },
+    {
+      "id": "item5",
+      "kind": "article",
+      "color": "#1d3557",
+      "icon": "trophy",
+      "mcq": {
+        "q": {
+          "en": "Whose birth anniversary is observed across India and globally on December 28, noted for industrial leadership and philanthropy?",
+          "te": "పారిశ్రామిక నాయకత్వం మరియు దాతృత్వానికి ప్రసిద్ధి చెందిన, డిసెంబర్ 28 న భారతదేశంలో మరియు ప్రపంచవ్యాప్తంగా ఎవరి జయంతిని జరుపుకుంటారు?"
+        },
+        "st": [
+          {
+            "en": "December 28 is associated with the birth anniversaries of prominent Indian business legends.",
+            "te": "డిసెంబర్ 28 ప్రముఖ భారతీయ వ్యాపార దిగ్గజాల జయంతి రోజులతో ముడిపడి ఉంది."
+          },
+          {
+            "en": "He expanded the Tata Group globally with a strong focus on ethics.",
+            "te": "ఆయన నైతికతపై బలమైన దృష్టితో టాటా గ్రూప్‌ను ప్రపంచవ్యాప్తంగా విస్తరించారు."
+          }
+        ],
+        "o": [
+          {
+            "en": "J. R. D. Tata",
+            "te": "జె. ఆర్. డి. టాటా"
+          },
+          {
+            "en": "Ratan Tata",
+            "te": "రతన్ టాటా"
+          },
+          {
+            "en": "G. D. Birla",
+            "te": "జి. డి. బిర్లా"
+          },
+          {
+            "en": "Azim Premji",
+            "te": "అజీమ్ ప్రేమ్‌జీ"
+          }
+        ],
+        "a": 1,
+        "why": {
+          "en": "December 28 marks the birth anniversary of industrialist and philanthropist Ratan Tata, who was born on this date in 1937.",
+          "te": "1937లో ఈ తేదీన జన్మించిన పారిశ్రామికవేత్త మరియు దాత రతన్ టాటా జయంతిని డిసెంబర్ 28న జరుపుకుంటారు."
+        }
+      },
+      "tag": {
+        "en": "Eminent Personalities",
+        "te": "ప్రముఖ వ్యక్తులు"
+      },
+      "title": {
+        "en": "Remembering Industrialist Ratan Tata on December 28",
+        "te": "డిసెంబర్ 28న పారిశ్రామికవేత్త రతన్ టాటా స్మరణ"
+      },
+      "line": {
+        "en": "Celebrating the birth anniversary of the legendary leader of the Tata Group.",
+        "te": "టాటా గ్రూప్ దిగ్గజ నాయకుని జయంతి వేడుకలు."
+      },
+      "easy": [
+        {
+          "en": "December 28 holds a special place in India's history, marking the birth anniversary of industrialist and philanthropist Ratan Tata.",
+          "te": "పారిశ్రామికవేత్త మరియు దాత రతన్ టాటా జయంతిని సూచిస్తూ డిసెంబర్ 28 భారతదేశ చరిత్రలో ప్రత్యేక స్థానాన్ని కలిగి ఉంది."
+        },
+        {
+          "en": "Under his calm leadership, the Tata Group expanded globally while upholding high standards of ethics, corporate governance, and community welfare.",
+          "te": "ఆయన ప్రశాంతమైన నాయకత్వంలో, టాటా గ్రూప్ నైతికత, కార్పొరేట్ పాలన మరియు సామాజిక సంక్షేమం యొక్క उच्च ప్రమాణాలను పాటిస్తూ ప్రపంచవ్యాప్తంగా విస్తరించింది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Commemoration Date",
+            "te": "స్మారక తేదీ"
+          },
+          {
+            "en": "December 28",
+            "te": "డిసెంబర్ 28"
+          }
+        ],
+        [
+          {
+            "en": "Key Association",
+            "te": "ప్రధాన అనుబంధం"
+          },
+          {
+            "en": "Tata Group & Philanthropy",
+            "te": "టాటా గ్రూప్ & దాతృత్వం"
+          }
+        ],
+        [
+          {
+            "en": "Other Historic Events on Date",
+            "te": "ఈ తేదీన ఇతర చారిత్రక సంఘటనలు"
+          },
+          {
+            "en": "INC Foundation Day (1885), Dhirubhai Ambani's Birth Anniversary",
+            "te": "కాంగ్రెస్ ఆవిర్భావ దినోత్సవం (1885), ధీరూభాయ్ అంబానీ జయంతి"
+          }
+        ],
+        [
+          {
+            "en": "Global Milestones",
+            "te": "ప్రపంచ మైలురాళ్లు"
+          },
+          {
+            "en": "Birth of Modern Cinema (1895), X-rays Discovery",
+            "te": "ఆధునిక సినిమా ఆవిర్భావం (1895), ఎక్స్-రేల ఆవిష్కరణ"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "NewsTrack English",
+          "u": "https://english.newstrack.com/world-news/why-december-28-is-a-special-day-in-india-and-across-the-world-566369"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Legacy of Ratan Tata",
+            "te": "రతన్ టాటా వారసత్వం"
+          },
+          "items": [
+            {
+              "i": "🌐",
+              "t": {
+                "en": "Expanding Indian business brands into international markets",
+                "te": "భారతీయ వ్యాపార బ్రాండ్లను అంతర్జాతీయ మార్కెట్లకు విస్తరించడం"
+              }
+            },
+            {
+              "i": "🤝",
+              "t": {
+                "en": "Commitment to ethical leadership and widespread philanthropy",
+                "te": "నైతిక నాయకత్వం మరియు విస్తృతమైన దాతృత్వానికి నిబద్ధత"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing Ratan Tata's birth anniversary with other leaders born in December like C. Rajagopalachari or Atal Bihari Vajpayee.",
+        "te": "రతన్ టాటా జయంతిని సి. రాజగోపాలాచారి లేదా అటల్ బిహారీ వాజ్‌పేయి వంటి డిసెంబర్‌లో జన్మించిన ఇతర నాయకులతో గందరగోళానికి గురికావడం."
+      },
+      "tip": {
+        "en": "Remember December 28 for multiple historical events including the founding of the Indian National Congress in 1885.",
+        "te": "1885లో ఇండియన్ నేషనల్ కాంగ్రెస్ స్థాపనతో సహా బహుళ చారిత్రక సంఘటనల కోసం డిసెంబర్ 28ని గుర్తుంచుకోండి."
+      },
+      "mains": {
+        "en": "Evaluate the contribution of visionary industrialists to India's economic globalization and corporate social responsibility.",
+        "te": "భారతదేశ ఆర్థిక ప్రపంచీకరణ మరియు కార్పొరేట్ సామాజిక బాధ్యతకు దూరదృష్టి గల పారిశ్రామికవేత్తల பங்கদানాన్ని అంచనా వేయండి."
+      },
+      "src": {
+        "en": "NewsTrack English, 28 December 2026",
+        "te": "న్యూస్ట్రాక్ ఇంగ్లీష్, 28 డిసెంబర్ 2026"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "item1",
+      "q": {
+        "en": "Under which central scheme are the 18 solar power plants being established in Markapuram district?",
+        "te": "మార్కాపురం జిల్లాలో 18 సౌర విద్యుత్ ప్లాంట్లను ఏ కేంద్ర పథకం కింద ఏర్పాటు చేస్తున్నారు?"
+      },
+      "st": [
+        {
+          "en": "Andhra Pradesh is setting up 18 solar power plants with a capacity of 71.5 MW in Markapuram.",
+          "te": "ఆంధ్రప్రదేశ్ మార్కాపురం లో 71.5 మెగావాట్ల సామర్థ్యంతో 18 సోలార్ ప్లాంట్లను ఏర్పాటు చేస్తోంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "PM-KUSUM",
+          "te": "పీఎం-కుసుమ్"
+        },
+        {
+          "en": "PM Surya Ghar Muft Bijli Yojana",
+          "te": "పీఎం సూర్య ఘర్ ముఫ్త్ బిజ్లీ యోజన"
+        },
+        {
+          "en": "Atal Mission for Rejuvenation",
+          "te": "అటల్ మిషన్ ఫర్ రెజువనేషన్"
+        },
+        {
+          "en": "Deen Dayal Upadhyaya Gram Jyoti Yojana",
+          "te": "దీన్ దయాళ్ ఉపాధ్యాయ గ్రామ్ జ్యోతి యోజన"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "The solar power plants in Markapuram district are being set up under the Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan (PM-KUSUM) scheme.",
+        "te": "మార్కాపురం జిల్లాలో సౌర విద్యుత్ ప్లాంట్లను ప్రధాన మంత్రి కిసాన్ ఉర్జా సురక్ష ఏవం ఉత్తాన్ మహాభియాన్ (PM-KUSUM) పథకం కింద ఏర్పాటు చేస్తున్నారు."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "What is the total estimated cost for the 18 solar power plants project in Markapuram district?",
+        "te": "మార్కాపురం జిల్లాలో 18 సౌర విద్యుత్ ప్లాంట్ల ప్రాజెక్టు అంచనా వ్యయం ఎంత?"
+      },
+      "st": [
+        {
+          "en": "The initiative aims to provide daytime power to agricultural consumers.",
+          "te": "వ్యవసాయ వినియోగదారులకు పగటిపూట విద్యుత్ అందించడం ఈ చొరవ లక్ష్యం."
+        }
+      ],
+      "o": [
+        {
+          "en": "Rs 150.50 crore",
+          "te": "రూ. 150.50 కోట్లు"
+        },
+        {
+          "en": "Rs 283.86 crore",
+          "te": "రూ. 283.86 కోట్లు"
+        },
+        {
+          "en": "Rs 400.20 crore",
+          "te": "రూ. 400.20 కోట్లు"
+        },
+        {
+          "en": "Rs 768.00 crore",
+          "te": "రూ. 768.00 కోట్లు"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The 18 solar power plants in Markapuram district are being established at an estimated cost of Rs 283.86 crore.",
+        "te": "మార్కాపురం జిల్లాలో 18 సౌర విద్యుత్ ప్లాంట్లను రూ. 283.86 కోట్ల అంచనా వ్యయంతో ఏర్పాటు చేస్తున్నారు."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "How many tribal homestays were approved by the Ministry of Tourism across eight states under DAJGUA?",
+        "te": "DAJGUA కింద ఎనిమిది రాష్ట్రాలలో పర్యాటక మంత్రిత్వ శాఖ ఎన్ని గిరిజన హోమ్‌స్టేలను ఆమోదించింది?"
+      },
+      "st": [
+        {
+          "en": "The initiative promotes community-based tourism in tribal regions.",
+          "te": "ఈ చొరవ గిరిజన ప్రాంతాలలో కమ్యూనిటీ ఆధారిత పర్యాటకాన్ని ప్రోత్సహిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "250 homestays",
+          "te": "250 హోమ్‌స్టేలు"
+        },
+        {
+          "en": "495 homestays",
+          "te": "495 హోమ్‌స్టేలు"
+        },
+        {
+          "en": "1,000 homestays",
+          "te": "1,000 హోమ్‌స్టేలు"
+        },
+        {
+          "en": "750 homestays",
+          "te": "750 హోమ్‌స్టేలు"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The Ministry of Tourism sanctioned eight projects worth ₹24.53 crore for 495 tribal homestays across eight states and regions.",
+        "te": "పర్యాటక మంత్రిత్వ శాఖ ఎనిమిది రాష్ట్రాలు మరియు ప్రాంతాలలో 495 గిరిజన హోమ్‌స్టేల కోసం రూ. 24.53 కోట్ల విలువైన ఎనిమిది ప్రాజెక్ట్‌లను ఆమోదించింది."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "Which cluster in Andhra Pradesh was sanctioned funding for tribal homestays under the Ministry of Tourism scheme?",
+        "te": "పర్యాటక మంత్రిత్వ శాఖ పథకం కింద గిరిజన హోమ్‌స్టేల కోసం ఆంధ్రప్రదేశ్‌లోని ఏ క్లస్టర్‌కు నిధులు మంజూరయ్యాయి?"
+      },
+      "st": [
+        {
+          "en": "Andhra Pradesh is among the eight beneficiary regions.",
+          "te": "ఎనిమిది లబ్ధిదారు ప్రాంతాలలో ఆంధ్రప్రదేశ్ కూడా ఉంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "Lambasingi cluster",
+          "te": "లంబసింగి క్లస్టర్"
+        },
+        {
+          "en": "Maredumili cluster",
+          "te": "మారేడుమిల్లి క్లస్టర్"
+        },
+        {
+          "en": "Araku cluster",
+          "te": "అరకు క్లస్టర్"
+        },
+        {
+          "en": "Papikondalu cluster",
+          "te": "పాపికொண்டలు క్లస్టర్"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The Ministry sanctioned ₹1.23 crore for the development of 33 tribal homestays in the Maredumili cluster of Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లోని మారేడుమిల్లి క్లస్టర్‌లో 33 గిరిజన హోమ్‌స్టేల అభివృద్ధి కోసం మంత్రిత్వ శాఖ రూ. 1.23 కోట్లు మంజూరు చేసింది."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "What is India's total number of Ramsar sites following updates announced in December 2026?",
+        "te": "డిసెంబర్ 2026లో ప్రకటించిన నవీకరణల ప్రకారం భారతదేశంలోని రామ్‌సార్ సైట్ల మొత్తం సంఖ్య ఎంత?"
+      },
+      "st": [
+        {
+          "en": "Prime Minister Narendra Modi highlighted wetland conservation during Mann Ki Baat.",
+          "te": "ప్రధాని నరేంద్ర మోదీ మన్ కీ బాత్‌లో తడిభూముల పరిరక్షణను హైలైట్ చేశారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "85",
+          "te": "85"
+        },
+        {
+          "en": "92",
+          "te": "92"
+        },
+        {
+          "en": "103",
+          "te": "103"
+        },
+        {
+          "en": "115",
+          "te": "115"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "India's Ramsar site count reached 103 wetlands, as highlighted during the 141st episode of Mann Ki Baat in December 2026.",
+        "te": "డిసెంబర్ 2026లో మన్ కీ బాత్ 141వ ఎపిసోడ్‌లో హైలైట్ చేసినట్లుగా, భారతదేశ రామ్‌సార్ సైట్ల సంఖ్య 103 తడిభూములకు చేరుకుంది."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "When was the Ramsar Convention adopted for wetland conservation?",
+        "te": "తడిభూముల పరిరక్షణ కోసం రామ్‌సార్ కన్వెన్షన్ ఎప్పుడు ఆమోదించబడింది?"
+      },
+      "st": [
+        {
+          "en": "Ramsar convention aims to protect internationally important wetlands.",
+          "te": "అంతర్జాతీయంగా ముఖ్యమైన తడిభూములను రక్షించడం రామ్‌సార్ సదస్సు లక్ష్యం."
+        }
+      ],
+      "o": [
+        {
+          "en": "2 February 1971",
+          "te": "2 ఫిబ్రవరి 1971"
+        },
+        {
+          "en": "5 June 1972",
+          "te": "5 జూన్ 1972"
+        },
+        {
+          "en": "29 December 1993",
+          "te": "29 డిసెంబర్ 1993"
+        },
+        {
+          "en": "15 August 1981",
+          "te": "15 ఆగస్టు 1981"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "The Ramsar Convention was adopted on 2 February 1971 in Ramsar, Iran, and entered into force in 1975.",
+        "te": "రామ్‌సార్ కన్వెన్షన్ 2 ఫిబ్రవరి 1971న ఇరాన్‌లోని రామ్‌సార్‌లో ఆమోదించబడింది మరియు 1975లో అమల్లోకి వచ్చింది."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "Who chaired the sixth National Conference of Chief Secretaries held in New Delhi in December 2026?",
+        "te": "డిసెంబర్ 2026లో న్యూఢిల్లీలో జరిగిన ఆరవ ప్రధాన కార్యదర్శుల జాతీయ సదస్సుకు ఎవరు అధ్యక్షత వహించారు?"
+      },
+      "st": [
+        {
+          "en": "The conference focused on Viksit Bharat 2047 and Centre-State cooperation.",
+          "te": "ఈ సదస్సు విక్షిత్ భారత్ 2047 మరియు కేంద్ర-రాష్ట్ర సహకారంపై దృష్టి సారించింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "Union Home Minister",
+          "te": "కేంద్ర హోమంత్రి"
+        },
+        {
+          "en": "Cabinet Secretary",
+          "te": "క్యాబినెట్ కార్యదర్శి"
+        },
+        {
+          "en": "Prime Minister Narendra Modi",
+          "te": "ప్రధాన మంత్రి నరేంద్ర మోదీ"
+        },
+        {
+          "en": "Vice Chairman, NITI Aayog",
+          "te": "ఉపాధ్యక్షుడు, నీతి ఆయోగ్"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "Prime Minister Narendra Modi chaired the sixth National Conference of Chief Secretaries on 26 and 27 December 2026 in New Delhi.",
+        "te": "ప్రధాని నరేంద్ర మోదీ 26 మరియు 27 డిసెంబర్ 2026న న్యూఢిల్లీలో ఆరవ ప్రధాన కార్యదర్శుల జాతీయ సదస్సుకు అధ్యక్షత వహించారు."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "Which article of the Indian Constitution provides for the establishment of an Inter-State Council?",
+        "te": "అంతర్-రాష్ట్ర మండలి ఏర్పాటుకు భారత రాజ్యాంగంలోని ఏ అధికరణం నిబంధన చేస్తుంది?"
+      },
+      "st": [
+        {
+          "en": "Inter-state coordination is vital for cooperative federalism.",
+          "te": "సహకార సమాఖ్య విధానానికి అంతర్-రాష్ట్ర సమన్వయం చాలా ముఖ్యం."
+        }
+      ],
+      "o": [
+        {
+          "en": "Article 249",
+          "te": "అధికరణ 249"
+        },
+        {
+          "en": "Article 263",
+          "te": "అధికరణ 263"
+        },
+        {
+          "en": "Article 280",
+          "te": "అధికరణ 280"
+        },
+        {
+          "en": "Article 356",
+          "te": "అధికరణ 356"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Article 263 of the Indian Constitution provides for the establishment of an Inter-State Council to facilitate coordination between states.",
+        "te": "రాష్ట్రాల మధ్య సమన్వయాన్ని సులభతరం చేయడానికి అంతర్-రాష్ట్ర మండలి ఏర్పాటుకు భారత రాజ్యాంగంలోని అధికరణ 263 నిబంధన చేస్తుంది."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "When is the birth anniversary of industrialist and philanthropist Ratan Tata observed?",
+        "te": "పారిశ్రామికవేత్త మరియు దాత రతన్ టాటా జయంతి ఎప్పుడు జరుపుకుంటారు?"
+      },
+      "st": [
+        {
+          "en": "December 28 is marked by major historical and iconic birthdays in India.",
+          "te": "డిసెంబర్ 28 భారతదేశంలో ప్రధాన చారిత్రక మరియు విశిష్ట పుట్టినరోజులతో గుర్తించబడింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "December 15",
+          "te": "డిసెంబర్ 15"
+        },
+        {
+          "en": "December 28",
+          "te": "డిసెంబర్ 28"
+        },
+        {
+          "en": "January 10",
+          "te": "జనవరి 10"
+        },
+        {
+          "en": "November 5",
+          "te": "నవంబర్ 5"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "December 28 marks the birth anniversary of industrialist and philanthropist Ratan Tata.",
+        "te": "పారిశ్రామికవేత్త మరియు దాత రతన్ టాటా జయంతిని డిసెంబర్ 28న జరుపుకుంటారు."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "Which major political organization was founded on December 28, 1885, in Bombay?",
+        "te": "1885 డిసెంబర్ 28న బాంబైలో ఏ ప్రధాన రాజకీయ సంస్థ స్థాపించబడింది?"
+      },
+      "st": [
+        {
+          "en": "The organization served as the core platform during India's freedom movement.",
+          "te": "ఈ సంస్థ భారతదేశ స్వాతంత్ర్యోద్యమ సమయంలో ప్రధాన వేదికగా పనిచేసింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "Muslim League",
+          "te": "ముస్లిం లీగ్"
+        },
+        {
+          "en": "Indian National Congress",
+          "te": "ఇండియన్ నేషనల్ కాంగ్రెస్"
+        },
+        {
+          "en": "Communist Party of India",
+          "te": "కమ్యూనిస్ట్ పార్టీ ఆఫ్ ఇండియా"
+        },
+        {
+          "en": "Hindu Mahasabha",
+          "te": "హిందూ మహాసభ"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The Indian National Congress was founded on December 28, 1885, in Bombay as a platform for educated Indians to voice public concerns.",
+        "te": "విద్యావంతులైన భారతీయులు తమ అభిప్రాయాలను వ్యక్తపరచడానికి వేదికగా 1885 డిసెంబర్ 28న బాంబైలో ఇండియన్ నేషనల్ కాంగ్రెస్ స్థాపించబడింది."
+      }
+    }
+  ]
+}
