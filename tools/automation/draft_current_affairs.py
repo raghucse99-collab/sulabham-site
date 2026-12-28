@@ -86,6 +86,9 @@ def main():
     if not tavily or not openai:
         raise SystemExit("Missing TAVILY_API_KEY or OPENAI_API_KEY Actions secret.")
     day = dt.date.fromisoformat(args.date)
+    existing_path = os.path.join("days" if args.task == "morning" else "cad", args.date + ".json")
+    if os.path.exists(existing_path):
+        raise SystemExit(f"Existing edition found at {existing_path}; refusing to overwrite it.")
     if args.task == "evening":
         queries = [
             f"Andhra Pradesh government policy scheme news {day.isoformat()}",
@@ -112,7 +115,7 @@ return an error object rather than padding or inventing.""".replace("DATE", day.
         prompt = """Create a draft Sulabham morning Today JSON for DATE.
 Follow tools/daily/README.md and tools/CONTENT_STANDARD.md exactly. Return date, day:{en,te},
 words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article),
-and quiz (exactly 10). Each item must include: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
+and quiz (exactly 10). Each item must include: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar), mcq:{q:{en,te},st:[{en,te}],o:[four {en,te}],a:0-3,why:{en,te}},
 tag:{en,te}, title:{en,te}, line:{en,te}, easy (2-3 bilingual paragraphs), facts (4-7 bilingual key/value pairs),
 refs:[{t,u}] with exact retrieved https URLs, and pics (at least one valid educational visual from daily README).
 Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported. Every word topic and quiz topic
