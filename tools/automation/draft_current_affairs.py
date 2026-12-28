@@ -14,14 +14,33 @@ API_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5
 
 
 def post_json(url, payload, headers):
-    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"),
-                                 headers={**headers, "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=90) as res:
-            return json.loads(res.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", "replace")[:1200]
-        raise RuntimeError(f"API request failed ({exc.code}): {body}") from exc
+    """POST JSON with bounded retries for transient provider/network failures."""
+    retryable_statuses = {408, 429, 500, 502, 503, 504}
+    max_attempts = 4
+    last_error = None
+    for attempt in range(1, max_attempts + 1):
+        req = urllib.request.Request(
+            url, data=json.dumps(payload).encode("utf-8"),
+            headers={**headers, "Content-Type": "application/json"}
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as res:
+                return json.loads(res.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "replace")[:1200]
+            last_error = RuntimeError(f"API request failed ({exc.code}): {body}")
+            if exc.code not in retryable_statuses or attempt == max_attempts:
+                raise last_error from exc
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+            last_error = RuntimeError(f"Temporary API network failure: {exc}")
+            if attempt == max_attempts:
+                raise last_error from exc
+        # Bounded exponential backoff: 5s, 10s, 20s.
+        delay = 5 * (2 ** (attempt - 1))
+        print(f"Temporary API failure; retrying in {delay}s (attempt {attempt + 1}/{max_attempts}).")
+        import time
+        time.sleep(delay)
+    raise last_error or RuntimeError("API request failed after retries.")
 
 
 def research(query, key):
