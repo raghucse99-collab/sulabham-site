@@ -31,9 +31,12 @@ jobs:
       - name: Determine ISO week
         id: vars
         shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_WEEK: ${{ inputs.week }}
         run: |
-          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
-            WEEK="${{ inputs.week }}"
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            WEEK="$INPUT_WEEK"
           else
             WEEK="$(TZ=Asia/Kolkata date +%G-W%V)"
           fi
@@ -65,16 +68,17 @@ jobs:
           cp "/tmp/sulabham-week-${{ steps.vars.outputs.week }}.json" "caw/${{ steps.vars.outputs.week }}.json"
           python tools/cad/make_week.py "caw/${{ steps.vars.outputs.week }}.json"
 
-
       - name: Open weekly review pull request (never publish directly)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           WEEK_ID: ${{ steps.vars.outputs.week }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          BRANCH="content-review/weekly-${WEEK_ID}"
+          BRANCH="content-review/weekly-${WEEK_ID}-run-${RUN_ID}-${RUN_ATTEMPT}"
           git switch --create "$BRANCH"
           git add "caw/${WEEK_ID}.json" caw/index.json "cards/caw/${WEEK_ID}/"
           git diff --cached --quiet && { echo "No weekly changes to propose."; exit 0; }
@@ -85,7 +89,7 @@ jobs:
       - name: Upload weekly review package
         uses: actions/upload-artifact@v4
         with:
-          name: sulabham-week-${{ steps.vars.outputs.week }}
+          name: sulabham-week-${{ steps.vars.outputs.week }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             caw/${{ steps.vars.outputs.week }}.json
             cards/caw/${{ steps.vars.outputs.week }}/
