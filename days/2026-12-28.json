@@ -1,114 +1,126 @@
 {
   "date": "2026-12-28",
   "day": {
-    "en": "Monday, December 28, 2026",
-    "te": "సోమవారం, డిసెంబర్ 28, 2026"
+    "en": "Sunday",
+    "te": "ఆదివారం"
   },
   "words": [
     {
       "w": "Stone Policy",
-      "en": "A comprehensive government policy aimed at shifting from raw stone supply to value-added processing, branding, and exports.",
-      "te": "ముడి రాళ్ల సరఫరా నుండి విలువ ఆధారిత ప్రాసెసింగ్, బ్రాండింగ్ మరియు ఎగుమతులకు మళ్లేందుకు ఉద్దేశించిన సమగ్ర ప్రభుత్వ విధానం.",
-      "ex": "AP is formulating a comprehensive Stone Policy expected in February 2027.",
-      "topic": "ap_stone_policy"
+      "en": "Andhra Pradesh plans a comprehensive Stone Policy to shift from raw stone supply to processing, branding, and exports.",
+      "te": "ముడి రాయి సరఫరా నుండి ప్రాసెసింగ్, బ్రాండింగ్ మరియు ఎగుమతులకు మారడానికి ఆంధ్రప్రదేశ్ సమగ్ర స్టోన్ పాలసీని ప్రణాళిక చేస్తోంది.",
+      "ex": "Expected in February 2027.",
+      "topic": "item1"
     },
     {
       "w": "PM-KUSUM",
-      "en": "Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan: a scheme supporting solar power and energy security for agriculture.",
-      "te": "ప్రధానమంత్రి కిసాన్ ఊర్జా సురక్ష ఏవం ఉత్థాన్ మహాభియాన్ పథకం — సౌర విద్యుత్ మరియు వ్యవసాయ ఇంధన భద్రత కోసం.",
-      "ex": "18 solar power plants are being set up in Markapuram district under PM-KUSUM.",
-      "topic": "pm_kusum_solar"
+      "en": "Andhra Pradesh is setting up 18 solar power plants under the PM-KUSUM scheme in Markapuram district.",
+      "te": "మార్కాపురం జిల్లాలో PM-KUSUM పథకం కింద ఆంధ్రప్రదేశ్ 18 సోలార్ పవర్ ప్లాంట్లను ఏర్పాటు చేస్తోంది.",
+      "ex": "Combined capacity of 71.5 MW.",
+      "topic": "item2"
     },
     {
-      "w": "Bay Tech City",
-      "en": "A 12,864-acre Special Development Area notified in Visakhapatnam for integrated waterfront urban and technological development.",
-      "te": "సమగ్ర వాటర్‌ఫ్రంట్ పట్టణ మరియు సాంకేతిక అభివృద్ధి కోసం విశాఖపట్నంలో ప్రకటించబడిన 12,864 ఎకరాల ప్రత్యేక అభివృద్ధి ప్రాంతం.",
-      "ex": "Bay Tech City was notified under the Visakhapatnam Economic Region.",
-      "topic": "bay_tech_city"
+      "w": "Substantive Equality",
+      "en": "Legal principle recognising existing social inequalities and permitting differentiated treatment to disadvantaged groups.",
+      "te": "ప్రస్తుత సామాజిక అసమానతలను గుర్తించి, వెనుకబడిన వర్గాలకు భిన్నమైన చికిత్సను అనుమతించే చట్టపరమైన సూత్రం.",
+      "ex": "Discussed in Madras High Court conversion-reservation ruling.",
+      "topic": "item3"
     },
     {
       "w": "Ramsar Sites",
-      "en": "Wetlands of international importance recognized under the Ramsar Convention for biodiversity and conservation.",
-      "te": "జీవవైవిధ్యం మరియు పర్యావరణ పరిరక్షణకు అంతర్జాతీయ ప్రాముఖ్యత కలిగిన తడిభూములను రామ్సార్ కన్వెన్షన్ కింద గుర్తిస్తారు.",
-      "ex": "India's Ramsar site tally reached 103 on 15 October 2026.",
-      "topic": "ramsar_wetlands"
+      "en": "Wetlands recognised for international importance supporting biodiversity and water conservation.",
+      "te": "జీవవైవిధ్యం మరియు నీటి పరిరక్షణకు మద్దతు ఇచ్చే అంతర్జాతీయ ప్రాముఖ్యత గుర్తింపు పొందిన చిత్తడి నేలలు.",
+      "ex": "India's total reached 103 in 2026.",
+      "topic": "item4"
     },
     {
-      "w": "Legal Metrology",
-      "en": "Department regulations concerning weights, measures, Indian Standard Time Rules, and consumer protection.",
-      "te": "బరువులు, కొలతలు మరియు భారత ప్రామాణిక కాలానికి సంబంధించిన చట్టపరమైన మెట్రాలజీ నిబంధనలు.",
-      "ex": "The Rules were notified on 27 August and published in the Gazette on 29 August 2026.",
-      "topic": "legal_metrology"
+      "w": "OCI Cardholders",
+      "en": "Overseas Citizen of India cardholders facing new immigration order restrictions on protests and prejudicial activities.",
+      "te": "నిరసనలు మరియు పక్షపాత కార్యకలాపాలపై కొత్త వలస ఉత్తర్వుల ఆంక్షలను ఎదుర్కొంటున్న ఓవర్సీస్ సిటిజెన్ ఆఫ్ ఇండియా కార్డ్‌హోల్డర్లు.",
+      "ex": "New order tightens restrictions.",
+      "topic": "item5"
     }
   ],
   "items": [
     {
-      "id": "ap_stone_policy",
-      "kind": "day",
-      "color": "#1E3A8A",
-      "icon": "calendar",
+      "id": "item1",
+      "kind": "article",
+      "color": "#1B365D",
+      "icon": "rupee",
       "mcq": {
         "q": {
-          "en": "When is the proposed comprehensive Stone Policy of Andhra Pradesh likely to be announced?",
-          "te": "ఆంధ్రప్రదేశ్ ప్రతిపాదిత సమగ్ర స్టోన్ పాలసీ ఎప్పుడు ప్రకటించబడే అవకాశం ఉంది?"
+          "en": "When is the proposed comprehensive Stone Policy of Andhra Pradesh expected to be announced?",
+          "te": "ఆంధ్రప్రదేశ్ యొక్క ప్రతిపాదిత సమగ్ర స్టోన్ పాలసీ ఎప్పుడు ప్రకటించబడుతుందని భావిస్తున్నారు?"
         },
         "st": [
-          {
-            "en": "Principal Secretary (Mines) Mukesh Kumar Meena stated that stakeholder consultations will lead to the policy announcement.",
-            "te": "స్టేక్‌హోల్డర్ల సంప్రదింపుల తర్వాత పాలసీ ప్రకటన ఉంటుందని ప్రిన్సిపాల్ సెక్రటరీ (మైన్స్) ముకేష్ కుమార్ మీనా తెలిపారు."
-          }
-        ],
-        "o": [
-          {
-            "en": "January 2027",
-            "te": "జనవరి 2027"
-          },
           {
             "en": "February 2027",
             "te": "ఫిబ్రవరి 2027"
           },
           {
-            "en": "March 2027",
-            "te": "మార్చి 2027"
+            "en": "December 2026",
+            "te": "డిసెంబర్ 2026"
           },
           {
-            "en": "August 2027",
-            "te": "ఆగస్టు 2027"
+            "en": "August 2026",
+            "te": "ఆగస్టు 2026"
+          },
+          {
+            "en": "June 2027",
+            "te": "జూన్ 2027"
           }
         ],
-        "a": 1,
+        "o": [
+          {
+            "en": "February 2027",
+            "te": "ఫిబ్రవరి 2027"
+          },
+          {
+            "en": "December 2026",
+            "te": "డిసెంబర్ 2026"
+          },
+          {
+            "en": "August 2026",
+            "te": "ఆగస్టు 2026"
+          },
+          {
+            "en": "June 2027",
+            "te": "జూన్ 2027"
+          }
+        ],
+        "a": 0,
         "why": {
-          "en": "The Andhra Pradesh government is considering a comprehensive Stone Policy to be announced in February 2027.",
-          "te": "ఫిబ్రవరి 2027లో ప్రకటించబడే సమగ్ర స్టోన్ పాలసీని ఆంధ్రప్రదేశ్ ప్రభుత్వం పరిశీలిస్తోంది."
+          "en": "Principal Secretary (Mines) Mukesh Kumar Meena stated that the Stone Policy is likely to be announced in February 2027 after stakeholder consultations.",
+          "te": "స్టోన్ పాలసీని వాటాదారుల సంప్రదింపుల తరువాత ఫిబ్రవరి 2027లో ప్రకటించే అవకాశం ఉందని ప్రిన్సిపల్ సెక్రటరీ (గనులు) ముకేష్ కుమార్ మీనా తెలిపారు."
         }
       },
       "tag": {
         "en": "AP Economy",
-        "te": "ఆంధ్రప్రదేశ్ ఆర్థిక వ్యవస్థ"
+        "te": "ఏపీ ఆర్థిక వ్యవస్థ"
       },
       "title": {
-        "en": "AP Plans Comprehensive Stone Policy for Value Addition",
-        "te": "విలువ జోడింపు కోసం సమగ్ర స్టోన్ పాలసీని ప్రణాళిక చేస్తున్న ఏపీ"
+        "en": "AP Plans Comprehensive Stone Policy",
+        "te": "సమగ్ర స్టోన్ పాలసీని ప్లాన్ చేస్తున్న ఏపీ"
       },
       "line": {
-        "en": "Shifting from raw stone supply to processing, branding, and exports by February 2027.",
-        "te": "ఫిబ్రవరి 2027 నాటికి ముడి రాళ్ల సరఫరా నుండి ప్రాసెసింగ్, బ్రాండింగ్ మరియు ఎగుమతులకు మారడం."
+        "en": "Shift from raw stone supply to processing, branding, and exports.",
+        "te": "ముడి రాయి సరఫరా నుండి ప్రాసెసింగ్, బ్రాండింగ్ మరియు ఎగుమతులకు మార్పు."
       },
       "easy": [
         {
-          "en": "The Andhra Pradesh government is planning a comprehensive Stone Policy to shift from raw stone supply to processing, branding, and exports.",
-          "te": "ముడి రాళ్ల సరఫరా నుండి ప్రాసెసింగ్, బ్రాండింగ్ మరియు ఎగుమతులకు మళ్లేందుకు ఆంధ్రప్రదేశ్ ప్రభుత్వం సమగ్ర స్టోన్ పాలసీని ప్రణాళిక చేస్తోంది."
+          "en": "The Andhra Pradesh government is considering a comprehensive Stone Policy to promote processing, branding, and exports of premium stone varieties.",
+          "te": "ప్రీమియం రాయి రకాల ప్రాసెసింగ్, బ్రాండింగ్ మరియు ఎగుమతులను ప్రోత్సహించడానికి ఆంధ్రప్రదేశ్ ప్రభుత్వం సమగ్ర స్టోన్ పాలసీని పరిశీలిస్తోంది."
         },
         {
-          "en": "The policy is expected to be announced in February 2027 following stakeholder consultations initiated after the Visakhapatnam Stone Festival.",
-          "te": "విశాఖపట్నం స్టోన్ ఫెస్టివల్ తర్వాత ప్రారంభించిన స్టేక్‌హోల్డర్ సంప్రదింపులను అనుసరించి ఫిబ్రవరి 2027లో ఈ పాలసీ ప్రకటించబడుతుందని భావిస్తున్నారు."
+          "en": "AP's stone varieties include Srikakulam Blue, Vizag Milky White, and Galaxy Black.",
+          "te": "శ్రీకాకుళం బ్లూ, వైజాగ్ మిల్కీ వైట్ మరియు గెలాక్సీ బ్లాక్ వంటివి ఏపీ స్టోన్ రకాలు."
         }
       ],
       "facts": [
         [
           {
-            "en": "Policy Proposal",
-            "te": "పాలసీ ప్రతిపాదన"
+            "en": "Proposal",
+            "te": "ప్రతిపాదన"
           },
           {
             "en": "Comprehensive Stone Policy",
@@ -117,8 +129,8 @@
         ],
         [
           {
-            "en": "Expected Announcement",
-            "te": "ఆశించిన ప్రకటన"
+            "en": "Expected Date",
+            "te": "అంచనా తేదీ"
           },
           {
             "en": "February 2027",
@@ -127,165 +139,173 @@
         ],
         [
           {
-            "en": "Principal Secretary (Mines)",
-            "te": "ప్రధాన కార్యదర్శి (గనులు)"
-          },
-          {
-            "en": "Mukesh Kumar Meena",
-            "te": "ముకేష్ కుమార్ మీనా"
-          }
-        ],
-        [
-          {
             "en": "Key Varieties",
             "te": "ప్రధాన రకాలు"
           },
           {
-            "en": "Srikakulam Blue, Vizag Milky White, Galaxy Black",
-            "te": "శ్రీకాకుళం బ్లూ, వైజాగ్ మిల్కీ వైట్, గెలాక్సీ బ్లాక్"
+            "en": "Srikakulam Blue, Vizag Milky White",
+            "te": "శ్రీకాకుళం బ్లూ, వైజాగ్ మిల్కీ వైట్"
+          }
+        ],
+        [
+          {
+            "en": "Mineral Category",
+            "te": "ఖనిజ వర్గం"
+          },
+          {
+            "en": "Minor mineral under MMDR Act, 1957",
+            "te": "MMDR చట్టం, 1957 కింద చిన్న ఖనిజం"
           }
         ]
       ],
       "refs": [
         {
-          "t": "Andhra Pradesh plans Stone Policy to boost value addition — The Hindu",
-          "u": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-stone-policy-to-boost-value-addition/article71862465.ece"
-        },
-        {
-          "t": "PIB / Ministry of Mines: Mining and Extraction of Granite (4 August 2021)",
-          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1742380&lang=2&reg=48"
+          "t": "KPIAS Academy APPSC Current Affairs",
+          "u": "https://kpiasacademy.com/appsc-current-affairs-december-28th-2026"
         }
       ],
       "pics": [
         {
           "type": "flow",
           "h": {
-            "en": "Stone Policy Evolution",
-            "te": "స్టోన్ పాలసీ పరిణామం"
+            "en": "Stone Policy Objectives",
+            "te": "స్టోన్ పాలసీ లక్ష్యాలు"
           },
           "items": [
             {
               "i": "⛏️",
               "t": {
-                "en": "Raw Stone Supply",
-                "te": "ముడి రాళ్ల సరఫరా"
+                "en": "Shift from raw export to value addition",
+                "te": "ముడి ఎగుమతి నుండి విలువ జోడింపునకు మార్పు"
               }
             },
             {
-              "i": "⚙️",
+              "i": "🏭",
               "t": {
-                "en": "Processing & Parks",
-                "te": "ప్రాసెసింగ్ & పార్కులు"
+                "en": "Establish stone parks and processing units",
+                "te": "స్టోన్ పార్కులు మరియు ప్రాసెసింగ్ యూనిట్ల ఏర్పాటు"
               }
             },
             {
-              "i": "📦",
+              "i": "🌐",
               "t": {
-                "en": "Branding & Exports",
-                "te": "బ్రాండింగ్ & ఎగుమతులు"
+                "en": "Enhance global branding and exports",
+                "te": "గ్లోబల్ బ్రాండింగ్ మరియు ఎగుమతుల మెరుగుదల"
               }
             }
           ]
         }
       ],
       "trap": {
-        "en": "Do not confuse granite as a major mineral; it is legally classified as a minor mineral regulated by States under the MMDR Act, 1957.",
-        "te": "గ్రానైట్‌ను ప్రధాన ఖనిజంగా భ్రమపడకండి; MMDR చట్టం, 1957 ప్రకారం ఇది రాష్ట్రాలచే నియంత్రించబడే చిన్న ఖనిజం."
+        "en": "Do not confuse minor mineral regulation with major minerals; granite is regulated by State governments under the MMDR Act.",
+        "te": "చిన్న ఖనిజాల నియంత్రణను ప్రధాన ఖనిజాలతో గందరగోళానికి గురిచేయవద్దు; గ్రానిత్ MMDR చట్టం ప్రకారం రాష్ట్ర ప్రభుత్వాలచే నియంత్రించబడుతుంది."
       },
       "tip": {
-        "en": "Focus on value addition, export promotion clusters, and mineral economics for APPSC Mains Paper III.",
-        "te": "APPSC మెయిన్స్ పేపర్ III కోసం విలువ జోడింపు, ఎగుమతి ప్రోత్సాహక క్లస్టర్లు మరియు ఖనిజ ఆర్థికశాస్త్రంపై దృష్టి పెట్టండి."
+        "en": "Remember AP's specific regional stone varieties like Srikakulam Blue for prelims match-the-following questions.",
+        "te": "ప్రిలిమ్స్ జతపరచు ప్రశ్నల కోసం శ్రీకాకుళం బ్లూ వంటి ఏపీ ప్రాంతీయ స్టోన్ రకాలను గుర్తుంచుకోండి."
       },
       "mains": {
-        "en": "Analyze how a comprehensive stone policy can transform Andhra Pradesh from a raw material exporter into a value-added processing hub.",
-        "te": "సమగ్ర స్టోన్ పాలసీ ఆంధ్రప్రదేశ్‌ను ముడి పదార్థాల ఎగుమతిదారు నుండి విలువ ఆధారిత ప్రాసెసింగ్ కేంద్రంగా ఎలా మార్చగలదో విశ్లేషించండి."
+        "en": "Evaluate the significance of value addition in mineral-rich states for industrial growth and employment generation.",
+        "te": "పారిశ్రామిక వృద్ధి మరియు ఉపాధి కల్పన కోసం ఖనిజ సమృద్ధిగా ఉన్న రాష్ట్రాలలో విలువ జోడింపు ప్రాముఖ్యతను అంచనా వేయండి."
       },
       "src": {
-        "en": "The Hindu, December 27, 2026",
-        "te": "ది హిందూ, 27 డిసెంబర్ 2026"
+        "en": "KPIAS Academy APPSC Current Affairs December 28, 2026",
+        "te": "KPIAS అకాడమీ APPSC కరెంట్ అఫైర్స్ డిసెంబర్ 28, 2026"
       }
     },
     {
-      "id": "pm_kusum_solar",
-      "kind": "day",
-      "color": "#047857",
+      "id": "item2",
+      "kind": "article",
+      "color": "#D9822B",
       "icon": "leaf",
       "mcq": {
         "q": {
           "en": "Under which scheme are 18 solar power plants being established in Andhra Pradesh's Markapuram district?",
-          "te": "ఆంధ్రప్రదేశ్ లోని మార్కాపురం జిల్లాలో ఏ పథకం కింద 18 సోలార్ విద్యుత్ కేంద్రాలు ఏర్పాటు చేయబడుతున్నాయి?"
+          "te": "ఆంధ్రప్రదేశ్ మార్కాపురం జిల్లాలో ఏ పథకం కింద 18 సోలార్ పవర్ ప్లాంట్లు ఏర్పాటు చేయబడుతున్నాయి?"
         },
         "st": [
           {
-            "en": "Energy Minister G Ravi Kumar announced the 71.5 MW capacity initiative during an inauguration.",
-            "te": "ప్రారంభోత్సవ సమయంలో శక్తి మంత్రి జి రవి కుమార్ 71.5 మెగావాట్ల సామర్థ్యపు చొరవను ప్రకటించారు."
+            "en": "PM-KUSUM Scheme",
+            "te": "PM-KUSUM పథకం"
+          },
+          {
+            "en": "PM Surya Ghar Yojana",
+            "te": "PM సూర్య ఘర్ యోజన"
+          },
+          {
+            "en": "Kusum-A Solar Scheme",
+            "te": "కుసుమ్-ఎ సోలార్ పథకం"
+          },
+          {
+            "en": "National Solar Mission",
+            "te": "జాతీయ సౌర మిషన్"
           }
         ],
         "o": [
           {
             "en": "PM-KUSUM Scheme",
-            "te": "పీఎం-కుసుమ్ పథకం"
+            "te": "PM-KUSUM పథకం"
           },
           {
             "en": "PM Surya Ghar Yojana",
-            "te": "పీఎం సూర్య ఘర్ యోజన"
+            "te": "PM సూర్య ఘర్ యోజన"
           },
           {
-            "en": "Deendayal Upadhyaya Gram Jyoti Yojana",
-            "te": "దీన్‌దయాళ్ ఉపాధ్యాయ గ్రామ్ జ్యోతి యోజన"
+            "en": "Kusum-A Solar Scheme",
+            "te": "కుసుమ్-ఎ సోలార్ పథకం"
           },
           {
-            "en": "Atal Mission for Rejuvenation",
-            "te": "అటల్ మిషన్ ఫర్ రెజువనేషన్"
+            "en": "National Solar Mission",
+            "te": "జాతీయ సౌర మిషన్"
           }
         ],
         "a": 0,
         "why": {
-          "en": "The 18 solar power plants in Markapuram district are being established under the PM-KUSUM scheme.",
-          "te": "మార్కాపురం జిల్లాలో 18 సోలార్ విద్యుత్ కేంద్రాలు పీఎం-కుసుమ్ పథకం కింద ఏర్పాటు చేయబడుతున్నాయి."
+          "en": "Energy Minister G Ravi Kumar announced that 18 solar power plants are being set up in Markapuram district under the PM-KUSUM scheme.",
+          "te": "PM-KUSUM పథకం కింద మార్కాపురం జిల్లాలో 18 సోలార్ పవర్ ప్లాంట్లను ఏర్పాటు చేస్తున్నట్లు ఇంధన మంత్రి జి. రవి కుమార్ ప్రకటించారు."
         }
       },
       "tag": {
-        "en": "AP Energy & Agriculture",
-        "te": "ఏపీ ఇంధనం & వ్యవసాయం"
+        "en": "Energy & Agriculture",
+        "te": "ఇంధనం & వ్యవసాయం"
       },
       "title": {
-        "en": "Andhra Plans Solar Plants in Markapuram under PM-KUSUM",
-        "te": "పీఎం-కుసుమ్ కింద మార్కాపురంలో సోలార్ ప్లాంట్లను ప్రణాళిక చేస్తున్న ఏపీ"
+        "en": "Solar Plants in Markapuram",
+        "te": "మార్కాపురంలో సోలార్ ప్లాంట్లు"
       },
       "line": {
-        "en": "18 solar power plants with 71.5 MW capacity to ensure daytime electricity for farmers.",
-        "te": "రైతులకు పగటిపూట విద్యుత్ అందించడానికి 71.5 మెగావాట్ల సామర్థ్యంతో 18 సోలార్ విద్యుత్ కేంద్రాలు."
+        "en": "18 solar power plants with 71.5 MW capacity under PM-KUSUM.",
+        "te": "PM-KUSUM కింద 71.5 MW సామర్థ్యంతో 18 సోలార్ పవర్ ప్లాంట్లు."
       },
       "easy": [
         {
-          "en": "Andhra Pradesh is setting up 18 solar power plants with a combined capacity of 71.5 MW in Markapuram district.",
-          "te": "ఆంధ్రప్రదేశ్ మార్కాపురం జిల్లాలో 71.5 మెగావాట్ల సంయుక్త సామర్థ్యంతో 18 సోలార్ విద్యుత్ కేంద్రాలను ఏర్పాటు చేస్తోంది."
+          "en": "Andhra Pradesh is setting up 18 solar power plants with a combined capacity of 71.5 MW in Markapuram district under the PM-KUSUM scheme.",
+          "te": "PM-KUSUM పథకం కింద మార్కాపురం జిల్లాలో 71.5 MW సంయుక్త సామర్థ్యంతో 18 సోలార్ పవర్ ప్లాంట్లను ఆంధ్రప్రదేశ్ ఏర్పాటు చేస్తోంది."
         },
         {
-          "en": "The initiative under the PM-KUSUM scheme aims to ensure quality daytime electricity supply to agricultural consumers.",
-          "te": "పీఎం-కుసుమ్ పథకం కింద ఈ చొరవ వ్యవసాయ వినియోగదారులకు నాణ్యమైన పగటిపూట విద్యుత్ సరఫరాను నిర్ధారించడమే లక్ష్యంగా పెట్టుకుంది."
+          "en": "The initiative aims to provide quality daytime electricity supply to farmers and reduce conventional power dependence.",
+          "te": "రైతులకు నాణ్యమైన పగటిపూట విద్యుత్ సరఫరాను అందించడం మరియు సాంప్రదాయ విద్యుత్ పై ఆధారపడటాన్ని తగ్గించడం ఈ చొరవ లక్ష్యం."
         }
       ],
       "facts": [
         [
           {
-            "en": "Total Plants",
-            "te": "మొత్తం ప్లాంట్లు"
+            "en": "District",
+            "te": "జిల్లా"
           },
           {
-            "en": "18 solar power plants",
-            "te": "18 సోలార్ విద్యుత్ కేంద్రాలు"
+            "en": "Markapuram",
+            "te": "మార్కాపురం"
           }
         ],
         [
           {
-            "en": "Combined Capacity",
-            "te": "సంయుక్త సామర్థ్యం"
+            "en": "Total Capacity",
+            "te": "మొత్తం సామర్థ్యం"
           },
           {
-            "en": "71.5 MW",
-            "te": "71.5 మెగావాట్లు"
+            "en": "71.5 MW across 18 plants",
+            "te": "18 ప్లాంట్లలో కలిపి 71.5 MW"
           }
         ],
         [
@@ -305,13 +325,13 @@
           },
           {
             "en": "PM-KUSUM",
-            "te": "పీఎం-కుసుమ్"
+            "te": "PM-KUSUM"
           }
         ]
       ],
       "refs": [
         {
-          "t": "Andhra plans 18 solar power plants in Markapuram dist",
+          "t": "Metro India News",
           "u": "https://www.metroindia.net/news/articlenews/andhra-plans-solar-power-plants-in-markapuram-dist-48393"
         }
       ],
@@ -319,256 +339,272 @@
         {
           "type": "flow",
           "h": {
-            "en": "PM-KUSUM Solar Implementation",
-            "te": "పీఎం-కుసుమ్ సోలార్ అమలు"
+            "en": "Solar Initiative Benefits",
+            "te": "సోలార్ చొరవ ప్రయోజనాలు"
           },
           "items": [
             {
               "i": "☀️",
               "t": {
-                "en": "Solar Installation",
-                "te": "సోలార్ ఏర్పాటు"
+                "en": "Quality daytime power for agricultural pumps",
+                "te": "వ్యవసాయ పంపులకు నాణ్యమైన పగటిపూట విద్యుత్"
               }
             },
             {
-              "i": "⚡",
+              "i": "📉",
               "t": {
-                "en": "Grid Synchronization",
-                "te": "గ్రిడ్ సమకాలీకరణ"
+                "en": "Reduced dependence on conventional energy",
+                "te": "సాంప్రదాయ శక్తిపై ఆధారపడటం తగ్గుదల"
               }
             },
             {
               "i": "🌾",
               "t": {
-                "en": "Daytime Farm Power",
-                "te": "పగటిపూట వ్యవసాయ విద్యుత్"
+                "en": "Promotion of sustainable farming practices",
+                "te": "స్థిరమైన వ్యవసాయ పద్ధతుల ప్రోత్సాహం"
               }
             }
           ]
         }
       ],
       "trap": {
-        "en": "Remember that PM-KUSUM focuses on solarizing agriculture and decentralized solar power generation, not large urban grid utilities alone.",
-        "te": "పీఎం-కుసుమ్ కేవలం పెద్ద పట్టణ గ్రిడ్ యుటిలిటీలపై కాకుండా వ్యవసాయ సోలారీకరణ మరియు వికేంద్రీకృత సోలార్ విద్యుత్ ఉత్పత్తిపై దృష్టి పెడుతుందని గుర్తుంచుకోండి."
+        "en": "Do not assume the project is restricted to a single plant; it involves 18 decentralized solar plants at different substations.",
+        "te": "ఈ ప్రాజెక్ట్ ఒకే ప్లాంట్‌కు పరిమితం అని అనుకోకండి; ఇందులో వివిధ సబ్‌స్టేషన్లలో 18 వికేంద్రీకృత సోలార్ ప్లాంట్లు ఉన్నాయి."
       },
       "tip": {
-        "en": "Note down scheme objectives for sustainable farming and daytime power supply in AP.",
-        "te": "ఏపీలో సుస్థిర వ్యవసాయం మరియు పగటిపూట విద్యుత్ సరఫరా కోసం పథకం లక్ష్యాలను నోట్ చేసుకోండి."
+        "en": "Note the objective of PM-KUSUM in providing solar energy security to farmers.",
+        "te": "రైతులకు సౌర శక్తి భద్రత కల్పించడంలో PM-KUSUM లక్ష్యాన్ని గమనించండి."
       },
       "mains": {
-        "en": "Discuss how decentralised renewable energy projects like PM-KUSUM enhance agricultural resilience and energy security in rural Andhra Pradesh.",
-        "te": "పీఎం-కుసుమ్ వంటి వికేంద్రీకృత పునరుత్పాదక ఇంధన ప్రాజెక్ట్‌లు గ్రామీణ ఆంధ్రప్రదేశ్‌లో వ్యవసాయ స్థితిస్థాపకతను మరియు ఇంధన భద్రతను ఎలా పెంచుతాయో చర్చించండి."
+        "en": "Discuss the role of decentralized renewable energy schemes like PM-KUSUM in transforming rural agricultural power infrastructure.",
+        "te": "గ్రామీణ వ్యవసాయ విద్యుత్ మౌలిక సదుపాయాలను మార్చడంలో PM-KUSUM వంటి వికేంద్రీకృత పునరుత్పాదక శక్తి పథకాల పాత్రను చర్చించండి."
       },
       "src": {
-        "en": "Metro India News December 28, 2026",
-        "te": "మెట్రో ఇండియా న్యూస్ డిసెంబర్ 28, 2026"
+        "en": "Metro India News, December 28, 2026",
+        "te": "మెట్రో ఇండియా న్యూస్, డిసెంబర్ 28, 2026"
       }
     },
     {
-      "id": "bay_tech_city",
+      "id": "item3",
       "kind": "article",
-      "color": "#2563EB",
-      "icon": "ghats",
+      "color": "#4A3525",
+      "icon": "law",
       "mcq": {
         "q": {
-          "en": "Bay Tech City, recently notified as a Special Development Area, is located in which region of Andhra Pradesh?",
-          "te": "ఇటీవల ప్రత్యేక అభివృద్ధి ప్రాంతంగా ప్రకటించబడిన బే టెక్ సిటీ, ఆంధ్రప్రదేశ్ లోని ఏ ప్రాంతంలో ఉంది?"
+          "en": "In G. Kodeeswaran v. State of Tamil Nadu (2026), what did the Madras High Court strike down regarding certain Christian communities?",
+          "te": "జి. కోడీశ్వరన్ వర్సెస్ తమిళనాడు రాష్ట్రం (2026) కేసులో, కొన్ని క్రైస్తవ వర్గాలకు సంబంధించి మద్రాస్ హైకోర్టు ఏమి రద్దు చేసింది?"
         },
         "st": [
           {
-            "en": "The 12,864-acre project spans Bheemunipatnam and Visakhapatnam Rural mandals.",
-            "te": "ఈ 12,864 ఎకరాల ప్రాజెక్ట్ భీమునిపట్నం మరియు విశాఖపట్నం రూరల్ మండలాల్లో విస్తరించి ఉంది."
+            "en": "BC/MBC reservation in State employment",
+            "te": "రాష్ట్ర ఉద్యోగాలలో BC/MBC రిజర్వేషన్"
+          },
+          {
+            "en": "Minority educational institution status",
+            "te": "మైనారిటీ విద్యా సంస్థ హోదా"
+          },
+          {
+            "en": "Vedic education funding",
+            "te": "వేద విద్య నిధులు"
+          },
+          {
+            "en": "Caste certificate issuance rules",
+            "te": "కుల ధృవీకరణ పత్రాల జారీ నిబంధనలు"
           }
         ],
         "o": [
           {
-            "en": "Rayalaseema",
-            "te": "రాయలసీమ"
+            "en": "BC/MBC reservation in State employment",
+            "te": "రాష్ట్ర ఉద్యోగాలలో BC/MBC రిజర్వేషన్"
           },
           {
-            "en": "North Andhra Pradesh (Visakhapatnam)",
-            "te": "ఉత్తరాంధ్ర (విశాఖపట్నం)"
+            "en": "Minority educational institution status",
+            "te": "మైనారిటీ విద్యా సంస్థ హోదా"
           },
           {
-            "en": "Central delta region",
-            "te": "మధ్య డెల్టా ప్రాంతం"
+            "en": "Vedic education funding",
+            "te": "వేద విద్య నిధులు"
           },
           {
-            "en": "Prakasam coastal strip",
-            "te": "ప్రకాశం తీర ప్రాంతం"
+            "en": "Caste certificate issuance rules",
+            "te": "కుల ధృవీకరణ పత్రాల జారీ నిబంధనలు"
           }
         ],
-        "a": 1,
+        "a": 0,
         "why": {
-          "en": "Bay Tech City spans about 12,864 acres in Visakhapatnam under the Visakhapatnam Economic Region.",
-          "te": "విశాఖపట్నం ఆర్థిక ప్రాంతం కింద విశాఖపట్నంలో బే టెక్ సిటీ దాదాపు 12,864 ఎకరాలలో విస్తరించి ఉంది."
+          "en": "The Madras High Court struck down provisions granting BC and MBC reservation to certain Christian communities due to lack of contemporary data.",
+          "te": "సమకాలీన డేటా లేకపోవడం వల్ల కొన్ని క్రైస్తవ వర్గాలకు BC మరియు MBC రిజర్వేషన్‌ను కల్పించే నిబంధనలను మద్రాస్ హైకోర్టు రద్దు చేసింది."
         }
       },
       "tag": {
-        "en": "Urban Development",
-        "te": "పట్టణాభివృద్ధి"
+        "en": "Polity & Judiciary",
+        "te": "రాజకీయాలు & న్యాయవ్యవస్థ"
       },
       "title": {
-        "en": "Visakhapatnam’s Bay Tech City Notified as Special Development Area",
-        "te": "ప్రత్యేక అభివృద్ధి ప్రాంతంగా విశాఖపట్నం బే టెక్ సిటీ ప్రకటన"
+        "en": "Religious Conversion & Reservation",
+        "te": "మత మార్పిడి & రిజర్వేషన్"
       },
       "line": {
-        "en": "12,864-acre waterfront hub notified under the AP Metropolitan Region and Urban Development Authorities Act, 2016.",
-        "te": "ఏపీ మహానగర ప్రాంత మరియు పట్టణాభివృద్ధి అధికారుల చట్టం, 2016 కింద 12,864 ఎకరాల వాటర్‌ఫ్రంట్ హబ్ ప్రకటన."
+        "en": "Madras HC strikes down BC/MBC reservation for certain Christian communities due to lack of contemporary data.",
+        "te": "సమకాలీన డేటా లేకపోవడంతో కొన్ని క్రైస్తవ వర్గాలకు BC/MBC రిజర్వేషన్‌ను రద్దు చేసిన మద్రాస్ హైకోర్టు."
       },
       "easy": [
         {
-          "en": "The AP government notified Bay Tech City across 12,864 acres in Visakhapatnam as a Special Development Area.",
-          "te": "ఏపీ ప్రభుత్వం విశాఖపట్నంలో 12,864 ఎకరాల్లో బే టెక్ సిటీని ప్రత్యేక అభివృద్ధి ప్రాంతంగా నోటిఫై చేసింది."
+          "en": "The Madras High Court struck down provisions granting Backward Classes and Most Backward Classes reservation in State employment to certain Christian communities.",
+          "te": "కొన్ని క్రైస్తవ వర్గాలకు రాష్ట్ర ఉద్యోగాలలో వెనుకబడిన తరగతులు మరియు అత్యంత వెనుకబడిన తరగతుల రిజర్వేషన్‌ను కల్పించే నిబంధనలను మద్రాస్ హైకోర్టు రద్దు చేసింది."
         },
         {
-          "en": "It serves as a flagship growth centre for North Andhra, combining IT, data centres, logistics, and tourism.",
-          "te": "ఇది ఐటీ, డేటా సెంటర్లు, లాజిస్టిక్స్ మరియు పర్యాటకాలను మిళితం చేస్తూ ఉత్తరాంధ్రకు ప్రధాన వృద్ధి కేంద్రంగా పనిచేస్తుంది."
+          "en": "The ruling highlighted the absence of adequate evidence of social backwardness and inadequate representation.",
+          "te": "సామాజిక వెనుకబాటుతనం మరియు తగిన ప్రాతినిధ్యం లేకపోవడానికి తగిన సాక్ష్యాలు లేవని ఈ తీర్పు హైలైట్ చేసింది."
         }
       ],
       "facts": [
         [
           {
-            "en": "Area",
-            "te": "వైశాల్యం"
+            "en": "Case Name",
+            "te": "కేసు పేరు"
           },
           {
-            "en": "12,864 acres (52.04 sq km)",
-            "te": "12,864 ఎకరాలు (52.04 చ.కి.మీ)"
+            "en": "G. Kodeeswaran v. State of Tamil Nadu (2026)",
+            "te": "జి. కోడీశ్వరన్ వర్సెస్ తమిళనాడు రాష్ట్రం (2026)"
           }
         ],
         [
           {
-            "en": "GO Reference",
-            "te": "జీఓ సూచన"
+            "en": "Court",
+            "te": "న్యాయస్థానం"
           },
           {
-            "en": "G.O. Ms. No. 312",
-            "te": "జీ.ఓ. ఎంఎస్. నెం. 312"
+            "en": "Madras High Court",
+            "te": "మద్రాస్ హైకోర్టు"
           }
         ],
         [
           {
-            "en": "Mandals",
-            "te": "మండలాలు"
+            "en": "Issue",
+            "te": "అంశం"
           },
           {
-            "en": "Bheemunipatnam and Visakhapatnam Rural",
-            "te": "భీమునిపట్నం మరియు విశాఖపట్నం రూరల్"
+            "en": "BC/MBC reservation for certain Christian groups",
+            "te": "కొన్ని క్రైస్తవ వర్గాలకు BC/MBC రిజర్వేషన్"
           }
         ],
         [
           {
-            "en": "Council Chair",
-            "te": "కౌన్సిల్ చైర్"
+            "en": "Ground",
+            "te": "ఆధారం"
           },
           {
-            "en": "VER CEO",
-            "te": "వీఈఆర్ సీఈఓ"
+            "en": "Lack of contemporary data on backwardness",
+            "te": "వెనుకబాటుతనంపై సమకాలీన డేటా లేకపోవడం"
           }
         ]
       ],
       "refs": [
         {
-          "t": "The Hindu / Times of India: Vizag Bay Tech City to come up in 13,000 acres; dedicated council to plan its development (13 December 2026)",
-          "u": "https://timesofindia.indiatimes.com/city/vijayawada/andhra-pradeshs-vizag-bay-tech-city-to-come-up-in-13000-acres-dedicated-council-to-plan-its-development/amp_articleshow/136688302.cms"
-        },
-        {
-          "t": "New Indian Express: Andhra Pradesh Cabinet approves Bay Tech City project in Vizag (11 December 2026)",
-          "u": "https://www.newindianexpress.com/amp/story/states/andhra-pradesh/2026/Dec/11/andhra-pradesh-cabinet-approves-bay-tech-city-project-in-vizag"
-        },
-        {
-          "t": "Vizag's Bay Tech City notified as Special Development Area (12 December 2026)",
-          "u": "https://telugumatters.com/bay-tech-city-visakhapatnam-special-development-area-go-312"
+          "t": "Insights on India Daily Current Affairs",
+          "u": "https://www.insightsonindia.com/2026/12/28/upsc-current-affairs-28-december-2026"
         }
       ],
       "pics": [
         {
           "type": "flow",
           "h": {
-            "en": "Bay Tech City Governance",
-            "te": "బే టెక్ సిటీ పాలన"
+            "en": "Equality Principles",
+            "te": "సమానత్వ సూత్రాలు"
           },
           "items": [
             {
-              "i": "👑",
+              "i": "⚖️",
               "t": {
-                "en": "CM Steering Committee",
-                "te": "సీఎం స్టీరింగ్ కమిటీ"
+                "en": "Formal equality ensuring non-discrimination",
+                "te": "వివక్షత లేకపోవడాన్ని నిర్ధారించే లాంఛనప్రాయ సమానత్వం"
               }
             },
             {
-              "i": "🏛️",
+              "i": "🔍",
               "t": {
-                "en": "Chief Secretary Exec",
-                "te": "ప్రధాన కార్యదర్శి ఎగ్జిక్యూటివ్"
+                "en": "Substantive equality addressing structural disadvantages",
+                "te": "నిర్మాణాత్మక అనకూలతలను పరిష్కరించే వాస్తవిక సమానత్వం"
               }
             },
             {
-              "i": "🤝",
+              "i": "📊",
               "t": {
-                "en": "VER Council & PMU",
-                "te": "వీఈఆర్ కౌన్సిల్ & పీఎంయూ"
+                "en": "Evidence-based identification of backwardness",
+                "te": "వెనుకబాటుతనం యొక్క సాక్ష్యాధారిత గుర్తింపు"
               }
             }
           ]
         }
       ],
       "trap": {
-        "en": "Do note that Bay Tech City notification does not alter the statutory powers of GVMC and VMRDA.",
-        "te": "బే టెక్ సిటీ నోటిఫికేషన్ జీవీఎంసీ మరియు వీఎంఆర్‌డీఏల చట్టబద్ధమైన అధికారాలను మార్చదని గమనించండి."
+        "en": "Do not confuse religious conversion with automatic removal of social backwardness or caste disadvantages.",
+        "te": "మత మార్పిడిని సామాజిక వెనుకబాటుతనం లేదా కుల అనకూలతల స్వయంచాలక తొలగింపుగా భావించవద్దు."
       },
       "tip": {
-        "en": "Revise urban institutional structures and regional development authorities in AP for Group-I and Group-II exams.",
-        "te": "గ్రూప్-I మరియు గ్రూప్-II పరీక్షల కోసం ఏపీలోని పట్టణ సంస్థాగత నిర్మాణాలు మరియు ప్రాంతీయ అభివృద్ధి అధికారులను పునశ్చరణ చేయండి."
+        "en": "Understand the distinction between formal equality and substantive equality for constitutional law questions.",
+        "te": "రాజ్యాంగ చట్ట ప్రశ్నల కోసం లాంఛనప్రాయ సమానత్వం మరియు వాస్తవిక సమానత్వం మధ్య తేటతెల్లమైన వ్యత్యాసాన్ని అర్థం చేసుకోండి."
       },
       "mains": {
-        "en": "Examine the role of special development regions and growth-centre approaches in accelerating economic growth in North Andhra.",
-        "te": "ఉత్తరాంధ్రలో ఆర్థిక వృద్ధిని వేగవంతం చేయడంలో ప్రత్యేక అభివృద్ధి ప్రాంతాలు మరియు వృద్ధి-కేంద్ర విధానాల పాత్రను పరిశీలించండి."
+        "en": "Examine the constitutional interplay between religious freedom, affirmative action, and evidence-based determination of backward classes.",
+        "te": "మత స్వేచ్ఛ, సానుకూల చర్య మరియు వెనుకబడిన తరగతుల సాక్ష్యాధారిత నిర్ణయం మధ్య రాజ్యాంగ పరస్పర సంబంధాన్ని పరిశీలించండి."
       },
       "src": {
-        "en": "G.O. Ms. No. 312, MA&UD Department, December 11, 2026 (reported December 12)",
-        "te": "ఎంఏ & యూడీ శాఖ జి.ఓ. ఎంఎస్. నెం. 312, 11 డిసెంబర్ 2026 (12 డిసెంబర్ వార్తా నివేదిక)"
+        "en": "Insights on India Current Affairs, December 28, 2026",
+        "te": "ఇన్‌సైట్స్ ఆన్ ఇండియా కరెంట్ అఫైర్స్, డిసెంబర్ 28, 2026"
       }
     },
     {
-      "id": "ramsar_wetlands",
-      "kind": "article",
-      "color": "#D97706",
-      "icon": "shield",
+      "id": "item4",
+      "kind": "day",
+      "color": "#2C5E3B",
+      "icon": "calendar",
       "mcq": {
         "q": {
-          "en": "Which two wetlands were added to India's Ramsar list in October 2026, taking the total to 103?",
-          "te": "2026 అక్టోబరులో భారతదేశ రామ్సార్ జాబితాలో చేరి మొత్తం సంఖ్యను 103కు చేర్చిన రెండు తడిభూములు ఏవి?"
+          "en": "What milestone regarding wetlands was highlighted during the 141st episode of Mann Ki Baat in December 2026?",
+          "te": "డిసెంబర్ 2026లో మన్ కీ బాత్ 141వ ఎపిసోడ్‌లో చిత్తడి నేలలకు సంబంధించి ఏ మైలురాయి హైలైట్ చేయబడింది?"
         },
         "st": [
           {
-            "en": "The additions were announced on 15 October 2026.",
-            "te": "ఈ చేర్పులను 15 అక్టోబర్ 2026న ప్రకటించారు."
+            "en": "India reached 103 Ramsar Sites",
+            "te": "భారతదేశం 103 రామసార్ సైట్లను చేరుకుంది"
+          },
+          {
+            "en": "India reached 75 Ramsar Sites",
+            "te": "భారతదేశం 75 రామసార్ సైట్లను చేరుకుంది"
+          },
+          {
+            "en": "India reached 50 Ramsar Sites",
+            "te": "భారతదేశం 50 రామసార్ సైట్లను చేరుకుంది"
+          },
+          {
+            "en": "India reached 120 Ramsar Sites",
+            "te": "భారతదేశం 120 రామసార్ సైట్లను చేరుకుంది"
           }
         ],
         "o": [
           {
-            "en": "Sukhna Wetland and Sauj Jheel",
-            "te": "సుఖ్నా వెట్‌ల్యాండ్ మరియు సౌజ్ జీల్"
+            "en": "India reached 103 Ramsar Sites",
+            "te": "భారతదేశం 103 రామసార్ సైట్లను చేరుకుంది"
           },
           {
-            "en": "Chilika Lake and Keoladeo National Park",
-            "te": "చిలికా సరస్సు మరియు కియోలాడియో జాతీయ పార్క్"
+            "en": "India reached 75 Ramsar Sites",
+            "te": "భారతదేశం 75 రామసార్ సైట్లను చేరుకుంది"
           },
           {
-            "en": "Wular Lake and Loktak Lake",
-            "te": "వులర్ సరస్సు మరియు లోక్‌తక్ సరస్సు"
+            "en": "India reached 50 Ramsar Sites",
+            "te": "భారతదేశం 50 రామసార్ సైట్లను చేరుకుంది"
           },
           {
-            "en": "Kolleru Lake and Deepor Beel",
-            "te": "కొల్లేరు సరస్సు మరియు దీపోర్ బీల్"
+            "en": "India reached 120 Ramsar Sites",
+            "te": "భారతదేశం 120 రామసార్ సైట్లను చేరుకుంది"
           }
         ],
         "a": 0,
         "why": {
-          "en": "Sukhna Wetland in Chandigarh and Sauj Jheel in Uttar Pradesh brought India's Ramsar total to 103.",
-          "te": "చండీగఢ్‌లోని సుఖ్నా వెట్‌ల్యాండ్, ఉత్తరప్రదేశ్‌లోని సౌజ్ జీల్ చేరికతో భారతదేశ రామ్సార్ సంఖ్య 103కు చేరింది."
+          "en": "Prime Minister Narendra Modi highlighted during Mann Ki Baat that India's Ramsar site count reached 103.",
+          "te": "భారతదేశ రామసార్ సైట్ల సంఖ్య 103కి చేరుకుందని ప్రధాన మంత్రి నరేంద్ర మోదీ మన్ కీ బాత్‌లో హైలైట్ చేశారు."
         }
       },
       "tag": {
@@ -576,162 +612,170 @@
         "te": "పర్యావరణం"
       },
       "title": {
-        "en": "India's Ramsar Network Reaches 103 Sites",
-        "te": "భారతదేశ రామ్సార్ ప్రదేశాల సంఖ్య 103కు చేరింది"
+        "en": "India Reaches 103 Ramsar Sites",
+        "te": "103 రామసార్ సైట్లకు చేరుకున్న భారతదేశం"
       },
       "line": {
-        "en": "Sukhna Wetland and Sauj Jheel were added in October 2026, taking India's total to 103.",
-        "te": "2026 అక్టోబరులో సుఖ్నా వెట్‌ల్యాండ్, సౌజ్ జీల్ చేరడంతో భారతదేశంలోని రామ్సార్ ప్రదేశాల సంఖ్య 103కు చేరింది."
+        "en": "Wetland conservation achievements highlighted during Mann Ki Baat.",
+        "te": "మన్ కీ బాత్‌లో హైలైట్ చేయబడిన చిత్తడి నేలల పరిరక్షణ విజయాలు."
       },
       "easy": [
         {
-          "en": "India's Ramsar site tally reached 103 on 15 October 2026 after Sukhna Wetland in Chandigarh and Sauj Jheel in Uttar Pradesh were added.",
-          "te": "చండీగఢ్‌లోని సుఖ్నా వెట్‌ల్యాండ్, ఉత్తరప్రదేశ్‌లోని సౌజ్ జీల్ చేరడంతో 15 అక్టోబర్ 2026న భారతదేశ రామ్సార్ ప్రదేశాల సంఖ్య 103కు చేరింది."
+          "en": "Prime Minister Narendra Modi highlighted India's wetland conservation achievements during the 141st episode of Mann Ki Baat.",
+          "te": "మన్ కీ బాత్ 141వ ఎపిసోడ్‌లో ప్రధాన మంత్రి నరేంద్ర మోదీ భారతదేశ చిత్తడి నేలల పరిరక్షణ విజయాలను హైలైట్ చేశారు."
         },
         {
-          "en": "The Ramsar Convention was adopted in Ramsar, Iran, on 2 February 1971 and entered into force in 1975.",
-          "te": "రామ్సార్ కన్వెన్షన్ 2 ఫిబ్రవరి 1971న ఇరాన్‌లోని రామ్సార్‌లో ఆమోదించబడింది; 1975లో అమల్లోకి వచ్చింది."
+          "en": "According to the address, India's total number of recognized Ramsar wetlands reached 103.",
+          "te": "ప్రసంగం ప్రకారం, భారతదేశంలో గుర్తించబడిన రామసార్ చిత్తడి నేలల మొత్తం సంఖ్య 103కి చేరుకుంది."
         }
       ],
       "facts": [
         [
           {
             "en": "Total Ramsar Sites",
-            "te": "మొత్తం రామ్సార్ ప్రదేశాలు"
+            "te": "మొత్తం రామసార్ సైట్లు"
           },
           {
-            "en": "103 (as of 15 October 2026)",
-            "te": "103 (15 అక్టోబర్ 2026 నాటికి)"
+            "en": "103",
+            "te": "103"
           }
         ],
         [
           {
-            "en": "Latest additions",
-            "te": "తాజా చేర్పులు"
+            "en": "New additions in 2026",
+            "te": "2026లో కొత్త చేర్పులు"
           },
           {
-            "en": "Sukhna Wetland; Sauj Jheel",
-            "te": "సుఖ్నా వెట్‌ల్యాండ్; సౌజ్ జీల్"
+            "en": "Seven new wetlands",
+            "te": "ఏడు కొత్త చిత్తడి నేలలు"
           }
         ],
         [
           {
-            "en": "Convention adopted",
-            "te": "కన్వెన్షన్ ఆమోదం"
+            "en": "Ramsar Convention Date",
+            "te": "రామసార్ కన్వెన్షన్ తేదీ"
           },
           {
             "en": "2 February 1971",
-            "te": "2 ఫిబ్రవరి 1971"
+            "te": "ఫిబ్రవరి 2, 1971"
           }
         ],
         [
           {
-            "en": "Convention in force",
-            "te": "కన్వెన్షన్ అమల్లోకి"
+            "en": "World Wetlands Day",
+            "te": "ప్రపంచ చిత్తడి నేలల దినోత్సవం"
           },
           {
-            "en": "1975",
-            "te": "1975"
+            "en": "2 February",
+            "te": "ఫిబ్రవరి 2"
           }
         ]
       ],
       "refs": [
         {
-          "t": "PIB: India's Ramsar Site tally reaches 103",
-          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324120&lang=1&reg=3"
-        },
-        {
-          "t": "Ramsar Convention: India adds two more wetlands",
-          "u": "https://www.ramsar.org/news/india-adds-two-more-wetlands-international-importance-list"
+          "t": "Testbook Current Affairs",
+          "u": "https://testbook.com/prep/current-affairs-28-december-2026"
         }
       ],
       "pics": [
         {
           "type": "flow",
           "h": {
-            "en": "Wetland Conservation Milestone",
-            "te": "తడిభూముల పరిరక్షణ మైలురాయి"
+            "en": "Wetland Conservation Focus",
+            "te": "చిత్తడి నేలల పరిరక్షణ దృష్టి"
           },
           "items": [
             {
-              "i": "💧",
+              "i": "🌊",
               "t": {
-                "en": "Ramsar Convention",
-                "te": "రామ్సార్ కన్వెన్షన్"
+                "en": "Protection of vital aquatic ecosystems",
+                "te": "ప్రధాన జల పర్యావరణ వ్యవస్థల పరిరక్షణ"
               }
             },
             {
-              "i": "🌿",
+              "i": "🦆",
               "t": {
-                "en": "7 New Wetlands",
-                "te": "7 కొత్త తడిభూములు"
+                "en": "Preservation of migratory bird habitats",
+                "te": "వలస పక్షుల ఆవాసాల సంరక్షణ"
               }
             },
             {
-              "i": "🎯",
+              "i": "📋",
               "t": {
-                "en": "103 Total Sites",
-                "te": "103 మొత్తం సైట్లు"
+                "en": "International recognition under Ramsar Convention",
+                "te": "రామసార్ కన్వెన్షన్ కింద అంతర్జాతీయ గుర్తింపు"
               }
             }
           ]
         }
       ],
       "trap": {
-        "en": "Do not confuse the Ramsar Convention date (1971) with its year of entry into force (1975).",
-        "te": "రామ్సార్ కన్వెన్షన్ తేదీని (1971) అది అమల్లోకి వచ్చిన సంవత్సరంతో (1975) భ్రమపడకండి."
+        "en": "Do not confuse Ramsar site designations with UNESCO World Heritage natural sites; they are distinct classifications.",
+        "te": "రామసార్ సైట్ గుర్తింపులను యునెస్కో ప్రపంచ వారసత్వ ప్రకృతి ప్రదేశాలతో గందరగోళానికి గురిచేయవద్దు; ఇవి వేర్వేరు వర్गीకరణలు."
       },
       "tip": {
-        "en": "Memorize India's first Ramsar sites (Chilika Lake and Keoladeo National Park) alongside current counts for prelims.",
-        "te": "ప్రిలిమ్స్ కోసం ప్రస్తుత సంఖ్యలతో పాటు భారతదేశపు మొదటి రామ్సార్ సైట్లను (చిలికా సరస్సు మరియు కేయోడియో జాతీయ పార్క్) గుర్తుంచుకోండి."
+        "en": "Note that February 2 is observed globally as World Wetlands Day.",
+        "te": "ఫిబ్రవరి 2 ప్రపంచ చిత్తడి నేలల దినోత్సవంగా ప్రపంచవ్యాప్తంగా నిర్వహించబడుతుందని గమనించండి."
       },
       "mains": {
-        "en": "Evaluate the ecological and socio-economic importance of Ramsar-designated wetlands in water management and climate resilience.",
-        "te": "నీటి నిర్వహణ మరియు వాతావరణ స్థితిస్థాపకతలో రామ్సార్-గుర్తింపు పొందిన తడిభూముల పర్యావరణ మరియు సామాజిక-ఆర్థిక ప్రాముఖ్యతను అంచనా వేయండి."
+        "en": "Analyze the ecological and economic significance of Ramsar wetlands in India's climate resilience strategy.",
+        "te": "భారతదేశ వాతావరణ స్థితిస్థాపక వ్యూహంలో రామసార్ చిత్తడి నేలల పర్యావరణ మరియు ఆర్థిక ప్రాముఖ్యతను విశ్లేషించండి."
       },
       "src": {
-        "en": "Press Information Bureau and Convention on Wetlands, October 15, 2026",
-        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో మరియు కన్వెన్షన్ ఆన్ వెట్‌ల్యాండ్స్, 15 అక్టోబర్ 2026"
+        "en": "Testbook Current Affairs, December 28, 2026",
+        "te": "టెస్ట్‌బుక్ కరెంట్ అఫైర్స్, డిసెంబర్ 28, 2026"
       }
     },
     {
-      "id": "legal_metrology",
-      "kind": "article",
-      "color": "#7C3AED",
-      "icon": "law",
+      "id": "item5",
+      "kind": "day",
+      "color": "#6B2D5C",
+      "icon": "shield",
       "mcq": {
         "q": {
-          "en": "Which rules were notified by the Department of Consumer Affairs in 2026 to establish a common traceable time reference?",
-          "te": "ఉమ్మడి ట్రేసబుల్ సమయ సూచికను ఏర్పాటు చేయడానికి 2026లో వినియోగదారుల వ్యవహారాల శాఖ ఏ నిబంధనలను నోటిఫై చేసింది?"
+          "en": "What does the new immigration order regarding OCI Cardholders primarily tighten restrictions on?",
+          "te": "OCI కార్డ్‌హోల్డర్లకు సంబంధించిన కొత్త వలస ఉత్తర్వులు ప్రధానంగా ఎవరిపై ఆంక్షలను కఠినతరం చేశాయి?"
         },
         "st": [
           {
-            "en": "The rules advance the 'One Nation, One Time' vision in partnership with CSIR-NPL and ISRO.",
-            "te": "CSIR-NPL మరియు ISRO భాగస్వామ్యంతో ఈ నిబంధనలు 'ఒక దేశం, ఒక సమయం' దృష్టిని ముందుకు తీసుకువెళతాయి."
+            "en": "Protests and prejudicial activities",
+            "te": "నిరసనలు మరియు పక్షపాత కార్యకలాపాలు"
+          },
+          {
+            "en": "Property acquisition in India",
+            "te": "భారతదేశంలో ఆస్తి కొనుగోలు"
+          },
+          {
+            "en": "Employment in government sectors",
+            "te": "ప్రభుత్వ రంగాలలో ఉపాధి"
+          },
+          {
+            "en": "Educational admissions in universities",
+            "te": "విశ్వవిద్యాలయాలలో విద్యా ప్రవేశాలు"
           }
         ],
         "o": [
           {
-            "en": "Legal Metrology (Indian Standard Time) Rules, 2026",
-            "te": "లీగల్ మెట్రాలజీ (భారతీయ ప్రామాణిక కాలం) నిబంధనలు, 2026"
+            "en": "Protests and prejudicial activities",
+            "te": "నిరసనలు మరియు పక్షపాత కార్యకలాపాలు"
           },
           {
-            "en": "Consumer Protection Time Regulations, 2026",
-            "te": "వినియోగదారుల రక్షణ సమయ నిబంధనలు, 2026"
+            "en": "Property acquisition in India",
+            "te": "భారతదేశంలో ఆస్తి కొనుగోలు"
           },
           {
-            "en": "National Standard Time Act, 2026",
-            "te": "జాతీయ ప్రామాణిక కాల చట్టం, 2026"
+            "en": "Employment in government sectors",
+            "te": "ప్రభుత్వ రంగాలలో ఉపాధి"
           },
           {
-            "en": "Metrological Time Dissemination Rules, 2026",
-            "te": "మెట్రోలాజికల్ సమయ ప్రసార నిబంధనలు, 2026"
+            "en": "Educational admissions in universities",
+            "te": "విశ్వవిద్యాలయాలలో విద్యా ప్రవేశాలు"
           }
         ],
         "a": 0,
         "why": {
-          "en": "The Department of Consumer Affairs notified the Legal Metrology (Indian Standard Time) Rules, 2026 on August 27, 2026.",
-          "te": "వినియోగదారుల వ్యవహారాల శాఖ ఆగస్టు 27, 2026న లీగల్ మెట్రాలజీ (భారతీయ ప్రామాణిక కాలం) నిబంధనలు, 2026ను నోటిఫై చేసింది."
+          "en": "The new immigration order places bars on OCI cardholders participating in protests and prejudicial activities.",
+          "te": "కొత్త వలస ఉత్తర్వులు OCI కార్డ్‌హోల్డర్లు నిరసనలు మరియు పక్షపాత కార్యకలాపాలలో పాల్గొనకుండా నిషేధించాయి."
         }
       },
       "tag": {
@@ -739,182 +783,184 @@
         "te": "రాజకీయాలు & పాలన"
       },
       "title": {
-        "en": "Department of Consumer Affairs Notifies IST Rules, 2026",
-        "te": "ఐఎస్‌టీ నిబంధనలు, 2026ను నోటిఫై చేసిన వినియోగదారుల వ్యవహారాల శాఖ"
+        "en": "New Restrictions on OCI Cardholders",
+        "te": "OCI కార్డ్‌హోల్డర్లపై కొత్త ఆంక్షలు"
       },
       "line": {
-        "en": "The 2026 rules establish a common, traceable Indian Standard Time reference for legal, administrative, commercial and official purposes.",
-        "te": "2026 నిబంధనలు చట్టపరమైన, పరిపాలనా, వాణిజ్య మరియు అధికారిక అవసరాల కోసం ఒకే గుర్తించగల భారత ప్రామాణిక కాలాన్ని ఏర్పాటు చేస్తాయి."
+        "en": "Immigration order tightens restrictions with bars on protests and prejudicial activities.",
+        "te": "నిరసనలు మరియు పక్షపాత కార్యకలాపాలపై నిషేధాలతో వలస ఉత్తర్వులు ఆంక్షలను కఠినతరం చేశాయి."
       },
       "easy": [
         {
-          "en": "The Department of Consumer Affairs notified the Legal Metrology (Indian Standard Time) Rules, 2026 on 27 August 2026; they were published in the Gazette on 29 August.",
-          "te": "వినియోగదారుల వ్యవహారాల శాఖ లీగల్ మెట్రాలజీ (భారత ప్రామాణిక కాలం) నిబంధనలు, 2026ను 27 ఆగస్టు 2026న నోటిఫై చేసింది; అవి 29 ఆగస్టున గెజిట్‌లో ప్రచురించబడ్డాయి."
+          "en": "A new immigration order has tightened restrictions on Overseas Citizen of India (OCI) cardholders.",
+          "te": "ఒక కొత్త వలస ఉత్తర్వు ఓవర్సీస్ సిటిజెన్ ఆఫ్ ఇండియా (OCI) కార్డ్‌హోల్డర్లపై ఆంక్షలను కఠినతరం చేసింది."
         },
         {
-          "en": "The rules take effect 180 days after Gazette publication and provide for a common, traceable time reference; CSIR-NPL and ISRO support the time dissemination network.",
-          "te": "గెజిట్ ప్రచురణ తర్వాత 180 రోజులకు ఈ నిబంధనలు అమల్లోకి వస్తాయి. ఒకే గుర్తించగల సమయ ప్రమాణాన్ని అందించేందుకు CSIR-NPL, ISRO సమయ ప్రసార నెట్‌వర్క్‌కు సహకరిస్తున్నాయి."
+          "en": "The order introduces specific bars on protests and activities deemed prejudicial to national interests.",
+          "te": "ఈ ఉత్తర్వు నిరసనలపై మరియు జాతీయ ప్రయోజనాలకు భంగకరమైన కార్యకలాపాలపై నిర్దిష్ట నిషేధాలను ప్రవేశపెట్టింది."
         }
       ],
       "facts": [
         [
           {
-            "en": "Notified",
-            "te": "నోటిఫై చేసిన తేదీ"
+            "en": "Target Group",
+            "te": "లక్షిత సమూహం"
           },
           {
-            "en": "27 August 2026",
-            "te": "27 ఆగస్టు 2026"
+            "en": "OCI Cardholders",
+            "te": "OCI కార్డ్‌హోల్డర్లు"
           }
         ],
         [
           {
-            "en": "Gazette publication",
-            "te": "గెజిట్ ప్రచురణ"
+            "en": "Key Restriction",
+            "te": "ప్రధాన ఆంక్ష"
           },
           {
-            "en": "29 August 2026",
-            "te": "29 ఆగస్టు 2026"
+            "en": "Bar on protests and prejudicial activities",
+            "te": "నిరసనలు మరియు పక్షపాత కార్యకలాపాలపై నిషేధం"
           }
         ],
         [
           {
-            "en": "Commencement",
-            "te": "అమల్లోకి వచ్చే సమయం"
+            "en": "Context",
+            "te": "సందర్భం"
           },
           {
-            "en": "180 days after publication",
-            "te": "ప్రచురణ తర్వాత 180 రోజులకు"
+            "en": "New immigration regulatory order",
+            "te": "కొత్త వలస నియంత్రణ ఉత్తర్వు"
           }
         ],
         [
           {
-            "en": "Technical partners",
-            "te": "సాంకేతిక భాగస్వాములు"
+            "en": "Debate Focus",
+            "te": "చర్చ దృష్టి"
           },
           {
-            "en": "CSIR-NPL and ISRO",
-            "te": "CSIR-NPL మరియు ISRO"
+            "en": "Balancing security and freedom of expression",
+            "te": "భద్రత మరియు భావప్రకటనా స్వేచ్ఛను సమతుల్యం చేయడం"
           }
         ]
       ],
       "refs": [
         {
-          "t": "PIB: Legal Metrology (Indian Standard Time) Rules, 2026",
-          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306171&lang=1&reg=48"
-        },
-        {
-          "t": "Official Gazette, G.S.R. 761(E), 27 August 2026",
-          "u": "https://egazette.gov.in/WriteReadData/2026/275852.pdf"
+          "t": "KPIAS Academy Current Affairs",
+          "u": "https://kpiasacademy.com/appsc-current-affairs-december-28th-2026"
         }
       ],
       "pics": [
         {
           "type": "flow",
           "h": {
-            "en": "Legal Metrology Reforms",
-            "te": "లీగల్ మెట్రాలజీ సంస్కరణలు"
+            "en": "OCI Regulatory Scope",
+            "te": "OCI నియంత్రణ పరిధి"
           },
           "items": [
             {
-              "i": "⏰",
+              "i": "🛂",
               "t": {
-                "en": "IST Rules Notification",
-                "te": "ఐఎస్‌టీ నిబంధనల నోటిఫికేషన్"
+                "en": "Immigration guidelines update for cardholders",
+                "te": "కార్డ్‌హోల్డర్ల కోసం వలస మార్గదర్శకాల నవీకరణ"
               }
             },
             {
-              "i": "⚖️",
+              "i": "🚫",
               "t": {
-                "en": "Jan Vishwas Decriminalisation",
-                "te": "జన్ విశ్వాస్ నేరరహితం"
+                "en": "Prohibition of political protests and activism",
+                "te": "రాజకీయ నిరసనలు మరియు కార్యకర్తృత్వం నిషేధం"
               }
             },
             {
-              "i": "🏢",
+              "i": "📝",
               "t": {
-                "en": "Ease of Doing Business",
-                "te": "వ్యాపార నిర్వహణ సులభతరం"
+                "en": "Scrutiny of prejudicial activities",
+                "te": "పక్షపాత కార్యకలాపాల పరిశీలన"
               }
             }
           ]
         }
       ],
       "trap": {
-        "en": "Do not mistake the 180-day commencement period for the notification date: the Rules were notified on 27 August and published on 29 August 2026.",
-        "te": "180 రోజుల అమలు గడువును నోటిఫికేషన్ తేదీగా భావించకండి: ఈ నిబంధనలు 27 ఆగస్టు 2026న నోటిఫై చేసి 29 ఆగస్టున ప్రచురించారు."
+        "en": "Do not assume OCI cardholders possess all political rights of full Indian citizens, such as voting or contesting elections.",
+        "te": "OCI కార్డ్‌హోల్డర్లకు ఓటు వేయడం లేదా ఎన్నికలలో పోటీ చేయడం వంటి పూర్తి భారతీయ పౌరుల రాజకీయ హక్కులు అన్నీ ఉంటాయని భావించవద్దు."
       },
       "tip": {
-        "en": "Remember Jan Vishwas decriminalisation and White Rabbit technology networks for civil services governance questions.",
-        "te": "సివిల్ సర్వీసెస్ పాలన ప్రశ్నల కోసం జన్ విశ్వాస్ నేరరహితం మరియు వైట్ రాబిట్ టెక్నాలజీ నెట్‌వర్క్‌లను గుర్తుంచుకోండి."
+        "en": "Review the statutory rights and limitations associated with OCI status under the Citizenship Act.",
+        "te": "పౌరసత్వ చట్టం ప్రకారం OCI హోదాకు సంబంధించిన చట్టపరమైన హక్కులు మరియు పరిమితులను సమీక్షించండి."
       },
       "mains": {
-        "en": "Discuss how administrative and legal metrology reforms contribute to consumer protection and Ease of Doing Business in India.",
-        "te": "పరిపాలనా మరియు లీగల్ మెట్రాలజీ సంస్కరణలు భారతదేశంలో వినియోగదారుల రక్షణకు మరియు వ్యాపార సులభతరానికి ఎలా దోహదపడతాయో చర్చించండి."
+        "en": "Discuss the legal status of OCI cardholders in India and examine the boundaries of rights for overseas citizens.",
+        "te": "భారతదేశంలో OCI కార్డ్‌హోల్డర్ల చట్టపరమైన స్థితిని చర్చించండి మరియు విదేశీ పౌరుల హక్కుల సరిహద్దులను పరిశీలించండి."
       },
       "src": {
-        "en": "Press Information Bureau and Gazette of India, August–September 2026",
-        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో మరియు భారత గెజిట్, ఆగస్టు–సెప్టెంబర్ 2026"
+        "en": "KPIAS Academy Current Affairs, December 28, 2026",
+        "te": "KPIAS అకాడమీ కరెంట్ అఫైర్స్, డిసెంబర్ 28, 2026"
       }
     }
   ],
   "quiz": [
     {
-      "topic": "ap_stone_policy",
+      "topic": "item1",
       "q": {
-        "en": "When is the proposed comprehensive Stone Policy of Andhra Pradesh expected to be announced?",
-        "te": "ఆంధ్రప్రదేశ్ ప్రతిపాదిత సమగ్ర స్టోన్ పాలసీ ఎప్పుడు ప్రకటించబడుతుందని అంచనా వేయబడింది?"
+        "en": "In which month is the comprehensive Stone Policy of Andhra Pradesh expected to be announced?",
+        "te": "ఆంధ్రప్రదేశ్ సమగ్ర స్టోన్ పాలసీ ఏ నెలలో ప్రకటించబడుతుందని అంచనా వేయబడింది?"
       },
       "st": [
-        {
-          "en": "Principal Secretary (Mines) Mukesh Kumar Meena announced the timeline.",
-          "te": "ప్రిన్సిపాల్ సెక్రటరీ (మైన్స్) ముకేష్ కుమార్ మీనా ఈ కాలగడను ప్రకటించారు."
-        }
-      ],
-      "o": [
-        {
-          "en": "December 2026",
-          "te": "డిసెంబర్ 2026"
-        },
         {
           "en": "February 2027",
           "te": "ఫిబ్రవరి 2027"
         },
         {
-          "en": "June 2027",
-          "te": "జూన్ 2027"
+          "en": "December 2026",
+          "te": "డిసెంబర్ 2026"
         },
         {
-          "en": "January 2028",
-          "te": "జనవరి 2028"
-        }
-      ],
-      "a": 1,
-      "why": {
-        "en": "The Stone Policy is likely to be announced in February 2027 after stakeholder consultations.",
-        "te": "స్టేక్‌హోల్డర్ల సంప్రదింపుల తర్వాత స్టోన్ పాలసీ ఫిబ్రవరి 2027లో ప్రకటించబడే అవకాశం ఉంది."
-      }
-    },
-    {
-      "topic": "ap_stone_policy",
-      "q": {
-        "en": "Granite is legally classified under which category in Indian mining administration?",
-        "te": "భారతీయ ఖనిజ పరిపాలనలో గ్రానైట్ చట్టపరంగా ఏ వర్గం కింద వర్గీకరించబడింది?"
-      },
-      "st": [
+          "en": "August 2026",
+          "te": "ఆగస్టు 2026"
+        },
         {
-          "en": "It is regulated by States under the MMDR Act, 1957.",
-          "te": "ఇది MMDR చట్టం, 1957 ప్రకారం రాష్ట్రాల ద్వారా నియంత్రించబడుతుంది."
+          "en": "June 2027",
+          "te": "జూన్ 2027"
         }
       ],
       "o": [
         {
-          "en": "Major mineral",
-          "te": "ప్రధాన ఖనిజం"
+          "en": "February 2027",
+          "te": "ఫిబ్రవరి 2027"
         },
+        {
+          "en": "December 2026",
+          "te": "డిసెంబర్ 2026"
+        },
+        {
+          "en": "August 2026",
+          "te": "ఆగస్టు 2026"
+        },
+        {
+          "en": "June 2027",
+          "te": "జూన్ 2027"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Principal Secretary Mukesh Kumar Meena announced the policy is expected in February 2027.",
+        "te": "ప్రిన్సిపల్ సెక్రటరీ ముకేష్ కుమార్ మీనా ఈ పాలసీ ఫిబ్రవరి 2027లో వస్తుందని ప్రకటించారు."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "Granite is classified under which category of minerals regulated by State governments?",
+        "te": "గ్రానిత్ రాష్ట్ర ప్రభుత్వాలచే నియంత్రించబడే ఏ ఖనిజ వర్గం కింద వర్గీకరించబడింది?"
+      },
+      "st": [
         {
           "en": "Minor mineral",
           "te": "చిన్న ఖనిజం"
+        },
+        {
+          "en": "Major mineral",
+          "te": "ప్రధాన ఖనిజం"
         },
         {
           "en": "Atomic mineral",
@@ -925,202 +971,292 @@
           "te": "ఇంధన ఖనిజం"
         }
       ],
-      "a": 1,
+      "o": [
+        {
+          "en": "Minor mineral",
+          "te": "చిన్న ఖనిజం"
+        },
+        {
+          "en": "Major mineral",
+          "te": "ప్రధాన ఖనిజం"
+        },
+        {
+          "en": "Atomic mineral",
+          "te": "అణు ఖనిజం"
+        },
+        {
+          "en": "Fuel mineral",
+          "te": "ఇంధన ఖనిజం"
+        }
+      ],
+      "a": 0,
       "why": {
         "en": "Granite is a minor mineral regulated by States under the MMDR Act, 1957.",
-        "te": "గ్రానైట్ అనేది MMDR చట్టం, 1957 ప్రకారం రాష్ట్రాలచే నియంత్రించబడే చిన్న ఖనిజం."
+        "te": "గ్రానిత్ అనేది MMDR చట్టం, 1957 ప్రకారం రాష్ట్రాలచే నియంత్రించబడే చిన్న ఖనిజం."
       }
     },
     {
-      "topic": "pm_kusum_solar",
+      "topic": "item2",
       "q": {
-        "en": "In which district of Andhra Pradesh are 18 solar power plants being established under PM-KUSUM?",
-        "te": "పీఎం-కుసుమ్ కింద ఆంధ్రప్రదేశ్‌లోని ఏ జిల్లాలో 18 సోలార్ విద్యుత్ కేంద్రాలు ఏర్పాటు చేయబడుతున్నాయి?"
+        "en": "What is the combined capacity of the 18 solar power plants being set up in Markapuram district?",
+        "te": "మార్కాపురం జిల్లాలో ఏర్పాటు చేస్తున్న 18 సోలార్ పవర్ ప్లాంట్ల సంయుక్త సామర్థ్యం ఎంత?"
       },
       "st": [
         {
-          "en": "Energy Minister G Ravi Kumar announced the Rs 283.86 crore project.",
-          "te": "రూ. 283.86 కోట్ల ప్రాజెక్ట్‌ను ఇంధన మంత్రి జి రవి కుమార్ ప్రకటించారు."
+          "en": "71.5 MW",
+          "te": "71.5 MW"
+        },
+        {
+          "en": "50.0 MW",
+          "te": "50.0 MW"
+        },
+        {
+          "en": "100.0 MW",
+          "te": "100.0 MW"
+        },
+        {
+          "en": "28.3 MW",
+          "te": "28.3 MW"
         }
       ],
       "o": [
         {
-          "en": "Visakhapatnam",
-          "te": "విశాఖపట్నం"
+          "en": "71.5 MW",
+          "te": "71.5 MW"
         },
         {
-          "en": "Markapuram",
-          "te": "మార్కాపురం"
+          "en": "50.0 MW",
+          "te": "50.0 MW"
         },
         {
-          "en": "Srikakulam",
-          "te": "శ్రీకాకుళం"
+          "en": "100.0 MW",
+          "te": "100.0 MW"
         },
         {
-          "en": "Anantapur",
-          "te": "అనంతపురం"
-        }
-      ],
-      "a": 1,
-      "why": {
-        "en": "The 18 solar power plants are being set up in Markapuram district.",
-        "te": "మార్కాపురం జిల్లాలో 18 సోలార్ విద్యుత్ కేంద్రాలు ఏర్పాటు చేయబడుతున్నాయి."
-      }
-    },
-    {
-      "topic": "pm_kusum_solar",
-      "q": {
-        "en": "What is the primary objective of the PM-KUSUM solar initiative inaugurated in Tripurantakam mandal?",
-        "te": "త్రిపురాంతకం మండలంలో ప్రారంభించిన పీఎం-కుసుమ్ సోలార్ చొరవ యొక్క ప్రాథమిక ఉద్దేశ్యం ఏమిటి?"
-      },
-      "st": [
-        {
-          "en": "It helps agricultural pump sets and reduces conventional energy dependence.",
-          "te": "ఇది వ్యవసాయ పంప్ సెట్లకు సహాయపడుతుంది మరియు సాంప్రదాయ ఇంధన ఆధారపడటాన్ని తగ్గిస్తుంది."
-        }
-      ],
-      "o": [
-        {
-          "en": "Providing quality daytime electricity to agricultural consumers",
-          "te": "వ్యవసాయ వినియోగదారులకు నాణ్యమైన పగటిపూట విద్యుత్ అందించడం"
-        },
-        {
-          "en": "Exporting solar power to neighbouring states",
-          "te": "పొరుగు రాష్ట్రాలకు సోలార్ విద్యుత్ ఎగుమతి చేయడం"
-        },
-        {
-          "en": "Powering urban street lighting exclusively",
-          "te": "ప్రత్యేకంగా పట్టణ వీధి దీపాలకు విద్యుత్ అందించడం"
-        },
-        {
-          "en": "Replacing all thermal power plants in AP",
-          "te": "ఏపీలోని అన్ని థర్మల్ పవర్ ప్లాంట్లను భర్తీ చేయడం"
+          "en": "28.3 MW",
+          "te": "28.3 MW"
         }
       ],
       "a": 0,
       "why": {
-        "en": "The initiative aims to ensure quality daytime electricity supply to farmers and reduce conventional power dependence.",
-        "te": "రైతులకు నాణ్యమైన పగటిపూట విద్యుత్ సరఫరాను నిర్ధారించడం మరియు సాంప్రదాయ విద్యుత్ పై ఆధారపడటాన్ని తగ్గించడం ఈ చొరవ లక్ష్యం."
+        "en": "The 18 solar power plants have a combined capacity of 71.5 MW.",
+        "te": "18 సోలార్ పవర్ ప్లాంట్లు 71.5 MW సంయుక్త సామర్థ్యాన్ని కలిగి ఉన్నాయి."
       }
     },
     {
-      "topic": "bay_tech_city",
+      "topic": "item2",
       "q": {
-        "en": "Bay Tech City, notified as a Special Development Area, covers approximately how many acres in Visakhapatnam?",
-        "te": "ప్రత్యేక అభివృద్ధి ప్రాంతంగా నోటిఫై చేయబడిన బే టెక్ సిటీ, విశాఖపట్నంలో సుమారు ఎన్ని ఎకరాలను కవర్ చేస్తుంది?"
+        "en": "Under which national scheme are the solar power plants in Markapuram district being established?",
+        "te": "మార్కాపురం జిల్లాలో సోలార్ పవర్ ప్లాంట్లు ఏ జాతీయ పథకం కింద ఏర్పాటు చేయబడుతున్నాయి?"
       },
       "st": [
         {
-          "en": "The notification was issued under G.O. Ms. No. 312.",
-          "te": "జీ.ఓ. ఎంఎస్. నెం. 312 కింద నోటిఫికేషన్ జారీ చేయబడింది."
+          "en": "PM-KUSUM scheme",
+          "te": "PM-KUSUM పథకం"
+        },
+        {
+          "en": "PM Ujjwala Yojana",
+          "te": "PM ఉజ్వల యోజన"
+        },
+        {
+          "en": "PM Kisan Samman Nidhi",
+          "te": "PM కిసాన్ సమ్మాన్ నిధి"
+        },
+        {
+          "en": "FAME India Scheme",
+          "te": "ఫేమ్ ఇండియా పథకం"
         }
       ],
       "o": [
         {
-          "en": "3,500 acres",
-          "te": "3,500 ఎకరాలు"
+          "en": "PM-KUSUM scheme",
+          "te": "PM-KUSUM పథకం"
         },
         {
-          "en": "8,200 acres",
-          "te": "8,200 ఎకరాలు"
+          "en": "PM Ujjwala Yojana",
+          "te": "PM ఉజ్వల యోజన"
         },
         {
-          "en": "12,864 acres",
-          "te": "12,864 ఎకరాలు"
+          "en": "PM Kisan Samman Nidhi",
+          "te": "PM కిసాన్ సమ్మాన్ నిధి"
         },
         {
-          "en": "20,000 acres",
-          "te": "20,000 ఎకరాలు"
-        }
-      ],
-      "a": 2,
-      "why": {
-        "en": "Bay Tech City spans about 12,864 acres in Visakhapatnam.",
-        "te": "బే టెక్ సిటీ విశాఖపట్నంలో దాదాపు 12,864 ఎకరాలలో విస్తరించి ఉంది."
-      }
-    },
-    {
-      "topic": "bay_tech_city",
-      "q": {
-        "en": "Under which legislative act was Bay Tech City notified in Andhra Pradesh?",
-        "te": "ఆంధ్రప్రదేశ్‌లో బే టెక్ సిటీని ఏ శాసన చట్టం కింద నోటిఫై చేశారు?"
-      },
-      "st": [
-        {
-          "en": "The MA&UD Department issued the notification on December 11, 2026.",
-          "te": "MA&UD శాఖ డిసెంబర్ 11, 2026న నోటిఫికేషన్‌ను జారీ చేసింది."
-        }
-      ],
-      "o": [
-        {
-          "en": "AP Metropolitan Region and Urban Development Authorities Act, 2016",
-          "te": "ఏపీ మహానగర ప్రాంత మరియు పట్టణాభివృద్ధి అధికారుల చట్టం, 2016"
-        },
-        {
-          "en": "AP Municipalities Act, 1965",
-          "te": "ఏపీ మున్సిపాలిటీల చట్టం, 1965"
-        },
-        {
-          "en": "AP Urban Areas Development Act, 1975",
-          "te": "ఏపీ పట్టణ ప్రాంతాల అభివృద్ధి చట్టం, 1975"
-        },
-        {
-          "en": "Visakhapatnam Special Economic Zone Act, 2020",
-          "te": "విశాఖపట్నం ప్రత్యేక ఆర్థిక మండలి చట్టం, 2020"
+          "en": "FAME India Scheme",
+          "te": "ఫేమ్ ఇండియా పథకం"
         }
       ],
       "a": 0,
       "why": {
-        "en": "Bay Tech City was notified under the AP Metropolitan Region and Urban Development Authorities Act, 2016.",
-        "te": "బే టెక్ సిటీని ఏపీ మహానగర ప్రాంత మరియు పట్టణాభివృద్ధి అధికారుల చట్టం, 2016 కింద నోటిఫికేషన్ ఇచ్చారు."
+        "en": "The project is implemented under the Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan (PM-KUSUM) scheme.",
+        "te": "ఈ ప్రాజెక్ట్ ప్రధాన మంత్రి కిసాన్ ఊర్జా సురక్ష ఏవం ఉత్తాన్ మహాభియాన్ (PM-KUSUM) పథకం కింద అమలు చేయబడుతోంది."
       }
     },
     {
-      "topic": "ramsar_wetlands",
+      "topic": "item3",
       "q": {
-        "en": "Which two wetlands took India's Ramsar site tally to 103 in October 2026?",
-        "te": "2026 అక్టోబరులో భారతదేశ రామ్సార్ ప్రదేశాల సంఖ్యను 103కు చేర్చిన రెండు తడిభూములు ఏవి?"
+        "en": "Which court delivered the 2026 ruling striking down BC/MBC reservation for certain Christian communities due to lack of contemporary data?",
+        "te": "సమకాలీన డేటా లేకపోవడం వల్ల కొన్ని క్రైస్తవ వర్గాలకు BC/MBC రిజర్వేషన్‌ను రద్దు చేస్తూ 2026 తీర్పును ఇచ్చిన కోర్టు ఏది?"
       },
       "st": [
         {
-          "en": "The additions were announced on 15 October 2026.",
-          "te": "ఈ చేర్పులను 15 అక్టోబర్ 2026న ప్రకటించారు."
+          "en": "Madras High Court",
+          "te": "మద్రాస్ హైకోర్టు"
+        },
+        {
+          "en": "Supreme Court of India",
+          "te": "భారత సుప్రీంకోర్టు"
+        },
+        {
+          "en": "Andhra Pradesh High Court",
+          "te": "ఆంధ్రప్రదేశ్ హైకోర్టు"
+        },
+        {
+          "en": "Karnataka High Court",
+          "te": "కర్ణాటక హైకోర్టు"
         }
       ],
       "o": [
         {
-          "en": "Sukhna Wetland and Sauj Jheel",
-          "te": "సుఖ్నా వెట్‌ల్యాండ్ మరియు సౌజ్ జీల్"
+          "en": "Madras High Court",
+          "te": "మద్రాస్ హైకోర్టు"
         },
         {
-          "en": "Chilika Lake and Keoladeo National Park",
-          "te": "చిలికా సరస్సు మరియు కియోలాడియో జాతీయ పార్క్"
+          "en": "Supreme Court of India",
+          "te": "భారత సుప్రీంకోర్టు"
         },
         {
-          "en": "Wular Lake and Loktak Lake",
-          "te": "వులర్ సరస్సు మరియు లోక్‌తక్ సరస్సు"
+          "en": "Andhra Pradesh High Court",
+          "te": "ఆంధ్రప్రదేశ్ హైకోర్టు"
         },
         {
-          "en": "Kolleru Lake and Deepor Beel",
-          "te": "కొల్లేరు సరస్సు మరియు దీపోర్ బీల్"
+          "en": "Karnataka High Court",
+          "te": "కర్ణాటక హైకోర్టు"
         }
       ],
       "a": 0,
       "why": {
-        "en": "Sukhna Wetland and Sauj Jheel were added, taking India's total to 103.",
-        "te": "సుఖ్నా వెట్‌ల్యాండ్, సౌజ్ జీల్ చేరికతో భారతదేశం మొత్తం 103కు చేరింది."
+        "en": "The Madras High Court issued the ruling in G. Kodeeswaran v. State of Tamil Nadu (2026).",
+        "te": "జి. కోడీశ్వరన్ వర్సెస్ తమిళనాడు రాష్ట్రం (2026) కేసులో మద్రాస్ హైకోర్టు ఈ తీర్పును వెలువరించింది."
       }
     },
     {
-      "topic": "ramsar_wetlands",
+      "topic": "item3",
       "q": {
-        "en": "In which year did the Ramsar Convention enter into force?",
-        "te": "రామ్సార్ కన్వెన్షన్ ఏ సంవత్సరంలో అమల్లోకి వచ్చింది?"
+        "en": "Which constitutional article provides for equality of opportunity in matters of public employment?",
+        "te": "ప్రభుత్వ ఉద్యోగ విషయాలలో సమాన అవకాశాలను ఏ రాజ్యాంగ అధికరణం అందిస్తుంది?"
       },
       "st": [
         {
-          "en": "It was adopted in 1971 in Ramsar, Iran.",
-          "te": "ఇది 1971లో ఇరాన్‌లోని రామ్సార్‌లో ఆమోదించబడింది."
+          "en": "Article 16",
+          "te": "అధికరణ 16"
+        },
+        {
+          "en": "Article 14",
+          "te": "అధికరణ 14"
+        },
+        {
+          "en": "Article 21",
+          "te": "అధికరణ 21"
+        },
+        {
+          "en": "Article 15",
+          "te": "అధికరణ 15"
+        }
+      ],
+      "o": [
+        {
+          "en": "Article 16",
+          "te": "అధికరణ 16"
+        },
+        {
+          "en": "Article 14",
+          "te": "అధికరణ 14"
+        },
+        {
+          "en": "Article 21",
+          "te": "అధికరణ 21"
+        },
+        {
+          "en": "Article 15",
+          "te": "అధికరణ 15"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Article 16 of the Constitution guarantees equality of opportunity in public employment.",
+        "te": "రాజ్యాంగంలోని అధికరణ 16 ప్రభుత్వ ఉద్యోగాలలో సమాన అవకాశాలకు హామీ ఇస్తుంది."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "According to Mann Ki Baat in December 2026, what is India's total count of Ramsar Sites?",
+        "te": "డిసెంబర్ 2026లో మన్ కీ బాత్ ప్రకారం, భారతదేశం యొక్క మొత్తం రామసార్ సైట్ల సంఖ్య ఎంత?"
+      },
+      "st": [
+        {
+          "en": "103",
+          "te": "103"
+        },
+        {
+          "en": "75",
+          "te": "75"
+        },
+        {
+          "en": "85",
+          "te": "85"
+        },
+        {
+          "en": "95",
+          "te": "95"
+        }
+      ],
+      "o": [
+        {
+          "en": "103",
+          "te": "103"
+        },
+        {
+          "en": "75",
+          "te": "75"
+        },
+        {
+          "en": "85",
+          "te": "85"
+        },
+        {
+          "en": "95",
+          "te": "95"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Prime Minister Narendra Modi announced that India's Ramsar site count reached 103.",
+        "te": "భారతదేశ రామసార్ సైట్ల సంఖ్య 103కి చేరుకుందని ప్రధాన మంత్రి నరేంద్ర మోదీ ప్రకటించారు."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "In which year was the Ramsar Convention adopted?",
+        "te": "రామసార్ కన్వెన్షన్ ఏ సంవత్సరంలో ఆమోదించబడింది?"
+      },
+      "st": [
+        {
+          "en": "1971",
+          "te": "1971"
+        },
+        {
+          "en": "1975",
+          "te": "1975"
+        },
+        {
+          "en": "1981",
+          "te": "1981"
+        },
+        {
+          "en": "1992",
+          "te": "1992"
         }
       ],
       "o": [
@@ -1129,94 +1265,118 @@
           "te": "1971"
         },
         {
-          "en": "1973",
-          "te": "1973"
-        },
-        {
           "en": "1975",
           "te": "1975"
         },
         {
-          "en": "1982",
-          "te": "1982"
-        }
-      ],
-      "a": 2,
-      "why": {
-        "en": "The Convention was adopted in 1971 and entered into force in 1975.",
-        "te": "కన్వెన్షన్ 1971లో ఆమోదించబడింది; 1975లో అమల్లోకి వచ్చింది."
-      }
-    },
-    {
-      "topic": "legal_metrology",
-      "q": {
-        "en": "When were the Legal Metrology (Indian Standard Time) Rules, 2026 published in the Official Gazette?",
-        "te": "లీగల్ మెట్రాలజీ (భారత ప్రామాణిక కాలం) నిబంధనలు, 2026 అధికారిక గెజిట్‌లో ఎప్పుడు ప్రచురించబడ్డాయి?"
-      },
-      "st": [
-        {
-          "en": "The Department notified the Rules on 27 August 2026.",
-          "te": "శాఖ ఈ నిబంధనలను 27 ఆగస్టు 2026న నోటిఫై చేసింది."
-        }
-      ],
-      "o": [
-        {
-          "en": "27 August 2026",
-          "te": "27 ఆగస్టు 2026"
+          "en": "1981",
+          "te": "1981"
         },
         {
-          "en": "29 August 2026",
-          "te": "29 ఆగస్టు 2026"
-        },
-        {
-          "en": "27 September 2026",
-          "te": "27 సెప్టెంబర్ 2026"
-        },
-        {
-          "en": "1 January 2027",
-          "te": "1 జనవరి 2027"
-        }
-      ],
-      "a": 1,
-      "why": {
-        "en": "The Rules were notified on 27 August and published in the Gazette on 29 August 2026.",
-        "te": "ఈ నిబంధనలు 27 ఆగస్టున నోటిఫై చేయబడి 29 ఆగస్టు 2026న గెజిట్‌లో ప్రచురించబడ్డాయి."
-      }
-    },
-    {
-      "topic": "legal_metrology",
-      "q": {
-        "en": "Which scientific organizations partnered with the Department of Consumer Affairs for time dissemination networks in 2026?",
-        "te": "2026లో సమయ ప్రసార నెట్‌వర్క్‌ల కోసం వినియోగదారుల వ్యవహారాల శాఖతో ఏ శాస్త్రీయ సంస్థలు భాగస్వామ్యం కుదుర్చుకున్నాయి?"
-      },
-      "st": [
-        {
-          "en": "White Rabbit technology-based time dissemination network was deployed.",
-          "te": "వైట్ రాబిట్ టెక్నాలజీ ఆధారిత సమయ ప్రసార నెట్‌వర్క్ అమర్చబడింది."
-        }
-      ],
-      "o": [
-        {
-          "en": "CSIR-NPL and ISRO",
-          "te": "CSIR-NPL మరియు ISRO"
-        },
-        {
-          "en": "DRDO and IIT Delhi",
-          "te": "డీఆర్‌డీఓ మరియు ఐఐటీ దిల్లీ"
-        },
-        {
-          "en": "BARC and IISc",
-          "te": "బార్క్ మరియు ఐఐఎస్సీ"
-        },
-        {
-          "en": "ICAR and NITI Aayog",
-          "te": "ఐసీఏఆర్ మరియు నీతి ఆయోగ్"
+          "en": "1992",
+          "te": "1992"
         }
       ],
       "a": 0,
       "why": {
-        "en": "The Department partnered with CSIR-National Physical Laboratory (CSIR-NPL) and ISRO.",
-        "te": "ఈ శాఖ CSIR-నేషనల్ ఫిజికల్ లాబొరేటరీ (CSIR-NPL) మరియు ISROలతో భాగస్వామ్యం కుదుర్చుకుంది."
+        "en": "The Ramsar Convention was adopted on 2 February 1971 in Ramsar, Iran.",
+        "te": "రామసార్ కన్వెన్షన్ ఫిబ్రవరి 2, 1971న ఇరాన్‌లోని రామసార్‌లో ఆమోదించబడింది."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "What activity is specifically barred for OCI Cardholders under the new immigration order?",
+        "te": "కొత్త వలస ఉత్తర్వుల ప్రకారం OCI కార్డ్‌హోల్డర్లపై ప్రత్యేకంగా ఏ కార్యాచరణ నిషేధించబడింది?"
+      },
+      "st": [
+        {
+          "en": "Protests and prejudicial activities",
+          "te": "నిరసనలు మరియు పక్షపాత కార్యకలాపాలు"
+        },
+        {
+          "en": "Traveling within India",
+          "te": "భారతదేశంలో ప్రయాణించడం"
+        },
+        {
+          "en": "Opening bank accounts",
+          "te": "బ్యాంక్ ఖాతాలు తెరవడం"
+        },
+        {
+          "en": "Renting residential property",
+          "te": "నివాస ఆస్తిని అద్దెకు తీసుకోవడం"
+        }
+      ],
+      "o": [
+        {
+          "en": "Protests and prejudicial activities",
+          "te": "నిరసనలు మరియు పక్షపాత కార్యకలాపాలు"
+        },
+        {
+          "en": "Traveling within India",
+          "te": "భారతదేశంలో ప్రయాణించడం"
+        },
+        {
+          "en": "Opening bank accounts",
+          "te": "బ్యాంక్ ఖాతాలు తెరవడం"
+        },
+        {
+          "en": "Renting residential property",
+          "te": "నివాస ఆస్తిని అద్దెకు తీసుకోవడం"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "The new immigration order places a strict bar on OCI cardholders participating in protests and prejudicial activities.",
+        "te": "కొత్త వలస ఉత్తర్వులు OCI కార్డ్‌హోల్డర్లు నిరసనలు మరియు పక్షపాత కార్యకలాపాలలో పాల్గొనకుండా కఠినమైన నిషేధాన్ని విధించాయి."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "What does the acronym OCI stand for in Indian immigration context?",
+        "te": "భారతీయ వలస సందర్భంలో OCI అనగా ఏమి?"
+      },
+      "st": [
+        {
+          "en": "Overseas Citizen of India",
+          "te": "ఓవర్సీస్ సిటిజెన్ ఆఫ్ ఇండియా"
+        },
+        {
+          "en": "Official Council of Immigrants",
+          "te": "అఫీషియల్ కౌన్సిల్ ఆఫ్ ఇమ్మిగ్రెంట్స్"
+        },
+        {
+          "en": "Overseas Commercial Investor",
+          "te": "ఓవర్సీస్ కమర్షియల్ ఇన్వెస్టర్"
+        },
+        {
+          "en": "Organization of Cultural Integration",
+          "te": "ఆర్గనైజేషన్ ఆఫ్ కల్చరల్ ఇంటిగ్రేషన్"
+        }
+      ],
+      "o": [
+        {
+          "en": "Overseas Citizen of India",
+          "te": "ఓవర్సీస్ సిటిజెన్ ఆఫ్ ఇండియా"
+        },
+        {
+          "en": "Official Council of Immigrants",
+          "te": "అఫీషియల్ కౌన్సిల్ ఆఫ్ ఇమ్మిగ్రెంట్స్"
+        },
+        {
+          "en": "Overseas Commercial Investor",
+          "te": "ఓవర్సీస్ కమర్షియల్ ఇన్వెస్టర్"
+        },
+        {
+          "en": "Organization of Cultural Integration",
+          "te": "ఆర్గనైజేషన్ ఆఫ్ కల్చరల్ ఇంటిగ్రేషన్"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "OCI stands for Overseas Citizen of India.",
+        "te": "OCI అనగా ఓవర్సీస్ సిటిజెన్ ఆఫ్ ఇండియా."
       }
     }
   ]
