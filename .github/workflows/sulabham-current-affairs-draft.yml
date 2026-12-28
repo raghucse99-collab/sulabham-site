@@ -71,7 +71,8 @@ jobs:
           python tools/automation/draft_current_affairs.py \
             --task "${{ steps.vars.outputs.task }}" \
             --date "${{ steps.vars.outputs.date }}" \
-            --out "/tmp/sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}.json"
+            --out "/tmp/sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}.json" \\
+            $REPLACE_FLAG
 
       - name: Install rendering dependencies
         run: |
