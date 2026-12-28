@@ -1,0 +1,61 @@
+# Supabase staging setup — Sulabham Premium
+
+This folder contains the first backend implementation scaffold. It is not deployed and must not be connected to the public website until the test plan passes.
+
+## What is included
+- Versioned Postgres schema for profiles, roles, products/prices, orders, payment attempts/events, entitlements, code batches/codes, redemption attempts and audit logs.
+- RLS on every application table. Students can read only their own profile, orders, payments and entitlements; active catalogue rows are public. No browser policies permit payment or access-code writes.
+- Server-only RPCs for idempotent verified-payment entitlement grants, atomic access-code batch creation and atomic single-use code redemption.
+- Edge Functions for admin code batch creation and student code redemption.
+- Checkout and payment webhook endpoints fail closed until a merchant account and provider-specific signature adapter exist.
+
+## Local staging workflow
+1. Install the current Supabase CLI and Docker.
+2. Run `supabase start`.
+3. Run `supabase db reset` to apply migrations to the local disposable database.
+4. Run `supabase status` and configure local Edge Function secrets in the local environment only.
+5. Serve functions locally and test with synthetic users and products.
+6. Review RLS using two separate student accounts and one admin account.
+7. Only after local checks, create a separate Supabase staging project and apply migrations there. Never point production site at staging.
+
+## First project bootstrap
+- Create a new Supabase project named Sulabham Premium Staging, in an India region if the project offers a suitable supported region; verify region, backup and pricing before selection.
+- Keep project URL, publishable/anon key and secret/service-role key in local environment or Supabase Function Secrets. The secret/service-role key must never enter GitHub or browser JavaScript.
+- Enable email OTP and email confirmation. Configure SMTP and rate limits before inviting real students.
+- Create the first admin using a one-time SQL operation in the staging SQL Editor after verifying the exact Auth user UUID. Do not provide a public admin-signup route.
+- Do not import real customer records, payment screenshots, master codes or production PDFs into staging.
+
+Example one-time admin grant (replace UUID only in the private Dashboard):
+```sql
+insert into public.user_roles(user_id, role)
+values ('YOUR_VERIFIED_AUTH_USER_UUID', 'admin');
+```
+
+## Current limitations / disabled behaviour
+- The seeded product catalogue is a staging snapshot and all products start inactive. Review product names, inclusions and prices before activation.
+- No payment provider adapter exists yet. Checkout returns HTTP 503 and the webhook rejects all events. This is intentional.
+- No live payment credentials, merchant account, live order, or public admin page exists.
+- Access codes are generated only inside the admin Edge Function, hashed before database storage, displayed once, and redeemable once. Treat the one-time export as sensitive.
+- Current browser website still uses its existing UPI/device-specific unlock process. No legacy unlock has been modified or migrated.
+
+## Security test plan
+- Student A cannot read Student B profile/order/payment/entitlement.
+- Anonymous user sees only active products and active prices.
+- Browser cannot insert/update orders, payments, events, entitlements, roles, codes, attempts or audit logs.
+- Non-admin cannot create batches.
+- Batch quantity outside 1..500 is rejected; inactive product rejected; duplicate hashes rejected.
+- Raw code never appears in database or logs; only SHA-256 hash is stored.
+- Redeem succeeds once, then fails on second use, expired code, revoked batch, wrong user/session or invalid code.
+- More than 10 redemption attempts per user per 15 minutes are throttled.
+- Checkout returns 503 and does not create an order while provider is unconfigured.
+- Webhook returns 503 and never grants entitlement while provider is unconfigured.
+- Payment grant RPC rejects non-service-role caller, wrong amount, wrong currency, wrong gateway, failed/cancelled order and duplicate event.
+- Duplicate payment event is idempotent; entitlement is created only after trusted server-side provider signature verification.
+- Admin grant, code creation, redemption and payment capture are audited.
+
+## Next required implementation
+- Add product-specific Razorpay or Cashfree adapter after merchant onboarding.
+- Verify raw webhook body/signature and provider event ID, order ID, captured state, amount and INR currency.
+- Implement server-side order creation with amount looked up from active database price, not client input.
+- Add secure student account/library UI and authenticated private file delivery.
+- Run local Supabase migrations and Edge Function tests, then staging tests. No production deployment before sign-off.
