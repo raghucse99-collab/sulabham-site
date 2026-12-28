@@ -106,6 +106,7 @@ def main():
     ap.add_argument("--task", choices=("morning", "evening"), required=True)
     ap.add_argument("--date", default=dt.datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat())
     ap.add_argument("--out", required=True)
+    ap.add_argument("--replace-existing", action="store_true", help="Allow an explicitly requested manual regeneration of an existing edition.")
     args = ap.parse_args()
     tavily = os.environ.get("TAVILY_API_KEY")
     gemini = os.environ.get("GEMINI_API_KEY")
@@ -113,8 +114,8 @@ def main():
         raise SystemExit("Missing GEMINI_API_KEY or TAVILY_API_KEY Actions secret.")
     day = dt.date.fromisoformat(args.date)
     existing_path = os.path.join("days" if args.task == "morning" else "cad", args.date + ".json")
-    if os.path.exists(existing_path):
-        raise SystemExit(f"Existing edition found at {existing_path}; refusing to overwrite it.")
+    if os.path.exists(existing_path) and not args.replace_existing:
+        raise SystemExit(f"Existing edition found at {existing_path}; refusing to overwrite it. Use --replace-existing only for an intentional manual regeneration.")
     if args.task == "evening":
         queries = [
             f"Andhra Pradesh government policy scheme news {day.isoformat()}",
