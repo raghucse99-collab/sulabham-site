@@ -1578,7 +1578,7 @@ async function runFridayChainAll(){
 }
 function runMondayOppositeTwoWeek(){
  const rows=rowsFor();
- const valid=v=>/^\\d{2}$/.test(String(v??'').trim());
+ const valid=v=>/^\d{2}$/.test(String(v??'').trim());
  const reverse=v=>String(v).trim().split('').reverse().join('');
  const matches=[];
  for(let i=0;i<rows.length-1;i++){
