@@ -35,13 +35,15 @@ Deno.serve(async (req) => {
       .createSignedUrl(asset.object_path, SIGNED_URL_SECONDS, { download: asset.file_name });
     if (signError || !signed?.signedUrl) throw signError || new Error("signed_url_unavailable");
 
-    await db.from("audit_logs").insert({
+    const { error: auditError } = await db.from("audit_logs").insert({
       actor_user_id: user.id,
       action: "course_file_signed",
       target_type: "product_asset",
       target_id: asset.id,
       details: { product_id: asset.product_id, expires_in_seconds: SIGNED_URL_SECONDS },
     });
+    // Do not release the bearer URL if the access event could not be audited.
+    if (auditError) throw auditError;
 
     return json(200, { signed_url: signed.signedUrl, expires_in_seconds: SIGNED_URL_SECONDS, title: asset.title });
   } catch (error) {
