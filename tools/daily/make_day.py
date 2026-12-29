@@ -135,6 +135,12 @@ def validate_quiz(D):
     Q = D.get('quiz')
     assert Q and len(Q) == 10, 'quiz: exactly 10 questions required'
     ids = {it['id'] for it in D['items']}
+    # APPSC-level minimum: most questions must test multi-statement reasoning,
+    # not isolated names, dates, places or amounts.
+    statement_count = sum(1 for q in Q if isinstance(q.get('st'), list) and len(q['st']) >= 3)
+    assert statement_count >= 7, f'quiz: only {statement_count}/10 questions have 3+ statements; require at least 7 for APPSC Group 2/1 depth'
+    assert len({q.get('topic') for q in Q}) >= 6, 'quiz: questions must cover at least 6 distinct news topics'
+    ids = {it['id'] for it in D['items']}
     for i, q in enumerate(Q):
         w = f'quiz Q{i+1}'
         for k in ('q', 'why'): assert q.get(k, {}).get('en') and q[k].get('te'), f'{w}: {k} needs en+te'
