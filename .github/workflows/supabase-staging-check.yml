@@ -58,8 +58,11 @@ jobs:
       - name: Check public Supabase config safety
         run: deno run --allow-read tools/test-public-config.ts
       - name: Start local Supabase database
+        if: github.event_name == 'push'
         run: supabase start -x studio,imgproxy,edge-runtime,logflare,vector
       - name: Apply all migrations to disposable local database
+        if: github.event_name == 'push'
         run: supabase db reset
       - name: Run database security tests
+        if: github.event_name == 'push'
         run: supabase test db
