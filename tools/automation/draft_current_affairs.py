@@ -11,7 +11,10 @@ from zoneinfo import ZoneInfo
 
 API_TAVILY = "https://api.tavily.com/search"
 API_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-API_GEMINI_FALLBACK = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
+API_GEMINI_FALLBACKS = [
+    "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent",
+    "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent",
+]
 
 
 def post_json(url, payload, headers):
@@ -36,8 +39,8 @@ def post_json(url, payload, headers):
             last_error = RuntimeError(f"Temporary API network failure: {exc}")
             if attempt == max_attempts:
                 raise last_error from exc
-        # Bounded exponential backoff: 5s, 10s, 20s.
-        delay = 5 * (2 ** (attempt - 1))
+        # Longer bounded backoff for provider capacity spikes: 15s, 30s, 60s.
+        delay = 15 * (2 ** (attempt - 1))
         print(f"Temporary API failure; retrying in {delay}s (attempt {attempt + 1}/{max_attempts}).")
         import time
         time.sleep(delay)
@@ -75,14 +78,22 @@ def gemini_json(prompt, sources, key):
                     json.dumps(sources, ensure_ascii=False)}]}],
         "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 24000}
     }
-    try:
-        result = post_json(API_GEMINI, payload, {"x-goog-api-key": key})
-    except RuntimeError as exc:
-        # Switch models only after the primary model exhausts its bounded 503 retries.
-        if "503" not in str(exc) and "UNAVAILABLE" not in str(exc):
-            raise
-        print("Primary Gemini model remains unavailable; trying Gemini 3.8 Flash.")
-        result = post_json(API_GEMINI_FALLBACK, payload, {"x-goog-api-key": key})
+    result = None
+    model_urls = [API_GEMINI, *API_GEMINI_FALLBACKS]
+    for model_index, model_url in enumerate(model_urls):
+        try:
+            result = post_json(model_url, payload, {"x-goog-api-key": key})
+            if model_index:
+                print(f"Gemini fallback model {model_index} succeeded.")
+            break
+        except RuntimeError as exc:
+            message = str(exc)
+            capacity_error = any(token in message for token in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED"))
+            if not capacity_error or model_index == len(model_urls) - 1:
+                raise
+            print(f"Gemini model {model_index} unavailable after retries; trying next configured model.")
+    if result is None:
+        raise RuntimeError("All configured Gemini models were unavailable.")
     candidates = result.get("candidates", [])
     if not candidates:
         raise RuntimeError("Gemini returned no candidate text; check quota and safety feedback.")
