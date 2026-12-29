@@ -37,6 +37,25 @@ insert into public.user_roles(user_id, role)
 values ('YOUR_VERIFIED_AUTH_USER_UUID', 'admin');
 ```
 
+## Private course PDF delivery
+- Migration `202612290001_private_course_assets.sql` creates a private Storage bucket named `course-files` (PDF-only, 50 MB per object) and a server-only `product_assets` catalogue. Do not make this bucket public and do not add browser read policies to `storage.objects` or `product_assets`.
+- Upload course PDFs into Storage using the Dashboard or an authenticated server-side process. Use stable bucket-relative paths such as `appsc-group2/lesson-01.pdf`; never put public URLs in the catalogue.
+- For each uploaded PDF, insert one `public.product_assets` row from the trusted SQL Editor with its product UUID, display title, exact object path, file name and sort order. Do not add customer-specific paths or expose object paths to the browser.
+- `get-my-library` returns only assets attached to a student's currently active, in-date entitlements. `create-course-download` independently checks the signed-in user and the asset's product entitlement before issuing a signed URL valid for 5 minutes.
+- The Edge Functions use the service-role key only inside Supabase Functions. The browser receives only the short-lived signed URL after the entitlement check. Never put the service-role key in GitHub, `supabase-public-config.js`, or browser code.
+- A signed URL is a bearer link until it expires; it can be forwarded during that window. The 5-minute expiry reduces exposure but cannot prevent a student from saving or sharing a file after downloading. For stronger revocation/streaming controls, use an authenticated proxy rather than signed URLs.
+- To revoke a file, set its `product_assets.active` to false and remove/move the underlying object using the Storage API. Existing signed URLs may remain usable until their expiry; do not promise instant revocation.
+
+Example catalogue registration (run only in the staging SQL Editor after uploading the file and confirming the product UUID):
+```sql
+insert into public.product_assets
+  (product_id, title, description, object_path, file_name, sort_order)
+values
+  ('YOUR_PRODUCT_UUID', 'Course PDF — Chapter 1',
+   'Chapter 1 study material', 'appsc-group2/chapter-01.pdf',
+   'chapter-01.pdf', 10);
+```
+
 ## Current limitations / disabled behaviour
 - The seeded product catalogue is a staging snapshot and all products start inactive. Review product names, inclusions and prices before activation.
 - No payment provider adapter exists yet. Checkout returns HTTP 503 and the webhook rejects all events. This is intentional.
@@ -45,7 +64,7 @@ values ('YOUR_VERIFIED_AUTH_USER_UUID', 'admin');
 - Current browser website still uses its existing UPI/device-specific unlock process. No legacy unlock has been modified or migrated.
 
 ## Security test plan
-- Student A cannot read Student B profile/order/payment/entitlement.
+- Student A cannot read Student B profile/order/payment/entitlement or obtain a signed URL for Student B's product assets.
 - Anonymous user sees only active products and active prices.
 - Browser cannot insert/update orders, payments, events, entitlements, roles, codes, attempts or audit logs.
 - Non-admin cannot create batches.
@@ -57,7 +76,7 @@ values ('YOUR_VERIFIED_AUTH_USER_UUID', 'admin');
 - Webhook returns 503 and never grants entitlement while provider is unconfigured.
 - Payment grant RPC rejects non-service-role caller, wrong amount, wrong currency, wrong gateway, failed/cancelled order and duplicate event.
 - Duplicate payment event is idempotent; entitlement is created only after trusted server-side provider signature verification.
-- Admin grant, code creation, redemption and payment capture are audited.
+- Admin grant, code creation, redemption, payment capture and signed course-file URL issuance are audited.
 
 ## Student OTP staging checklist
 - Add the staging Supabase URL and publishable/anon key to `supabase-public-config.js` only after the staging project is created.
@@ -73,5 +92,5 @@ values ('YOUR_VERIFIED_AUTH_USER_UUID', 'admin');
 - Verify raw webhook body/signature and provider event ID, order ID, captured state, amount and INR currency.
 - Implement server-side order creation with amount looked up from active database price, not client input.
 - Complete staging verification of the implemented email/phone identity-linking flow, including same-UUID sign-in tests and duplicate-identity conflict handling.
-- Add secure student account/library UI and authenticated private file delivery. The current account page is a first-pass shell; it does not yet deliver private PDFs or migrate legacy device unlocks.
+- Test private PDF upload, entitlement checks, cross-student denial, signed URL expiry and the new account-page download flow in staging. The account page does not migrate legacy device unlocks.
 - Run local Supabase migrations and Edge Function tests, then staging tests. No production deployment before sign-off.
