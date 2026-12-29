@@ -3,7 +3,8 @@ name: Sulabham current-affairs draft research
 on:
   schedule:
     - cron: "15 2 * * *"   # 07:45 Asia/Kolkata
-    - cron: "20 13 * * *"  # 18:50 Asia/Kolkata
+    - cron: "20 13 * * *"  # 18:50 Asia/Kolkata primary evening run
+    - cron: "50 13 * * *"  # 19:20 Asia/Kolkata evening fallback
   workflow_dispatch:
     inputs:
       task:
@@ -58,12 +59,31 @@ jobs:
           echo "task=$TASK" >> "$GITHUB_OUTPUT"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
 
+      - name: Prevent duplicate evening review PR
+        id: dedupe
+        if: steps.vars.outputs.task == 'evening'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EDITION_DATE: ${{ steps.vars.outputs.date }}
+        shell: bash
+        run: |
+          TITLE="Review Daily Current Affairs: $EDITION_DATE"
+          COUNT="$(gh pr list --state open --base main --json title --jq "[.[] | select(.title == \"$TITLE\")] | length")"
+          if [[ "$COUNT" -gt 0 ]]; then
+            echo "An evening review PR already exists for $EDITION_DATE; skipping duplicate fallback run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Python
+        if: steps.dedupe.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Research and draft bilingual JSON
+        if: steps.dedupe.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
@@ -74,26 +94,28 @@ jobs:
             --out "/tmp/sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}.json"
 
       - name: Install rendering dependencies
+        if: steps.dedupe.outputs.skip != 'true'
         run: |
           python -m pip install --upgrade pip
           python -m pip install playwright Pillow
           python -m playwright install --with-deps chromium
 
       - name: Validate and render morning edition
-        if: steps.vars.outputs.task == 'morning'
+        if: steps.vars.outputs.task == 'morning' && steps.dedupe.outputs.skip != 'true'
         run: |
           mkdir -p days
           cp "/tmp/sulabham-morning-${{ steps.vars.outputs.date }}.json" "days/${{ steps.vars.outputs.date }}.json"
           python tools/daily/make_day.py "days/${{ steps.vars.outputs.date }}.json"
 
       - name: Validate and render evening edition
-        if: steps.vars.outputs.task == 'evening'
+        if: steps.vars.outputs.task == 'evening' && steps.dedupe.outputs.skip != 'true'
         run: |
           mkdir -p cad
           cp "/tmp/sulabham-evening-${{ steps.vars.outputs.date }}.json" "cad/${{ steps.vars.outputs.date }}.json"
           python tools/cad/make_cad.py "cad/${{ steps.vars.outputs.date }}.json"
 
       - name: Open a review pull request (never publish directly)
+        if: steps.dedupe.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TASK: ${{ steps.vars.outputs.task }}
@@ -119,6 +141,7 @@ jobs:
           gh pr create --base main --head "$BRANCH" --title "$TITLE" --body "Automated bilingual draft for owner review. Existing validators and poster rendering passed. Please inspect facts, source URLs, Telugu translation, questions and cards. This PR does not publish until manually merged."
 
       - name: Upload validated draft and preview cards
+        if: steps.dedupe.outputs.skip != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: sulabham-${{ steps.vars.outputs.task }}-${{ steps.vars.outputs.date }}-${{ github.run_id }}-${{ github.run_attempt }}
