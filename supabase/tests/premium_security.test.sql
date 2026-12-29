@@ -1,5 +1,5 @@
 begin;
-select plan(29);
+select plan(35);
 
 -- Seed two synthetic auth identities and one product/asset to exercise RLS.
 insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
@@ -59,6 +59,13 @@ select ok((select relrowsecurity from pg_class where oid='public.orders'::regcla
 select ok((select relrowsecurity from pg_class where oid='public.payments'::regclass), 'payments has RLS');
 select ok((select relrowsecurity from pg_class where oid='public.entitlements'::regclass), 'entitlements has RLS');
 select ok((select relrowsecurity from pg_class where oid='public.access_codes'::regclass), 'access_codes has RLS');
+
+select ok((select relrowsecurity from pg_class where oid='public.user_roles'::regclass), 'user_roles has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.product_prices'::regclass), 'product_prices has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.payment_events'::regclass), 'payment_events has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.access_code_batches'::regclass), 'access_code_batches has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.code_redemption_attempts'::regclass), 'code_redemption_attempts has RLS');
+select ok((select relrowsecurity from pg_class where oid='public.audit_logs'::regclass), 'audit_logs has RLS');
 select ok(not has_function_privilege('anon','public.grant_entitlement_from_verified_payment(uuid,text,text,text,integer,text,text)','EXECUTE'), 'anon cannot grant payment entitlement');
 select ok(not has_function_privilege('authenticated','public.grant_entitlement_from_verified_payment(uuid,text,text,text,integer,text,text)','EXECUTE'), 'authenticated cannot grant payment entitlement');
 select ok(has_function_privilege('service_role','public.grant_entitlement_from_verified_payment(uuid,text,text,text,integer,text,text)','EXECUTE'), 'service role can call verified-payment RPC');
