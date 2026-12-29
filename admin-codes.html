@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Restricted Sulabham administrator access-code issuance.">
+<title>Admin Code Issuance · Sulabham</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f7f9;--card:#fff;--ink:#17324a;--muted:#5c7182;--line:#d8e1e8;--accent:#e3aa12;--bad:#a52b2b;--good:#18734f}
+@media(prefers-color-scheme:dark){:root{--bg:#101a22;--card:#182630;--ink:#e8f0f5;--muted:#a6b8c5;--line:#314653;--accent:#f2c34b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}.wrap{max-width:720px;margin:32px auto;padding:0 16px}header{margin-bottom:20px}h1{margin:4px 0;font-size:1.8rem}p{color:var(--muted)}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0}label{display:block;font-weight:650;margin:13px 0 5px}input,select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}button{border:0;border-radius:8px;padding:11px 15px;font:inherit;font-weight:700;cursor:pointer;background:var(--accent);color:#211900;margin-top:12px}button.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}button:disabled{opacity:.5;cursor:not-allowed}.row{display:flex;gap:9px;flex-wrap:wrap}.row>*{flex:1}.status{padding:10px;border-radius:8px;background:var(--bg);margin-top:12px;white-space:pre-wrap}.error{color:var(--bad)}.success{color:var(--good)}[hidden]{display:none!important}.warning{border-left:4px solid var(--accent);padding:10px 12px;background:var(--bg)}#codes{font:13px/1.7 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:320px;overflow:auto;background:var(--bg);padding:12px;border-radius:8px}small{color:var(--muted)}
+</style>
+</head>
+<body><main class="wrap">
+<header><small>SULABHAM · RESTRICTED ADMIN TOOL</small><h1>Access-code issuance</h1><p>Sign in with an administrator account to create a single-use code batch.</p></header>
+<section class="card" id="loginCard">
+<div class="row"><button type="button" id="emailMode" class="secondary" aria-pressed="true">Email OTP</button><button type="button" id="phoneMode" class="secondary" aria-pressed="false">Mobile OTP</button></div>
+<form id="sendForm"><label for="identity" id="identityLabel">Administrator email</label><input id="identity" type="email" autocomplete="email" required maxlength="254" placeholder="admin@example.com"><button id="sendBtn">Send OTP</button></form>
+<form id="verifyForm" hidden><label for="token">6-digit OTP</label><input id="token" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required><button id="verifyBtn">Verify and continue</button></form>
+<div class="status" id="loginStatus" role="status" aria-live="polite">Admin access is checked again by the server for every batch request.</div>
+</section>
+<section class="card" id="adminCard" hidden>
+<div class="row" style="align-items:center"><div><b>Administrator session</b><div id="adminIdentity"><small>Authenticated</small></div></div><button class="secondary" id="signOut" type="button">Sign out</button></div>
+<div class="warning"><b>One-time display:</b> Raw codes are shown only in this browser response. They are not stored in the database. Save the export securely before leaving this page; they cannot be retrieved later.</div>
+<form id="batchForm">
+<label for="batchName">Batch name</label><input id="batchName" required minlength="2" maxlength="120" placeholder="e.g. Group 2 April 2027">
+<label for="productId">Product UUID</label><input id="productId" required maxlength="36" placeholder="Paste the active product UUID">
+<div class="row"><div><label for="quantity">Number of codes (1–500)</label><input id="quantity" type="number" min="1" max="500" step="1" value="10" required></div><div><label for="expiry">Expiry (optional)</label><input id="expiry" type="datetime-local"></div></div>
+<button id="createBtn">Create code batch</button>
+</form>
+<div class="status" id="batchStatus" role="status" aria-live="polite">Only active products can receive codes.</div>
+<section id="result" hidden><h2>Generated codes</h2><p id="resultMeta"></p><pre id="codes"></pre><div class="row"><button type="button" id="copyBtn">Copy codes</button><button type="button" class="secondary" id="csvBtn">Download CSV</button></div><p><small>Keep this file private. Do not send the code list in a public group or commit it to GitHub.</small></p></section>
+</section>
+</main>
+<script type="module">
+import {createClient} from "https://esm.sh/@supabase/supabase-js@2";
+import {SUPABASE_URL,SUPABASE_ANON_KEY} from "./supabase-public-config.js";
+const $=id=>document.getElementById(id);
+const configured=SUPABASE_URL.startsWith("https://")&&!SUPABASE_URL.includes("YOUR_")&&SUPABASE_ANON_KEY.length>20&&!SUPABASE_ANON_KEY.includes("YOUR_");
+const sb=configured?createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
+let method="email",pending="",issuedCodes=[],batchId="";
+function status(id,msg,kind=""){$(id).textContent=msg;$(id).className="status "+kind}
+function mode(next){method=next;$("emailMode").setAttribute("aria-pressed",String(next==="email"));$("phoneMode").setAttribute("aria-pressed",String(next==="phone"));$("identityLabel").textContent=next==="email"?"Administrator email":"Administrator mobile number";$("identity").type=next==="email"?"email":"tel";$("identity").autocomplete=next==="email"?"email":"tel";$("identity").placeholder=next==="email"?"admin@example.com":"+91XXXXXXXXXX";$("identity").value=""}
+$("emailMode").onclick=()=>mode("email");$("phoneMode").onclick=()=>mode("phone");
+$("sendForm").onsubmit=async e=>{e.preventDefault();if(!sb){status("loginStatus","Supabase staging configuration is not set.","error");return}let value=$("identity").value.trim();if(method==="phone"){value=value.replace(/[\s()-]/g,"");if(!/^\+[1-9][0-9]{7,14}$/.test(value)){status("loginStatus","Enter a valid international mobile number.","error");return}}$("sendBtn").disabled=true;try{const payload=method==="email"?{email:value,options:{shouldCreateUser:false}}:{phone:value,options:{shouldCreateUser:false}};const {error}=await sb.auth.signInWithOtp(payload);if(error)throw error;pending=value;$("sendForm").hidden=true;$("verifyForm").hidden=false;status("loginStatus","OTP sent. Check your registered contact.","success")}catch(err){status("loginStatus",err.message||"Could not send OTP.","error")}finally{$("sendBtn").disabled=false}};
+$("verifyForm").onsubmit=async e=>{e.preventDefault();const token=$("token").value.trim();if(!/^[0-9]{6}$/.test(token)){status("loginStatus","Enter the 6-digit OTP.","error");return}$("verifyBtn").disabled=true;try{const payload=method==="email"?{email:pending,token,type:"email"}:{phone:pending,token,type:"sms"};const {data,error}=await sb.auth.verifyOtp(payload);if(error)throw error;$("loginCard").hidden=true;$("adminCard").hidden=false;$("adminIdentity").textContent=data.user.email||data.user.phone||"Authenticated administrator"}catch(err){status("loginStatus",err.message||"OTP verification failed.","error")}finally{$("verifyBtn").disabled=false}};
+$("batchForm").onsubmit=async e=>{e.preventDefault();if(!sb)return;const product=$("productId").value.trim(),uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;if(!uuid.test(product)){status("batchStatus","Enter a valid product UUID.","error");return}const quantity=Number($("quantity").value);if(!Number.isInteger(quantity)||quantity<1||quantity>500){status("batchStatus","Quantity must be between 1 and 500.","error");return}let expires_at=null;if($("expiry").value){const d=new Date($("expiry").value);if(!Number.isFinite(d.getTime())||d.getTime()<=Date.now()){status("batchStatus","Expiry must be a future date and time.","error");return}expires_at=d.toISOString()}$("createBtn").disabled=true;status("batchStatus","Checking admin permission and creating batch…");$("result").hidden=true;issuedCodes=[];batchId="";try{const {data,error}=await sb.functions.invoke("admin-create-code-batch",{body:{name:$("batchName").value.trim(),product_id:product,quantity,expires_at}});if(error)throw error;if(!data||!Array.isArray(data.codes)||data.codes.length!==quantity||typeof data.batch_id!=="string")throw new Error("Unexpected server response; do not retry until checking whether the batch was created.");issuedCodes=data.codes;batchId=data.batch_id;$("resultMeta").textContent="Batch "+batchId+" · "+issuedCodes.length+" codes";$("codes").textContent=issuedCodes.join("\n");$("result").hidden=false;status("batchStatus","Batch created. Save the codes now; this is the only display.","success")}catch(err){status("batchStatus",err.message||"Batch creation failed. Verify batch status before retrying.","error")}finally{$("createBtn").disabled=false}};
+$("copyBtn").onclick=async()=>{if(!issuedCodes.length)return;try{await navigator.clipboard.writeText(issuedCodes.join("\n"));status("batchStatus","Codes copied. Store them securely.","success")}catch{status("batchStatus","Clipboard access was blocked. Use Download CSV instead.","error")}};
+$("csvBtn").onclick=()=>{if(!issuedCodes.length)return;const rows=["code",...issuedCodes].map(v=>'"'+v.replace(/"/g,'""')+'"').join("\r\n");const url=URL.createObjectURL(new Blob([rows],{type:"text/csv;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="sulabham-access-codes-"+batchId+".csv";a.click();URL.revokeObjectURL(url)};
+$("signOut").onclick=async()=>{await sb.auth.signOut();issuedCodes=[];batchId="";$("codes").textContent="";$("result").hidden=true;$("adminCard").hidden=true;$("loginCard").hidden=false;$("sendForm").hidden=false;$("verifyForm").hidden=true;status("loginStatus","Signed out.")};
+if(!configured)status("loginStatus","Setup required: staging Supabase URL and publishable key are not configured.","error");
+</script></body></html>
