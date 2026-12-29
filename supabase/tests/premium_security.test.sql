@@ -13,7 +13,9 @@ values ('20000000-0000-4000-8000-000000000001','RLS-TEST','rls-test-course','RLS
 on conflict (id) do nothing;
 
 insert into public.entitlements (user_id,product_id,status,starts_at)
-values ('10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001','active',now())
+values
+ ('10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001','active',now()),
+ ('10000000-0000-4000-8000-000000000002','20000000-0000-4000-8000-000000000001','active',now())
 on conflict do nothing;
 
 insert into public.product_assets (id,product_id,title,object_path,file_name)
