@@ -1,0 +1,1173 @@
+{
+  "date": "2026-12-29",
+  "day": {
+    "en": "Tuesday, December 29, 2026",
+    "te": "మంగళవారం, 29 12 2026"
+  },
+  "words": [
+    {
+      "w": "Assent",
+      "en": "Official agreement or approval given by an authority.",
+      "te": "అధికారికంగా ఇవ్వబడిన ఆమోదం లేదా అంగీకారం.",
+      "ex": "President Droupadi Murmu gave assent to the Delhi Laws Amendment Act.",
+      "topic": "item1"
+    },
+    {
+      "w": "Drought",
+      "en": "A prolonged period of abnormally low rainfall leading to water shortage.",
+      "te": "నీటి కొరతకు దారితీసే విధంగా అసాధారణంగా తక్కువ వర్షపాతం కురిసే దీర్ఘకాలిక కాలం.",
+      "ex": "MoRD approved additional employment days in drought-affected states.",
+      "topic": "item2"
+    },
+    {
+      "w": "Wetland",
+      "en": "Land consisting of marshes or swamps; saturated land.",
+      "te": "చిత్తడి నేలలు లేదా బురద భూములతో కూడిన ప్రాంతం.",
+      "ex": "India's total number of Ramsar sites reached 103.",
+      "topic": "item3"
+    },
+    {
+      "w": "Subsidy",
+      "en": "A sum of money granted by the government to assist an industry or business.",
+      "te": "ఒక పరిశ్రమకు లేదా వ్యాపారానికి సహాయం చేయడానికి ప్రభుత్వం అందించే ఆర్థిక సహాయం.",
+      "ex": "The MSME policy pays a 25% fixed capital investment as subsidy.",
+      "topic": "item4"
+    },
+    {
+      "w": "Milestone",
+      "en": "An action or event marking a significant change or stage in development.",
+      "te": "అభివృద్ధిలో ఒక ముఖ్యమైన మార్గాన్ని లేదా దశను సూచించే సంఘటన.",
+      "ex": "India is working toward the USD 1 trillion export milestone.",
+      "topic": "item5"
+    }
+  ],
+  "items": [
+    {
+      "id": "item1",
+      "kind": "article",
+      "color": "#1E3A8A",
+      "icon": "shield",
+      "mcq": {
+        "q": {
+          "en": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Act, 2026 extends protection to unauthorised structures till which year?",
+          "te": "నేషనల్ కేపిటల్ టెర్రిటరీ ఆఫ్ డెల్లీ లాస్ (స్పెషల్ ప్రొవిజన్స్) సెకండ్ (అమెండ్‌మెంట్) చట్టం, 2026 అనధికార కట్టడాలకు ఏ సంవత్సరం వరకు రక్షణ కల్పిస్తుంది?"
+        },
+        "st": [
+          {
+            "en": "Protected until 31 December 2030.",
+            "te": "31 డిసెంబర్ 2030 వరకు రక్షించబడ్డాయి."
+          },
+          {
+            "en": "Introduced by the Ministry of Housing and Urban Affairs.",
+            "te": "గృహ మరియు పట్టణ వ్యవహారాల మంత్రిత్వ శాఖ ద్వారా ప్రవేశపెట్టబడింది."
+          }
+        ],
+        "o": [
+          {
+            "en": "31 December 2028",
+            "te": "31 డిసెంబర్ 2028"
+          },
+          {
+            "en": "31 December 2030",
+            "te": "31 డిసెంబర్ 2030"
+          },
+          {
+            "en": "31 December 2032",
+            "te": "31 డిసెంబర్ 2032"
+          },
+          {
+            "en": "31 December 2035",
+            "te": "31 డిసెంబర్ 2035"
+          }
+        ],
+        "a": 1,
+        "why": {
+          "en": "President Droupadi Murmu gave assent to the Act extending protection to specified unauthorised structures in Delhi till 31 December 2030.",
+          "te": "ఢిల్లీలోని నిర్దిష్ట అనధికార కట్టడాలకు 31 డిసెంబర్ 2030 వరకు రక్షణ కల్పిస్తూ రాష్ట్రపతి ద్రౌపది ముర్మూ ఈ చట్టానికి ఆమోదం తెలిపారు."
+        }
+      },
+      "tag": {
+        "en": "Polity & Governance",
+        "te": "పాలిటీ & గవర్నెన్స్"
+      },
+      "title": {
+        "en": "President Assents to Delhi Laws Amendment Act 2026",
+        "te": "ఢిల్లీ చట్టాల సవరణ చట్టం 2026కు రాష్ట్రపతి ఆమోదం"
+      },
+      "line": {
+        "en": "Extends protection to unauthorised structures in Delhi till December 2030.",
+        "te": "ఢిల్లీలోని అనధికార కట్టడాలకు డిసెంబర్ 2030 వరకు రక్షణ పొడిగించబడింది."
+      },
+      "easy": [
+        {
+          "en": "President Droupadi Murmu gave assent to the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Act, 2026.",
+          "te": "నేషనల్ కేపిటల్ టెర్రిటరీ ఆఫ్ డెల్లీ లాస్ (స్పెషల్ ప్రొవిజన్స్) సెకండ్ (అమెండ్‌మెంట్) చట్టం, 2026కు రాష్ట్రపతి ద్రౌపది ముర్మూ ఆమోదం తెలిపారు."
+        },
+        {
+          "en": "The legislation extends protection to specified categories of unauthorised structures and encroachments in NCT from punitive action till December 31, 2030.",
+          "te": "ఈ చట్టం NCTలోని నిర్దిష్ట వర్గాల అనధికార కట్టడాలు మరియు ఆక్రమణలపై చర్యల నుండి డిసెంబర్ 31, 2030 వరకు రక్షణను పొడిగిస్తుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Legislation",
+            "te": "చట్టం"
+          },
+          {
+            "en": "NCT of Delhi Laws Amendment Act, 2026",
+            "te": "ఢిల్లీ చట్టాల సవరణ చట్టం, 2026"
+          }
+        ],
+        [
+          {
+            "en": "Extended Deadline",
+            "te": "పొడిగించిన గడువు"
+          },
+          {
+            "en": "31 December 2030",
+            "te": "31 డిసెంబర్ 2030"
+          }
+        ],
+        [
+          {
+            "en": "Presented By",
+            "te": "ప్రవేశపెట్టిన వారు"
+          },
+          {
+            "en": "Manohar Lal Khattar (MoH&UA)",
+            "te": "మనోహర్ లాల్ ఖట్టర్"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "AffairsCloud Current Affairs",
+          "u": "https://affairscloud.com/current-affairs-29-december-2026"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Legislative Approval Flow",
+            "te": "శాసనసభ ఆమోద ప్రక్రియ"
+          },
+          "items": [
+            {
+              "i": "🏛️",
+              "t": {
+                "en": "Rajya Sabha Introduction",
+                "te": "రాజ్యసభలో ప్రవేశపెట్టడం"
+              }
+            },
+            {
+              "i": "📜",
+              "t": {
+                "en": "Passed by Parliament",
+                "te": "పార్లమెంటు ఆమోదం"
+              }
+            },
+            {
+              "i": "✍️",
+              "t": {
+                "en": "Presidential Assent",
+                "te": "రాష్ట్రపతి ఆమోదం"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Do not confuse the original expiry date of 2014 with the newly extended deadline of 2030.",
+        "te": "అసలు గడువు ముగింపు తేదీ 2014ను కొత్తగా పొడిగించిన 2030 గడువుతో గందరగోళానికి గురికావద్దు."
+      },
+      "tip": {
+        "en": "Note the Ministry piloting urban special provisions legislations.",
+        "te": "పట్టణ ప్రత్యేక నిబంధనల చట్టాలను ప్రవేశపెడుతున్న మంత్రిత్వ శాఖను గమనించండి."
+      },
+      "mains": {
+        "en": "Examine the urban governance challenges and the rationale behind extending protection to unauthorised structures in metropolitan regions.",
+        "te": "మహానగర ప్రాంతాలలో అనధికార కట్టడాలకు రక్షణ కల్పించడం వెనుక ఉన్న పట్టణ పాలనా సవాళ్లు మరియు హేతువును పరిశీలించండి."
+      },
+      "src": {
+        "en": "AffairsCloud Current Affairs 29 December 2026",
+        "te": "అఫైర్స్ క్లౌడ్ కరెంట్ అఫైర్స్ 29 డిసెంబర్ 2026"
+      }
+    },
+    {
+      "id": "item2",
+      "kind": "article",
+      "color": "#047857",
+      "icon": "leaf",
+      "mcq": {
+        "q": {
+          "en": "Under the MoRD approval for drought-affected areas in FY27, how many total days of guaranteed wage employment are provided under VB-G RAM G?",
+          "te": "FY27లో కరువు పీడిత ప్రాంతాల కోసం MoRD ఆమోదం ప్రకారం, VB-G RAM G కింద మొత్తం ఎన్ని రోజుల హామీతో కూడిన వేతన ఉపాధి అందించబడుతుంది?"
+        },
+        "st": [
+          {
+            "en": "Additional 50 days approved for notified drought-affected states.",
+            "te": "నోటిఫై చేయబడిన కరువు పీడిత రాష్ట్రాల కోసం అదనంగా 50 రోజులు ఆమోదించబడ్డాయి."
+          },
+          {
+            "en": "Replaced MGNREGA in July 2026.",
+            "te": "జూలై 2026లో ఉపాధి హామీ పథకం స్థానంలో ఇది వచ్చింది."
+          }
+        ],
+        "o": [
+          {
+            "en": "125 days",
+            "te": "125 రోజులు"
+          },
+          {
+            "en": "150 days",
+            "te": "150 రోజులు"
+          },
+          {
+            "en": "175 days",
+            "te": "175 రోజులు"
+          },
+          {
+            "en": "200 days",
+            "te": "200 రోజులు"
+          }
+        ],
+        "a": 2,
+        "why": {
+          "en": "The MoRD approved an additional 50 days, raising the annual employment guarantee from 125 days to 175 days in eligible drought-affected areas.",
+          "te": "అర్హత గల కరువు పీడిత ప్రాంతాలలో MoRD అదనంగా 50 రోజులను ఆమోదించడంతో వార్షిక ఉపాధి హామీ 125 రోజుల నుండి 175 రోజులకు పెరిగింది."
+        }
+      },
+      "tag": {
+        "en": "Rural Development",
+        "te": "గ్రామీణాభివృద్ధి"
+      },
+      "title": {
+        "en": "MoRD Approves 50 Additional Days under VB-G RAM G",
+        "te": "VB-G RAM G కింద అదనంగా 50 రోజులను ఆమోదించిన MoRD"
+      },
+      "line": {
+        "en": "Extended employment guarantee in five drought-affected states for FY27.",
+        "te": "FY27 కోసం ఐదు కరువు పీడిత రాష్ట్రాలలో ఉపాధి హామీ పొడిగించబడింది."
+      },
+      "easy": [
+        {
+          "en": "The Ministry of Rural Development approved an additional 50 days of guaranteed wage employment under VB-G RAM G.",
+          "te": "గ్రామీణాభివృద్ధి మంత్రిత్వ శాఖ VB-G RAM G కింద అదనంగా 50 రోజుల హామీతో కూడిన వేతన ఉపాధిని ఆమోదించింది."
+        },
+        {
+          "en": "States benefiting include Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra.",
+          "te": "ప్రయోజనం పొందుతున్న రాష్ట్రాలలో కర్ణాటక, ఆంధ్రప్రదేశ్, రాజస్థాన్, తెలంగాణ మరియు మహారాష్ట్ర ఉన్నాయి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Scheme",
+            "te": "పథకం"
+          },
+          {
+            "en": "Viksit Bharat–G RAM G",
+            "te": "వికసిత్ భారత్-జి రామ్ జి"
+          }
+        ],
+        [
+          {
+            "en": "Total Days in Drought Areas",
+            "te": "కరువు ప్రాంతాలలో మొత్తం రోజులు"
+          },
+          {
+            "en": "175 Days",
+            "te": "175 రోజులు"
+          }
+        ],
+        [
+          {
+            "en": "Standard Days",
+            "te": "సాధారణ రోజులు"
+          },
+          {
+            "en": "125 Days",
+            "te": "125 రోజులు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "AffairsCloud Current Affairs",
+          "u": "https://affairscloud.com/current-affairs-29-december-2026"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Employment Guarantee Extension",
+            "te": "ఉపాధి హామీ పొడిగింపు ప్రక్రియ"
+          },
+          "items": [
+            {
+              "i": "📊",
+              "t": {
+                "en": "Standard 125 Days",
+                "te": "ప్రామాణిక 125 రోజులు"
+              }
+            },
+            {
+              "i": "➕",
+              "t": {
+                "en": "50 Drought Days Added",
+                "te": "అదనంగా 50 కరువు రోజులు"
+              }
+            },
+            {
+              "i": "🎯",
+              "t": {
+                "en": "Total 175 Days for FY27",
+                "te": "FY27 కోసం మొత్తం 175 రోజులు"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Remember that the additional days apply specifically to notified drought-affected areas, not universally across all districts.",
+        "te": "అదనపు రోజులు అన్ని జిల్లాలకు కాకుండా నోటిఫై చేయబడిన కరువు ప్రాంతాలకు మాత్రమే వర్తిస్తాయని గుర్తుంచుకోండి."
+      },
+      "tip": {
+        "en": "Note the funding pattern and implementation framework of the Viksit Bharat–G RAM G Act.",
+        "te": "వికసిత్ భారత్-జి రామ్ జి చట్టం యొక్క నిధుల నమూనా మరియు అమలు విధానాన్ని గమనించండి."
+      },
+      "mains": {
+        "en": "Analyze the significance of enhanced rural employment guarantees in mitigating agrarian distress and building resilient infrastructure.",
+        "te": "వ్యవసాయ సంక్షోభాన్ని తగ్గించడంలో మరియు మన్నికైన మౌలిక సదుపాయాలను నిర్మించడంలో మెరుగైన గ్రామీణ ఉపాధి హామీల ప్రాముఖ్యతను విశ్లేషించండి."
+      },
+      "src": {
+        "en": "AffairsCloud Current Affairs 29 December 2026",
+        "te": "అఫైర్స్ క్లౌడ్ కరెంట్ అఫైర్స్ 29 డిసెంబర్ 2026"
+      }
+    },
+    {
+      "id": "item3",
+      "kind": "article",
+      "color": "#B91C1C",
+      "icon": "shield",
+      "mcq": {
+        "q": {
+          "en": "According to the Mann Ki Baat address on 27 December 2026, what is India's total number of Ramsar sites?",
+          "te": "27 డిసెంబర్ 2026 నాటి మన్ కీ బాత్ ప్రసంగం ప్రకారం, భారతదేశంలోని మొత్తం రామసర్ సైట్ల సంఖ్య ఎంత?"
+        },
+        "st": [
+          {
+            "en": "Highlighted wetland conservation achievements.",
+            "te": "చిత్తడి నేలల పరిరక్షణ విజయాలను హైలైట్ చేసింది."
+          },
+          {
+            "en": "Ramsar Convention was adopted in Iran in 1971.",
+            "te": "రామసర్ కన్వెన్షన్ 1971లో ఇరాన్ లో ఆమోదించబడింది."
+          }
+        ],
+        "o": [
+          {
+            "en": "85",
+            "te": "85"
+          },
+          {
+            "en": "95",
+            "te": "95"
+          },
+          {
+            "en": "103",
+            "te": "103"
+          },
+          {
+            "en": "115",
+            "te": "115"
+          }
+        ],
+        "a": 2,
+        "why": {
+          "en": "Prime Minister Narendra Modi highlighted during Mann Ki Baat that India's Ramsar wetland count reached 103.",
+          "te": "భారతదేశ రామసర్ చిత్తడి నేలల సంఖ్య 103కి చేరుకుందని ప్రధాని నరేంద్ర మోదీ మన్ కీ బాత్ లో పేర్కొన్నారు."
+        }
+      },
+      "tag": {
+        "en": "Environment & Ecology",
+        "te": "పర్యావరణం & ఆవరణ శాస్త్రం"
+      },
+      "title": {
+        "en": "India Reaches 103 Ramsar Sites in 2026",
+        "te": "2026 నాటికి 103 రామసర్ సైట్లకు చేరుకున్న భారతదేశం"
+      },
+      "line": {
+        "en": "Wetland conservation milestones highlighted during Mann Ki Baat.",
+        "te": "మన్ కీ బాత్ లో చిత్తడి నేలల పరిరక్షణ మైలురాళ్ళు హైలైట్ చేయబడ్డాయి."
+      },
+      "easy": [
+        {
+          "en": "Prime Minister Narendra Modi highlighted India's wetland conservation achievements during the 141st episode of Mann Ki Baat.",
+          "te": "141వ ఎపిసోడ్ మన్ కీ బాత్ లో ప్రధాని నరేంద్ర మోదీ భారతదేశ చిత్తడి నేలల పరిరక్షణ విజయాలను ప్రస్తావించారు."
+        },
+        {
+          "en": "India's total count of recognized Ramsar wetland sites reached 103.",
+          "te": "గుర్తించబడిన భారతదేశ రామసర్ చిత్తడి నేలల మొత్తం సంఖ్య 103కి చేరుకుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Total Ramsar Sites",
+            "te": "మొత్తం రామసర్ సైట్లు"
+          },
+          {
+            "en": "103",
+            "te": "103"
+          }
+        ],
+        [
+          {
+            "en": "New Wetlands in 2026",
+            "te": "2026లో కొత్త చిత్తడి నేలలు"
+          },
+          {
+            "en": "7 new wetlands",
+            "te": "7 కొత్త చిత్తడి నేలలు"
+          }
+        ],
+        [
+          {
+            "en": "Convention Date",
+            "te": "కన్వెన్షన్ తేదీ"
+          },
+          {
+            "en": "2 February 1971",
+            "te": "ఫిబ్రవరి 2, 1971"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Testbook Current Affairs",
+          "u": "https://testbook.com/prep/current-affairs-28-december-2026"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Wetland Milestone Growth",
+            "te": "చిత్తడి నేలల అభివృద్ధి మైలురాయి"
+          },
+          "items": [
+            {
+              "i": "🌿",
+              "t": {
+                "en": "Initial Ramsar Additions",
+                "te": "ప్రారంభ రామసర్ చేరికలు"
+              }
+            },
+            {
+              "i": "📈",
+              "t": {
+                "en": "7 New Sites Added in 2026",
+                "te": "2026లో 7 కొత్త సైట్ల చేరిక"
+              }
+            },
+            {
+              "i": "🏆",
+              "t": {
+                "en": "Total Reaches 103 Sites",
+                "te": "మొత్తం 103 సైట్లకు చేరుకుంది"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Do not confuse Ramsar wetland sites with UNESCO World Heritage sites.",
+        "te": "రామసర్ చిత్తడి నేలలను యునెస్కో ప్రపంచ వారసత్వ ప్రదేశాలతో గందరగోళం చేయవద్దు."
+      },
+      "tip": {
+        "en": "Remember the date of World Wetlands Day (February 2) and Ramsar Convention adoption.",
+        "te": "ప్రపంచ తేమ భూముల దినోత్సవం (ఫిబ్రవరి 2) మరియు రామసర్ కన్వెన్షన్ తేదీని గుర్తుంచుకోండి."
+      },
+      "mains": {
+        "en": "Discuss the ecological significance of Ramsar wetland sites in maintaining hydrological cycles and biodiversity conservation.",
+        "te": "జల చక్రాలు మరియు జీవవైవిధ్య పరిరక్షణలో రామసర్ చిత్తడి నేలల పర్యావరణ ప్రాముఖ్యతను చర్చించండి."
+      },
+      "src": {
+        "en": "Testbook Current Affairs 28 December 2026",
+        "te": "టెస్ట్‌బుక్ కరెంట్ అఫైర్స్ 28 డిసెంబర్ 2026"
+      }
+    },
+    {
+      "id": "item4",
+      "kind": "day",
+      "color": "#D97706",
+      "icon": "calendar",
+      "mcq": {
+        "q": {
+          "en": "Who among the following was born on 29 December, noted as a renowned Kannada poet and the first Jnanpith Award winner in Kannada?",
+          "te": "ఈ క్రింది వారిలో 29 డిసెంబర్ న జన్మించిన ప్రముఖ కన్నడ కవి మరియు కన్నడలో మొదటి జ్ఞానపీఠ అవార్డు గ్రహీత ఎవరు?"
+        },
+        "st": [
+          {
+            "en": "Born on 29 December 1904 in Koppa, Karnataka.",
+            "te": "కర్ణాటకలోని కొప్పాలో 29 డిసెంబర్ 1904న జన్మించారు."
+          },
+          {
+            "en": "Renowned preeminent Kannada poet of the 20th century.",
+            "te": "20వ శతాబ్దపు అత్యున్నత కన్నడ కవి."
+          }
+        ],
+        "o": [
+          {
+            "en": "Kuvempu",
+            "te": "కువెంపు"
+          },
+          {
+            "en": "Ramanand Sagar",
+            "te": "రామానంద్ సాగర్"
+          },
+          {
+            "en": "Rajesh Khanna",
+            "te": "రాజేష్ ఖన్నా"
+          },
+          {
+            "en": "Womesh Chunder Bonnerjee",
+            "te": "ఉమేష్ చంద్ర బెనర్జీ"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Kuvempu was born on 29 December 1904 and is esteemed as the preeminent Kannada poet and the first Kannada writer honoured with the Jnanpith Award.",
+          "te": "కువెంపు 29 డిసెంబర్ 1904న జన్మించారు మరియు కన్నడలో మొదటి జ్ఞానపీఠ అవార్డు పొందిన ప్రముఖ కవిగా గుర్తింపు పొందారు."
+        }
+      },
+      "tag": {
+        "en": "This Day in History",
+        "te": "చరిత్రలో ఈ రోజు"
+      },
+      "title": {
+        "en": "Today in History: 29 December",
+        "te": "చరిత్రలో ఈ రోజు: 29 డిసెంబర్"
+      },
+      "line": {
+        "en": "Birth anniversaries of Kuvempu, Ratan Tata, and founding of the Indian National Congress origins.",
+        "te": "కువెంపు, రతన్ టాటా జన్మదినాలు మరియు భారత జాతీయ కాంగ్రెస్ ఆవిర్భావ మూలాలు."
+      },
+      "easy": [
+        {
+          "en": "December 29 marks the birth anniversaries of eminent personalities including Kuvempu, industrialist Ratan Tata, and lawyer Womesh Chunder Bonnerjee.",
+          "te": "డిసెంబర్ 29న కువెంపు, పారిశ్రామికవేత్త రతన్ టాటా మరియు న్యాయవాది ఉమేష్ చంద్ర బెనర్జీ వంటి ప్రముఖుల జంట జయంతి వేడుకలు ఉన్నాయి."
+        },
+        {
+          "en": "Historical events on this day include the foundation of the Indian National Congress in 1885 and Sir Muhammad Iqbal's 1930 framework.",
+          "te": "ఈ రోజు జరిగిన చారిత్రక సంఘటనలలో 1885లో భారత జాతీయ కాంగ్రెస్ స్థాపన మరియు 1930లో సర్ ముహమ్మద్ ఇక్బాల్ ప్రతిపాదన ఉన్నాయి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Kuvempu Birth",
+            "te": "కువెంపు జననం"
+          },
+          {
+            "en": "29 December 1904",
+            "te": "29 డిసెంబర్ 1904"
+          }
+        ],
+        [
+          {
+            "en": "Ratan Tata Birthday",
+            "te": "రతన్ టాటా జన్మదినం"
+          },
+          {
+            "en": "29 December",
+            "te": "29 డిసెంబర్"
+          }
+        ],
+        [
+          {
+            "en": "INC Foundation",
+            "te": "కాంగ్రెస్ స్థాపన"
+          },
+          {
+            "en": "28-29 December 1885",
+            "te": "28-29 డిసెంబర్ 1885"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "India Online Pages",
+          "u": "https://www.indiaonlinepages.com/articles/today-in-history-29-december"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Historical Milestones on 29 December",
+            "te": "29 డిసెంబర్ చారిత్రక మైలురాళ్ళు"
+          },
+          "items": [
+            {
+              "i": "📜",
+              "t": {
+                "en": "INC Origins (1885)",
+                "te": "కాంగ్రెస్ ఆవిర్భావం (1885)"
+              }
+            },
+            {
+              "i": "✍️",
+              "t": {
+                "en": "Kuvempu Birth (1904)",
+                "te": "కువెంపు జననం (1904)"
+              }
+            },
+            {
+              "i": "🚀",
+              "t": {
+                "en": "Trishul Missile Test (1996)",
+                "te": "త్రిశూల్ క్షిపణి పరీక్ష (1996)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Do not confuse the founding date of INC (December 1885) with later political splits.",
+        "te": "కాంగ్రెస్ పార్టీ స్థాపన తేదీని (డిసెంబర్ 1885) తర్వాతి రాజకీయ చీలికలతో గందరగోళం చేయవద్దు."
+      },
+      "tip": {
+        "en": "Remember key literary figures born on this date like Kuvempu for state exams.",
+        "te": "రాష్ట్ర పరీక్షల కోసం ఈ తేదీన జన్మించిన కువెంపు వంటి ప్రముఖ సాహిత్యవేత్తలను గుర్తుంచుకోండి."
+      },
+      "mains": {
+        "en": "Evaluate the contributions of early nationalist leaders and cultural icons to modern Indian literature and nation-building.",
+        "te": "ఆధునిక భారతీయ సాహిత్యం మరియు राष्ट्र నిర్మాణం కోసం ప్రారంభ జాతీయవాద నాయకులు మరియు సాంస్కృతిక దిగ్గజాల योगदानాన్ని అంచనా వేయండి."
+      },
+      "src": {
+        "en": "India Online Pages History",
+        "te": "ఇండియా ఆన్‌లైన్ పేజెస్ చరిత్ర"
+      }
+    },
+    {
+      "id": "item5",
+      "kind": "day",
+      "color": "#4F46E5",
+      "icon": "calendar",
+      "mcq": {
+        "q": {
+          "en": "When is National Farmers' Day (Kisan Diwas) observed in India to honour former Prime Minister Chaudhary Charan Singh?",
+          "te": "మాజీ ప్రధాని చౌదరి చరణ్ సింగ్ ను గౌరవించడానికి భారతదేశంలో జాతీయ రైతు దినోత్సవం (కిసాన్ దివస్) ఎప్పుడు నిర్వహించబడుతుంది?"
+        },
+        "st": [
+          {
+            "en": "Honours Chaudhary Charan Singh.",
+            "te": "చౌదరి చరణ్ సింగ్ ను గౌరవిస్తుంది."
+          },
+          {
+            "en": "Highlights the pivotal role of farmers in the nation.",
+            "te": "దేశంలో రైతుల కీలక పాత్రను హైలైట్ చేస్తుంది."
+          }
+        ],
+        "o": [
+          {
+            "en": "21 December",
+            "te": "21 డిసెంబర్"
+          },
+          {
+            "en": "22 December",
+            "te": "22 డిసెంబర్"
+          },
+          {
+            "en": "23 December",
+            "te": "23 డిసెంబర్"
+          },
+          {
+            "en": "24 December",
+            "te": "24 డిసెంబర్"
+          }
+        ],
+        "a": 2,
+        "why": {
+          "en": "Kisan Diwas is observed across India on 23 December to honour Chaudhary Charan Singh and highlight agricultural contributions.",
+          "te": "చౌదరి చరణ్ సింగ్ ను గౌరవించడానికి మరియు వ్యవసాయ பங்களிப்புகளை హైలైట్ చేయడానికి ప్రతి సంవత్సరం డిసెంబర్ 23న కిసాన్ దివస్ నిర్వహించబడుతుంది."
+        }
+      },
+      "tag": {
+        "en": "Important Days",
+        "te": "ముఖ్యాంశాలు"
+      },
+      "title": {
+        "en": "December Commemorations: Kisan Diwas & Good Governance Day",
+        "te": "డిసెంబర్ స్మారక దినాలు: కిసాన్ దివస్ & సుపరిపాలన దినోత్సవం"
+      },
+      "line": {
+        "en": "Key national observances highlighting agricultural leadership and administrative accountability.",
+        "te": "వ్యవసాయ నాయకత్వాన్ని మరియు పరిపాలనా జవాబుదారీతనాన్ని హైలైట్ చేసే ముఖ్యమైన జాతీయ దినాలు."
+      },
+      "easy": [
+        {
+          "en": "December features several key national observances including Kisan Diwas on December 23 and Good Governance Day on December 25.",
+          "te": "డిసెంబర్ 23న కిసాన్ దివస్ మరియు డిసెంబర్ 25న సుపరిపాలన దినోత్సవంతో సహా అనేక ముఖ్యమైన జాతీయ దినాలు డిసెంబర్ లో ఉన్నాయి."
+        },
+        {
+          "en": "Good Governance Day marks the birth anniversary of former Prime Minister Atal Bihari Vajpayee, observed since 2014.",
+          "te": "సుపరిపాలన దినోత్సవం మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జయంతిని పురస్కరించుకుని 2014 నుండి నిర్వహించబడుతోంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Kisan Diwas",
+            "te": "కిసాన్ దివస్"
+          },
+          {
+            "en": "23 December",
+            "te": "23 డిసెంబర్"
+          }
+        ],
+        [
+          {
+            "en": "Good Governance Day",
+            "te": "సుపరిపాలన దినోత్సవం"
+          },
+          {
+            "en": "25 December",
+            "te": "25 డిసెంబర్"
+          }
+        ],
+        [
+          {
+            "en": "National Mathematics Day",
+            "te": "జాతీయ గణిత దినోత్సవం"
+          },
+          {
+            "en": "22 December",
+            "te": "22 డిసెంబర్"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Education Times",
+          "u": "https://www.educationtimes.com/news/important-days-in-december-2026-full-list-of-national-and-international-dates-observances-festivals-anniversaries-and-events-to-remember/articleshow/136150451.cms"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "December Observances Timeline",
+            "te": "డిసెంబర్ దినముల కాలరేఖ"
+          },
+          "items": [
+            {
+              "i": "📐",
+              "t": {
+                "en": "Maths Day (Dec 22)",
+                "te": "గణిత దినోత్సవం (డిసెంబర్ 22)"
+              }
+            },
+            {
+              "i": "🌾",
+              "t": {
+                "en": "Kisan Diwas (Dec 23)",
+                "te": "కిసాన్ దివస్ (డిసెంబర్ 23)"
+              }
+            },
+            {
+              "i": "🏛️",
+              "t": {
+                "en": "Governance Day (Dec 25)",
+                "te": "సుపరిపాలన దినోత్సవం (డిసెంబర్ 25)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Do not confuse Kisan Diwas with National Farmers' Day in other international contexts.",
+        "te": "కిసాన్ దివస్‌ను ఇతర అంతర్జాతీయ సందర్భాలలో జాతీయ రైతు దినోత్సవంతో గందరగోళం చేయవద్దు."
+      },
+      "tip": {
+        "en": "Remember the founding personalities associated with December observances in India.",
+        "te": "భారతదేశంలో డిసెంబర్ దినోత్సవాలతో ముడిపడి ఉన్న ప్రముఖుల పేర్లను గుర్తుంచుకోండి."
+      },
+      "mains": {
+        "en": "Analyze the role of agricultural policies and good governance frameworks in achieving inclusive socio-economic growth in India.",
+        "te": "భారతదేశంలో కలుపుకొనే సామాజిక-ఆర్థిక వృద్ధిని సాధించడంలో వ్యవసాయ విధానాలు మరియు సుపరిపాలనా విధానాల పాత్రను విశ్లేషించండి."
+      },
+      "src": {
+        "en": "Education Times December 2026 List",
+        "te": "ఎడ్యుకేషన్ టైమ్స్ డిసెంబర్ 2026 జాబితా"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "item1",
+      "q": {
+        "en": "Until which year has the protection for unauthorised structures in Delhi been extended by the 2026 amendment act?",
+        "te": "2026 సవరణ చట్టం ద్వారా ఢిల్లీలోని అనధికార కట్టడాలకు రక్షణ ఏ సంవత్సరం వరకు పొడిగించబడింది?"
+      },
+      "st": [
+        {
+          "en": "Passed by Parliament in December 2026.",
+          "te": "డిసెంబర్ 2026లో పార్లమెంటు ఆమోదించింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "31 December 2026",
+          "te": "31 డిసెంబర్ 2026"
+        },
+        {
+          "en": "31 December 2028",
+          "te": "31 డిసెంబర్ 2028"
+        },
+        {
+          "en": "31 December 2030",
+          "te": "31 డిసెంబర్ 2030"
+        },
+        {
+          "en": "31 December 2032",
+          "te": "31 డిసెంబర్ 2032"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "President Droupadi Murmu gave assent to the Act extending protection to specified unauthorised structures in Delhi till 31 December 2030.",
+        "te": "ఢిల్లీలోని అనధికార కట్టడాలకు 31 డిసెంబర్ 2030 వరకు రక్షణ కల్పిస్తూ రాష్ట్రపతి ఆమోదం తెలిపారు."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "Which ministry introduced the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill in Parliament?",
+        "te": "పార్లమెంటులో NCT ఆఫ్ ఢిల్లీ లాస్ (స్పెషల్ ప్రొవిజన్స్) సెకండ్ (అమెండ్‌మెంట్) బిల్లును ఏ మంత్రిత్వ శాఖ ప్రవేశపెట్టింది?"
+      },
+      "st": [
+        {
+          "en": "Introduced in Rajya Sabha in December 2026.",
+          "te": "డిసెంబర్ 2026లో రాజ్యసభలో ప్రవేశపెట్టబడింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "Ministry of Home Affairs",
+          "te": "హోం వ్యవహారాల మంత్రిత్వ శాఖ"
+        },
+        {
+          "en": "Ministry of Housing and Urban Affairs",
+          "te": "గృహ మరియు పట్టణ వ్యవహారాల మంత్రిత్వ శాఖ"
+        },
+        {
+          "en": "Ministry of Law and Justice",
+          "te": "చట్ట మరియు న్యాయ మంత్రిత్వ శాఖ"
+        },
+        {
+          "en": "Ministry of Rural Development",
+          "te": "గ్రామీణాభివృద్ధి మంత్రిత్వ శాఖ"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The bill was introduced by Union Minister Manohar Lal Khattar, Ministry of Housing and Urban Affairs.",
+        "te": "ఈ బిల్లును గృహ మరియు పట్టణ వ్యవహారాల మంత్రి మనోహర్ లాల్ ఖట్టర్ ప్రవేశపెట్టారు."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "What is the total annual guaranteed employment days now approved for drought-affected areas under VB-G RAM G for FY27?",
+        "te": "FY27 కోసం VB-G RAM G కింద కరువు పీడిత ప్రాంతాలకు ఇప్పుడు ఆమోదించబడిన మొత్తం వార్షిక ఉపాధి హామీ రోజులు ఎన్ని?"
+      },
+      "st": [
+        {
+          "en": "Approved by the Ministry of Rural Development.",
+          "te": "గ్రామీణాభివృద్ధి మంత్రిత్వ శాఖ ద్వారా ఆమోదించబడింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "100 days",
+          "te": "100 రోజులు"
+        },
+        {
+          "en": "125 days",
+          "te": "125 రోజులు"
+        },
+        {
+          "en": "150 days",
+          "te": "150 రోజులు"
+        },
+        {
+          "en": "175 days",
+          "te": "175 రోజులు"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "MoRD approved an additional 50 days, increasing the total guaranteed wage employment from 125 days to 175 days for FY27.",
+        "te": "FY27 కోసం MoRD అదనంగా 50 రోజులను ఆమోదించడంతో మొత్తం హామీ వేతన ఉపాధి 175 రోజులకు పెరిగింది."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "When did the Viksit Bharat–G RAM G Act come into force nationwide?",
+        "te": "వికసిత్ భారత్-జి రామ్ జి చట్టం దేశవ్యాప్తంగా ఎప్పుడు అమల్లోకి వచ్చింది?"
+      },
+      "st": [
+        {
+          "en": "Replaced MGNREGA, 2005.",
+          "te": "ఉపాధి హామీ చట్టం, 2005 స్థానంలో వచ్చింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "1 January 2025",
+          "te": "1 జనవరి 2025"
+        },
+        {
+          "en": "1 July 2025",
+          "te": "1 జూలై 2025"
+        },
+        {
+          "en": "1 July 2026",
+          "te": "1 జూలై 2026"
+        },
+        {
+          "en": "26 January 2026",
+          "te": "26 జనవరి 2026"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "The Viksit Bharat–G RAM G Act, 2025 came into force nationwide on 1 July 2026.",
+        "te": "వికసిత్ భారత్-జి రామ్ జి చట్టం, 2025 జూలై 1, 2026న దేశవ్యాప్తంగా అమల్లోకి వచ్చింది."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "How many total Ramsar wetland sites does India have, as highlighted in December 2026?",
+        "te": "డిసెంబర్ 2026లో వెల్లడించినట్లుగా భారతదేశంలో మొత్తం ఎన్ని రామసర్ చిత్తడి నేలలు ఉన్నాయి?"
+      },
+      "st": [
+        {
+          "en": "Highlighted during Mann Ki Baat episode 141.",
+          "te": "మన్ కీ బాత్ 141వ ఎపిసోడ్ లో హైలైట్ చేయబడింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "85",
+          "te": "85"
+        },
+        {
+          "en": "95",
+          "te": "95"
+        },
+        {
+          "en": "103",
+          "te": "103"
+        },
+        {
+          "en": "115",
+          "te": "115"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "India's Ramsar site count reached 103 according to the Prime Minister's address on 27 December 2026.",
+        "te": "27 డిసెంబర్ 2026 నాటి ప్రధాని ప్రసంగం ప్రకారం భారతదేశ రామసర్ సైట్ల సంఖ్య 103కి చేరుకుంది."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "In which year was the Ramsar Convention adopted?",
+        "te": "రామసర్ కన్వెన్షన్ ఏ సంవత్సరంలో ఆమోదించబడింది?"
+      },
+      "st": [
+        {
+          "en": "Adopted in Ramsar, Iran.",
+          "te": "ఇరాన్ లోని రామసర్ లో ఆమోదించబడింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "1971",
+          "te": "1971"
+        },
+        {
+          "en": "1975",
+          "te": "1975"
+        },
+        {
+          "en": "1981",
+          "te": "1981"
+        },
+        {
+          "en": "1992",
+          "te": "1992"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "The Ramsar Convention was adopted on 2 February 1971 in Ramsar, Iran, and entered into force in 1975.",
+        "te": "రామసర్ కన్వెన్షన్ 2 ఫిబ్రవరి 1971న ఇరాన్ లోని రామసర్ లో ఆమోదించబడింది మరియు 1975లో అమల్లోకి వచ్చింది."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "Who was born on 29 December 1904 and is recognized as the first Kannada writer honored with the Jnanpith Award?",
+        "te": "29 డిసెంబర్ 1904న జన్మించి, జ్ఞానపీఠ అవార్డు పొందిన మొదటి కన్నడ రచయితగా గుర్తింపు పొందిన వారు ఎవరు?"
+      },
+      "st": [
+        {
+          "en": "Preeminent Kannada poet of the 20th century.",
+          "te": "20వ శతాబ్దపు అత్యున్నత కన్నడ కవి."
+        }
+      ],
+      "o": [
+        {
+          "en": "Kuvempu",
+          "te": "కువెంపు"
+        },
+        {
+          "en": "Ramanand Sagar",
+          "te": "రామానంద్ సాగర్"
+        },
+        {
+          "en": "Rajesh Khanna",
+          "te": "రాజేష్ ఖన్నా"
+        },
+        {
+          "en": "Womesh Chunder Bonnerjee",
+          "te": "ఉమేష్ చంద్ర బెనర్జీ"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Kuvempu was born on 29 December 1904 and holds the distinction of being the first Kannada writer honored with the Jnanpith Award.",
+        "te": "కువెంపు 29 డిసెంబర్ 1904న జన్మించారు మరియు జ్ఞానపీఠ అవార్డు పొందిన మొదటి కన్నడ రచయిత."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "Who was the inaugural president of the Indian National Congress founded in December 1885?",
+        "te": "డిసెంబర్ 1885లో స్థాపించబడిన భారత జాతీయ కాంగ్రెస్ తొలి అధ్యక్షుడు ఎవరు?"
+      },
+      "st": [
+        {
+          "en": "Indian lawyer and founding member of INC.",
+          "te": "భారతీయ న్యాయవాది మరియు కాంగ్రెస్ వ్యవస్థాపక సభ్యుడు."
+        }
+      ],
+      "o": [
+        {
+          "en": "A.O. Hume",
+          "te": "ఎ.ఒ. హ్యూమ్"
+        },
+        {
+          "en": "Womesh Chunder Bonnerjee",
+          "te": "ఉమేష్ చంద్ర బెనర్జీ"
+        },
+        {
+          "en": "Dadabhai Naoroji",
+          "te": "దాదాభాయ్ నౌరోజీ"
+        },
+        {
+          "en": "Badruddin Tyabji",
+          "te": "బద్రుద్దీన్ త్యాబ్జీ"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Womesh Chunder Bonnerjee was an Indian lawyer and one of the founding members as well as the inaugural president of the INC.",
+        "te": "ఉమేష్ చంద్ర బెనర్జీ భారతీయ న్యాయవాది మరియు INC వ్యవస్థాపక సభ్యులలో ఒకరు మరియు తొలి అధ్యక్షుడు."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "National Farmers' Day (Kisan Diwas) is observed in India on which date to honour Chaudhary Charan Singh?",
+        "te": "చౌదరి చరణ్ సింగ్ ను గౌరవించడానికి భారతదేశంలో జాతీయ రైతు దినోత్సవం (కిసాన్ దివస్) ఏ తేదీన నిర్వహించబడుతుంది?"
+      },
+      "st": [
+        {
+          "en": "Highlights the contribution of farmers.",
+          "te": "రైతుల பங்களிப்பை హైలైట్ చేస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "21 December",
+          "te": "21 డిసెంబర్"
+        },
+        {
+          "en": "22 December",
+          "te": "22 డిసెంబర్"
+        },
+        {
+          "en": "23 December",
+          "te": "23 డిసెంబర్"
+        },
+        {
+          "en": "25 December",
+          "te": "25 డిసెంబర్"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "Kisan Diwas is observed on 23 December every year to honour former Prime Minister Chaudhary Charan Singh.",
+        "te": "మాజీ ప్రధాని చౌదరి చరణ్ సింగ్ ను గౌరవించడానికి ప్రతి సంవత్సరం డిసెంబర్ 23న కిసాన్ దివస్ నిర్వహించబడుతుంది."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "Good Governance Day is observed in India on the birth anniversary of which former Prime Minister?",
+        "te": "భారతదేశంలో సుపరిపాలన దినోత్సవం ఏ మాజీ ప్రధాని జయంతి సందర్భంగా నిర్వహించబడుతుంది?"
+      },
+      "st": [
+        {
+          "en": "Observed annually since 2014 on December 25.",
+          "te": "2014 నుండి ప్రతి సంవత్సరం డిసెంబర్ 25న నిర్వహించబడుతోంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "Indira Gandhi",
+          "te": "ఇందిరా గాంధీ"
+        },
+        {
+          "en": "Rajiv Gandhi",
+          "te": "రాజీవ్ గాంధీ"
+        },
+        {
+          "en": "Atal Bihari Vajpayee",
+          "te": "అటల్ బిహారీ వాజ్‌పేయి"
+        },
+        {
+          "en": "P.V. Narasimha Rao",
+          "te": "పి.వి. నరసింహారావు"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "Good Governance Day is observed on 25 December to mark the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
+        "te": "మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జయంతిని పురస్కరించుకుని డిసెంబర్ 25న సుపరిపాలన దినోత్సవం నిర్వహించబడుతుంది."
+      }
+    }
+  ]
+}
