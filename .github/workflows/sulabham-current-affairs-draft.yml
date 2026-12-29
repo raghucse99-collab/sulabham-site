@@ -118,6 +118,15 @@ jobs:
           cp "/tmp/sulabham-evening-${{ steps.vars.outputs.date }}.json" "cad/${{ steps.vars.outputs.date }}.json"
           python tools/cad/make_cad.py "cad/${{ steps.vars.outputs.date }}.json"
 
+      - name: Build phone-friendly bilingual visual review
+        if: steps.dedupe.outputs.skip != 'true'
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          BRANCH_NAME: ${{ github.ref_name }}
+          TASK: ${{ steps.vars.outputs.task }}
+          EDITION_DATE: ${{ steps.vars.outputs.date }}
+        run: python tools/automation/build_visual_review.py "$TASK" "$EDITION_DATE"
+
       - name: Open a review pull request (never publish directly)
         if: steps.dedupe.outputs.skip != 'true'
         env:
@@ -133,10 +142,10 @@ jobs:
           BRANCH="content-review/${TASK}-${EDITION_DATE}-run-${RUN_ID}-${RUN_ATTEMPT}"
           git switch --create "$BRANCH"
           if [[ "$TASK" == "morning" ]]; then
-            git add "days/${EDITION_DATE}.json" "days/index.json" "cards/${EDITION_DATE}/"
+            git add "days/${EDITION_DATE}.json" "days/index.json" "cards/${EDITION_DATE}/" "days/${EDITION_DATE}-REVIEW.md"
             TITLE="Review Today edition: ${EDITION_DATE}"
           else
-            git add "cad/${EDITION_DATE}.json" "cad/index.json" "cards/cad/${EDITION_DATE}/"
+            git add "cad/${EDITION_DATE}.json" "cad/index.json" "cards/cad/${EDITION_DATE}/" "cad/${EDITION_DATE}-REVIEW.md"
             TITLE="Review Daily Current Affairs: ${EDITION_DATE}"
           fi
           git diff --cached --quiet && { echo "No generated changes to propose."; exit 0; }
