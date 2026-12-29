@@ -9,6 +9,7 @@ on:
       - "account.html"
       - "tools/test-admin-page.ts"
       - "tools/test-account-page.ts"
+      - "tools/test-payment-disabled.ts"
       - ".github/workflows/supabase-staging-check.yml"
   pull_request:
     paths:
@@ -17,6 +18,7 @@ on:
       - "account.html"
       - "tools/test-admin-page.ts"
       - "tools/test-account-page.ts"
+      - "tools/test-payment-disabled.ts"
       - ".github/workflows/supabase-staging-check.yml"
   workflow_dispatch:
 
@@ -44,6 +46,8 @@ jobs:
         run: deno run --allow-read tools/test-admin-page.ts
       - name: Check student account page safety
         run: deno run --allow-read tools/test-account-page.ts
+      - name: Check payment endpoints remain fail-closed
+        run: deno run --allow-read tools/test-payment-disabled.ts
       - name: Start local Supabase database
         run: supabase start -x studio,imgproxy,edge-runtime,logflare,vector
       - name: Apply all migrations to disposable local database
