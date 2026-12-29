@@ -125,7 +125,7 @@ def main():
         prompt = """Create a draft Sulabham evening current-affairs JSON for DATE.
 Follow tools/cad/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te}, items (6-12, target 8-10), quiz (exactly 10).
 Each item: unique id; cat from ap,polity,economy,schemes,reports,ir,science,env,defence,health,awards,sports,days;
-title:{en,te}; pts: 2-5 concise bilingual objects; optional facts as bilingual key/value pairs; exam:{en,te};
+title:{en,te}; pts: 2-5 concise bilingual objects; optional facts must be an array of two-element arrays [[{en,te},{en,te}], ...]. Every English AND Telugu value must be nonempty. If you cannot provide a complete bilingual fact pair, OMIT that fact; if no complete pairs are supported, OMIT the entire facts field. Never emit partial, one-language, string, or malformed facts; exam:{en,te};
 pics using supported daily README visual types; refs:[{t,u}] with exact supplied https URLs.
 All claims must be supported by extracts; AP topics first. Quiz: topic=item id, q:{en,te}, st:[{en,te}],
 o:[four {en,te}], a: integer 0-3, why:{en,te}. Original APPSC-pattern questions; spread answers a-d.
@@ -162,6 +162,24 @@ If sources cannot support the full edition, return an error object rather than p
         raise SystemExit("Draft stopped safely: " + draft.get("reason", draft["error"]))
     if draft.get("date") != args.date:
         raise SystemExit("Generated date does not match requested date.")
+    # Optional facts must never break a scheduled edition because of a partial translation.
+    # Keep only complete, source-grounded bilingual key/value pairs; omit malformed optional facts.
+    if args.task == "evening":
+        for item in draft.get("items", []):
+            facts = item.get("facts")
+            if facts is None:
+                continue
+            valid_facts = []
+            if isinstance(facts, list):
+                for pair in facts:
+                    if (isinstance(pair, list) and len(pair) == 2 and
+                        all(isinstance(part, dict) and isinstance(part.get("en"), str) and part["en"].strip()
+                            and isinstance(part.get("te"), str) and part["te"].strip() for part in pair)):
+                        valid_facts.append(pair)
+            if valid_facts:
+                item["facts"] = valid_facts
+            else:
+                item.pop("facts", None)
     # Set weekday labels from Python's calendar, never from generated model text.
     # Gemini may return an incorrect weekday even when the requested ISO date is correct.
     expected_day_en = day.strftime("%A")
