@@ -161,6 +161,10 @@ values
  ('50000000-0000-4000-8000-000000000004','10000000-0000-4000-8000-000000000002','20000000-0000-4000-8000-000000000001','40000000-0000-4000-8000-000000000001','pending',49900,'INR','razorpay','payment-rpc-order-b')
 on conflict (id) do nothing;
 
+-- Trusted server role is required for administrative issuance and redemption RPCs.
+set local role service_role;
+select set_config('request.jwt.claim.role','service_role',true);
+
 -- Atomic admin batch RPC stores only hashes and records the issuance.
 select is((select quantity from public.access_code_batches where id=public.create_access_code_batch(
   '10000000-0000-4000-8000-000000000001','RPC batch test','20000000-0000-4000-8000-000000000001',
@@ -175,9 +179,7 @@ select is((select count(*)::integer from public.audit_logs
     and target_id=(select id::text from public.access_code_batches where name='RPC batch test')),1,
   'batch creation is audited');
 
--- Exercise redemption and payment RPCs only as the trusted service role, as Edge Functions do.
-set local role service_role;
-select set_config('request.jwt.claim.role','service_role',true);
+-- Exercise redemption and payment RPCs under the same trusted server role.
 select is(public.redeem_access_code_hash('10000000-0000-4000-8000-000000000001',repeat('a',64))->>'ok','true',
   'valid code is redeemed successfully');
 select is((select status from public.access_codes where id='71000000-0000-4000-8000-000000000001'),'redeemed',
