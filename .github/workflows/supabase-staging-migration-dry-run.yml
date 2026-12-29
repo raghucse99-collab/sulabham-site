@@ -1,6 +1,12 @@
 name: Supabase staging migration dry run
 
 on:
+  push:
+    branches:
+      - feature/premium-store-foundation-2026-12-28
+    paths:
+      - '.github/workflows/supabase-staging-migration-dry-run.yml'
+      - 'supabase/migrations/**'
   workflow_dispatch:
     inputs:
       confirm_staging:
@@ -17,7 +23,7 @@ concurrency:
 
 jobs:
   migration-dry-run:
-    if: ${{ inputs.confirm_staging == 'DRY-RUN-STAGING' }}
+    if: ${{ github.event_name == 'push' || inputs.confirm_staging == 'DRY-RUN-STAGING' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout feature branch
