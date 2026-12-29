@@ -23,7 +23,11 @@ This folder contains the first backend implementation scaffold. It is not deploy
 - Keep project URL, publishable/anon key and secret/service-role key in local environment or Supabase Function Secrets. The secret/service-role key must never enter GitHub or browser JavaScript.
 - Enable both email OTP and phone/SMS OTP in Supabase Auth. Configure SMTP for email and an approved SMS provider (for example, a supported Twilio/Vonage/MessageBird integration) for phone; set OTP expiry, rate limits and abuse protection before inviting real students.
 - The feature-branch `account.html` provides a first-pass dual-channel sign-in screen and reads account entitlements. `supabase-public-config.js` contains public placeholders only; replace them with the staging project URL and publishable/anon key before testing. Never put the secret/service-role key in this file.
-- Email and phone OTP are both supported as sign-in channels, but Supabase may create separate Auth users when the same person first signs in independently using an email and a phone number. Do not promise cross-channel single-account identity until a verified account-linking flow is implemented and tested. Students should use one primary sign-in channel during this staging phase.
+- Email and phone OTP are both supported as sign-in channels. Supabase can create separate Auth users if a student independently starts with email and phone before linking them; do not merge accounts automatically or infer that two identifiers belong to the same person.
+- The account page now offers a signed-in user a verified secondary-contact flow: call `supabase.auth.updateUser({ email })` or `updateUser({ phone })`, then verify the received code using `verifyOtp({ email, token, type: "email_change" })` or `verifyOtp({ phone, token, type: "phone_change" })`. This links the additional identifier to the current Auth user only after successful verification.
+- Enable email confirmations and phone confirmations in Auth settings before testing this flow. For email OTP delivery, configure the email template to include the OTP token (for example, `{{ .Token }}`) and test the exact template. For phone changes, Supabase requires phone confirmations to be enabled; otherwise a phone change may take effect without an OTP. Test the project's actual settings before student rollout.
+- If an email or phone is already attached to another Auth user, the link operation should fail; do not bypass that conflict or silently merge the accounts. Resolve any legitimate duplicate account only through a separately designed, verified migration/support process.
+- Until staging tests prove the complete flow, tell students to keep using their original sign-in method and do not advertise cross-channel linking as production-ready.
 - Create the first admin using a one-time SQL operation in the staging SQL Editor after verifying the exact Auth user UUID. Do not provide a public admin-signup route.
 - Do not import real customer records, payment screenshots, master codes or production PDFs into staging.
 
@@ -55,10 +59,19 @@ values ('YOUR_VERIFIED_AUTH_USER_UUID', 'admin');
 - Duplicate payment event is idempotent; entitlement is created only after trusted server-side provider signature verification.
 - Admin grant, code creation, redemption and payment capture are audited.
 
-## Student OTP staging checklist\n- Add the staging Supabase URL and publishable/anon key to `supabase-public-config.js` only after the staging project is created.\n- In Supabase Auth, enable Email OTP and Phone OTP; configure and verify SMTP and an SMS provider. Confirm SMS sender registration and India delivery/compliance requirements with the selected provider before real-user use.\n- Test email OTP and SMS OTP separately with synthetic accounts, invalid/expired/reused OTPs, rate limits and sign-out/session refresh.\n- Test whether the same student can securely link a verified email and phone to one Auth user; until that feature is implemented, treat the two channels as potentially separate accounts.\n- Verify Student A cannot see Student B entitlements and that empty libraries show a clear message.\n\n## Next required implementation
+## Student OTP staging checklist
+- Add the staging Supabase URL and publishable/anon key to `supabase-public-config.js` only after the staging project is created.
+- In Supabase Auth, enable Email OTP and Phone OTP; configure and verify SMTP and an approved SMS provider. Confirm SMS sender registration and India delivery/compliance requirements with the selected provider before real-user use.
+- Configure the email OTP template to expose the token and enable email confirmations and phone confirmations for identity changes.
+- Test email OTP and SMS OTP separately with synthetic accounts, invalid/expired/reused OTPs, rate limits, sign-out and session refresh.
+- Sign in using email, link a phone, verify the phone-change OTP, sign out and sign in using the linked phone; confirm the same Auth user UUID and entitlements. Repeat in reverse: phone sign-in, link email, verify email-change OTP, then sign in using email.
+- Test already-used identifiers, duplicate-account conflicts, expired OTPs, incorrect OTPs, and attempts to link without an authenticated session. No silent account merging is allowed.
+- Verify Student A cannot see Student B entitlements and that empty libraries show a clear message.
+
+## Next required implementation
 - Add product-specific Razorpay or Cashfree adapter after merchant onboarding.
 - Verify raw webhook body/signature and provider event ID, order ID, captured state, amount and INR currency.
 - Implement server-side order creation with amount looked up from active database price, not client input.
-- Complete verified email/phone identity linking so one student can use both channels without duplicate accounts.
+- Complete staging verification of the implemented email/phone identity-linking flow, including same-UUID sign-in tests and duplicate-identity conflict handling.
 - Add secure student account/library UI and authenticated private file delivery. The current account page is a first-pass shell; it does not yet deliver private PDFs or migrate legacy device unlocks.
 - Run local Supabase migrations and Edge Function tests, then staging tests. No production deployment before sign-off.
