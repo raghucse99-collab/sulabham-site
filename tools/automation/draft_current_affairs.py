@@ -98,7 +98,17 @@ def gemini_json(prompt, sources, key):
         reason = candidate.get("finishReason", "unknown")
         if reason == "MAX_TOKENS":
             raise RuntimeError("Gemini output reached its token limit; compact retry required.") from exc
-        raise RuntimeError(f"Gemini returned malformed JSON (finishReason={reason}, line={exc.lineno}, column={exc.colno}).") from exc
+        # Gemini occasionally returns almost-valid JSON despite JSON response mode.
+        # Repair syntax only; downstream schema/content validators remain mandatory.
+        try:
+            from json_repair import loads as repair_json
+            repaired = repair_json(text, return_objects=True)
+            if isinstance(repaired, dict):
+                print(f"Gemini JSON syntax repaired (original line={exc.lineno}, column={exc.colno}); continuing to strict edition validation.")
+                return repaired
+        except Exception as repair_exc:
+            print(f"JSON repair could not recover the response: {type(repair_exc).__name__}.")
+        raise RuntimeError(f"Gemini returned malformed JSON and repair failed (finishReason={reason}, line={exc.lineno}, column={exc.colno}).") from exc
 
 
 def main():
