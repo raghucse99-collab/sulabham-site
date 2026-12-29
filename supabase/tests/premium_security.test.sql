@@ -1,5 +1,25 @@
 begin;
-select plan(14);
+select plan(17);
+
+-- Seed two synthetic auth identities and one product/asset to exercise RLS.
+insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
+values
+ ('10000000-0000-4000-8000-000000000001','authenticated','authenticated','student-a-test@sulabham.invalid','',now(),'{}'::jsonb,'{}'::jsonb,now(),now()),
+ ('10000000-0000-4000-8000-000000000002','authenticated','authenticated','student-b-test@sulabham.invalid','',now(),'{}'::jsonb,'{}'::jsonb,now(),now())
+on conflict (id) do nothing;
+
+insert into public.products (id,sku,slug,title,product_type,active)
+values ('20000000-0000-4000-8000-000000000001','RLS-TEST','rls-test-course','RLS Test Course','course',true)
+on conflict (id) do nothing;
+
+insert into public.entitlements (user_id,product_id,status,starts_at)
+values ('10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001','active',now())
+on conflict do nothing;
+
+insert into public.product_assets (id,product_id,title,object_path,file_name)
+values ('30000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001','RLS Test PDF','test/rls-test.pdf','rls-test.pdf')
+on conflict (id) do nothing;
+
 select ok((select relrowsecurity from pg_class where oid='public.profiles'::regclass), 'profiles has RLS');
 select ok((select relrowsecurity from pg_class where oid='public.products'::regclass), 'products has RLS');
 select ok((select relrowsecurity from pg_class where oid='public.orders'::regclass), 'orders has RLS');
@@ -14,5 +34,13 @@ select ok((select relrowsecurity from pg_class where oid='public.product_assets'
 select is((select count(*)::integer from pg_policies where schemaname='public' and tablename='product_assets'), 0, 'product_assets has no browser-facing RLS policies');
 select is((select count(*)::integer from pg_policies where schemaname='storage' and tablename='objects' and (coalesce(qual,'') ilike '%course-files%' or coalesce(with_check,'') ilike '%course-files%')), 0, 'course-files has no direct storage-object policies');
 select ok((select public = false from storage.buckets where id='course-files'), 'course-files bucket is private');
+-- As Student A, only A's entitlement is visible; Student B's entitlement is not.
+set local role authenticated;
+select set_config('request.jwt.claim.sub','10000000-0000-4000-8000-000000000001',true);
+select is((select count(*)::integer from public.entitlements where product_id='20000000-0000-4000-8000-000000000001'), 1, 'student A sees own entitlement');
+select is((select count(*)::integer from public.entitlements where user_id='10000000-0000-4000-8000-000000000002'), 0, 'student A cannot see student B entitlement');
+select is((select count(*)::integer from public.product_assets), 0, 'student A cannot read private asset catalogue directly');
+reset role;
+
 select * from finish();
 rollback;
