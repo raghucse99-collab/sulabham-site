@@ -8,8 +8,7 @@ root = Path.cwd()
 data_path = root / ("days" if task == "morning" else "cad") / f"{date}.json"
 data = json.loads(data_path.read_text(encoding="utf-8"))
 asset_dir = Path("cards") / date if task == "morning" else Path("cards") / "cad" / date
-branch = os.environ.get("BRANCH_NAME", "main")
-base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{branch}/"
+base = "../"
 lines = [f"# Sulabham {task.title()} Edition — {date}", "", "> Visual and text review copy. Compare English and Telugu exactly as generated. Not a publication.", ""]
 for lang, label in (("en", "English"), ("te", "తెలుగు")):
     lines += [f"## {label}", ""]
