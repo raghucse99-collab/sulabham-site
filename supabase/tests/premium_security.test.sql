@@ -1,5 +1,5 @@
 begin;
-select plan(48);
+select plan(57);
 
 -- Seed two synthetic auth identities and one product/asset to exercise RLS.
 insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
@@ -155,7 +155,13 @@ insert into public.code_redemption_attempts (user_id,succeeded,attempted_at)
 select '10000000-0000-4000-8000-000000000002',false,now()
 from generate_series(1,10);
 
--- Exercise redemption only as the trusted service role, as the Edge Function does.
+insert into public.orders (id,user_id,product_id,price_id,status,amount_paise,currency,gateway,idempotency_key)
+values
+ ('50000000-0000-4000-8000-000000000003','10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001','40000000-0000-4000-8000-000000000001','pending',49900,'INR','razorpay','payment-rpc-order-a'),
+ ('50000000-0000-4000-8000-000000000004','10000000-0000-4000-8000-000000000002','20000000-0000-4000-8000-000000000001','40000000-0000-4000-8000-000000000001','pending',49900,'INR','razorpay','payment-rpc-order-b')
+on conflict (id) do nothing;
+
+-- Exercise redemption and payment RPCs only as the trusted service role, as Edge Functions do.
 set local role service_role;
 select set_config('request.jwt.claim.role','service_role',true);
 select is(public.redeem_access_code_hash('10000000-0000-4000-8000-000000000001',repeat('a',64))->>'ok','true',
@@ -178,6 +184,29 @@ select is(public.redeem_access_code_hash('10000000-0000-4000-8000-000000000002',
 select is((select count(*)::integer from public.code_redemption_attempts
   where user_id='10000000-0000-4000-8000-000000000002'),11,
   'rate-limited redemption is also recorded');
+
+-- Verified payment event grants access once and records an auditable capture.
+select is(public.grant_entitlement_from_verified_payment(
+  '50000000-0000-4000-8000-000000000003','razorpay','pay-rpc-a','evt-rpc-shared',49900,'INR',repeat('c',64)),true,
+  'first verified payment event is accepted');
+select is((select status from public.orders where id='50000000-0000-4000-8000-000000000003'),'paid',
+  'verified payment marks its order paid');
+select is((select count(*)::integer from public.payments where order_id='50000000-0000-4000-8000-000000000003' and status='captured'),1,
+  'verified payment creates one captured payment record');
+select is((select count(*)::integer from public.entitlements where order_id='50000000-0000-4000-8000-000000000003'),1,
+  'verified payment grants one order-linked entitlement');
+select is((select count(*)::integer from public.payment_events where gateway='razorpay' and gateway_event_id='evt-rpc-shared' and signature_verified),1,
+  'verified event is recorded once as signature-verified');
+select is((select count(*)::integer from public.audit_logs where action='payment_captured' and target_id='50000000-0000-4000-8000-000000000003'),1,
+  'verified payment writes an audit record');
+select is(public.grant_entitlement_from_verified_payment(
+  '50000000-0000-4000-8000-000000000004','razorpay','pay-rpc-b','evt-rpc-shared',49900,'INR',repeat('d',64)),false,
+  'duplicate provider event is ignored for a second order');
+select is((select status from public.orders where id='50000000-0000-4000-8000-000000000004'),'pending',
+  'duplicate event does not mark the second order paid');
+select is(public.grant_entitlement_from_verified_payment(
+  '50000000-0000-4000-8000-000000000003','razorpay','pay-rpc-a','evt-rpc-shared',49900,'INR',repeat('c',64)),false,
+  'already-paid order cannot grant entitlement twice');
 
 reset role;
 
