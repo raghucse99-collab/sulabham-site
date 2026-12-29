@@ -24,6 +24,8 @@ jobs:
           deno check supabase/functions/admin-create-code-batch/index.ts
           deno check supabase/functions/create-checkout/index.ts
           deno check supabase/functions/payment-webhook/index.ts
+          deno check supabase/functions/get-my-library/index.ts
+          deno check supabase/functions/create-course-download/index.ts
       - name: Start local Supabase database
         run: supabase start -x studio,imgproxy,edge-runtime,logflare,vector
       - name: Apply all migrations to disposable local database
