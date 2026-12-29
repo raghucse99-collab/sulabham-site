@@ -12,6 +12,7 @@ on:
       - "tools/test-account-page.ts"
       - "tools/test-payment-disabled.ts"
       - "tools/test-store-page.ts"
+      - "tools/test-public-config.ts"
       - ".github/workflows/supabase-staging-check.yml"
   pull_request:
     paths:
@@ -54,6 +55,8 @@ jobs:
         run: deno run --allow-read tools/test-payment-disabled.ts
       - name: Check Premium Store regression safety
         run: deno run --allow-read tools/test-store-page.ts
+      - name: Check public Supabase config safety
+        run: deno run --allow-read tools/test-public-config.ts
       - name: Start local Supabase database
         run: supabase start -x studio,imgproxy,edge-runtime,logflare,vector
       - name: Apply all migrations to disposable local database
