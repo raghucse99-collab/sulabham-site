@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sign in to your Sulabham student account using email or mobile OTP.">
+<link rel="icon" type="image/svg+xml" href="sulabham-icon.svg">
+<title>Student Account · Sulabham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@500;700;800&family=Noto+Sans+Telugu:wght@400;600&family=Noto+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--ink:#16324a;--paper:#f6f8f9;--card:#fff;--line:#d6dfe5;--muted:#52677a;--gold:#e3a400;--blue:#1d4f91;--green:#1f7a55;--red:#a52b2b}
+@media(prefers-color-scheme:dark){:root{--ink:#e6eef4;--paper:#0f1a23;--card:#16242f;--line:#29404f;--muted:#9fb3c2;--gold:#f2bd2f;--blue:#6ba5e8;--green:#4cc28c;--red:#ff8d86;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Noto Sans","Noto Sans Telugu",sans-serif}a{color:var(--blue)}.wrap{max-width:760px;margin:auto;padding:0 16px}nav{background:var(--card);border-bottom:1px solid var(--line)}nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 1.4rem "Anek Telugu";text-decoration:none;color:var(--ink)}.brand b{color:var(--gold)}main{padding:36px 0}.hero{margin-bottom:20px}.eyebrow{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}.hero h1{font:800 clamp(2rem,6vw,2.8rem)/1.15 "Anek Telugu";margin:5px 0}.hero p{color:var(--muted);margin:0}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:14px 0}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{flex:1;border:1px solid var(--line);border-radius:9px;padding:10px;background:transparent;color:var(--ink);font:inherit;cursor:pointer}.tabs button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}label{display:block;font-weight:700;margin:15px 0 6px}input{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:inherit}button.primary{width:100%;margin-top:14px;border:0;border-radius:9px;background:var(--gold);color:#211900;font:700 1rem inherit;padding:12px;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}.muted{color:var(--muted);font-size:.9rem}.status{margin-top:12px;padding:10px 12px;border-radius:9px;background:var(--paper);min-height:42px}.status.error{color:var(--red)}.status.ok{color:var(--green)}[hidden]{display:none!important}.product{border-top:1px solid var(--line);padding:12px 0}.product h3{margin:0;font-size:1.05rem}.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:2px 9px;font-size:.78rem;color:var(--muted)}.topline{display:flex;justify-content:space-between;gap:10px;align-items:center}footer{padding:18px 0 32px;color:var(--muted);font-size:.86rem}@media(max-width:480px){.card{padding:16px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="index.html">Sula<b>bham</b></a><a href="store.html">Premium Store</a></div></nav>
+<main class="wrap">
+<header class="hero"><div class="eyebrow">Student access · విద్యార్థి ప్రవేశం</div><h1>Welcome to Sulabham</h1><p>Sign in with your email address or mobile number. We will send a one-time password (OTP).</p></header>
+<section class="card" id="authCard">
+<div class="tabs" role="group" aria-label="Sign-in method"><button type="button" id="emailTab" aria-pressed="true">Email OTP</button><button type="button" id="phoneTab" aria-pressed="false">Mobile OTP</button></div>
+<form id="sendForm">
+<label id="identityLabel" for="identity">Email address</label>
+<input id="identity" name="identity" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254">
+<p class="muted" id="hint">Use an email address you can access.</p>
+<button class="primary" id="sendBtn" type="submit">Send OTP</button>
+</form>
+<form id="verifyForm" hidden>
+<label for="otp">Enter the 6-digit OTP</label>
+<input id="otp" name="otp" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" placeholder="123456" required>
+<button class="primary" id="verifyBtn" type="submit">Verify and sign in</button>
+<p class="muted">The OTP expires according to the Supabase Auth settings. Never share it with anyone.</p>
+</form>
+<div id="authStatus" class="status" role="status" aria-live="polite">Choose email or mobile OTP to begin.</div>
+</section>
+<section class="card" id="libraryCard" hidden>
+<div class="topline"><div><div class="eyebrow">Your learning</div><h2>My Library</h2></div><button type="button" id="signOutBtn">Sign out</button></div>
+<p class="muted" id="signedInAs"></p>
+<div class="card" style="margin:12px 0;background:var(--paper)">
+<h3>Link your other sign-in method</h3>
+<p class="muted">Add and verify an email address or mobile number while signed in. This links it to this same student account; it does not create a second account.</p>
+<div class="tabs"><button type="button" id="linkEmailTab" aria-pressed="true">Link email</button><button type="button" id="linkPhoneTab" aria-pressed="false">Link mobile</button></div>
+<form id="linkForm">
+<label id="linkIdentityLabel" for="linkIdentity">Email address</label>
+<input id="linkIdentity" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254">
+<button class="primary" id="linkSendBtn" type="submit">Send verification OTP</button>
+</form>
+<form id="linkVerifyForm" hidden>
+<label for="linkOtp">Enter verification OTP</label>
+<input id="linkOtp" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required placeholder="123456">
+<button class="primary" id="linkVerifyBtn" type="submit">Verify and link</button>
+</form>
+<div class="status" id="linkStatus" role="status" aria-live="polite">Link an additional contact after signing in.</div>
+</div>
+<div id="entitlements"><p class="muted">Loading your access…</p></div>
+<p class="muted">Your existing UPI/device-unlock purchases continue to work on their original product pages. They are not automatically migrated into this account.</p>
+</section>
+</main>
+<footer class="wrap">Need help? Visit the relevant product page from the <a href="store.html">Premium Store</a>.</footer>
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./supabase-public-config.js";
+const status=document.getElementById("authStatus"), identity=document.getElementById("identity"), otp=document.getElementById("otp");
+const sendForm=document.getElementById("sendForm"), verifyForm=document.getElementById("verifyForm"), sendBtn=document.getElementById("sendBtn"), verifyBtn=document.getElementById("verifyBtn");
+const authCard=document.getElementById("authCard"), libraryCard=document.getElementById("libraryCard");
+let method="email", pendingIdentity="";
+const configured=SUPABASE_URL.startsWith("https://")&&!SUPABASE_URL.includes("YOUR_")&&SUPABASE_ANON_KEY.length>20&&!SUPABASE_ANON_KEY.includes("YOUR_");
+const supabase=configured?createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
+function message(text,kind=""){status.textContent=text;status.className="status "+kind}
+function setMethod(next){method=next;document.getElementById("emailTab").setAttribute("aria-pressed",String(next==="email"));document.getElementById("phoneTab").setAttribute("aria-pressed",String(next==="phone"));document.getElementById("identityLabel").textContent=next==="email"?"Email address":"Mobile number";identity.type=next==="email"?"email":"tel";identity.autocomplete=next==="email"?"email":"tel";identity.placeholder=next==="email"?"you@example.com":"+91 98765 43210";document.getElementById("hint").textContent=next==="email"?"Use an email address you can access.":"Enter your number with country code, for example +91XXXXXXXXXX.";identity.value="";verifyForm.hidden=true;sendForm.hidden=false;message("Enter your "+(next==="email"?"email address.":"mobile number with country code."))}
+document.getElementById("emailTab").addEventListener("click",()=>setMethod("email"));
+document.getElementById("phoneTab").addEventListener("click",()=>setMethod("phone"));
+sendForm.addEventListener("submit",async e=>{e.preventDefault();if(!supabase){message("Student sign-in is not configured yet. The site owner must add the Supabase project URL and publishable key in supabase-public-config.js.","error");return}
+let value=identity.value.trim();if(method==="phone"){value=value.replace(/[\s()-]/g,"");if(!/^\+[1-9][0-9]{7,14}$/.test(value)){message("Enter a valid international mobile number, such as +919876543210.","error");return}}else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)){message("Enter a valid email address.","error");return}
+sendBtn.disabled=true;message("Sending OTP…");try{const payload=method==="email"?{email:value,options:{shouldCreateUser:true}}:{phone:value,options:{shouldCreateUser:true}};const {error}=await supabase.auth.signInWithOtp(payload);if(error)throw error;pendingIdentity=value;sendForm.hidden=true;verifyForm.hidden=false;message("OTP sent. Check your "+(method==="email"?"email inbox and spam folder.":"SMS messages."),"ok");otp.focus()}catch(err){message(err.message||"Unable to send OTP. Please try again later.","error")}finally{sendBtn.disabled=false}});
+verifyForm.addEventListener("submit",async e=>{e.preventDefault();const token=otp.value.trim();if(!/^[0-9]{6}$/.test(token)){message("Enter the 6-digit OTP.","error");return}verifyBtn.disabled=true;message("Verifying OTP…");try{const payload=method==="email"?{email:pendingIdentity,token,type:"email"}:{phone:pendingIdentity,token,type:"sms"};const {data,error}=await supabase.auth.verifyOtp(payload);if(error)throw error;await showLibrary(data.user)}catch(err){message(err.message||"OTP verification failed.","error")}finally{verifyBtn.disabled=false}});
+// Add a second verified identifier to the currently authenticated user.
+let linkMethod="email", pendingLinkIdentity="", pendingLinkType="";
+const linkIdentity=document.getElementById("linkIdentity"), linkStatus=document.getElementById("linkStatus");
+const linkForm=document.getElementById("linkForm"), linkVerifyForm=document.getElementById("linkVerifyForm");
+function linkMessage(text,kind=""){linkStatus.textContent=text;linkStatus.className="status "+kind}
+function setLinkMethod(next){linkMethod=next;document.getElementById("linkEmailTab").setAttribute("aria-pressed",String(next==="email"));document.getElementById("linkPhoneTab").setAttribute("aria-pressed",String(next==="phone"));document.getElementById("linkIdentityLabel").textContent=next==="email"?"Email address":"Mobile number";linkIdentity.type=next==="email"?"email":"tel";linkIdentity.autocomplete=next==="email"?"email":"tel";linkIdentity.placeholder=next==="email"?"you@example.com":"+91 98765 43210";linkIdentity.value="";linkVerifyForm.hidden=true;linkForm.hidden=false;linkMessage("Enter the additional "+(next==="email"?"email address.":"mobile number with country code."))}
+document.getElementById("linkEmailTab").addEventListener("click",()=>setLinkMethod("email"));
+document.getElementById("linkPhoneTab").addEventListener("click",()=>setLinkMethod("phone"));
+linkForm.addEventListener("submit",async e=>{e.preventDefault();if(!supabase)return;let value=linkIdentity.value.trim();if(linkMethod==="phone"){value=value.replace(/[\s()-]/g,"");if(!/^\+[1-9][0-9]{7,14}$/.test(value)){linkMessage("Enter a valid international number, such as +919876543210.","error");return}}else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)){linkMessage("Enter a valid email address.","error");return}
+const btn=document.getElementById("linkSendBtn");btn.disabled=true;linkMessage("Requesting verification…");try{const attrs=linkMethod==="email"?{email:value}:{phone:value};const {error}=await supabase.auth.updateUser(attrs);if(error)throw error;pendingLinkIdentity=value;pendingLinkType=linkMethod==="email"?"email_change":"phone_change";linkForm.hidden=true;linkVerifyForm.hidden=false;linkMessage("Verification sent. Enter the code sent to the additional "+linkMethod+".","ok")}catch(err){linkMessage(err.message||"Could not request verification.","error")}finally{btn.disabled=false}});
+linkVerifyForm.addEventListener("submit",async e=>{e.preventDefault();const token=document.getElementById("linkOtp").value.trim();if(!/^[0-9]{6}$/.test(token)){linkMessage("Enter the 6-digit verification code.","error");return}const btn=document.getElementById("linkVerifyBtn");btn.disabled=true;linkMessage("Verifying additional contact…");try{const payload=pendingLinkType==="email_change"?{email:pendingLinkIdentity,token,type:"email_change"}:{phone:pendingLinkIdentity,token,type:"phone_change"};const {error}=await supabase.auth.verifyOtp(payload);if(error)throw error;const {data:{user},error:getError}=await supabase.auth.getUser();if(getError)throw getError;document.getElementById("signedInAs").textContent="Signed in as "+(user.email||user.phone||"student");linkVerifyForm.hidden=true;linkForm.hidden=false;linkIdentity.value="";linkMessage("Additional contact verified and linked to this student account.","ok")}catch(err){linkMessage(err.message||"Verification failed. Try again.","error")}finally{btn.disabled=false}});
+async function showLibrary(user){authCard.hidden=true;libraryCard.hidden=false;document.getElementById("signedInAs").textContent="Signed in as "+(user.email||user.phone||"student");const host=document.getElementById("entitlements");host.replaceChildren();const {data,error}=await supabase.functions.invoke("get-my-library",{body:{}});if(error||!data){host.textContent="Unable to load your library. Please refresh or contact support.";return}const entries=data.library||[];if(!entries.length){const empty=document.createElement("p");empty.textContent="You do not have any new account-based course access yet.";const note=document.createElement("p");note.className="muted";note.textContent="Purchases made through the older UPI/device-unlock process remain available through their original pages.";host.append(empty,note);return}for(const item of entries){const article=document.createElement("article");article.className="product";const title=document.createElement("h3");title.textContent=item.product?.title||"Sulabham course";const badge=document.createElement("span");badge.className="pill";badge.textContent=item.ends_at?"Access until "+new Date(item.ends_at).toLocaleDateString():"Active access";article.append(title,badge);if(item.product?.description){const p=document.createElement("p");p.className="muted";p.textContent=item.product.description;article.append(p)}for(const asset of item.assets||[]){const row=document.createElement("div");row.className="topline";row.style.marginTop="10px";const name=document.createElement("span");name.textContent=asset.title+" · PDF";const download=document.createElement("button");download.type="button";download.textContent="Download";download.addEventListener("click",async()=>{download.disabled=true;download.textContent="Preparing…";try{const {data:result,error:downloadError}=await supabase.functions.invoke("create-course-download",{body:{asset_id:asset.id}});if(downloadError||!result?.signed_url)throw downloadError||new Error("Download unavailable");window.location.assign(result.signed_url)}catch(err){download.textContent="Try again";alert("Unable to prepare this file. Your access may have expired; please sign in again or contact support.")}finally{download.disabled=false}});row.append(name,download);article.append(row)}if(!(item.assets||[]).length){const noFiles=document.createElement("p");noFiles.className="muted";noFiles.textContent="Course files will appear here when they are added.";article.append(noFiles)}host.append(article)}}
+document.getElementById("signOutBtn").addEventListener("click",async()=>{await supabase.auth.signOut();libraryCard.hidden=true;authCard.hidden=false;setMethod("email");message("You have signed out.")});
+if(!configured){message("Setup required: add the Supabase project URL and publishable key before enabling student sign-in.","error")}else{const {data:{session}}=await supabase.auth.getSession();if(session)await showLibrary(session.user);supabase.auth.onAuthStateChange((_event,session)=>{if(session&&!libraryCard.hidden)return;if(!session){libraryCard.hidden=true;authCard.hidden=false}})}
+</script>
+</body></html>

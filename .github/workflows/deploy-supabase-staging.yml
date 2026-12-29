@@ -1,0 +1,44 @@
+name: Deploy Supabase staging Edge Functions
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_staging:
+        description: "Type DEPLOY-STAGING to deploy functions to the staging project"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-staging-edge-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy-edge-functions:
+    if: ${{ inputs.confirm_staging == 'DEPLOY-STAGING' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: feature/premium-store-foundation-2026-12-28
+
+      - name: Install Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Deploy staging Edge Functions
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_PROJECT_REF: xwkjbibgagkqofmzjeba
+        run: |
+          test -n "$SUPABASE_ACCESS_TOKEN" || { echo "Missing SUPABASE_ACCESS_TOKEN repository secret"; exit 1; }
+          supabase functions deploy redeem-access-code --project-ref "$SUPABASE_PROJECT_REF"
+          supabase functions deploy admin-create-code-batch --project-ref "$SUPABASE_PROJECT_REF"
+          supabase functions deploy create-checkout --project-ref "$SUPABASE_PROJECT_REF"
+          supabase functions deploy payment-webhook --project-ref "$SUPABASE_PROJECT_REF"
+          supabase functions deploy get-my-library --project-ref "$SUPABASE_PROJECT_REF"
+          supabase functions deploy create-course-download --project-ref "$SUPABASE_PROJECT_REF"

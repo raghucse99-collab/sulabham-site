@@ -1,0 +1,57 @@
+name: Supabase staging migration dry run
+
+on:
+  push:
+    branches:
+      - feature/premium-store-foundation-2026-12-28
+    paths:
+      - '.github/workflows/supabase-staging-migration-dry-run.yml'
+      - 'supabase/migrations/**'
+  workflow_dispatch:
+    inputs:
+      confirm_staging:
+        description: "Type DRY-RUN-STAGING to inspect pending migrations without applying them"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supabase-staging-migration-check
+  cancel-in-progress: false
+
+jobs:
+  migration-dry-run:
+    if: ${{ github.event_name == 'push' || inputs.confirm_staging == 'DRY-RUN-STAGING' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout feature branch
+        uses: actions/checkout@v4
+        with:
+          ref: feature/premium-store-foundation-2026-12-28
+
+      - name: Install Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+
+      - name: Verify staging database URL is configured
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          test -n "$SUPABASE_DB_URL" || { echo "Missing SUPABASE_DB_URL"; exit 1; }
+          case "$SUPABASE_DB_URL" in
+            postgresql://*|postgres://*) echo "PostgreSQL connection URI is configured." ;;
+            *) echo "SUPABASE_DB_URL must be a PostgreSQL URI."; exit 1 ;;
+          esac
+
+      - name: List remote and local migration history
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: supabase migration list --db-url "$SUPABASE_DB_URL"
+
+      - name: Dry-run pending migrations only
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: supabase db push --db-url "$SUPABASE_DB_URL" --dry-run
