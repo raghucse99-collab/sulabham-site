@@ -2,6 +2,8 @@
 
 This folder contains the first backend implementation scaffold. It is not deployed and must not be connected to the public website until the test plan passes.
 
+**Owner release gate:** follow [STAGING-READINESS-CHECKLIST.md](STAGING-READINESS-CHECKLIST.md) before creating a cloud staging project, enabling providers, onboarding a payment gateway, or approving production. A green GitHub Actions run validates the repository against a disposable local database; it does not prove cloud OTP delivery, real PDF downloads or payment-provider behaviour.
+
 ## What is included
 - Versioned Postgres schema for profiles, roles, products/prices, orders, payment attempts/events, entitlements, code batches/codes, redemption attempts and audit logs.
 - RLS on every application table. Students can read only their own profile, orders, payments and entitlements; active catalogue rows are public. No browser policies permit payment or access-code writes.
