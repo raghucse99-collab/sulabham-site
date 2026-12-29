@@ -5,10 +5,14 @@ on:
       - "feature/premium-store-foundation-2026-12-28"
     paths:
       - "supabase/**"
+      - "admin-codes.html"
+      - "tools/test-admin-page.ts"
       - ".github/workflows/supabase-staging-check.yml"
   pull_request:
     paths:
       - "supabase/**"
+      - "admin-codes.html"
+      - "tools/test-admin-page.ts"
       - ".github/workflows/supabase-staging-check.yml"
   workflow_dispatch:
 
@@ -32,6 +36,8 @@ jobs:
           deno check supabase/functions/payment-webhook/index.ts
           deno check supabase/functions/get-my-library/index.ts
           deno check supabase/functions/create-course-download/index.ts
+      - name: Check restricted admin page safety
+        run: deno run --allow-read tools/test-admin-page.ts
       - name: Start local Supabase database
         run: supabase start -x studio,imgproxy,edge-runtime,logflare,vector
       - name: Apply all migrations to disposable local database
