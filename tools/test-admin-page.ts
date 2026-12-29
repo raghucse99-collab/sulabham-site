@@ -25,4 +25,4 @@ if (failures.length) {
   for (const failure of failures) console.error("- " + failure);
   Deno.exit(1);
 }
-console.log(\`Admin page static safety checks passed (\${required.length + 1} checks).\`);
+console.log("Admin page static safety checks passed (" + (required.length + 1) + " checks).");
