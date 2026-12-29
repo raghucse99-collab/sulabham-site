@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-30",
+  "day": {
+    "en": "Wednesday, December 30, 2026",
+    "te": "బుధవారం, 30 12 2026"
+  },
+  "items": [
+    {
+      "id": "ap_schemes_budget_2026",
+      "cat": "schemes",
+      "title": {
+        "en": "Andhra Pradesh Budget 2026-27 and Flagship Welfare Schemes Overview",
+        "te": "ఆంధ్రప్రదేశ్ బడ్జెట్ 2026-27 మరియు ముఖ్యమైన సంక్షేమ పథకాల అవలోకనం"
+      },
+      "pts": [
+        {
+          "en": "Finance Minister Payyavula Keshav presented the Andhra Pradesh Budget for 2026-27 on 14 February 2026, totaling ₹3,32,205 crore with a focus on welfare and infrastructure.",
+          "te": "ఆర్థిక మంత్రి పయ్యావుల కేశవ్ ఫిబ్రవరి 14, 2026న సంక్షేమం మరియు మౌలిక సదుపాయాలపై దృష్టి సారిస్తూ రూ. 3,32,205 కోట్లతో ఆంధ్రప్రదేశ్ బడ్జెట్‌ను ప్రవేశపెట్టారు."
+        },
+        {
+          "en": "The Super Six welfare commitments form the core of the state's development agenda alongside the Swarna Andhra @2047 long-term vision.",
+          "te": "స్వర్ణాంధ్ర @2047 దీర్ఘకాలిక దృష్టితో పాటు 'సూపర్ సిక్స్' సంక్షేమ హామీలు రాష్ట్ర అభివృద్ధి ఎజెండాకు మూలస్తంభంగా ఉన్నాయి."
+        },
+        {
+          "en": "Key allocations include ₹27,719 crore for NTR Bharosa Pension, ₹8,456 crore for Thalliki Vandanam, and ₹6,600 crore for Annadata Sukhibhava.",
+          "te": "ఎన్టీఆర్ భరోసా పింఛనుకు రూ. 27,719 కోట్లు, తల్లికి వందనానికి రూ. 8,456 కోట్లు, అన్నదాత సుఖభవకు రూ. 6,600 కోట్లు కేటాయించారు."
+        },
+        {
+          "en": "The state aims to unlock ₹3,525 crore under the SASCI scheme by completing administrative reforms in agriculture, mining, and livestock by December 2026.",
+          "te": "వ్యవసాయం, మైనింగ్ మరియు పశుసంవర్ధక రంగాలలో పరిపాలనా సంస్కరణలను పూర్తి చేయడం ద్వారా డిసెంబర్ 2026 నాటికి SASCI పథకం కింద రూ. 3,525 కోట్లను రాబట్టాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది."
+        }
+      ],
+      "exam": {
+        "en": "Important for APPSC Group 1 and Group 2 questions on AP economy, state budget allocations, and welfare scheme financing.",
+        "te": "ఏపీపీఎస్సీ గ్రూప్ 1 మరియు గ్రూప్ 2 పరీక్షలలో ఏపీ ఆర్థిక వ్యవస్థ, బడ్జెట్ కేటాయింపులు మరియు సంక్షేమ పథకాలపై ప్రశ్నలకు ఇది చాలా ముఖ్యం."
+      },
+      "pics": [
+        {
+          "type": "bars",
+          "label": {
+            "en": "AP Budget 2026-27 Allocations (₹ Crore)",
+            "te": "ఏపీ బడ్జెట్ 2026-27 కేటాయింపులు (రూ. కోట్లలో)"
+          }
+        }
+      ],
+      "refs": [
+        {
+          "t": "Infusion Notes AP Schemes",
+          "u": "https://www.infusionnotes.com/andhra-pradesh-government-schemes"
+        },
+        {
+          "t": "Plutus Academy SASCI",
+          "u": "https://plutusacademy.com/andhra-pradesh-to-unlock-%E2%82%B93525-crore-under-sasci-scheme-with-reforms-by-dec-2026"
+        }
+      ]
+    },
+    {
+      "id": "ap_msme_policy_2024",
+      "cat": "economy",
+      "title": {
+        "en": "Andhra Pradesh MSME and Entrepreneur Development Policy 4.0",
+        "te": "ఆంధ్రప్రదేశ్ సూక్ష్మ, చిన్న, మధ్యతరహా పరిశ్రమలు మరియు పారిశ్రామికాభివృద్ధి విధానం 4.0"
+      },
+      "pts": [
+        {
+          "en": "The MSME and Entrepreneur Development Policy 4.0 (2024-29) provides capital investment subsidies for new manufacturing and enterprise units in the state.",
+          "te": "ఎంఎస్‌ఎంఈ మరియు పారిశ్రామికాభివృద్ధి విధానం 4.0 (2024-29) రాష్ట్రంలో కొత్త తయారీ మరియు సంస్థ యూనిట్లకు మూలధన పెట్టుబడి సబ్సిడీలను అందిస్తుంది."
+        },
+        {
+          "en": "General category units receive 25% of fixed capital investment as subsidy under the framework.",
+          "te": "సాధారణ కేటగిరీ యూనిట్లకు స్థిర మూలధన పెట్టుబడిలో 25% సబ్సిడీగా లభిస్తుంది."
+        },
+        {
+          "en": "Special category enterprises wholly owned by women, SC, ST, BC, minority, specially-abled or transgender entrepreneurs are eligible for up to 45% subsidy for micro and small units.",
+          "te": "మహిళలు, ఎస్సీ, ఎస్టీ, బీసీ, మైనారిటీ, దివ్యాంగులు లేదా ట్రాన్స్‌జెండర్ పారిశ్రామికవేత్తల యాజమాన్యంలోని ప్రత్యేక కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లకు 45% వరకు సబ్సిడీ వర్తిస్తుంది."
+        },
+        {
+          "en": "Special-category micro units can receive investment subsidies up to ₹45 lakh to promote inclusive industrial growth.",
+          "te": "సమ్మిళిత పారిశ్రామిక వృద్ధిని ప్రోత్సహించడానికి ప్రత్యేక కేటగిరీ సూక్ష్మ యూనిట్లు రూ. 45 లక్షల వరకు పెట్టుబడి సబ్సిడీని పొందవచ్చు."
+        }
+      ],
+      "exam": {
+        "en": "Essential for APPSC questions regarding industrial incentives, MSME sector support, and social empowerment policies in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో పారిశ్రామిక ప్రోత్సాహకాలు, ఎంఎస్‌ఎంఈ రంగ మద్దతు మరియు సామాజిక సాధికారత విధానాలపై ఏపీపీఎస్సీ ప్రశ్నలకు ఇది కీలకం."
+      },
+      "pics": [
+        {
+          "type": "compare",
+          "label": {
+            "en": "MSME Subsidy: General vs Special Category",
+            "te": "ఎంఎస్‌ఎంఈ సబ్సిడీ: సాధారణ వర్గాల vs ప్రత్యేక వర్గాల మధ్య పోలిక"
+          }
+        }
+      ],
+      "refs": [
+        {
+          "t": "NIIR Andhra Pradesh Schemes",
+          "u": "https://www.niir.org/government-schemes/andhra-pradesh"
+        }
+      ]
+    },
+    {
+      "id": "polity_dgp_empanelment_sc",
+      "cat": "polity",
+      "title": {
+        "en": "Supreme Court Directives on State DGP Empanelment and Two-Tier Zone",
+        "te": "రాష్ట్ర డిజిపి ఎంపిక మరియు టూ-టైర్ జోన్‌పై సుప్రీంకోర్టు మార్గదర్శకాలు"
+      },
+      "pts": [
+        {
+          "en": "In the Prakash Singh police-reforms case (1 December 2026), the Supreme Court ruled that states must forward only eligible Level-16 officers to the UPSC.",
+          "te": "ప్రకాష్ సింగ్ పోలీసు సంస్కరణల కేసులో (డిసెంబర్ 1, 2026), అర్హత గల లెవెల్-16 అధికారుల జాబితాను మాత్రమే రాష్ట్రాలు యూపీఎస్సీకి పంపాలని సుప్రీంకోర్టు తీర్పునిచ్చింది."
+        },
+        {
+          "en": "Level-15 officers are considered only if no eligible Level-16 officer is available or if recorded in writing by the committee.",
+          "te": "లెవెల్-16 అధికారులు అందుబాటులో లేనప్పుడు లేదా కమిటీ రాతపూర్వక కారణాలతో ధృవీకరిస్తేనే లెవెల్-15 అధికారులను పరిగణలోకి తీసుకుంటారు."
+        },
+        {
+          "en": "States are strictly prohibited from forwarding a combined list of Level-15 and Level-16 officers or altering the proposal once submitted.",
+          "te": "లెవెల్-15 మరియు లెవెల్-16 అధికారుల సంయుక్త జాబితాను పంపడం లేదా సమర్పించిన తర్వాత ప్రతిపాదనను మార్చడంపై రాష్ట్రాలపై పూర్తి నిషేధం ఉంది."
+        },
+        {
+          "en": "The ruling aims to standardise police leadership selection and prevent executive interference in appointing the Head of Police Force (HoPF).",
+          "te": "పోలీస్ బాస్ (HoPF) నియామకంలో కార్యవర్గ జోక్యాన్ని అరికట్టడానికి మరియు పోలీసు నాయకత్వ ఎంపికను క్రమబద్ధీకరించడానికి ఈ తీర్పు ఉద్దేశించబడింది."
+        }
+      ],
+      "exam": {
+        "en": "High-yield for Indian Polity, judicial precedents on administrative reforms, and federal governance questions in APPSC exams.",
+        "te": "భారతీయ రాజ్యాంగ వ్యవస్థ, పరిపాలనా సంస్కరణలపై సుప్రీంకోర్టు తీర్పులు మరియు ఫెడరల్ పాలన ప్రశ్నలకు ఇది అత్యంత ముఖ్యం."
+      },
+      "pics": [
+        {
+          "type": "flow",
+          "label": {
+            "en": "DGP Empanelment Workflow to UPSC",
+            "te": "యూపీఎస్సీకి డిజిపి ఎంపిక ప్రక్రియ విధానం"
+          }
+        }
+      ],
+      "refs": [
+        {
+          "t": "Veritect Legal News Roundup",
+          "u": "https://veritect.ai/legal-news/2026-w49-legal-roundup"
+        }
+      ]
+    },
+    {
+      "id": "economy_rbi_repo_rate_dec2026",
+      "cat": "economy",
+      "title": {
+        "en": "RBI Monetary Policy Review: Repo Rate Raised to 6.00%",
+        "te": "ఆర్బీఐ ద్రవ్య విధాన సమీక్ష: రెపో రేటు 6.00 శాతానికి పెంపు"
+      },
+      "pts": [
+        {
+          "en": "In its December 2026 review, the Reserve Bank of India raised the policy repo rate by 50 basis points to 6.00%.",
+          "te": "డిసెంబర్ 2026 సమీక్షలో రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా పాలసీ రెపో రేటును 50 ప్రాతిపదిక పాయింట్లు పెంచి 6.00 శాతానికి చేర్చింది."
+        },
+        {
+          "en": "The rate hike was prompted by rising inflationary pressures, with headline CPI inflation reaching 6.1% in October 2026.",
+          "te": "అక్టోబర్ 2026లో రిటైల్ ద్రవ్యోల్బణం (CPI) 6.1%కి చేరుకోవడం వల్ల ద్రవ్యోల్బణ ఒత్తిళ్లను ఎదుర్కోవడానికి ఈ పెంపు చేపట్టారు."
+        },
+        {
+          "en": "Despite tightening monetary conditions, the RBI revised its FY 2026-27 GDP growth projection upwards to 7.5%.",
+          "te": "ద్రవ్య విధానాన్ని కఠినతరం చేసినప్పటికీ, ఆర్బీఐ 2026-27 ఆర్థిక సంవత్సరానికి జీడీపీ వృద్ధి అంచనాను 7.5 శాతానికి సవరించింది."
+        },
+        {
+          "en": "The Monetary Policy Committee maintained its stance of 'calibrated monetary tightening' to anchor inflation expectations.",
+          "te": "ద్రవ్యోల్బణ అంచనాలను నియంత్రించడానికి ద్రవ్య విధాన కమిటీ 'కొలతలతో కూడిన ద్రవ్య కఠినతరం' విధానాన్ని కొనసాగించింది."
+        }
+      ],
+      "exam": {
+        "en": "Essential for banking, monetary policy instruments, inflation targets, and macroeconomic questions in APPSC exams.",
+        "te": "బ్యాంకింగ్, ద్రవ్య విధాన సాధనాలు, ద్రవ్యోల్బణ లక్ష్యాలు మరియు స్థూల ఆర్థిక వ్యవస్థ ప్రశ్నలకు ఇది చాలా ముఖ్యం."
+      },
+      "pics": [
+        {
+          "type": "bars",
+          "label": {
+            "en": "Key Macro Indicators: Repo Rate & CPI Inflation",
+            "te": "ప్రధాన స్థూల ఆర్థిక సూచికలు: రెపో రేటు మరియు సీపీఐ ద్రవ్యోల్బణం"
+          }
+        }
+      ],
+      "refs": [
+        {
+          "t": "Supreme Court Cases Facebook Post",
+          "u": "https://www.facebook.com/Supremecourtcases/posts/in-its-december-2026-monetary-policy-review-the-reserve-bank-of-india-rbi-increa/1579469430875957"
+        }
+      ]
+    },
+    {
+      "id": "sports_pranav_v_chess_2026",
+      "cat": "sports",
+      "title": {
+        "en": "Indian Grandmaster V Pranav Wins 2026 FIDE World Rapid Chess Championship",
+        "te": "2026 ఫైడే వరల్డ్ రాపిడ్ చెస్ ఛాంపియన్‌షిప్‌ను గెలుచుకున్న భారత గ్రాండ్‌మాస్టర్ వి. ప్రణవ్"
+      },
+      "pts": [
+        {
+          "en": "Indian Grandmaster V Pranav won the 2026 FIDE World Rapid Chess Championship held in Istanbul, Türkiye.",
+          "te": "టర్కీలోని ఇస్తాంబుల్‌లో జరిగిన 2026 ఫైడే వరల్డ్ రాపిడ్ చెస్ ఛాంపియన్‌షిప్‌ను భారత గ్రాండ్‌మాస్టర్ వి. ప్రణవ్ గెలుచుకున్నారు."
+        },
+        {
+          "en": "The 20-year-old defeated compatriot R Praggnanandhaa in the final round to clinch the prestigious title.",
+          "te": "ఫైనల్ రౌండ్‌లో తోటి దేశస్థుడు ఆర్. ప్రజ్ఞానందను ఓడించి 20 ఏళ్ల ప్రణవ్ ఈ ప్రతిష్టాత్మక టైటిల్‌ను కైవసం చేసుకున్నారు."
+        },
+        {
+          "en": "Pranav became only the second Indian after Viswanathan Anand to win the Open World Rapid Chess Championship title.",
+          "te": "విశ్వనాథన్ ఆనంద్ తర్వాత ఓపెన్ వరల్డ్ రాపిడ్ చెస్ ఛాంపియన్‌షిప్ టైటిల్ గెలుచుకున్న రెండో భారతీయుడిగా ప్రణవ్ రికార్డు సృష్టించారు."
+        }
+      ],
+      "exam": {
+        "en": "Important for current affairs questions regarding international sports achievements and Indian chess milestones.",
+        "te": "అంతర్జాతీయ క్రీడా విజయాలు మరియు భారత చెస్ మైలురాళ్లపై కరెంట్ అఫైర్స్ ప్రశ్నలకు ఇది ముఖ్యం."
+      },
+      "refs": [
+        {
+          "t": "Times of India School Assembly Headlines",
+          "u": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms"
+        }
+      ]
+    },
+    {
+      "id": "science_technology_dialogue_2026",
+      "cat": "science",
+      "title": {
+        "en": "Technology Dialogue 2026: Bengaluru Conclave on Frontier Tech and Science Diplomacy",
+        "te": "టెక్నాలజీ డైలాగ్ 2026: సరిహద్దు సాంకేతికతలు మరియు సైన్స్ దౌత్యంపై బెంగళూరు సదస్సు"
+      },
+      "pts": [
+        {
+          "en": "The third edition of Technology Dialogue concluded in Bengaluru under the theme 'Charting Technological Convergence'.",
+          "te": "'చార్టింగ్ టెక్నలాజికల్ కన్వర్జెన్స్' థీమ్‌తో మూడో విడత టెక్నాలజీ డైలాగ్ బెంగళూరులో ముగిసింది."
+        },
+        {
+          "en": "The forum was convened by the Office of the Principal Scientific Adviser in collaboration with MEA, IISc, ORF, and Global Innovation Square.",
+          "te": "ప్రధాన శాస్త్రీయ సలహాదారు కార్యాలయం, విదేశీ వ్యవహారాల మంత్రిత్వ శాఖ, ఐఐఎస్‌సి, ఓఆర్‌ఎఫ్ మరియు గ్లోబల్ ఇన్నోవేషన్ స్క్వేర్ సంయుక్తంగా ఈ వేదికను నిర్వహించాయి."
+        },
+        {
+          "en": "Discussions focused on frontier tech integration including artificial intelligence, quantum computing, semiconductors, and bioeconomy.",
+          "te": "కృత్రిమ మేధస్సు, క్వాంటమ్ కంప్యూటింగ్, సెమీకండక్టర్లు మరియు బయోఎకానమీ వంటి సరిహద్దు సాంకేతికతల ఏకీకరణపై చర్చలు జరిగాయి."
+        },
+        {
+          "en": "The dialogue highlighted science diplomacy as a strategic framework for trusted international partnerships and resilient technology supply chains.",
+          "te": "నమ్మకమైన అంతర్జాతీయ భాగస్వామ్యాలు మరియు సురక్షితమైన సాంకేతిక సరఫరా గొలుసుల కోసం సైన్స్ దౌత్యాన్ని వ్యూహాత్మక వేదికగా ఈ సదస్సు నొక్కిచెప్పింది."
+        }
+      ],
+      "exam": {
+        "en": "Useful for science and technology, international relations, and science diplomacy questions in APPSC civil services exams.",
+        "te": "ఏపీపీఎస్సీ సివిల్ సర్వీసెస్ పరీక్షలలో సైన్స్ అండ్ టెక్నాలజీ, అంతర్జాతీయ సంబంధాలు మరియు సైన్స్ దౌత్యం ప్రశ్నలకు ఇది ఉపయోగపడుతుంది."
+      },
+      "pics": [
+        {
+          "type": "mindmap",
+          "label": {
+            "en": "Core Pillars of Technology Dialogue 2026",
+            "te": "టెక్నాలజీ డైలాగ్ 2026 ప్రధాన అంశాలు"
+          }
+        }
+      ],
+      "refs": [
+        {
+          "t": "TenNews Technology Dialogue 2026",
+          "u": "https://tennews.in/india-advances-global-tech-diplomacy-cooperation-through-technology-2026"
+        }
+      ]
+    },
+    {
+      "id": "env_environmental_tech_market_india",
+      "cat": "env",
+      "title": {
+        "en": "India's Environmental Technologies Market and Legislative Framework",
+        "te": "భారతదేశ పర్యావరణ సాంకేతిక మార్కెట్ మరియు చట్టపరమైన ఫ్రేమ్‌వర్క్"
+      },
+      "pts": [
+        {
+          "en": "India's environmental technologies market is valued at approximately $23 billion, growing at a robust compound annual growth rate.",
+          "te": "భారతదేశ పర్యావరణ సాంకేతిక మార్కెట్ సుమారు $23 బిలియన్లుగా ఉంది మరియు స్థిరమైన వృద్ధి రేటును కనబరుస్తోంది."
+        },
+        {
+          "en": "Key environmental legislation includes the Environment Protection Act 1986, Forest Conservation Act 1980, and Wildlife Protection Act 1972.",
+          "te": "పర్యావరణ పరిరక్షణ చట్టం 1986, అటవీ సంరక్షణ చట్టం 1980 మరియు వన్యప్రాణుల సంరక్షణ చట్టం 1972 వంటి ప్రధాన చట్టాలు అమలులో ఉన్నాయి."
+        },
+        {
+          "en": "Water and wastewater treatment represents the largest environmental technology sector for imports and industrial applications in India.",
+          "te": "భారతదేశంలో నీరు మరియు మురుగునీటి శుద్ధి రంగం దిగుమతులు మరియు పారిశ్రామిక అనువర్తనాల పరంగా అతిపెద్ద పర్యావరణ సాంకేతిక రంగా ఉంది."
+        },
+        {
+          "en": "The Central Pollution Control Board (CPCB) coordinates with State Pollution Control Boards to enforce emission standards across 17 highly polluting industrial categories.",
+          "te": "కేంద్ర కాలుష్య నియంత్రణ మండలి (CPCB) రాష్ట్ర కాలుష్య నియంత్రణ బోర్డులతో కలిసి 17 అత్యంత కాలుష్యకారక పారిశ్రామిక వర్గాలపై ఉద్గార ప్రమాణాలను అమలు చేస్తుంది."
+        }
+      ],
+      "exam": {
+        "en": "Important for environmental governance, pollution control laws, and sustainable development questions in APPSC syllabus.",
+        "te": "పర్యావరణ పాలన, కాలుష్య నియంత్రణ చట్టాలు మరియు స్థిరమైన అభివృద్ధిపై ఏపీపీఎస్సీ సిలబస్ ప్రశ్నలకు ఇది చాలా ముఖ్యం."
+      },
+      "refs": [
+        {
+          "t": "US ITA India Environmental Technology Guide",
+          "u": "https://www.trade.gov/country-commercial-guides/india-environmental-technology"
+        }
+      ]
+    },
+    {
+      "id": "national_railways_amendment_bill_2026",
+      "cat": "polity",
+      "title": {
+        "en": "Parliament Passes Railways (Amendment) Bill 2026 for High-Speed Transit",
+        "te": "అధిక వేగవంతమైన రవాణా కోసం పార్లమెంటు రైల్వేస్ (సవరణ) బిల్లు 2026 ఆమోదం"
+      },
+      "pts": [
+        {
+          "en": "The Rajya Sabha passed the Railways (Amendment) Bill 2026 to introduce legal provisions for high-speed train networks and modern passenger safety.",
+          "te": "అధిక వేగవంతమైన రైలు నెట్‌వర్క్‌లు మరియు ఆధునిక ప్రయాణీకుల భద్రత కోసం చట్టపరమైన నిబంధనలను ప్రవేశపెట్టడానికి రాజ్యసభ రైల్వేస్ (సవరణ) బిల్లు 2026ను ఆమోదించింది."
+        },
+        {
+          "en": "The legislation incorporates stringent penal provisions for offences relating to railway property damage and security breaches.",
+          "te": "రైల్వే ఆస్తి నష్టం మరియు భద్రతా ఉల్లంఘనలకు సంబంధించిన నేరాలకు ఈ చట్టం కఠినమైన శిక్షాస్మృతి నిబంధనలను చేర్చింది."
+        },
+        {
+          "en": "Recent winter operations demonstrated operational resilience with special rail services evacuating thousands of stranded passengers during heavy snowfall in Kashmir.",
+          "te": "కాశ్మీర్‌లో భారీ హిమపాతంలో చిక్కుకున్న వేలాది మంది ప్రయాణికులను ప్రత్యేక రైళ్లు సురక్షితంగా రక్షించడంలో రైల్వే శాఖ సామర్థ్యాన్ని ప్రదర్శించింది."
+        }
+      ],
+      "exam": {
+        "en": "Useful for questions on national infrastructure legislation, transport modernization, and parliamentary enactments.",
+        "te": "జాతీయ మౌలిక సదుపాయాల చట్టాలు, రవాణా ఆధునీకరణ మరియు పార్లమెంటరీ చట్టాలపై ప్రశ్నలకు ఇది ఉపయోగపడుతుంది."
+      },
+      "refs": [
+        {
+          "t": "SelfStudys School Assembly News Headlines",
+          "u": "https://www.selfstudys.com/update/school-assembly-news-headlines-today-30-december-2026-pranav-vs-historic-chess-victory-railway-reforms-chinas-99-space-launches-and-sports-updates"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "ap_schemes_budget_2026",
+      "q": {
+        "en": "Consider the following statements regarding the Andhra Pradesh Budget 2026-27:\nI. The total state expenditure is estimated at ₹3,32,205 crore.\nII. The revenue deficit is projected at 3.84% of GSDP.\nIII. The budget prioritizes flagship welfare commitments under the Super Six.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్ బడ్జెట్ 2026-27కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. రాష్ట్ర మొత్తం వ్యయం రూ. 3,32,205 కోట్లుగా అంచనా వేయబడింది.\nII. రెవెన్యూ లోటు జీఎస్‌డీపీలో 3.84%గా అంచనా వేయబడింది.\nIII. ఈ బడ్జెట్ 'సూపర్ సిక్స్' కింద ప్రధాన సంక్షేమ హామీలకు ప్రాధాన్యతనిచ్చింది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "Total expenditure is ₹3,32,205 crore.",
+          "te": "మొత్తం వ్యయం రూ. 3,32,205 కోట్లు."
+        },
+        {
+          "en": "Revenue deficit percentage of GSDP is 3.84%.",
+          "te": "రెవెన్యూ లోటు జీఎస్‌డీపీ శాతంలో 3.84%."
+        },
+        {
+          "en": "Super Six welfare commitments receive prominent funding.",
+          "te": "సూపర్ సిక్స్ సంక్షేమ హామీలకు ప్రముఖ నిధులు కేటాయించబడ్డాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statement I is correct (total expenditure ₹3,32,205 crore). Statement III is correct (Super Six focus). Statement II is incorrect because the fiscal deficit (not revenue deficit) is 3.84% of GSDP, while the revenue deficit is 1.11%. Trap: Confusing fiscal deficit and revenue deficit percentages.",
+        "te": "ప్రకటన I సరైనది (మొత్తం వ్యయం రూ. 3,32,205 కోట్లు). ప్రకటన III సరైనది (సూపర్ సిక్స్ ప్రాధాన్యత). ప్రకటన II తప్పు, ఎందుకంటే ఆర్థిక లోటు (రెవెన్యూ లోటు కాదు) జీఎస్‌డీపీలో 3.84%, అయితే రెవెన్యూ లోటు 1.11% మాత్రమే. పరీక్షా ఉచ్చు: ఆర్థిక లోటు మరియు రెవెన్యూ లోటు శాతాలను గందరగోళానికి గురిచేయడం."
+      }
+    },
+    {
+      "topic": "ap_msme_policy_2024",
+      "q": {
+        "en": "With reference to the Andhra Pradesh MSME and Entrepreneur Development Policy 4.0 (2024-29), consider the following:\nI. General category micro and small units receive a 25% fixed capital investment subsidy.\nII. Special category enterprises wholly owned by women or SC/ST entrepreneurs receive up to 45% subsidy.\nIII. The maximum subsidy cap for special-category micro units is set at ₹10 lakh.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్ ఎంఎస్‌ఎంఈ మరియు పారిశ్రామికాభివృద్ధి విధానం 4.0 (2024-29)కి సంబంధించి క్రింది వాటిని పరిశీలించండి:\nI. సాధారణ కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లకు 25% స్థిర మూలధన పెట్టుబడి సబ్సిడీ లభిస్తుంది.\nII. మహిళలు లేదా ఎస్సీ/ఎస్టీ పారిశ్రామికవేత్తల యాజమాన్యంలోని ప్రత్యేక కేటగిరీ సంస్థలకు 45% వరకు సబ్సిడీ అందుతుంది.\nIII. ప్రత్యేక కేటగిరీ సూక్ష్మ యూనిట్ల గరిష్ట సబ్సిడీ పరిమితి రూ. 10 లక్షలుగా ఉంది.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "General category units get 25% subsidy.",
+          "te": "సాధారణ కేటగిరీ యూనిట్లకు 25% సబ్సిడీ లభిస్తుంది."
+        },
+        {
+          "en": "Special category units get up to 45% subsidy.",
+          "te": "ప్రత్యేక కేటగిరీ యూనిట్లకు 45% వరకు సబ్సిడీ లభిస్తుంది."
+        },
+        {
+          "en": "Special-category micro unit cap is ₹10 lakh.",
+          "te": "ప్రత్యేక కేటగిరీ సూక్ష్మ యూనిట్ పరిమితి రూ. 10 లక్షలు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct as per the MSME Policy 4.0 framework. Statement III is incorrect because special-category micro units can receive investment subsidies up to ₹45 lakh, not ₹10 lakh. Trap: Mistaking general subsidy caps for special category financial ceilings.",
+        "te": "ఎంఎస్‌ఎంఈ పాలసీ 4.0 ప్రకారం ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు, ఎందుకంటే ప్రత్యేక కేటగిరీ సూక్ష్మ యూనిట్లు రూ. 45 లక్షల వరకు (రూ. 10 లక్షలు కాదు) సబ్సిడీ పొందవచ్చు. పరీక్షా ఉచ్చు: సాధారణ మరియు ప్రత్యేక కేటగిరీ పరిమితులను తప్పుగా అర్థం చేసుకోవడం."
+      }
+    },
+    {
+      "topic": "polity_dgp_empanelment_sc",
+      "q": {
+        "en": "Consider the following statements regarding the Supreme Court's December 2026 ruling on State DGP empanelment:\nI. States must forward a combined list of Level-15 and Level-16 officers to the UPSC.\nII. Level-15 officers are considered only if no eligible Level-16 officer is available or if justified in writing.\nIII. Once a proposal is forwarded to the UPSC, the state cannot alter or enlarge it without court leave.\nWhich of the statements given above are correct?",
+        "te": "రాష్ట్ర డిజిపి ఎంపికపై డిసెంబర్ 2026 సుప్రీంకోర్టు తీర్పునకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. రాష్ట్రాలు లెవెల్-15 మరియు లెవెల్-16 అధికారుల సంయుక్త జాబితాను యూపీఎస్సీకి పంపాలి.\nII. లెవెల్-16 అధికారులు లేనప్పుడు లేదా రాతపూర్వక కారణాలు ఉన్నప్పుడే లెవెల్-15 అధికారులను పరిగణలోకి తీసుకుంటారు.\nIII. ఒకసారి ప్రతిపాదన పంపిన తర్వాత కోర్టు అనుమతి లేకుండా రాష్ట్రం దానిని మార్చలేవు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "States must forward combined lists of officers.",
+          "te": "రాష్ట్రాలు అధికారుల సంయుక్త జాబితాను పంపాలి."
+        },
+        {
+          "en": "Level-15 officers are secondary to Level-16 officers.",
+          "te": "లెవెల్-16 అధికారుల తర్వాతే లెవెల్-15 అధికారులు పరిగణించబడతారు."
+        },
+        {
+          "en": "Proposals once forwarded cannot be altered without court leave.",
+          "te": "ఒకసారి పంపిన ప్రతిపాదనలను కోర్టు అనుమతి లేకుండా మార్చలేరు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statements II and III are correct. Statement I is incorrect because the Supreme Court explicitly prohibited states from forwarding a combined list of Level-15 and Level-16 tiers. Trap: Assuming states have discretionary authority to mix seniority tiers.",
+        "te": "ప్రకటనలు II మరియు III సరైనవి. ప్రకటన I తప్పు, ఎందుకంటే లెవెల్-15 మరియు లెవెల్-16 అధికారుల సంయుక్త జాబితాను పంపడాన్ని సుప్రీంకోర్టు స్పష్టంగా నిషేధించింది. పరీక్షా ఉచ్చు: సీనియర్ అధికారుల జాబితాను కలపడానికి రాష్ట్రాలకు అభీష్టానుసార అధికారాలు ఉన్నాయని భావించడం."
+      }
+    },
+    {
+      "topic": "economy_rbi_repo_rate_dec2026",
+      "q": {
+        "en": "In the context of the RBI's December 2026 Monetary Policy review, consider the following:\nI. The policy repo rate was increased by 50 basis points to 6.00%.\nII. Headline CPI inflation reached 6.1% in October 2026, prompting tightening.\nIII. The GDP growth projection for FY 2026-27 was revised downwards due to rate hikes.\nWhich of the statements given above are correct?",
+        "te": "ఆర్బీఐ డిసెంబర్ 2026 ద్రవ్య విధాన సమీక్ష సందర్భంలో, క్రింది వాటిని పరిశీలించండి:\nI. పాలసీ రెపో రేటును 50 ప్రాతిపదిక పాయింట్లు పెంచి 6.00 శాతానికి చేర్చారు.\nII. అక్టోబర్ 2026లో రిటైల్ ద్రవ్యోల్బణం 6.1%కి చేరుకోవడం వల్ల కఠినతరం చేపట్టారు.\nIII. వడ్డీ రేట్ల పెంపు కారణంగా 2026-27 ఆర్థిక సంవత్సరానికి జీడీపీ వృద్ధి అంచనాను తగ్గించారు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "Repo rate raised to 6.00% by 50 bps.",
+          "te": "రెపో రేటు 50 bps పెరిగి 6.00% అయింది."
+        },
+        {
+          "en": "CPI inflation reached 6.1% in October 2026.",
+          "te": "అక్టోబర్ 2026లో సీపీఐ ద్రవ్యోల్బణం 6.1%కి చేరింది."
+        },
+        {
+          "en": "GDP projection was revised downwards.",
+          "te": "జీడీపీ అంచనాను తగ్గించారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Statement III is incorrect because the RBI actually revised its FY 2026-27 GDP growth projection upwards to 7.5%, despite rate hikes. Trap: Assuming rate hikes always lead to immediate downward GDP projection revisions.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు, ఎందుకంటే రేట్లు పెంచినప్పటికీ ఆర్బీఐ 2026-27 జీడీపీ వృద్ధి అంచనాను 7.5 శాతానికి పైకి సవరించింది. పరీక్షా ఉచ్చు: రేట్ల పెంపు ఎప్పుడూ జీడీపీ అంచనాలను తగ్గిస్తుందని భావించడం."
+      }
+    },
+    {
+      "topic": "sports_pranav_v_chess_2026",
+      "q": {
+        "en": "Consider the following statements regarding the 2026 FIDE World Rapid Chess Championship:\nI. Indian Grandmaster V Pranav won the Open title in Istanbul, Türkiye.\nII. He defeated R Praggnanandhaa in the final round.\nIII. He is the first Indian in history to win the Open World Rapid Championship.\nWhich of the statements given above are correct?",
+        "te": "2026 ఫైడే వరల్డ్ రాపిడ్ చెస్ ఛాంపియన్‌షిప్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. టర్కీలోని ఇస్తాంబుల్‌లో భారత గ్రాండ్‌మాస్టర్ వి. ప్రణవ్ ఓపెన్ టైటిల్ గెలుచుకున్నారు.\nII. ఫైనల్ రౌండ్‌లో ఆయన ఆర్. ప్రజ్ఞానందను ఓడించారు.\nIII. ఓపెన్ వరల్డ్ రాపిడ్ ఛాంపియన్‌షిప్ గెలుచుకున్న చరిత్రలో తొలి భారతీయుడు ఆయనే.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "V Pranav won the Open title in Türkiye.",
+          "te": "టర్కీలో వి. ప్రణవ్ ఓపెన్ టైటిల్ గెలుచుకున్నారు."
+        },
+        {
+          "en": "Defeated R Praggnanandhaa in the final.",
+          "te": "ఫైనల్‌లో ఆర్. ప్రజ్ఞానందను ఓడించారు."
+        },
+        {
+          "en": "First Indian to win the Open Rapid title.",
+          "te": "ఓపెన్ రాపిడ్ టైటిల్ గెలుచుకున్న తొలి భారతీయుడు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I සහ III පමණයි"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Statement III is incorrect because Viswanathan Anand was the first Indian to win the title, making Pranav the second Indian. Trap: Overlooking historical milestones of Viswanathan Anand.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు, ఎందుకంటే ఈ టైటిల్ గెలుచుకున్న తొలి భారతీయుడు విశ్వనాథన్ ఆనంద్, కాబట్టి ప్రణవ్ రెండో భారతీయుడు. పరీక్షా ఉచ్చు: విశ్వనాథన్ ఆనంద్ మైలురాళ్లను విస్మరించడం."
+      }
+    },
+    {
+      "topic": "science_technology_dialogue_2026",
+      "q": {
+        "en": "Consider the following statements regarding Technology Dialogue 2026:\nI. The third edition was convened in Bengaluru under the theme 'Charting Technological Convergence'.\nII. It was organised solely by the Ministry of External Affairs without academic partnerships.\nIII. Discussions focused on frontier technologies like artificial intelligence, quantum tech, and semiconductors.\nWhich of the statements given above are correct?",
+        "te": "టెక్నాలజీ డైలాగ్ 2026కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. 'చార్టింగ్ టెక్నలాజికల్ కన్వర్జెన్స్' థీమ్‌తో మూడో సదస్సు బెంగళూరులో జరిగింది.\nII. ఇది విదేశీ వ్యవహారాల మంత్రిత్వ శాఖ ద్వారా మాత్రమే విద్యా భాగస్వామ్యాలు లేకుండా నిర్వహించబడింది.\nIII. కృత్రిమ మేధస్సు, క్వాంటమ్ టెక్నాలజీ మరియు సెమీకండక్టర్ల వంటి సరిహద్దు సాంకేతికతలపై చర్చలు కేంద్రీకృతమయ్యాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "Third edition held in Bengaluru with 'Charting Technological Convergence' theme.",
+          "te": "'చార్టింగ్ టెక్నలాజికల్ కన్వర్జెన్స్' థీమ్‌తో మూడో సదస్సు బెంగళూరులో జరిగింది."
+        },
+        {
+          "en": "Organised exclusively by MEA without other partners.",
+          "te": "ఇతర భాగస్వాములు లేకుండా కేవలం MEA ద్వారా నిర్వహించబడింది."
+        },
+        {
+          "en": "Focused on AI, quantum tech, and semiconductors.",
+          "te": "ఏఐ, క్వాంటమ్ టెక్నాలజీ మరియు సెమీకండక్టర్లపై దృష్టి పెట్టారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statements I and III are correct. Statement II is incorrect because the dialogue was convened by the Principal Scientific Adviser's office in collaboration with MEA, IISc, ORF, and Global Innovation Square. Trap: Assuming single-agency jurisdiction for multi-institutional national dialogues.",
+        "te": "ప్రకటనలు I మరియు III సరైనవి. ప్రకటన III తప్పు, ఎందుకంటే ఈ సదస్సును ప్రధాన శాస్త్రీయ సలహాదారు కార్యాలయం, MEA, IISc, ORF మరియు గ్లోబల్ ఇన్నోవేషన్ స్క్వేర్ సంయుక్తంగా నిర్వహించాయి. పరీక్షా ఉచ్చుని గమనించండి."
+      }
+    },
+    {
+      "topic": "env_environmental_tech_market_india",
+      "q": {
+        "en": "Consider the following statements regarding India's environmental technology sector:\nI. Water and wastewater treatment represents the largest environmental technology sector for imports in India.\nII. The Central Pollution Control Board (CPCB) operates independently of state pollution control boards.\nIII. India's complex environmental regulations include major acts like the Environment Protection Act 1986.\nWhich of the statements given above are correct?",
+        "te": "భారతదేశ పర్యావరణ సాంకేతిక రంగానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. భారతదేశంలో దిగుమతుల పరంగా నీరు మరియు మురుగునీటి శుద్ధి అతిపెద్ద పర్యావరణ సాంకేతిక రంగా ఉంది.\nII. కేంద్ర కాలుష్య నియంత్రణ మండలి (CPCB) రాష్ట్ర కాలుష్య నియంత్రణ బోర్డుల నుండి స్వతంత్రంగా పనిచేస్తుంది.\nIII. భారతదేశంలోని పర్యావరణ నిబంధనలలో పర్యావరణ పరిరక్షణ చట్టం 1986 వంటి ప్రధాన చట్టాలు ఉన్నాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "Water treatment is the largest environmental sector.",
+          "te": "నీటి శుద్ధి అతిపెద్ద పర్యావరణ రంగం."
+        },
+        {
+          "en": "CPCB operates completely independent of state boards.",
+          "te": "CPCB పూర్తిగా రాష్ట్ర బోర్డుల నుండి స్వతంత్రంగా పనిచేస్తుంది."
+        },
+        {
+          "en": "Environment Protection Act 1986 is a key legislation.",
+          "te": "పర్యావరణ పరిరక్షణ చట్టం 1986 ఒక ముఖ్యమైన చట్టం."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statements I and III are correct. Statement II is incorrect because CPCB coordinates closely with State Pollution Control Boards (SPCBs), which handle local enforcement and compliance. Trap: Assuming federal environmental agencies bypass state bodies entirely.",
+        "te": "ప్రకటనలు I మరియు III సరైనవి. ప్రకటన II తప్పు, ఎందుకంటే CPCB స్థానిక అమలు మరియు అనుసరణ కోసం రాష్ట్ర కాలుష్య నియంత్రణ బోర్డులతో (SPCBs) కలిసి సమన్వయంతో పనిచేస్తుంది. పరీక్షా ఉచ్చు: కేంద్ర సంస్థలు రాష్ట్ర సంస్థలను పూర్తిగా దాటవేస్తాయని భావించడం."
+      }
+    },
+    {
+      "topic": "national_railways_amendment_bill_2026",
+      "q": {
+        "en": "Which of the following legislative measures was recently passed by Parliament to establish legal provisions for high-speed train networks and passenger safety?",
+        "te": "అధిక వేగవంతమైన రైలు నెట్‌వర్క్‌లు మరియు ప్రయాణీకుల భద్రత కోసం చట్టపరమైన నిబంధనలను ఏర్పాటు చేయడానికి పార్లమెంటు ఇటీవల ఏ శాసన చర్యను ఆమోదించింది?"
+      },
+      "st": [
+        {
+          "en": "Railways (Amendment) Bill 2026 passed by Rajya Sabha.",
+          "te": "రాజ్యసభ ద్వారా ఆమోదించబడిన రైల్వేస్ (సవరణ) బిల్లు 2026."
+        }
+      ],
+      "o": [
+        {
+          "en": "Motor Vehicles (Amendment) Bill",
+          "te": "మోటార్ వాహనాల (సవరణ) బిల్లు"
+        },
+        {
+          "en": "Railways (Amendment) Bill 2026",
+          "te": "రైల్వేస్ (సవరణ) బిల్లు 2026"
+        },
+        {
+          "en": "Constitution (132nd Amendment) Bill",
+          "te": "రాజ్యాంగ (132వ సవరణ) బిల్లు"
+        },
+        {
+          "en": "Delimitation (Second) Bill",
+          "te": "నియోజకవర్గాల పునర్విభజన (రెండవ) బిల్లు"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The correct answer is the Railways (Amendment) Bill 2026, which introduces legal provisions for high-speed trains and stringent penalties for railway property offences. Trap: Confusing railway reforms with motor vehicle or delimitation bills.",
+        "te": "సరైన సమాధానం రైల్వేస్ (సవరణ) బిల్లు 2026, ఇది హై-స్పీడ్ రైళ్లకు చట్టపరమైన నిబంధనలను మరియు రైల్వే ఆస్తి నేరాలకు కఠినమైన శిక్షలను తెస్తుంది. పరీక్షా ఉచ్చు: రైల్వే సంస్కరణలను మోటార్ వెహికల్ లేదా డీలిమిటేషన్ బిల్లులతో గందరగోళానికి గురిచేయడం."
+      }
+    },
+    {
+      "topic": "ap_schemes_budget_2026",
+      "q": {
+        "en": "Consider the following statements regarding Andhra Pradesh welfare and financial milestones for 2026:\nI. Finance Minister Payyavula Keshav presented the 2026-27 budget on 14 February 2026.\nII. The state aims to unlock ₹3,525 crore under the SASCI scheme by completing administrative reforms.\nIII. The Thalliki Vandanam scheme provides ₹25,000 annually per eligible student.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ మరియు ఆర్థిక మైలురాళ్లకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఆర్థిక మంత్రి పయ్యావుల కేశవ్ ఫిబ్రవరి 14, 2026న 2026-27 బడ్జెట్‌ను ప్రవేశపెట్టారు.\nII. పరిపాలనా సంస్కరణలను పూర్తి చేయడం ద్వారా SASCI పథకం కింద రూ. 3,525 కోట్లను రాబట్టాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది.\nIII. తల్లికి వందనం పథకం ద్వారా ప్రతి అర్హులైన విద్యార్థికి సంవత్సరానికి రూ. 25,000 అందిస్తారు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "Budget presented on 14 February 2026.",
+          "te": "ఫిబ్రవరి 14, 2026న బడ్జెట్ ప్రవేశపెట్టబడింది."
+        },
+        {
+          "en": "SASCI scheme target of ₹3,525 crore through reforms.",
+          "te": "సంస్కరణల ద్వారా SASCI పథకం కింద రూ. 3,525 కోట్ల లక్ష్యం."
+        },
+        {
+          "en": "Thalliki Vandanam provides ₹25,000 annually.",
+          "te": "తల్లికి వందనం ద్వారా సంవత్సరానికి రూ. 25,000 అందిస్తారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Statement III is incorrect because Thalliki Vandanam provides ₹15,000 annually per eligible student, not ₹25,000. Trap: Confusing scheme financial assistance amounts.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు, ఎందుకంటే తల్లికి వందనం కింద ప్రతి విద్యార్థికి సంవత్సరానికి రూ. 15,000 (రూ. 25,000 కాదు) ఇస్తారు. పరీక్షా ఉచ్చు: పథక ఆర్థిక సహాయ మొత్తాలను తప్పుగా గుర్తుంచుకోవడం."
+      }
+    },
+    {
+      "topic": "polity_dgp_empanelment_sc",
+      "q": {
+        "en": "The Prakash Singh police-reforms case, frequently cited in judicial news regarding State Director General of Police (DGP) selections, primarily originated from which type of legal proceeding?",
+        "te": "రాష్ట్ర డైరెక్టర్ జనరల్ ఆఫ్ పోలీస్ (DGP) ఎంపికలకు సంబంధించి తరచుగా ప్రస్తావించబడే ప్రకాష్ సింగ్ పోలీసు సంస్కరణల కేసు ప్రాథమికంగా ఏ రకమైన న్యాయపరమైన చర్యగా ప్రారంభమైంది?"
+      },
+      "st": [
+        {
+          "en": "Writ Petition (Civil) No. 310 of 1996 in the Supreme Court.",
+          "te": "సుప్రీంకోర్టులో రిట్ పిటిషన్ (సివిల్) నెం. 310/1996."
+        }
+      ],
+      "o": [
+        {
+          "en": "Special Leave Petition on tax disputes",
+          "te": "పన్ను వివాదాలపై స్పెషల్ లీవ్ పిటిషన్"
+        },
+        {
+          "en": "Writ Petition (Civil) No. 310 of 1996",
+          "te": "రిట్ పిటిషన్ (సివిల్) నెం. 310/1996"
+        },
+        {
+          "en": "Criminal Appeal under Section 379 CrPC",
+          "te": "సెక్షన్ 379 CrPC కింద క్రిమినల్ అప్పీల్"
+        },
+        {
+          "en": "Presidential Reference under Article 143",
+          "te": "అధికరణ 143 కింద రాష్ట్రపతి సూచన"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The correct answer is Writ Petition (Civil) No. 310 of 1996, which forms the bedrock of landmark police administrative reforms directed by the Supreme Court. Trap: Confusing civil writ petitions on police reforms with criminal appeals.",
+        "te": "సరైన సమాధానం రిట్ పిటిషన్ (సివిల్) నెం. 310/1996, ఇది సుప్రీంకోర్టు ఆదేశించిన చారిత్రాత్మక పోలీసు పరిపాలనా సంస్కరణలకు మూలస్తంభం. పరీక్షా ఉచ్చు: పోలీసు సంస్కరణల సివిల్ రిట్ పిటిషన్లను క్రిమినల్ అప్పీళ్లతో గందరగోళానికి గురిచేయడం."
+      }
+    }
+  ]
+}
