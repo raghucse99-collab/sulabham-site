@@ -6,13 +6,17 @@ on:
     paths:
       - "supabase/**"
       - "admin-codes.html"
+      - "account.html"
       - "tools/test-admin-page.ts"
+      - "tools/test-account-page.ts"
       - ".github/workflows/supabase-staging-check.yml"
   pull_request:
     paths:
       - "supabase/**"
       - "admin-codes.html"
+      - "account.html"
       - "tools/test-admin-page.ts"
+      - "tools/test-account-page.ts"
       - ".github/workflows/supabase-staging-check.yml"
   workflow_dispatch:
 
@@ -38,6 +42,8 @@ jobs:
           deno check supabase/functions/create-course-download/index.ts
       - name: Check restricted admin page safety
         run: deno run --allow-read tools/test-admin-page.ts
+      - name: Check student account page safety
+        run: deno run --allow-read tools/test-account-page.ts
       - name: Start local Supabase database
         run: supabase start -x studio,imgproxy,edge-runtime,logflare,vector
       - name: Apply all migrations to disposable local database
