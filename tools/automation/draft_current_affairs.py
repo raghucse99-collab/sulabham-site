@@ -213,6 +213,12 @@ VISUAL TEACHING:
 - Add a short explanation in easy[] or pts[] telling the learner how to read the diagram and what distinction/process to notice.
 
 QUIZ VALIDATION BY REASONING (not just JSON shape):
+- Difficulty target: APPSC Group 2 standard with Group 1-quality reasoning. Do NOT produce school-level or one-line fact-recall questions.
+- At least 7 of the 10 questions must be multi-statement questions with 3–4 numbered statements and a combination-based answer set (e.g. I and III only). At least 2 of the remaining questions must test application, cause–effect, chronology, institutional roles or interpretation rather than a standalone date/place/person/amount.
+- Reject direct stems such as "Who?", "Where?", "When?" or "How much?" unless the fact is genuinely high-value and is embedded in a comparison, chronology or application problem. Never use a bare location, name, date or amount as the only learning objective.
+- Distractors must be plausible, syllabus-relevant misconceptions; avoid absurd options, repeated patterns, or answer choices that make the answer obvious by length or wording. Vary correct answer positions.
+- For multi-statement questions, provide 3–4 individually meaningful statements; at least one should test a common conceptual or institutional confusion. The options must enumerate all logically possible combinations needed to select exactly one correct answer.
+- Do not repeat the same topic/fact in multiple questions. Spread all 10 questions across at least 6 different news items/topics.
 - Each question must test a fact/concept actually explained in its linked item.
 - The question stem, statements and options must belong to the SAME question. Never ask about an award category and then offer unrelated categories or mismatched answer forms.
 - Use 3–4 statements for statement questions, with one plausible misconception; use options such as I and III only. Other valid formats: match lists, chronology, assertion–reason, application.
