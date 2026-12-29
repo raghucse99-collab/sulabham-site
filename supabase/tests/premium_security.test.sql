@@ -1,5 +1,5 @@
 begin;
-select plan(35);
+select plan(40);
 
 -- Seed two synthetic auth identities and one product/asset to exercise RLS.
 insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
@@ -17,6 +17,10 @@ values
  ('20000000-0000-4000-8000-000000000002','RLS-EXP','rls-expired','RLS Expired Test','course',true),
  ('20000000-0000-4000-8000-000000000003','RLS-REV','rls-revoked','RLS Revoked Test','course',true),
  ('20000000-0000-4000-8000-000000000004','RLS-FUT','rls-future','RLS Future Test','course',true)
+on conflict (id) do nothing;
+
+insert into public.products (id,sku,slug,title,product_type,active)
+values ('20000000-0000-4000-8000-000000000005','RLS-INACTIVE','rls-inactive','RLS Inactive Test','course',false)
 on conflict (id) do nothing;
 
 insert into public.entitlements (user_id,product_id,status,starts_at,ends_at)
@@ -38,6 +42,10 @@ on conflict (id) do nothing;
 
 insert into public.product_prices (id,product_id,amount_paise,currency,active)
 values ('40000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001',49900,'INR',true)
+on conflict (id) do nothing;
+
+insert into public.product_prices (id,product_id,amount_paise,currency,active)
+values ('40000000-0000-4000-8000-000000000002','20000000-0000-4000-8000-000000000001',99900,'INR',false)
 on conflict (id) do nothing;
 
 insert into public.orders (id,user_id,product_id,price_id,status,amount_paise,currency,idempotency_key)
@@ -112,6 +120,24 @@ set local role anon;
 select set_config('request.jwt.claim.role','anon',true);
 select is((select count(*)::integer from public.product_assets), 0, 'anonymous visitor cannot read private asset catalogue');
 select is((select count(*)::integer from storage.objects where bucket_id='course-files'), 0, 'anonymous visitor cannot list or read private course storage objects');
+reset role;
+
+-- Sensitive operational tables must have no browser-facing policies.
+select is((select count(*)::integer from pg_policies where schemaname='public' and tablename in
+  ('user_roles','payment_events','access_code_batches','access_codes','code_redemption_attempts','audit_logs')), 0,
+  'sensitive operational tables have no browser-facing RLS policies');
+
+-- Public catalogue exposes only active products and current active prices.
+set local role anon;
+select set_config('request.jwt.claim.role','anon',true);
+select is((select count(*)::integer from public.products where id='20000000-0000-4000-8000-000000000001'), 1,
+  'anonymous visitor can see an active product');
+select is((select count(*)::integer from public.products where id='20000000-0000-4000-8000-000000000005'), 0,
+  'anonymous visitor cannot see an inactive product');
+select is((select count(*)::integer from public.product_prices where id='40000000-0000-4000-8000-000000000001'), 1,
+  'anonymous visitor can see an active price for an active product');
+select is((select count(*)::integer from public.product_prices where id='40000000-0000-4000-8000-000000000002'), 0,
+  'anonymous visitor cannot see an inactive price');
 reset role;
 
 select * from finish();
