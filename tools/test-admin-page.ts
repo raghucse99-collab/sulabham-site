@@ -9,7 +9,7 @@ const required = [
   ['self-registration disabled', /shouldCreateUser:\s*false/],
   ['email OTP verification', /type:\s*["']email["']/],
   ['SMS OTP verification', /type:\s*["']sms["']/],
-  ['UUID validation', /const uuid\s*=\s*\//],
+  ['UUID validation', /uuid=\/\^\[0-9a-f\]/i],
   ['bounded batch quantity', /quantity>500/],
   ['one-time raw code warning', /Raw codes are shown only in this browser response/],
 ];
