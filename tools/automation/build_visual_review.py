@@ -34,7 +34,7 @@ for lang, label in (("en", "English"), ("te", "తెలుగు")):
             lines += ["", f"**Correct answer:** ({labels[q['a']]}) {L(q['o'][q['a']])}", "", f"**Explanation:** {L(q['why'])}", ""]
         quiz_img = asset_dir / f"quiz-{lang}.png"
         if quiz_img.exists(): lines += [f"![{label} quiz poster]({base}{quiz_img.as_posix()})", ""]
-        for suffix in ("quiz", "quiz-polls"):
+        for suffix in ("captions", "quiz", "quiz-polls", "words"):
             txt = asset_dir / f"{suffix}-{lang}.txt"
             if txt.exists():
                 fence = chr(96) * 3
