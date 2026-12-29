@@ -11,6 +11,11 @@ on:
         description: Edition date (YYYY-MM-DD)
         required: true
         type: string
+  push:
+    branches:
+      - content-review/morning-2026-12-29-run-52439643913-1
+    paths:
+      - days/2026-12-29.json
 
 permissions:
   contents: write
@@ -27,7 +32,7 @@ jobs:
       - name: Check out corrected edition branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.source_branch }}
+          ref: ${{ inputs.source_branch || github.ref_name }}
           fetch-depth: 0
 
       - name: Set up Python
@@ -43,7 +48,7 @@ jobs:
 
       - name: Validate and render existing edition
         env:
-          EDITION_DATE: ${{ inputs.date }}
+          EDITION_DATE: ${{ inputs.date || '2026-12-29' }}
         run: |
           python -c 'import datetime,sys; datetime.date.fromisoformat(sys.argv[1])' "$EDITION_DATE"
           test -f "days/$EDITION_DATE.json"
@@ -52,8 +57,8 @@ jobs:
       - name: Commit regenerated cards to the same review branch
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SOURCE_BRANCH: ${{ inputs.source_branch }}
-          EDITION_DATE: ${{ inputs.date }}
+          SOURCE_BRANCH: ${{ inputs.source_branch || github.ref_name }}
+          EDITION_DATE: ${{ inputs.date || '2026-12-29' }}
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -63,5 +68,5 @@ jobs:
             echo "No generated changes; existing cards already match the JSON."
             exit 0
           fi
-          git commit -m "Render corrected Today edition: $EDITION_DATE"
+          git commit -m "Render corrected Today edition: $EDITION_DATE [skip ci]"
           git push origin "HEAD:$SOURCE_BRANCH"
