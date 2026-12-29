@@ -20,3 +20,9 @@ verify_jwt = true
 
 [functions.payment-webhook]
 verify_jwt = false
+
+[functions.get-my-library]
+verify_jwt = true
+
+[functions.create-course-download]
+verify_jwt = true
