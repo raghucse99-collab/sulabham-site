@@ -147,8 +147,9 @@ def quiz_page(D, m):
     L = lambda o: o[m]
     y, mo, d = D['date'].split('-'); date = f"{int(d)} {MON[m][int(mo)-1]} {y}"
     q = D['quiz'][0]; Lb = QLAB[m]
+    option_labels = ('a', 'b', 'c', 'd') if m == 'en' else ('ఎ', 'బి', 'సి', 'డి')
     st = ''.join(f'<p class="st">{e(L(x))}</p>' for x in q.get('st', []))
-    ops = ''.join(f'<div class="op"><b>({"abcd"[j]})</b> {e(L(o))}</div>' for j, o in enumerate(q['o']))
+    ops = ''.join(f'<div class="op"><b>({option_labels[j]})</b> {e(L(o))}</div>' for j, o in enumerate(q['o']))
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{FONTS}
 *{{box-sizing:border-box}}html,body{{margin:0}}
 body{{width:1080px;height:1350px;font-family:{'NT,NS' if m=='te' else 'NS,NT'},sans-serif;color:#16324a;background:#f6f8f9}}
@@ -179,11 +180,12 @@ h1{{font-family:AK;font-weight:800;font-size:110px;line-height:1;margin:26px 0 6
 
 def quiz_texts(D, m, cdir):
     L = lambda o: o[m]; Lb = QLAB[m]
+    option_labels = ('a', 'b', 'c', 'd') if m == 'en' else ('ఎ', 'బి', 'సి', 'డి')
     y, mo, d = D['date'].split('-'); date = f"{int(d)} {MON[m][int(mo)-1]} {y}"
     url = f"https://{SITE_URL}/" + D.get('_qurl', f"today.html?d={D['date']}&tab=quiz") + ('&m=te' if m == 'te' else '')
     blocks = []
     for i, q in enumerate(D['quiz']):
-        b = [f"*{i+1}.* {L(q['q'])}"] + [L(x) for x in q.get('st', [])] + [f"({'abcd'[j]}) {L(o)}" for j, o in enumerate(q['o'])]
+        b = [f"*{i+1}.* {L(q['q'])}"] + [L(x) for x in q.get('st', [])] + [f"({option_labels[j]}) {L(o)}" for j, o in enumerate(q['o'])]
         blocks.append('\n'.join(b))
     head = f"{Lb['post']} | {date}\n{Lb['n']}"
     tail = f"{Lb['ans']}:\n👉 {url}\n\n#APPSC #Group1 #Group2 #DailyQuiz #Sulabham"
@@ -197,8 +199,8 @@ def quiz_texts(D, m, cdir):
     for k, pb in enumerate(posts):
         h = head + (f" · {Lb['part']} {k+1}/{len(posts)}" if len(posts) > 1 else '')
         out.append(f"===== Post {k+1} of {len(posts)} =====\n" + h + '\n\n' + '\n\n'.join(pb) + '\n\n' + tail)
-    keyline = ' · '.join(f"{i+1}-({'abcd'[q['a']]})" for i, q in enumerate(D['quiz']))
-    expl = '\n'.join(f"{i+1}. ({'abcd'[q['a']]}) {L(q['why'])}" for i, q in enumerate(D['quiz']))
+    keyline = ' · '.join(f"{i+1}-({option_labels[q['a']]})" for i, q in enumerate(D['quiz']))
+    expl = '\n'.join(f"{i+1}. ({option_labels[q['a']]}) {L(q['why'])}" for i, q in enumerate(D['quiz']))
     out.append(f"===== Answers post (send in the evening) =====\n{Lb['key']} | {date}\n{keyline}\n\n{Lb['keyl']}:\n{expl}\n\n👉 {url}")
     open(os.path.join(cdir, f'quiz-{m}.txt'), 'w', encoding='utf-8').write('\n\n'.join(out))
 
@@ -211,6 +213,7 @@ PL = {'en': {'h': 'WhatsApp / Telegram QUIZ POLLS', 'how': 'For each question: o
 
 def quiz_polls(D, m, cdir):
     L = lambda o: o[m]; P = PL[m]
+    option_labels = ('a', 'b', 'c', 'd') if m == 'en' else ('ఎ', 'బి', 'సి', 'డి')
     url = f"https://{SITE_URL}/" + D.get('_qurl', f"today.html?d={D['date']}&tab=quiz") + ('&m=te' if m == 'te' else '')
     out = [f"######## {P['h']} | {D['date']} ########\n{P['how']}"]
     for i, q in enumerate(D['quiz']):
@@ -224,9 +227,9 @@ def quiz_polls(D, m, cdir):
             ques = f"Q{n}. {L(q['q'])} {P['see']}"
             if len(ques) > 255: ques = ques[:252] + '...'
         b += [f"--- {P['q']} ---", ques, '', f"--- {P['o']} ---"]
-        b += [f"({'abcd'[j]}) {L(o)}"[:100] for j, o in enumerate(q['o'])]
+        b += [f"({option_labels[j]}) {L(o)}"[:100] for j, o in enumerate(q['o'])]
         why = L(q['why']); why = why if len(why) <= 200 else why[:197] + '...'
-        b += ['', f"--- {P['c']} ---", f"({'abcd'[q['a']]}) {L(q['o'][q['a']])}"[:100], '', f"--- {P['x']} ---", why]
+        b += ['', f"--- {P['c']} ---", f"({option_labels[q['a']]}) {L(q['o'][q['a']])}"[:100], '', f"--- {P['x']} ---", why]
         out.append('\n'.join(b))
     out.append(f"==================== END ====================\n{P['end']}\n✅ {P['endt']}:\n👉 {url}")
     open(os.path.join(cdir, f'quiz-polls-{m}.txt'), 'w', encoding='utf-8').write('\n\n'.join(out))
