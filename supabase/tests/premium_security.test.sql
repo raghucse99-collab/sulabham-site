@@ -1,5 +1,5 @@
 begin;
-select plan(23);
+select plan(29);
 
 -- Seed two synthetic auth identities and one product/asset to exercise RLS.
 insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
@@ -36,6 +36,23 @@ insert into public.product_assets (id,product_id,title,object_path,file_name)
 values ('30000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001','RLS Test PDF','test/rls-test.pdf','rls-test.pdf')
 on conflict (id) do nothing;
 
+insert into public.product_prices (id,product_id,amount_paise,currency,active)
+values ('40000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001',49900,'INR',true)
+on conflict (id) do nothing;
+
+insert into public.orders (id,user_id,product_id,price_id,status,amount_paise,currency,idempotency_key)
+values
+ ('50000000-0000-4000-8000-000000000001','10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001','40000000-0000-4000-8000-000000000001','paid',49900,'INR','rls-test-order-a'),
+ ('50000000-0000-4000-8000-000000000002','10000000-0000-4000-8000-000000000002','20000000-0000-4000-8000-000000000001','40000000-0000-4000-8000-000000000001','paid',49900,'INR','rls-test-order-b')
+on conflict (id) do nothing;
+
+insert into public.payments (id,order_id,gateway,gateway_payment_id,amount_paise,currency,status,captured_at)
+values
+ ('60000000-0000-4000-8000-000000000001','50000000-0000-4000-8000-000000000001','manual','rls-test-payment-a',49900,'INR','captured',now()),
+ ('60000000-0000-4000-8000-000000000002','50000000-0000-4000-8000-000000000002','manual','rls-test-payment-b',49900,'INR','captured',now())
+on conflict (id) do nothing;
+
+
 select ok((select relrowsecurity from pg_class where oid='public.profiles'::regclass), 'profiles has RLS');
 select ok((select relrowsecurity from pg_class where oid='public.products'::regclass), 'products has RLS');
 select ok((select relrowsecurity from pg_class where oid='public.orders'::regclass), 'orders has RLS');
@@ -55,6 +72,14 @@ set local role authenticated;
 select set_config('request.jwt.claim.sub','10000000-0000-4000-8000-000000000001',true);
 select is((select count(*)::integer from public.entitlements where product_id='20000000-0000-4000-8000-000000000001'), 1, 'student A sees own entitlement');
 select is((select count(*)::integer from public.entitlements where user_id='10000000-0000-4000-8000-000000000002'), 0, 'student A cannot see student B entitlement');
+
+select is((select count(*)::integer from public.profiles), 1, 'student A sees only own profile');
+select is((select count(*)::integer from public.profiles where user_id='10000000-0000-4000-8000-000000000002'), 0, 'student A cannot see student B profile');
+select is((select count(*)::integer from public.orders), 1, 'student A sees only own order');
+select is((select count(*)::integer from public.orders where user_id='10000000-0000-4000-8000-000000000002'), 0, 'student A cannot see student B order');
+select is((select count(*)::integer from public.payments), 1, 'student A sees only own payment');
+select is((select count(*)::integer from public.payments where order_id='50000000-0000-4000-8000-000000000002'), 0, 'student A cannot see student B payment');
+
 select is((select count(*)::integer from public.product_assets), 0, 'student A cannot read private asset catalogue directly');
 select is((select count(*)::integer from storage.objects where bucket_id='course-files'), 0, 'student A cannot list or read private course storage objects');
 select is((select count(*)::integer from public.entitlements
