@@ -1,5 +1,5 @@
 begin;
-select plan(40);
+select plan(48);
 
 -- Seed two synthetic auth identities and one product/asset to exercise RLS.
 insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
@@ -138,6 +138,47 @@ select is((select count(*)::integer from public.product_prices where id='4000000
   'anonymous visitor can see an active price for an active product');
 select is((select count(*)::integer from public.product_prices where id='40000000-0000-4000-8000-000000000002'), 0,
   'anonymous visitor cannot see an inactive price');
+reset role;
+
+-- Seed a one-time code and a separate rate-limit fixture for service-role RPC tests.
+insert into public.access_code_batches (id,name,product_id,quantity,expires_at,created_by)
+values
+ ('70000000-0000-4000-8000-000000000001','RPC redemption test','20000000-0000-4000-8000-000000000001',1,null,'10000000-0000-4000-8000-000000000001')
+on conflict (id) do nothing;
+
+insert into public.access_codes (id,batch_id,product_id,code_hash,expires_at)
+values
+ ('71000000-0000-4000-8000-000000000001','70000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001',repeat('a',64),null)
+on conflict (id) do nothing;
+
+insert into public.code_redemption_attempts (user_id,succeeded,attempted_at)
+select '10000000-0000-4000-8000-000000000002',false,now()
+from generate_series(1,10);
+
+-- Exercise redemption only as the trusted service role, as the Edge Function does.
+set local role service_role;
+select set_config('request.jwt.claim.role','service_role',true);
+select is(public.redeem_access_code_hash('10000000-0000-4000-8000-000000000001',repeat('a',64))->>'ok','true',
+  'valid code is redeemed successfully');
+select is((select status from public.access_codes where id='71000000-0000-4000-8000-000000000001'),'redeemed',
+  'successful redemption consumes the code');
+select is((select count(*)::integer from public.entitlements
+  where user_id='10000000-0000-4000-8000-000000000001' and product_id='20000000-0000-4000-8000-000000000001'),2,
+  'successful redemption grants the matching entitlement');
+select is((select count(*)::integer from public.code_redemption_attempts
+  where user_id='10000000-0000-4000-8000-000000000001' and succeeded),1,
+  'successful redemption records a successful attempt');
+select is(public.redeem_access_code_hash('10000000-0000-4000-8000-000000000001',repeat('a',64))->>'ok','false',
+  'a redeemed code cannot be reused');
+select is((select count(*)::integer from public.code_redemption_attempts
+  where user_id='10000000-0000-4000-8000-000000000001' and not succeeded),1,
+  'reuse attempt is recorded as failed');
+select is(public.redeem_access_code_hash('10000000-0000-4000-8000-000000000002',repeat('b',64))->>'ok','false',
+  'redemption is denied after ten recent attempts');
+select is((select count(*)::integer from public.code_redemption_attempts
+  where user_id='10000000-0000-4000-8000-000000000002'),11,
+  'rate-limited redemption is also recorded');
+
 reset role;
 
 select * from finish();
