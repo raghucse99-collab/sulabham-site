@@ -1,5 +1,5 @@
 begin;
-select plan(10);
+select plan(14);
 select ok((select relrowsecurity from pg_class where oid='public.profiles'::regclass), 'profiles has RLS');
 select ok((select relrowsecurity from pg_class where oid='public.products'::regclass), 'products has RLS');
 select ok((select relrowsecurity from pg_class where oid='public.orders'::regclass), 'orders has RLS');
@@ -10,5 +10,9 @@ select ok(not has_function_privilege('anon','public.grant_entitlement_from_verif
 select ok(not has_function_privilege('authenticated','public.grant_entitlement_from_verified_payment(uuid,text,text,text,integer,text,text)','EXECUTE'), 'authenticated cannot grant payment entitlement');
 select ok(has_function_privilege('service_role','public.grant_entitlement_from_verified_payment(uuid,text,text,text,integer,text,text)','EXECUTE'), 'service role can call verified-payment RPC');
 select ok(not has_function_privilege('authenticated','public.redeem_access_code_hash(uuid,text)','EXECUTE'), 'browser user cannot call code redemption RPC directly');
+select ok((select relrowsecurity from pg_class where oid='public.product_assets'::regclass), 'product_assets has RLS');
+select ok(not has_table_privilege('anon','public.product_assets','SELECT'), 'anon cannot read private product asset metadata directly');
+select ok(not has_table_privilege('authenticated','public.product_assets','SELECT'), 'authenticated users cannot bypass the library Edge Function to read asset metadata');
+select ok((select public = false from storage.buckets where id='course-files'), 'course-files bucket is private');
 select * from finish();
 rollback;
