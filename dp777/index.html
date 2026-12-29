@@ -1605,7 +1605,7 @@ function runMondayOppositeTwoWeek(){
  });
  const uniqueRows=[...new Map(displayRows.map(row=>[row.date,row])).values()];
  const mainMarks=marks.filter(x=>uniqueRows.includes(x.row));
- $('tableArea').innerHTML='<div class="empty monday-opposite-intro"><strong>Monday Opposite · 2 Week Chart</strong>Only Monday Jodis are compared. Each pair shows exactly its two consecutive playing weeks.</div><div class="monday-opposite-grid">'+renderWeeklyChart(uniqueRows,'pattern',{main:mainMarks})+'</div>';
+ $('tableArea').innerHTML='<div class="empty monday-opposite-intro"><strong>Monday Opposite · 2 Week Chart</strong>Only Monday Jodis are compared. Each pair shows exactly its two consecutive playing weeks.</div><div class="monday-opposite-grid">'+renderWeeklyChart(uniqueRows,'monday-opposite-panel',{main:mainMarks})+'</div>';
 }
 
 function renderChart(){
@@ -3001,7 +3001,8 @@ function renderWeeklyChart(rows,mode='panel',patternMarks=null){
    }
    else {
     const o=panelParts(open),c=panelParts(close);
-    html+='<td class="day-cell"><div class="result-grid"><div class="digit-stack open-digits"><span>'+esc(o[0]||'★')+'</span><span>'+esc(o[1]||'★')+'</span><span>'+esc(o[2]||'★')+'</span></div><div class="jodi-center">'+(jodi==='★'?'<span class="pending">★</span>':'<strong class="'+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>')+'</div><div class="digit-stack close-digits"><span>'+esc(c[0]||'★')+'</span><span>'+esc(c[1]||'★')+'</span><span>'+esc(c[2]||'★')+'</span></div></div></td>';
+    const mondayOppositeHit=mode==='monday-opposite-panel'&&patternMarks?.main?.some(x=>x.row===r&&x.day===d);
+    html+='<td class="day-cell'+(mondayOppositeHit?' pana-match-cell':'')+'"><div class="result-grid"><div class="digit-stack open-digits"><span>'+esc(o[0]||'★')+'</span><span>'+esc(o[1]||'★')+'</span><span>'+esc(o[2]||'★')+'</span></div><div class="jodi-center">'+(jodi==='★'?'<span class="pending">★</span>':'<strong class="'+(isRedJodi(jodi)?'red-jodi':'')+'">'+esc(jodi)+'</strong>')+'</div><div class="digit-stack close-digits"><span>'+esc(c[0]||'★')+'</span><span>'+esc(c[1]||'★')+'</span><span>'+esc(c[2]||'★')+'</span></div></div></td>';
    }
   }
   html+='</tr>';
