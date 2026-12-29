@@ -21,7 +21,9 @@ This folder contains the first backend implementation scaffold. It is not deploy
 ## First project bootstrap
 - Create a new Supabase project named Sulabham Premium Staging, in an India region if the project offers a suitable supported region; verify region, backup and pricing before selection.
 - Keep project URL, publishable/anon key and secret/service-role key in local environment or Supabase Function Secrets. The secret/service-role key must never enter GitHub or browser JavaScript.
-- Enable email OTP and email confirmation. Configure SMTP and rate limits before inviting real students.
+- Enable both email OTP and phone/SMS OTP in Supabase Auth. Configure SMTP for email and an approved SMS provider (for example, a supported Twilio/Vonage/MessageBird integration) for phone; set OTP expiry, rate limits and abuse protection before inviting real students.
+- The feature-branch `account.html` provides a first-pass dual-channel sign-in screen and reads account entitlements. `supabase-public-config.js` contains public placeholders only; replace them with the staging project URL and publishable/anon key before testing. Never put the secret/service-role key in this file.
+- Email and phone OTP are both supported as sign-in channels, but Supabase may create separate Auth users when the same person first signs in independently using an email and a phone number. Do not promise cross-channel single-account identity until a verified account-linking flow is implemented and tested. Students should use one primary sign-in channel during this staging phase.
 - Create the first admin using a one-time SQL operation in the staging SQL Editor after verifying the exact Auth user UUID. Do not provide a public admin-signup route.
 - Do not import real customer records, payment screenshots, master codes or production PDFs into staging.
 
@@ -53,9 +55,10 @@ values ('YOUR_VERIFIED_AUTH_USER_UUID', 'admin');
 - Duplicate payment event is idempotent; entitlement is created only after trusted server-side provider signature verification.
 - Admin grant, code creation, redemption and payment capture are audited.
 
-## Next required implementation
+## Student OTP staging checklist\n- Add the staging Supabase URL and publishable/anon key to `supabase-public-config.js` only after the staging project is created.\n- In Supabase Auth, enable Email OTP and Phone OTP; configure and verify SMTP and an SMS provider. Confirm SMS sender registration and India delivery/compliance requirements with the selected provider before real-user use.\n- Test email OTP and SMS OTP separately with synthetic accounts, invalid/expired/reused OTPs, rate limits and sign-out/session refresh.\n- Test whether the same student can securely link a verified email and phone to one Auth user; until that feature is implemented, treat the two channels as potentially separate accounts.\n- Verify Student A cannot see Student B entitlements and that empty libraries show a clear message.\n\n## Next required implementation
 - Add product-specific Razorpay or Cashfree adapter after merchant onboarding.
 - Verify raw webhook body/signature and provider event ID, order ID, captured state, amount and INR currency.
 - Implement server-side order creation with amount looked up from active database price, not client input.
-- Add secure student account/library UI and authenticated private file delivery.
+- Complete verified email/phone identity linking so one student can use both channels without duplicate accounts.
+- Add secure student account/library UI and authenticated private file delivery. The current account page is a first-pass shell; it does not yet deliver private PDFs or migrate legacy device unlocks.
 - Run local Supabase migrations and Edge Function tests, then staging tests. No production deployment before sign-off.
