@@ -956,7 +956,7 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
  <div class="open-digit-controls"><label for="openDigit">Open digit</label><select id="openDigit" class="field"><option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select><button type="button" id="runOpenDigitSearch" class="primary-btn">Search 10 Jodis</button></div>
  <div id="openDigitSummary" class="open-digit-summary" aria-live="polite">Choose an open digit to view its matching గత నమూనాలు Jodis.</div>
 </div>
-<div class="tabs"><button class="tab active" data-view="jodi">Jodi Chart</button><button class="tab" data-view="panel">Panel Chart</button><button class="tab" data-view="target-linked">Number+n Search</button><button class="tab" data-view="reverse-number">Reverse Number+n</button><button class="tab" data-view="reverse-chain">Reverse Number+n Chain</button><button class="tab" data-view="friday-monday">Friday–Monday Progression</button><button class="tab" data-view="repeat">Repeat Logic</button><button class="tab" data-view="linked">Linked Jodi Logic</button><button class="tab" data-view="saturday-chain">Saturday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="friday-chain">Friday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="opposite-single-gap">Opposite Single + Same Gap</button><button class="tab" data-view="marked-pair-test">Marked Pair Logic · All Charts</button><button class="tab" data-view="directional-jodi">Directional Jodi Sequence · All Directions</button></div>
+<div class="tabs"><button class="tab active" data-view="jodi">Jodi Chart</button><button class="tab" data-view="panel">Panel Chart</button><button class="tab" data-view="target-linked">Number+n Search</button><button class="tab" data-view="reverse-number">Reverse Number+n</button><button class="tab" data-view="reverse-chain">Reverse Number+n Chain</button><button class="tab" data-view="friday-monday">Friday–Monday Progression</button><button class="tab" data-view="repeat">Repeat Logic</button><button class="tab" data-view="linked">Linked Jodi Logic</button><button class="tab" data-view="saturday-chain">Saturday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="friday-chain">Friday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="opposite-single-gap">Opposite Single + Same Gap</button><button class="tab" data-view="monday-opposite-two-week">Monday Opposite · 2 Week Chart</button><button class="tab" data-view="marked-pair-test">Marked Pair Logic · All Charts</button><button class="tab" data-view="directional-jodi">Directional Jodi Sequence · All Directions</button></div>
 <div class="summary"><span class="pill" id="count">0 records</span><span class="pill" id="targetStats" hidden></span></div>
 <div id="tableArea" class="table-wrap"><div class="empty"><strong>Loading chart records…</strong>Please wait while the latest published data is loaded.</div></div>
 <div id="currentChartLabel" class="current-chart-label" aria-live="polite">Time Bazar</div>
@@ -1575,6 +1575,28 @@ async function runFridayChainAll(){
   $('count').textContent='Search error — results not verified';
   $('tableArea').innerHTML='<div class="empty"><strong>The Friday scan stopped before results could be displayed.</strong>'+esc(error&&error.message?error.message:String(error))+'<br>Please run the search again. No pattern rules or chart records were changed.</div>';
  }
+}
+function runMondayOppositeTwoWeek(){
+ const rows=rowsFor();
+ const valid=v=>/^\\d{2}$/.test(String(v??'').trim());
+ const reverse=v=>String(v).trim().split('').reverse().join('');
+ const matches=[];
+ for(let i=0;i<rows.length-1;i++){
+  const first=String(rows[i]['Mon Jodi']??'').trim();
+  const second=String(rows[i+1]['Mon Jodi']??'').trim();
+  if(valid(first)&&valid(second)&&reverse(first)===second){
+   matches.push({first:rows[i],second:rows[i+1],a:first,b:second});
+  }
+ }
+ const days=chartDaysForMarket(selected);
+ const cols=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].filter(d=>days.includes(d));
+ const cell=(row,d,highlight)=>'<td class="'+(highlight?'monday-opposite-hit':'')+'">'+esc(String(row[d+' Jodi']??'').trim()||'—')+'</td>';
+ const week=(row,highlight)=>'<tr><th>'+esc(String(row.date??''))+'</th>'+cols.map(d=>cell(row,d,highlight&&d==='Mon')).join('')+'</tr>';
+ $('count').textContent=matches.length+' matching 2-week pairs';
+ $('targetStats').hidden=true;
+ $('tableArea').innerHTML=matches.length
+  ? '<div class="empty" style="margin-bottom:10px"><strong>Monday Opposite · 2 Week Chart</strong>Only Monday Jodis are compared. Each result shows two consecutive playing weeks from this selected market.</div><div class="table-wrap"><table class="chart-table"><thead><tr><th>Week starting</th>'+cols.map(d=>'<th>'+d+'</th>').join('')+'</tr></thead><tbody>'+matches.map(m=>week(m.first,true)+week(m.second,true)).join('')+'</tbody></table></div>'
+  : '<div class="empty"><strong>No Monday reverse pairs found.</strong>Checked consecutive playing-week rows for '+esc(markets.find(x=>x.id===selected)?.name||selected)+'. Other weekdays do not affect matching.</div>';
 }
 function renderChart(){
  // Keep the visible selected search button synchronized with the view that is actually rendered.
@@ -3937,6 +3959,13 @@ document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
   const openTool=$('openDigitTool');if(openTool)openTool.hidden=true;
   document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));
   runMarkedPairTest();
+  document.querySelector('.panel').scrollIntoView({behavior:'smooth',block:'start'});
+  return;
+ }
+ if(view==='monday-opposite-two-week'){
+  const openTool=$('openDigitTool');if(openTool)openTool.hidden=true;
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));
+  runMondayOppositeTwoWeek();
   document.querySelector('.panel').scrollIntoView({behavior:'smooth',block:'start'});
   return;
  }
