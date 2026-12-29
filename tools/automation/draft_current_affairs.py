@@ -185,7 +185,8 @@ BILINGUAL AND FACTUAL CONTROL:
 - Attribute disputed or evaluative claims. If evidence is missing, omit the claim rather than guess. Do not present an older observance as today's importance.
 - Never invent a source, source URL, date, statistic, quote, judgment, constitutional provision or Telugu translation.
 """
-    prompt += depth_rules\n    sources = []
+    prompt += depth_rules
+    sources = []
     for query in queries:
         sources.extend(research(query, tavily))
     unique = {source["url"]: source for source in sources}
