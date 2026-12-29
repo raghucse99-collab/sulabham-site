@@ -166,6 +166,26 @@ DEPTH (do not reduce this to generic 2-line summaries):
 - chain: include only meaningful, accurate connections to static syllabus topics (constitutional provisions, committees, judgments, schemes, history, geography, economy). Explain why the connection matters; no unrelated date lists.
 - trap: state a realistic exam confusion and correct distinction. tip: give a logical memory aid with its key, not an artificial mnemonic. mains: ask an analytical question linked to an APPSC syllabus area.
 
+EXPLAINER STRUCTURE — use when the topic is a law, Bill, court ruling, public policy, federal issue, state identity or institutional change:
+- Open with a clear issue statement: what changed, who acted, and the current legal/status stage. Distinguish proposal, Bill passed by one/both Houses, Governor's assent, Act, commencement and rules/notification. Never call a Bill an enforceable Act before the required legal steps are complete.
+- Explain the background and chronology: origin of the issue, earlier attempts/committees/agreements and why the issue has returned now.
+- Explain the constitutional/statutory framework from first principles. Give exact Article/Section only when supported by a source; explain its meaning and how it applies. Separate constitutional text, statute, rules, executive practice and convention.
+- Explain the mechanism: competent authority, procedure, safeguards, restrictions, enforcement, appeal and penalties, but include only provisions verified from the actual Bill/Act or official source.
+- Add a comparison only where useful (other States, earlier legal arrangements, similar institutions or schemes). Explain both similarities and differences; do not imply that one State's position automatically applies to another.
+- Analyse implications: federalism, national unity, linguistic/cultural rights, fundamental duties, governance, citizens and Andhra Pradesh relevance where genuinely connected. Label fact, government position, stakeholder demand and editorial analysis separately.
+- Finish with APPSC linkage: prelims facts/traps, static syllabus connections and one analytical mains angle. Do not force every possible GS paper connection.
+
+IMPORTANT DAYS / HISTORICAL OBSERVANCES:
+- Verify the date, proclaiming/adopting authority, resolution/notification number and year, first observance (if known), annual purpose, relevant institution and current-year theme from official sources.
+- For historical events with differing dates or interpretations, state the source-attributed variation briefly; never silently combine conflicting dates into one definitive claim.
+- Distinguish the observance date from the historical event date, announcement date and resolution date.
+- Connect the day to a concept (history, public health, environment, human rights, child welfare, etc.) and an exam-relevant institution or policy; avoid generic celebration language.
+
+SOURCE AND EDITORIAL METHOD:
+- Use newspaper Explained/editorial material to identify the questions, historical context and competing arguments. Verify legal provisions, dates, penalties, official themes and statistics against primary documents (Bill/Act, Gazette, Constitution, court judgment, UN resolution, PIB, ministry/WHO source).
+- Never reproduce source paragraphs, headlines, illustrations or distinctive layout. Produce original Sulabham explanations and phone-readable teaching visuals.
+- Cite the exact source URL for each material claim. If an important claim cannot be verified from the supplied extracts, qualify or omit it; do not let an attractive narrative outrun the evidence.
+
 VISUAL TEACHING:
 - Select the visual by learning purpose: timeline for chronology; flow for cause/process/authority chain; compare for similar concepts; mindmap for a topic's branches; bars/dots for verified numbers; map for places.
 - Each visual must teach a relationship, include concise bilingual labels, and use only facts present in the source extracts. Prefer one clear phone-readable diagram over decorative imagery. Do not create a visual just to satisfy a quota if the topic cannot support one; for morning, include at least one meaningful visual for each item when supported by facts.
