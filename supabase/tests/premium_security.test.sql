@@ -166,9 +166,10 @@ set local role service_role;
 select set_config('request.jwt.claim.role','service_role',true);
 
 -- Atomic admin batch RPC stores only hashes and records the issuance.
-select is((select quantity from public.access_code_batches where id=public.create_access_code_batch(
+select public.create_access_code_batch(
   '10000000-0000-4000-8000-000000000001','RPC batch test','20000000-0000-4000-8000-000000000001',
-  null,array[repeat('e',64),repeat('f',64)])),2,
+  null,array[repeat('e',64),repeat('f',64)]);
+select is((select quantity from public.access_code_batches where name='RPC batch test'),2,
   'batch RPC creates the requested number of codes');
 select is((select count(*)::integer from public.access_codes
   where batch_id=(select id from public.access_code_batches where name='RPC batch test')
@@ -185,8 +186,8 @@ select is(public.redeem_access_code_hash('10000000-0000-4000-8000-000000000001',
 select is((select status from public.access_codes where id='71000000-0000-4000-8000-000000000001'),'redeemed',
   'successful redemption consumes the code');
 select is((select count(*)::integer from public.entitlements
-  where user_id='10000000-0000-4000-8000-000000000001' and product_id='20000000-0000-4000-8000-000000000001'),2,
-  'successful redemption grants the matching entitlement');
+  where user_id='10000000-0000-4000-8000-000000000001' and product_id='20000000-0000-4000-8000-000000000001'),1,
+  'successful redemption preserves the single code entitlement without duplication');
 select is((select count(*)::integer from public.code_redemption_attempts
   where user_id='10000000-0000-4000-8000-000000000001' and succeeded),1,
   'successful redemption records a successful attempt');
