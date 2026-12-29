@@ -37,6 +37,14 @@ insert into public.user_roles(user_id, role)
 values ('YOUR_VERIFIED_AUTH_USER_UUID', 'admin');
 ```
 
+## Restricted administrator code issuance
+- The unlinked `/admin-codes.html` page is a noindex administrative interface for one-time access-code batches. It is not linked from public navigation.
+- Sign-in uses the configured email or SMS OTP provider. The page does not grant admin privileges: every issuance request is checked by the `admin-create-code-batch` Edge Function against the server-side `user_roles` table.
+- The selected product must be active. The function limits batches to 1–500 codes and accepts an optional future expiry.
+- Raw codes are returned once to the authenticated administrator and are never stored in the database. The page keeps them only in the current browser session and offers copy/CSV export. Treat the export as sensitive; do not email it in bulk or commit it to Git.
+- Before use, configure staging Auth, create the intended admin Auth user, grant that exact UUID the `admin` role using the one-time SQL operation above, and test a small batch against an active staging product. Unauthorized users must receive HTTP 403.
+- If the browser loses the response after a successful batch insert, do not blindly retry: check the batch list in the trusted Supabase SQL Editor first. The raw codes cannot be recovered from the database.
+
 ## Private course PDF delivery
 - Migration `202612290001_private_course_assets.sql` creates a private Storage bucket named `course-files` (PDF-only, 50 MB per object) and a server-only `product_assets` catalogue. Do not make this bucket public and do not add browser read policies to `storage.objects` or `product_assets`.
 - Upload course PDFs into Storage using the Dashboard or an authenticated server-side process. Use stable bucket-relative paths such as `appsc-group2/lesson-01.pdf`; never put public URLs in the catalogue.
