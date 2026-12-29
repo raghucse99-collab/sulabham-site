@@ -82,6 +82,10 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install resilient JSON parser
+        if: steps.dedupe.outputs.skip != 'true'
+        run: python -m pip install json-repair
+
       - name: Research and draft bilingual JSON
         if: steps.dedupe.outputs.skip != 'true'
         env:
