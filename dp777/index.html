@@ -1578,7 +1578,7 @@ async function runFridayChainAll(){
 }
 function runMondayOppositeTwoWeek(){
  const rows=rowsFor();
- const valid=v=>/^\d{2}$/.test(String(v??'').trim());
+ const valid=v=>/^\\d{2}$/.test(String(v??'').trim());
  const reverse=v=>String(v).trim().split('').reverse().join('');
  const matches=[];
  for(let i=0;i<rows.length-1;i++){
@@ -1588,16 +1588,26 @@ function runMondayOppositeTwoWeek(){
    matches.push({first:rows[i],second:rows[i+1],a:first,b:second});
   }
  }
- const days=chartDaysForMarket(selected);
- const cols=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].filter(d=>days.includes(d));
- const cell=(row,d,highlight)=>'<td class="'+(highlight?'monday-opposite-hit':'')+'">'+esc(String(row[d+' Jodi']??'').trim()||'—')+'</td>';
- const week=(row,highlight)=>'<tr><th>'+esc(String(row.date??''))+'</th>'+cols.map(d=>cell(row,d,highlight&&d==='Mon')).join('')+'</tr>';
  $('count').textContent=matches.length+' matching 2-week pairs';
  $('targetStats').hidden=true;
- $('tableArea').innerHTML=matches.length
-  ? '<div class="empty" style="margin-bottom:10px"><strong>Monday Opposite · 2 Week Chart</strong>Only Monday Jodis are compared. Each result shows two consecutive playing weeks from this selected market.</div><div class="table-wrap"><table class="chart-table"><thead><tr><th>Week starting</th>'+cols.map(d=>'<th>'+d+'</th>').join('')+'</tr></thead><tbody>'+matches.map(m=>week(m.first,true)+week(m.second,true)).join('')+'</tbody></table></div>'
-  : '<div class="empty"><strong>No Monday reverse pairs found.</strong>Checked consecutive playing-week rows for '+esc(markets.find(x=>x.id===selected)?.name||selected)+'. Other weekdays do not affect matching.</div>';
+ if(!matches.length){
+  $('tableArea').innerHTML='<div class="empty"><strong>No Monday reverse pairs found.</strong>Checked consecutive playing-week rows for '+esc(markets.find(x=>x.id===selected)?.name||selected)+'. Other weekdays do not affect matching.</div>';
+  return;
+ }
+ // Keep exactly the two source weeks for every match, in chronological order.
+ // Reuse the site's full-width Jodi chart renderer so dates, number sizing,
+ // red-Jodi formatting and mobile horizontal scrolling match the normal chart.
+ const displayRows=[];
+ const marks=[];
+ matches.forEach(pair=>{
+  displayRows.push(pair.first,pair.second);
+  marks.push({row:pair.first,day:'Mon'},{row:pair.second,day:'Mon'});
+ });
+ const uniqueRows=[...new Map(displayRows.map(row=>[row.date,row])).values()];
+ const mainMarks=marks.filter(x=>uniqueRows.includes(x.row));
+ $('tableArea').innerHTML='<div class="empty monday-opposite-intro"><strong>Monday Opposite · 2 Week Chart</strong>Only Monday Jodis are compared. Each pair shows exactly its two consecutive playing weeks.</div><div class="monday-opposite-grid">'+renderWeeklyChart(uniqueRows,'pattern',{main:mainMarks})+'</div>';
 }
+
 function renderChart(){
  // Keep the visible selected search button synchronized with the view that is actually rendered.
  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.view===view));
