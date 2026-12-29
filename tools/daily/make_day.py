@@ -205,8 +205,16 @@ def quiz_texts(D, m, cdir):
     for k, pb in enumerate(posts):
         h = head + (f" · {Lb['part']} {k+1}/{len(posts)}" if len(posts) > 1 else '')
         out.append(f"===== Post {k+1} of {len(posts)} =====\n" + h + '\n\n' + '\n\n'.join(pb) + '\n\n' + tail)
-    keyline = ' · '.join(f"{i+1}-({option_labels[q['a']]})" for i, q in enumerate(D['quiz']))
-    expl = '\n'.join(f"{i+1}. ({option_labels[q['a']]}) {L(q['why'])}" for i, q in enumerate(D['quiz']))
+    # Answer key repeats the exact visible option label AND option text so it
+    # remains unambiguous even if a platform strips formatting from the question.
+    keyline = ' · '.join(
+        f"{i+1}-({option_labels[q['a']]}) {L(q['o'][q['a']])}"
+        for i, q in enumerate(D['quiz'])
+    )
+    expl = '\n'.join(
+        f"{i+1}. Correct answer: ({option_labels[q['a']]}) {L(q['o'][q['a']])}\n{L(q['why'])}"
+        for i, q in enumerate(D['quiz'])
+    )
     out.append(f"===== Answers post (send in the evening) =====\n{Lb['key']} | {date}\n{keyline}\n\n{Lb['keyl']}:\n{expl}\n\n👉 {url}")
     open(os.path.join(cdir, f'quiz-{m}.txt'), 'w', encoding='utf-8').write('\n\n'.join(out))
 
