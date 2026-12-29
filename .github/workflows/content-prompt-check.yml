@@ -1,0 +1,21 @@
+name: Current-affairs generator syntax check
+
+on:
+  pull_request:
+    paths:
+      - "tools/automation/draft_current_affairs.py"
+      - ".github/workflows/content-prompt-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  python-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile generator without calling external APIs
+        run: python -m py_compile tools/automation/draft_current_affairs.py
