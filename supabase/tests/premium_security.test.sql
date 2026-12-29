@@ -1,5 +1,5 @@
 begin;
-select plan(57);
+select plan(60);
 
 -- Seed two synthetic auth identities and one product/asset to exercise RLS.
 insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
@@ -160,6 +160,20 @@ values
  ('50000000-0000-4000-8000-000000000003','10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000001','40000000-0000-4000-8000-000000000001','pending',49900,'INR','razorpay','payment-rpc-order-a'),
  ('50000000-0000-4000-8000-000000000004','10000000-0000-4000-8000-000000000002','20000000-0000-4000-8000-000000000001','40000000-0000-4000-8000-000000000001','pending',49900,'INR','razorpay','payment-rpc-order-b')
 on conflict (id) do nothing;
+
+-- Atomic admin batch RPC stores only hashes and records the issuance.
+select is((select quantity from public.access_code_batches where id=public.create_access_code_batch(
+  '10000000-0000-4000-8000-000000000001','RPC batch test','20000000-0000-4000-8000-000000000001',
+  null,array[repeat('e',64),repeat('f',64)])),2,
+  'batch RPC creates the requested number of codes');
+select is((select count(*)::integer from public.access_codes
+  where batch_id=(select id from public.access_code_batches where name='RPC batch test')
+    and code_hash in (repeat('e',64),repeat('f',64))),2,
+  'batch RPC stores both supplied hashes');
+select is((select count(*)::integer from public.audit_logs
+  where action='access_code_batch_created' and target_type='access_code_batch'
+    and target_id=(select id::text from public.access_code_batches where name='RPC batch test')),1,
+  'batch creation is audited');
 
 -- Exercise redemption and payment RPCs only as the trusted service role, as Edge Functions do.
 set local role service_role;
