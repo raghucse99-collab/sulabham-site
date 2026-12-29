@@ -151,6 +151,41 @@ Every word topic and quiz topic must match an item id. Quiz: topic, q:{en,te}, s
 o:[four {en,te}], a: integer 0-3, why:{en,te}. Use original statement/application questions,
 explain answer and trap, spread answers a-d. Keep every explanation concise. Never invent.
 If sources cannot support the full edition, return an error object rather than padding.""".replace("DATE", day.isoformat())
+    # Owner-approved editorial depth rules: enforce the CONTENT_STANDARD in the actual model prompt,
+    # not only in documentation. Keep the existing JSON schema and page renderer unchanged.
+    depth_rules = """
+
+MANDATORY SULABHAM EDITORIAL QUALITY GATE — apply to EVERY item, in BOTH languages.
+Audience: APPSC Group 2 first, Group 1 depth where relevant. Do not imitate or copy newspaper/coaching text; write original, source-grounded teaching material.
+
+DEPTH (do not reduce this to generic 2-line summaries):
+- Morning article easy[]: exactly 3 substantial, connected paragraphs per language. Paragraph 1: what happened + background/context + why it matters. Paragraph 2: explain the underlying concept/law/process from basics and how it works; define technical terms. Paragraph 3: consequences/implications, India/AP relevance where supported, and connection to static syllabus. Use short sentences but preserve depth.
+- Morning day item easy[]: 2–3 substantial paragraphs explaining the person/event, historical context, significance and exam relevance; never treat an unrelated observance as today's event.
+- Evening pts[]: target 4–5 meaningful bilingual points per item, in logical order: what happened; background/concept; why/how; implications; APPSC/static connection. Avoid fragments and repetitive filler.
+- facts[]: use 5–7 high-value fact rows where sources support them; never exceed the existing schema's maximum of 7. Distinguish similar Articles, Acts, bodies, dates, categories and figures. Do not pad.
+- chain: include only meaningful, accurate connections to static syllabus topics (constitutional provisions, committees, judgments, schemes, history, geography, economy). Explain why the connection matters; no unrelated date lists.
+- trap: state a realistic exam confusion and correct distinction. tip: give a logical memory aid with its key, not an artificial mnemonic. mains: ask an analytical question linked to an APPSC syllabus area.
+
+VISUAL TEACHING:
+- Select the visual by learning purpose: timeline for chronology; flow for cause/process/authority chain; compare for similar concepts; mindmap for a topic's branches; bars/dots for verified numbers; map for places.
+- Each visual must teach a relationship, include concise bilingual labels, and use only facts present in the source extracts. Prefer one clear phone-readable diagram over decorative imagery. Do not create a visual just to satisfy a quota if the topic cannot support one; for morning, include at least one meaningful visual for each item when supported by facts.
+- Add a short explanation in easy[] or pts[] telling the learner how to read the diagram and what distinction/process to notice.
+
+QUIZ VALIDATION BY REASONING (not just JSON shape):
+- Each question must test a fact/concept actually explained in its linked item.
+- The question stem, statements and options must belong to the SAME question. Never ask about an award category and then offer unrelated categories or mismatched answer forms.
+- Use 3–4 statements for statement questions, with one plausible misconception; use options such as I and III only. Other valid formats: match lists, chronology, assertion–reason, application.
+- All four options must be grammatically parallel, mutually distinguishable and answer the exact stem. No duplicate/equivalent options. Exactly one correct option unless the question explicitly says otherwise.
+- why:{en,te} must identify the answer, explain the governing concept, and explain why each incorrect statement/option fails; mention the exam trap. Keep bilingual meaning identical.
+- Never invent a previous APPSC question or claim a topic is frequently asked without evidence. Label generated questions as original Sulabham practice.
+
+BILINGUAL AND FACTUAL CONTROL:
+- English and Telugu must have identical factual scope and depth; Telugu must be natural AP exam language, not a compressed translation.
+- Use primary official sources for laws, judgments, statistics, awards, schemes and government decisions; use newspaper editorials/Explained pieces for context and arguments, not as substitutes for primary legal/statistical documents.
+- Attribute disputed or evaluative claims. If evidence is missing, omit the claim rather than guess. Do not present an older observance as today's importance.
+- Never invent a source, source URL, date, statistic, quote, judgment, constitutional provision or Telugu translation.
+"""
+    prompt += depth_rules
     sources = []
     for query in queries:
         sources.extend(research(query, tavily))
