@@ -1,5 +1,5 @@
 begin;
-select plan(17);
+select plan(20);
 
 -- Seed two synthetic auth identities and one product/asset to exercise RLS.
 insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
@@ -11,6 +11,20 @@ on conflict (id) do nothing;
 insert into public.products (id,sku,slug,title,product_type,active)
 values ('20000000-0000-4000-8000-000000000001','RLS-TEST','rls-test-course','RLS Test Course','course',true)
 on conflict (id) do nothing;
+
+insert into public.products (id,sku,slug,title,product_type,active)
+values
+ ('20000000-0000-4000-8000-000000000002','RLS-EXP','rls-expired','RLS Expired Test','course',true),
+ ('20000000-0000-4000-8000-000000000003','RLS-REV','rls-revoked','RLS Revoked Test','course',true),
+ ('20000000-0000-4000-8000-000000000004','RLS-FUT','rls-future','RLS Future Test','course',true)
+on conflict (id) do nothing;
+
+insert into public.entitlements (user_id,product_id,status,starts_at,ends_at)
+values
+ ('10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000002','active',now()-interval '2 days',now()-interval '1 day'),
+ ('10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000003','revoked',now()-interval '2 days',null),
+ ('10000000-0000-4000-8000-000000000001','20000000-0000-4000-8000-000000000004','active',now()+interval '1 day',null)
+on conflict do nothing;
 
 insert into public.entitlements (user_id,product_id,status,starts_at)
 values
@@ -42,6 +56,22 @@ select set_config('request.jwt.claim.sub','10000000-0000-4000-8000-000000000001'
 select is((select count(*)::integer from public.entitlements where product_id='20000000-0000-4000-8000-000000000001'), 1, 'student A sees own entitlement');
 select is((select count(*)::integer from public.entitlements where user_id='10000000-0000-4000-8000-000000000002'), 0, 'student A cannot see student B entitlement');
 select is((select count(*)::integer from public.product_assets), 0, 'student A cannot read private asset catalogue directly');
+select is((select count(*)::integer from public.entitlements
+  where user_id='10000000-0000-4000-8000-000000000001'
+    and product_id='20000000-0000-4000-8000-000000000002'
+    and status='active' and starts_at <= now()
+    and (ends_at is null or ends_at > now())), 0, 'expired entitlement is not eligible for download');
+select is((select count(*)::integer from public.entitlements
+  where user_id='10000000-0000-4000-8000-000000000001'
+    and product_id='20000000-0000-4000-8000-000000000003'
+    and status='active' and starts_at <= now()
+    and (ends_at is null or ends_at > now())), 0, 'revoked entitlement is not eligible for download');
+select is((select count(*)::integer from public.entitlements
+  where user_id='10000000-0000-4000-8000-000000000001'
+    and product_id='20000000-0000-4000-8000-000000000004'
+    and status='active' and starts_at <= now()
+    and (ends_at is null or ends_at > now())), 0, 'future entitlement is not eligible for download');
+
 reset role;
 
 select * from finish();
