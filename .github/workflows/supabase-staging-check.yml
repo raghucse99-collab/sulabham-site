@@ -1,5 +1,11 @@
 name: Supabase staging validation
 on:
+  push:
+    branches:
+      - "feature/premium-store-foundation-2026-12-28"
+    paths:
+      - "supabase/**"
+      - ".github/workflows/supabase-staging-check.yml"
   pull_request:
     paths:
       - "supabase/**"
