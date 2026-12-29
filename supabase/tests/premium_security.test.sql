@@ -12,7 +12,7 @@ select ok(has_function_privilege('service_role','public.grant_entitlement_from_v
 select ok(not has_function_privilege('authenticated','public.redeem_access_code_hash(uuid,text)','EXECUTE'), 'browser user cannot call code redemption RPC directly');
 select ok((select relrowsecurity from pg_class where oid='public.product_assets'::regclass), 'product_assets has RLS');
 select is((select count(*)::integer from pg_policies where schemaname='public' and tablename='product_assets'), 0, 'product_assets has no browser-facing RLS policies');
-select ok(not exists (select 1 from pg_policies where schemaname='storage' and tablename='objects' and policyname ilike '%course-files%'), 'course-files has no direct browser storage policies');
+select is((select count(*)::integer from pg_policies where schemaname='storage' and tablename='objects' and (coalesce(qual,'') ilike '%course-files%' or coalesce(with_check,'') ilike '%course-files%')), 0, 'course-files has no direct storage-object policies');
 select ok((select public = false from storage.buckets where id='course-files'), 'course-files bucket is private');
 select * from finish();
 rollback;
