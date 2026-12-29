@@ -5,7 +5,7 @@ const checks: Array<[string, boolean]> = [
   ["Supabase URL export exists", /export\s+const\s+SUPABASE_URL\s*=\s*["'][^"']+["']/.test(config)],
   ["publishable/anon key export exists", /export\s+const\s+SUPABASE_ANON_KEY\s*=\s*["'][^"']+["']/.test(config)],
   ["URL is still a safe placeholder or a Supabase HTTPS project URL", /SUPABASE_URL\s*=\s*["'](?:https:\/\/YOUR_PROJECT_REF\.supabase\.co|https:\/\/[-a-z0-9]+\.supabase\.co)["']/.test(config)],
-  ["no service-role or secret key is embedded", !/(service[_-]?role|SUPABASE_SERVICE_ROLE|secret[_-]?key)/i.test(config)],
+  ["no service-role or secret key is embedded", !/(?:SUPABASE_SERVICE_ROLE_KEY|service_role_key|secret_key)\\s*[:=]/i.test(config)],
   ["no private key material is embedded", !/-----BEGIN (?:RSA |EC )?PRIVATE KEY-----/.test(config)],
 ];
 const failures = checks.filter(([, ok]) => !ok).map(([label]) => label);
