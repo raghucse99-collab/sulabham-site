@@ -2,14 +2,14 @@
 // These checks do not replace runtime testing against a real Supabase staging project.
 const html = await Deno.readTextFile("admin-codes.html");
 const required = [
-  ['noindex directive', /<meta\\s+name=["']robots["']\\s+content=["']noindex,nofollow["']/i],
-  ['public Supabase config import', /from ["']\\.\\/supabase-public-config\\.js["']/],
-  ['admin Edge Function invocation', /functions\\.invoke\\(["']admin-create-code-batch["']/],
+  ['noindex directive', /<meta\s+name=["']robots["']\s+content=["']noindex,nofollow["']/i],
+  ['public Supabase config import', /from ["']\.\/supabase-public-config\.js["']/],
+  ['admin Edge Function invocation', /functions\.invoke\(["']admin-create-code-batch["']/],
   ['server-side admin gate notice', /Admin access is checked again by the server/],
-  ['self-registration disabled', /shouldCreateUser:\\s*false/],
-  ['email OTP verification', /type:\\s*["']email["']/],
-  ['SMS OTP verification', /type:\\s*["']sms["']/],
-  ['UUID validation', /const uuid\\s*=\\s*\\//],
+  ['self-registration disabled', /shouldCreateUser:\s*false/],
+  ['email OTP verification', /type:\s*["']email["']/],
+  ['SMS OTP verification', /type:\s*["']sms["']/],
+  ['UUID validation', /const uuid\s*=\s*\//],
   ['bounded batch quantity', /quantity>500/],
   ['one-time raw code warning', /Raw codes are shown only in this browser response/],
 ];
@@ -25,4 +25,4 @@ if (failures.length) {
   for (const failure of failures) console.error("- " + failure);
   Deno.exit(1);
 }
-console.log(`Admin page static safety checks passed (${required.length + 1} checks).`);
+console.log(\`Admin page static safety checks passed (\${required.length + 1} checks).\`);
