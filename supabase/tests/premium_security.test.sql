@@ -1,5 +1,5 @@
 begin;
-select plan(20);
+select plan(22);
 
 -- Seed two synthetic auth identities and one product/asset to exercise RLS.
 insert into auth.users (id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
@@ -56,6 +56,7 @@ select set_config('request.jwt.claim.sub','10000000-0000-4000-8000-000000000001'
 select is((select count(*)::integer from public.entitlements where product_id='20000000-0000-4000-8000-000000000001'), 1, 'student A sees own entitlement');
 select is((select count(*)::integer from public.entitlements where user_id='10000000-0000-4000-8000-000000000002'), 0, 'student A cannot see student B entitlement');
 select is((select count(*)::integer from public.product_assets), 0, 'student A cannot read private asset catalogue directly');
+select is((select count(*)::integer from storage.objects where bucket_id='course-files'), 0, 'student A cannot list or read private course storage objects');
 select is((select count(*)::integer from public.entitlements
   where user_id='10000000-0000-4000-8000-000000000001'
     and product_id='20000000-0000-4000-8000-000000000002'
@@ -72,6 +73,13 @@ select is((select count(*)::integer from public.entitlements
     and status='active' and starts_at <= now()
     and (ends_at is null or ends_at > now())), 0, 'future entitlement is not eligible for download');
 
+reset role;
+
+-- Anonymous visitors must not be able to inspect private assets or objects.
+set local role anon;
+select set_config('request.jwt.claim.role','anon',true);
+select is((select count(*)::integer from public.product_assets), 0, 'anonymous visitor cannot read private asset catalogue');
+select is((select count(*)::integer from storage.objects where bucket_id='course-files'), 0, 'anonymous visitor cannot list or read private course storage objects');
 reset role;
 
 select * from finish();
