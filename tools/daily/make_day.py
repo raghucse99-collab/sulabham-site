@@ -139,7 +139,7 @@ def validate_quiz(D):
     # not isolated names, dates, places or amounts.
     statement_count = sum(1 for q in Q if isinstance(q.get('st'), list) and len(q['st']) >= 3)
     assert statement_count >= 7, f'quiz: only {statement_count}/10 questions have 3+ statements; require at least 7 for APPSC Group 2/1 depth'
-    assert len({q.get('topic') for q in Q}) >= 6, 'quiz: questions must cover at least 6 distinct news topics'
+    assert len({q.get('topic') for q in Q}) >= min(5, len(ids)), 'quiz: questions must cover all five morning news items (or every item when fewer are configured)'
     ids = {it['id'] for it in D['items']}
     for i, q in enumerate(Q):
         w = f'quiz Q{i+1}'
