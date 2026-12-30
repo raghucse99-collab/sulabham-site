@@ -30,3 +30,10 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Render bilingual diagram-card smoke test
         run: python tools/daily/test_visual_cards.py
+      - name: Upload bilingual diagram-card screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bilingual-diagram-card-previews
+          path: test-results/*.png
+          if-no-files-found: warn
