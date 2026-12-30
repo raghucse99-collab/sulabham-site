@@ -94,8 +94,12 @@
       ],
       "refs": [
         {
-          "t": "NIIR Andhra Pradesh Schemes",
-          "u": "https://www.niir.org/government-schemes/andhra-pradesh"
+          "t": "Government of Andhra Pradesh — MSME & Entrepreneur Development Policy 4.0 (G.O.Ms.No.69, 26 October 2024)",
+          "u": "https://apmsmeone.ap.gov.in/MSMEONE/Data/ExistingPolicy/AP%20MSME%20%26%20EDP%20%284.0%29%20-%202024-29.pdf"
+        },
+        {
+          "t": "AP MSME Handbook — Incentives and Concessions",
+          "u": "https://apmsmeone.ap.gov.in/Downloads/RAMP/MSME%20Handbook.pdf"
         }
       ]
     },
@@ -261,8 +265,8 @@
       ],
       "refs": [
         {
-          "t": "Press Information Bureau — Technology Dialogue 2026",
-          "u": "https://www.pib.gov.in/"
+          "t": "Press Information Bureau — Technology Dialogue 2026 concludes, 3 December 2026",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345031&lang=2&reg=48"
         }
       ]
     },
@@ -270,8 +274,8 @@
       "id": "env_environmental_tech_market_india",
       "cat": "env",
       "title": {
-        "en": "India's Environmental Technologies Market and Legislative Framework",
-        "te": "భారతదేశ పర్యావరణ సాంకేతిక మార్కెట్ మరియు చట్టపరమైన ఫ్రేమ్‌వర్క్"
+        "en": "India's Environmental Governance and CPCB–SPCB Coordination",
+        "te": "భారతదేశ పర్యావరణ పాలన మరియు CPCB–SPCB సమన్వయం"
       },
       "pts": [
         {
@@ -287,8 +291,8 @@
           "te": "కేంద్ర కాలుష్య నియంత్రణ మండలి తన చట్టబద్ధ విధుల నిర్వహణలో రాష్ట్ర కాలుష్య నియంత్రణ మండళ్లు మరియు కాలుష్య నియంత్రణ కమిటీలతో సమన్వయం చేస్తుంది."
         },
         {
-          "en": "The Central Pollution Control Board (CPCB) coordinates with State Pollution Control Boards to enforce emission standards across 17 highly polluting industrial categories.",
-          "te": "కేంద్ర కాలుష్య నియంత్రణ మండలి (CPCB) రాష్ట్ర కాలుష్య నియంత్రణ బోర్డులతో కలిసి 17 అత్యంత కాలుష్యకారక పారిశ్రామిక వర్గాలపై ఉద్గార ప్రమాణాలను అమలు చేస్తుంది."
+          "en": "CPCB works with State Pollution Control Boards on compliance programmes covering 17 categories of highly polluting industries.",
+          "te": "అత్యధిక కాలుష్యకారక పరిశ్రమల 17 వర్గాలకు సంబంధించిన అనుసరణ కార్యక్రమాల్లో CPCB రాష్ట్ర కాలుష్య నియంత్రణ మండళ్లతో కలిసి పనిచేస్తుంది."
         }
       ],
       "exam": {
@@ -297,8 +301,8 @@
       },
       "refs": [
         {
-          "t": "Central Pollution Control Board — official website",
-          "u": "https://cpcb.nic.in/"
+          "t": "CPCB — Coordination with State Pollution Control Boards, section 3.4",
+          "u": "https://cpcb.nic.in/displaypdf.php?id=cGNwL3BjcF9jb29yZGluYXRpb24ucGRm"
         }
       ]
     },
@@ -306,8 +310,8 @@
       "id": "national_railways_amendment_bill_2026",
       "cat": "polity",
       "title": {
-        "en": "Parliament Passes Railways (Amendment) Bill 2026 for High-Speed Transit",
-        "te": "అధిక వేగవంతమైన రవాణా కోసం పార్లమెంటు రైల్వేస్ (సవరణ) బిల్లు 2026 ఆమోదం"
+        "en": "Parliament Passes Railways (Amendment) Bill 2026",
+        "te": "రైల్వేస్ (సవరణ) బిల్లు 2026కు పార్లమెంటు ఆమోదం"
       },
       "pts": [
         {
@@ -315,17 +319,17 @@
           "te": "హై-స్పీడ్ రైలు మరియు అభివృద్ధి చెందుతున్న రవాణా సాంకేతికతలకు చట్టపరమైన వ్యవస్థను కల్పించేందుకు ఉద్దేశించిన రైల్వేస్ (సవరణ) బిల్లు 2026ను రాజ్యసభ, లోక్‌సభ ఆమోదించాయి."
         },
         {
-          "en": "The legislation incorporates stringent penal provisions for offences relating to railway property damage and security breaches.",
-          "te": "రైల్వే ఆస్తి నష్టం మరియు భద్రతా ఉల్లంఘనలకు సంబంధించిన నేరాలకు ఈ చట్టం కఠినమైన శిక్షాస్మృతి నిబంధనలను చేర్చింది."
+          "en": "The Bill proposes stronger penal provisions for offences involving damage to railway property and security breaches.",
+          "te": "రైల్వే ఆస్తికి నష్టం కలిగించడం మరియు భద్రతా ఉల్లంఘనలకు సంబంధించిన నేరాలపై కఠినమైన శిక్షా నిబంధనలను ఈ బిల్లు ప్రతిపాదిస్తుంది."
         },
         {
-          "en": "The Bill also proposes measures to strengthen passenger safety and address offences involving railway property. Its commencement and final enacted text should be checked against the Gazette.",
-          "te": "ప్రయాణికుల భద్రతను బలోపేతం చేయడం, రైల్వే ఆస్తికి సంబంధించిన నేరాలను ఎదుర్కోవడం వంటి చర్యలను కూడా ఈ బిల్లు ప్రతిపాదిస్తుంది. అమలు ప్రారంభ తేదీ, తుది చట్ట పాఠ్యాన్ని గెజిట్‌తో నిర్ధారించాలి."
+          "en": "The Bill also proposes measures relating to passenger safety. Its final enacted text and commencement must be checked against the Gazette after presidential assent.",
+          "te": "ప్రయాణికుల భద్రతకు సంబంధించిన చర్యలను కూడా ఈ బిల్లు ప్రతిపాదిస్తుంది. రాష్ట్రపతి ఆమోదం అనంతరం తుది చట్ట పాఠ్యం మరియు అమలు ప్రారంభ తేదీని గెజిట్‌తో నిర్ధారించాలి."
         }
       ],
       "exam": {
-        "en": "Useful for questions on national infrastructure legislation, transport modernization, and parliamentary enactments.",
-        "te": "జాతీయ మౌలిక సదుపాయాల చట్టాలు, రవాణా ఆధునీకరణ మరియు పార్లమెంటరీ చట్టాలపై ప్రశ్నలకు ఇది ఉపయోగపడుతుంది."
+        "en": "Useful for questions on national infrastructure legislation, transport modernization, and the stages of a Bill becoming an Act.",
+        "te": "జాతీయ మౌలిక సదుపాయాల చట్టాలు, రవాణా ఆధునీకరణ మరియు బిల్లు చట్టంగా మారే దశలపై ప్రశ్నలకు ఇది ఉపయోగపడుతుంది."
       },
       "refs": [
         {
