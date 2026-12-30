@@ -33,7 +33,7 @@ PICS = [
 SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="560" height="240"><rect width="560" height="240" fill="#dcebf5"/><circle cx="280" cy="120" r="70" fill="#1d4f91"/></svg>'
 MAP_SRC = base64.b64encode(SVG.encode()).decode()
 
-async def main():
+async def main(browser):
     for lang in ("en", "te"):
         pics = [dict(p) for p in PICS]
         pics[-1]["src"] = pics[-1]["src"].format(m=MAP_SRC)
@@ -43,24 +43,23 @@ async def main():
             assert cls in rendered, f"{lang}: missing {cls} output"
         assert ("Execution flow" if lang == "en" else "అమలు విధానం") in rendered
         html = f"""<!doctype html><html class="{lang}"><head><meta charset="utf-8"><style>{daily.FONTS}{daily.CSS}body{{height:1350px}}.card{{height:1350px}}.bot{{padding-bottom:24px}}</style></head><body class="{lang}"><div class="card"><div class="top"><h1>Visual smoke test</h1></div><div class="bot"><div class="facts">Facts and explanation</div>{rendered}</div></div></body></html>"""
-        async with await browser.new_page(viewport={"width": 1080, "height": 1350}) as page:
-            await page.set_content(html)
-            await page.wait_for_timeout(150)
-            with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as f:
-                out = f.name
-            await page.screenshot(path=out, full_page=True)
-            assert os.path.getsize(out) > 10_000, f"{lang}: screenshot unexpectedly small"
-            os.unlink(out)
-
-async def run():
-    async with await playwright.chromium.launch() as browser:
-        await main()
+        page = await browser.new_page(viewport={"width": 1080, "height": 1350})
+        await page.set_content(html)
+        await page.wait_for_timeout(150)
+        with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as f:
+            out = f.name
+        await page.screenshot(path=out, full_page=True)
+        assert os.path.getsize(out) > 10_000, f"{lang}: screenshot unexpectedly small"
+        os.unlink(out)
+        await page.close()
 
 if __name__ == "__main__":
     from playwright.async_api import async_playwright
     async def entry():
         async with async_playwright() as p:
-            global playwright
-            playwright = p
-            await run()
+            browser = await p.chromium.launch()
+            try:
+                await main(browser)
+            finally:
+                await browser.close()
     asyncio.run(entry())
