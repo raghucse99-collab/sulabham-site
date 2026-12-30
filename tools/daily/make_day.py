@@ -1,7 +1,7 @@
 # Sulabham daily: validate a day JSON, update days/index.json, make poster cards + captions.
 # usage (from repo root): python3 tools/daily/make_day.py days/YYYY-MM-DD.json
 # output: cards/YYYY-MM-DD/<id>-en.png, <id>-te.png, captions-en.txt, captions-te.txt
-import asyncio, base64, html, json, os, sys
+import asyncio, base64, html, json, os, re, sys
 from playwright.async_api import async_playwright
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'maps'))
 import render as MAPS
@@ -144,8 +144,14 @@ def validate_quiz(D):
     for i, q in enumerate(Q):
         w = f'quiz Q{i+1}'
         for k in ('q', 'why'): assert q.get(k, {}).get('en') and q[k].get('te'), f'{w}: {k} needs en+te'
-        for x in q.get('st', []): assert x.get('en') and x.get('te'), f'{w}: st needs en+te'
+        assert isinstance(q.get('st'), list) and 3 <= len(q['st']) <= 4, f'{w}: needs 3-4 bilingual statements in st (not answer options)'
+        for j, x in enumerate(q.get('st', [])):
+            assert x.get('en') and x.get('te'), f'{w}: st needs en+te'
+            assert re.match(r'^(?:[IVX]+[.)]|ప్రకటన\s*[IVX]+\s*[:.)])', x['en'].strip() if j < 4 else x['te'].strip(), re.I), f'{w}: each st must be a labelled I/II/III statement'
         assert len(q['o']) == 4 and all(o.get('en') and o.get('te') for o in q['o']), f'{w}: 4 options en+te'
+        st_en = {x['en'].strip().casefold() for x in q['st']}
+        opt_en = {o['en'].strip().casefold() for o in q['o']}
+        assert not st_en.intersection(opt_en), f'{w}: st contains duplicated answer options; put statements in st and combinations in o'
         assert 0 <= q['a'] < 4, f'{w}: a must be 0-3'
         assert q.get('topic') in ids, f'{w}: topic must be one of the item ids'
 
@@ -293,6 +299,7 @@ def validate(D):
         assert it['kind'] in ('day', 'article')
         def bi(o, where):
             assert isinstance(o, dict) and o.get('en') and o.get('te'), f"{it['id']}: {where} needs en+te"
+            assert not re.search(r'[\u4e00-\u9fff]', o['te']), f"{it['id']}: {where} Telugu contains unexpected CJK characters"
         for k in ('tag', 'title', 'line', 'trap', 'tip', 'mains', 'src'):
             if k in it: bi(it[k], k)
         for p in it['easy']: bi(p, 'easy')
@@ -321,6 +328,7 @@ def validate_words(D):
     assert len(W) == 5, 'words: exactly 5 words of the day'
     for i, w in enumerate(W):
         for k in ('w', 'te', 'en', 'ex'): assert str(w.get(k, '')).strip(), f'words[{i}]: needs {k}'
+        assert not re.search(r'[\u4e00-\u9fff]', w['te']), f'words[{i}]: Telugu contains unexpected CJK characters'
         # topic is optional metadata and is not used by the word-card renderer.
         # Keep the five bilingual vocabulary entries if Gemini supplies a stale/nonexistent
         # topic id; discard only that invalid metadata rather than blocking the edition.

@@ -1,0 +1,1410 @@
+{
+  "date": "2026-12-30",
+  "day": {
+    "en": "Wednesday, December 30, 2026",
+    "te": "బుధవారం, 30 డిసెంబర్ 2026"
+  },
+  "words": [
+    {
+      "w": "Adavi Thalli Baata",
+      "en": "An Andhra Pradesh tribal road connectivity initiative linking 625 habitations.",
+      "te": "625 గిరిజన గూడేలకు రోడ్డు సౌకర్యం కల్పించే ఆంధ్రప్రదేశ్ గిరిజన రోడ్డు అనుసంధాన పథకం.",
+      "ex": "Deputy Chief Minister Pawan Kalyan ordered the fast-tracking of the Adavi Thalli Baata tribal road project.",
+      "topic": "adavi_thalli"
+    },
+    {
+      "w": "Super Six",
+      "en": "Major welfare commitments of the Andhra Pradesh government including agricultural and educational subsidies.",
+      "te": "వ్యవసాయ మరియు విద్యా రాయితీలతో కూడిన ఆంధ్రప్రదేశ్ ప్రభుత్వ ప్రధాన సంక్షేమ హామీలు.",
+      "ex": "The Super Six commitments include schemes like Thalliki Vandanam and Annadata Sukhibhava.",
+      "topic": "supersix"
+    },
+    {
+      "w": "NTR Bharosa",
+      "en": "Andhra Pradesh's major social-security pension scheme for vulnerable groups.",
+      "te": "బలహీన వర్గాల కోసం ఆంధ్రప్రదేశ్ ప్రధాన సామాజిక భద్రతా పింఛను పథకం.",
+      "ex": "NTR Bharosa pensions provide ₹4,000 monthly for old age and widow beneficiaries.",
+      "topic": "ntr_bharosa"
+    },
+    {
+      "w": "Annadata Sukhibhava",
+      "en": "Farmer investment support scheme adding state assistance to PM-KISAN funds.",
+      "te": "PM-KISAN నిధులకు రాష్ట్ర సహాయాన్ని జోడించే రైతు పెట్టుబడి మద్దతు పథకం.",
+      "ex": "Eligible farmers receive ₹20,000 annually under Annadata Sukhibhava.",
+      "topic": "annadata"
+    },
+    {
+      "w": "Thalliki Vandanam",
+      "en": "School education welfare scheme providing financial assistance to mothers of students.",
+      "te": "విద్యార్థుల తల్లులకు ఆర్థిక సహాయం అందించే పాఠశాల విద్య సంక్షేమ పథకం.",
+      "ex": "Thalliki Vandanam allocates ₹15,000 annually per eligible student.",
+      "topic": "thalliki"
+    }
+  ],
+  "items": [
+    {
+      "id": "adavi_thalli",
+      "kind": "article",
+      "color": "#1b4d3e",
+      "icon": "leaf",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding the 'Adavi Thalli Baata' initiative in Andhra Pradesh:\nI. It is designed to provide road connectivity to tribal habitations in reserve forest areas.\nII. The project is funded exclusively through state revenues without central assistance.\nIII. Deputy CM Pawan Kalyan directed officials to review the project progress fortnightly.\nWhich of the statements given above are correct?",
+          "te": "ఆంధ్రప్రదేశ్ లోని 'అడవి తల్లి బాట' చొరవకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఇది రిజర్వ్ అటవీ ప్రాంతాలలో గిరిజన ఆవాసాలకు రోడ్డు కనెక్టివిటీ అందించడానికి రూపొందించబడింది.\nII. ఈ ప్రాజెక్టుకు కేంద్ర సహాయం లేకుండా పూర్తిగా రాష్ట్ర ఆదాయం ద్వారానే నిధులు సమకూరుతాయి.\nIII. ఈ ప్రాజెక్ట్ పురోగతిని ప్రతి రెండు వారాలకోసం సమీక్షించాలని డిప్యూటీ సీఎం పవన్ కళ్యాణ్ అధికారులను ఆదేశించారు.\nపై ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II and III only"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 1,
+        "why": {
+          "en": "Statement I is correct: Adavi Thalli Baata aims to link remote tribal habitations, including those in reserve forest areas. Statement II is incorrect because funding comes in partnership with the central government via PM Jan Man, MGNREGS, and sub-plan allocations, not state revenue alone. Statement III is correct: fortnightly reviews were ordered by the Deputy CM. Thus, I and III only are correct.",
+          "te": "ప్రకటన I సరైనది: అడవి తల్లి బాట రిజర్వ్ అటవీ ప్రాంతాలతో సహా మారుమూల గిరిజన ఆవాసాలను అనుసంధానించాలని లక్ష్యంగా పెట్టుకుంది. ప్రకటన II తప్పు ఎందుకంటే నిధులు రాష్ట్ర ఆదాయం ద్వారా మాత్రమే కాకుండా PM జన్ మన్, ఉపాధి హామీ పథకం మరియు ఉప ప్రణాళిక కేటాయింపుల ద్వారా కేంద్ర ప్రభుత్వ భాగస్వామ్యంతో వస్తాయి. ప్రకటన III సరైనది: ప్రతి రెండు వారాలకు సమీక్షించాలని డిప్యూటీ సీఎం ఆదేశించారు. కాబట్టి I మరియు III మాత్రమే సరైనవి."
+        }
+      },
+      "tag": {
+        "en": "Tribal Welfare",
+        "te": "గిరిజన సంక్షేమం"
+      },
+      "title": {
+        "en": "Pawan Kalyan Orders Fast-Tracking of Tribal Road Project 'Adavi Thalli Baata'",
+        "te": "గిరిజన రోడ్డు ప్రాజెక్ట్ 'అడవి తల్లి బాట'ను వేగవంతం చేయాలని పవన్ కళ్యాణ్ ఆదేశం"
+      },
+      "line": {
+        "en": "Review meeting emphasizes road connectivity to 625 tribal habitations under a ₹1,005 crore outlay.",
+        "te": "రూ. 1,005 కోట్ల వ్యయంతో 625 గిరిజన ఆవాసాలకు రోడ్డు కనెక్టివిటీ కల్పించడంపై సమీక్షా సమావేశంలో చర్చ."
+      },
+      "easy": [
+        {
+          "en": "Andhra Pradesh Deputy Chief Minister Pawan Kalyan has directed senior officials to accelerate the construction of roads in tribal regions under the 'Adavi Thalli Baata' initiative. The project aims to provide all-weather road connectivity to 625 tribal habitations that have remained isolated since independence. Funded jointly by the central and state governments with an outlay of ₹1,005 crore, the initiative relies on resources from the PM Jan Man Scheme, MGNREGS, and sub-plan allocations.",
+          "te": "ఆంధ్రప్రదేశ్ ఉప ముఖ్యమంత్రి పవన్ కళ్యాణ్ 'అడవి తల్లి బాట' చొరవ కింద గిరిజన ప్రాంతాల్లో రోడ్ల నిర్మాణాన్ని వేగవంతం చేయాలని అధికారులను ఆదేశించారు. స్వాతంత్ర్యం వచ్చినప్పటి నుండి ఒంటరిగా ఉన్న 625 గిరిజన ఆవాసాలకు అన్నికాలాలలోనూ రోడ్డు కనెక్టివిటీ కల్పించడం ఈ ప్రాజెక్ట్ యొక్క లక్ష్యం. రూ. 1,005 కోట్ల వ్యయంతో కేంద్ర, రాష్ట్ర ప్రభుత్వాలు సంయుక్తంగా నిధులు సమకూరుస్తున్న ఈ ప్రాజెక్టుకు PM జన్ మన్ పథకం, ఉపాధి హామీ పథకం మరియు ఉప-ప్రణాళిక కేటాయింపుల నుంచి వనరులు లభిస్తున్నాయి."
+        },
+        {
+          "en": "The execution of 'Adavi Thalli Baata' involves navigating severe geographical hurdles such as rocky terrain, steep slopes, and monsoon disruptions. Out of 128 proposed roads passing through reserve forest areas, 98 have obtained necessary forest clearances, while 186 total works have been initiated. The central government has allocated ₹555.6 crore specifically for this project, requiring constant administrative monitoring and inter-departmental coordination to clear pending approvals.",
+          "te": "అడవి తల్లి బాట అమలులో రాతి భూభాగం, నిటారుగా ఉండే వాలులు మరియు వర్షాకాల అంతరాయాలు వంటి తీవ్రమైన భౌగోళిక అడ్డంకులు ఎదురవుతున్నాయి. రిజర్వ్ అటవీ ప్రాంతాల గుండా వెళ్లే 128 ప్రతిపాదిత రోడ్లలో, 98 రోడ్లు అవసరమైన అటవీ అనుమతులను పొందగా, మొత్తం 186 పనులు ప్రారంభించబడ్డాయి. ఈ ప్రాజెక్ట్ కోసం కేంద్ర ప్రభుత్వం ప్రత్యేకంగా రూ. 555.6 కోట్లను కేటాయించింది, పెండింగ్‌లో ఉన్న అనుమతులను క్లియర్ చేయడానికి నిరంతర పరిపాలనా పర్యవేక్షణ అవసరం."
+        },
+        {
+          "en": "From an APPSC perspective, this project aligns with rural development, tribal sub-plans, and cooperative federalism in infrastructure creation. Ensuring basic infrastructure in remote tribal areas is vital for inclusive growth and social equity, directly connecting to GS Paper governance and development administration syllabi.",
+          "te": "ఏపీపీఎస్సీ కోణంలో, ఈ ప్రాజెక్ట్ గ్రామీణాభివృద్ధి, గిరిజన ఉప-ప్రణాళికలు మరియు మౌలిక సదుపాయాల కల్పనలో సహకార సమాఖ్య విధానంతో సరిపోతుంది. మారుమూల గిరిజన ప్రాంతాలలో ప్రాథమిక మౌలిక సదుపాయాలనుធaminడం సమగ్ర వృద్ధికి మరియు సామాజిక సమానత్వానికి చాలా ముఖ్యం, ఇది జీఎస్ పేపర్ పాలన మరియు అభివృద్ధి యంత్రాంగ సిలబస్‌కు నేరుగా అనుసంధానించబడి ఉంటుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Total Outlay",
+            "te": "మొత్తం వ్యయం"
+          },
+          {
+            "en": "₹1,005 crore",
+            "te": "రూ. 1,005 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Central Allocation",
+            "te": "కేంద్ర కేటాయింపు"
+          },
+          {
+            "en": "₹555.6 crore",
+            "te": "రూ. 555.6 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Target Habitations",
+            "te": "లక్షిత ఆవాసాలు"
+          },
+          {
+            "en": "625 tribal habitations",
+            "te": "625 గిరిజన ఆవాసాలు"
+          }
+        ],
+        [
+          {
+            "en": "Forest Clearance Status",
+            "te": "అటవీ అనుమతి స్థితి"
+          },
+          {
+            "en": "98 out of 128 forest-area roads cleared",
+            "te": "అడవి ప్రాంతంలోని 128 రోడ్లలో 98 క్లియర్ చేయబడ్డాయి"
+          }
+        ],
+        [
+          {
+            "en": "Key Funding Schemes",
+            "te": "ప్రధాన నిధుల పథకాలు"
+          },
+          {
+            "en": "PM Jan Man & MGNREGS",
+            "te": "PM జన్ మన్ & ఉపాధి హామీ పథకం"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Metro India",
+          "u": "https://www.metroindia.net/news/articlenews/pawan-kalyan-orders-fast-tracking-of-tribal-road-project-adavi-thalli-baata-28598"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Adavi Thalli Baata Execution Flow",
+            "te": "అడవి తల్లి బాట అమలు ప్రక్రియ"
+          },
+          "items": [
+            {
+              "i": "📋",
+              "t": {
+                "en": "Virtual review by Deputy CM with Panchayat Raj officials",
+                "te": "పంచాయతీరాజ్ అధికారులతో డిప్యూటీ సీఎం వర్చువల్ సమీక్ష"
+              }
+            },
+            {
+              "i": "🌲",
+              "t": {
+                "en": "Inter-departmental forest clearance for reserve areas",
+                "te": "రిజర్వ్ ప్రాంతాల కోసం అంతర్-విభాగ అటవీ అనుమతులు"
+              }
+            },
+            {
+              "i": "🏗️",
+              "t": {
+                "en": "Fortnightly progress monitoring and tender execution",
+                "te": "ప్రతి రెండు వారాలకు పురోగతి పర్యవేక్షణ మరియు టెండర్ అమలు"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing Adavi Thalli Baata as a purely state-funded scheme when it is co-funded by the Central Government via PM Jan Man and MGNREGS.",
+        "te": "అడవి తల్లి బాటను పూర్తిగా రాష్ట్ర ప్రభుత్వ పథమంగా భావించడం, వాస్తవానికి ఇది PM జన్ మన్ మరియు ఉపాధి హామీ పథకం ద్వారా కేంద్ర ప్రభుత్వ సహకారంతో నడుస్తుంది."
+      },
+      "tip": {
+        "en": "Remember the key figures: ₹1,005 crore total outlay, ₹555.6 crore central share, and 625 tribal habitations.",
+        "te": "ప్రధాన గణాంకాలను గుర్తుంచుకోండి: రూ. 1,005 కోట్ల మొత్తం వ్యయం, రూ. 555.6 కోట్ల కేంద్ర వాటా మరియు 625 గిరిజన ఆవాసాలు."
+      },
+      "mains": {
+        "en": "Discuss the significance of last-mile infrastructure connectivity in bridging developmental disparities for Particularly Vulnerable Tribal Groups (PVTGs) in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లోని విశేషంగా బలహీనమైన గిరిజన సమూహాల (PVTGలు) కోసం అభివృద్ధి అంతరాలను తగ్గించడంలో చివరి మైలు మౌలిక సదుపాయాల కనెక్షన్ ప్రాముఖ్యతను చర్చించండి."
+      },
+      "src": {
+        "en": "Metro India News Report (30 December 2026)",
+        "te": "మెట్రో ఇండియా వార్తా నివేదిక (30 డిసెంబర్ 2026)"
+      }
+    },
+    {
+      "id": "ap_schemes",
+      "kind": "article",
+      "color": "#12372A",
+      "icon": "rupee",
+      "mcq": {
+        "q": {
+          "en": "Consider the following features of Andhra Pradesh welfare schemes for 2026-27:\nI. 'Annadata Sukhibhava' provides a total annual benefit of ₹20,000 by combining state support with PM-KISAN.\nII. 'Thalliki Vandanam' provides ₹15,000 annually per eligible student with no cap on children per family.\nIII. Both 'Aadabidda Nidhi' and 'Nirudyoga Bhruthi' have fully functional operational notification portals as of late 2026.\nWhich of the statements given above are correct?",
+          "te": "2026-27 సంవత్సరానికి ఆంధ్రప్రదేశ్ సంక్షేమ పథకాల క్రింది లక్షణాలను పరిశీలించండి:\nI. 'అన్నదాత సుఖీభవ' PM-KISAN తో రాష్ట్ర మద్దతునుకలిపి సంవత్సరానికి మొత్తం రూ. 20,000 ప్రయోజనాన్ని అందిస్తుంది.\nII. 'తల్లికి వందనం' కుటుంబానికి పిల్లలపై ఎలాంటి పరిమితి లేకుండా అర్హుడైన విద్యార్థికి సంవత్సరానికి రూ. 15,000 అందిస్తుంది.\nIII. 2026 నాటికి 'ఆడబిడ్డ నిధి' మరియు 'నిరుద్యోగ భృతి' రెండూ పూర్తిగా పనిచేసే కార్యాచరణ నోటిఫికేషన్ పోర్టళ్లను కలిగి ఉన్నాయి.\nపై ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statement I is correct: Annadata Sukhibhava combines state investment support with Central PM-KISAN funds to total ₹20,000 yearly. Statement II is correct: Thalliki Vandanam grants ₹15,000 per student with no child cap. Statement III is incorrect because Aadabidda Nidhi and Nirudyoga Bhruthi lack operational notifications or active portals as of late 2026. Therefore, I and II only are correct.",
+          "te": "ప్రకటన I సరైనది: అన్నదాత సుఖీభవ రాష్ట్ర పెట్టుబడి మద్దతును కేంద్ర PM-KISAN నిధులతో కలిపి సంవత్సరానికి రూ. 20,000 అందిస్తుంది. ప్రకటన II సరైనది: తల్లికి వందనం పిల్లల పరిమితి లేకుండా ప్రతి విద్యార్థికి రూ. 15,000 ఇస్తుంది. ప్రకటన III తప్పు ఎందుకంటే 2026 నాటికి ఆడబిడ్డ నిధి మరియు నిరుద్యోగ భృతి కార్యాచరణ నోటిఫికేషన్లు లేదా క్రియాశీల పోర్టళ్లను కలిగి లేవు. కాబట్టి I మరియు II మాత్రమే సరైనవి."
+        }
+      },
+      "tag": {
+        "en": "State Economy",
+        "te": "రాష్ట్ర ఆర్థిక వ్యవస్థ"
+      },
+      "title": {
+        "en": "Andhra Pradesh Welfare Framework 2026–27: Budget Allocations and Scheme Status",
+        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ విధానం 2026–27: బడ్జెట్ కేటాయింపులు మరియు పథకాల స్థితి"
+      },
+      "line": {
+        "en": "Detailed review of active welfare commitments, budgetary figures, and unnotified manifesto schemes in AP.",
+        "te": "AP లో అమలవుతున్న సంక్షేమ హామీలు, బడ్జెట్ గణాంకాలు మరియు అమలు కాని మేనిఫెస్టో పథకాల సమగ్ర సమీక్ష."
+      },
+      "easy": [
+        {
+          "en": "The Andhra Pradesh government's 2026–27 budget, presented by Finance Minister Payyavula Keshav with a total expenditure outlay of ₹3,32,205 crore, anchors its socio-economic agenda on major welfare commitments. Prominent schemes include the NTR Bharosa Pension Scheme with a budget allocation of ₹27,719 crore, Thalliki Vandanam at ₹8,456 crore, and Annadata Sukhibhava at ₹6,600 crore. These programmes are structured to distribute financial aid directly to vulnerable citizens, farmers, and students.",
+          "te": "ఆంధ్రప్రదేశ్ ప్రభుత్వం ప్రవేశపెట్టిన 2026-27 బడ్జెట్‌లో ఆర్థిక మంత్రి పయ్యావుల కేశవ్ రూ. 3,32,205 కోట్ల మొత్తం వ్యయంతో తన సామాజిక-ఆర్థిక ఎజెండాను ప్రకటించారు. రూ. 27,719 కోట్ల బడ్జెట్ కేటాయింపుతో NTR భరోసా పింఛను పథకం, రూ. 8,456 కోట్లతో తల్లికి వందనం, రూ. 6,600 కోట్లతో అన్నదాత సుఖీభవ ప్రముఖ పథకాలుగా ఉన్నాయి. ఈ కార్యక్రమాలు బలహీన వర్గాల ప్రజలు, రైతులు మరియు విద్యార్థులకు నేరుగా ఆర్థిక సహాయం అందించడానికి రూపొందించబడ్డాయి."
+        },
+        {
+          "en": "Operationally, welfare delivery distinguishes between active cash/service transfers and pending manifesto commitments. Implemented schemes like Deepam 2.0 (three free LPG cylinders annually) and Stree Shakti (free bus travel for women on APSRTC non-luxury buses) operate alongside structured household supports. Conversely, manifesto promises such as Aadabidda Nidhi (proposed ₹1,500 monthly for women) and Nirudyoga Bhruthi (proposed ₹3,000 unemployment allowance) remain unnotified without formal operational government orders or active registration portals.",
+          "te": "కార్యాచరణ పరంగా, సంక్షేమ పంపిణీ అనేది అమలవుతున్న నగదు/సేవ బదిలీలు మరియు పెండింగ్‌లో ఉన్న మేనిఫెస్టో హామీల మధ్య విభజిస్తుంది. దీపం 2.0 (సంవత్సరానికి మూడు ఉచిత ఎల్‌పీజీ సిలిండర్లు) మరియుస్త్రీ శక్తి (APS RTC నాన్-లగ్జరీ బస్సులలో మహిళలకు ఉచిత ప్రయాణం) వంటి అమలు చేయబడిన పథకాలు నిరంతరం కొనసాగుతున్నాయి. దీనికి విరుద్ధంగా, ఆడబిడ్డ నిధి (మహిళలకు నెలకు రూ. 1,500) మరియు నిరుద్యోగ భృతి (రూ. 3,000 భృతి) వంటి మేనిఫెస్టో హామీలు ఇంకా అధికారిక ప్రభుత్వ ఉత్తర్వులు లేదా క్రియాశీల పోర్టళ్లు లేకుండా పెండింగ్‌లో ఉన్నాయి."
+        },
+        {
+          "en": "For APPSC aspirants, analysing budgetary fiscal indicators—such as the fiscal deficit at 3.8% of GSDP and revenue deficit at ₹22,002 crore—provides crucial insights into state financial administration. Understanding the distinction between policy announcements and statutory implementation is essential for answering questions on public policy and fiscal governance in Group 1 and Group 2 exams.",
+          "te": "ఏపీపీఎస్సీ అభ్యర్థులకు, జీఎస్‌డీపీలో 3.8% ఫిస్కల్ డెఫిసిట్ మరియు రూ. 22,002 కోట్ల రెవెన్యూ లోటు వంటి బడ్జెట్ ఆర్థిక సూచికలను విశ్లేషించడం రాష్ట్ర ఆర్థిక పరిపాలనపై కీలకమైన అంతర్దృష్టిని ఇస్తుంది. విధాన ప్రకటనలు మరియు చట్టబద్ధమైన అమలు మధ్య వ్యత్యాసాన్ని అర్థం చేసుకోవడం గ్రూప్ 1 మరియు గ్రూప్ 2 పరీక్షలలో పబ్లిక్ పాలసీ మరియు ఆర్థిక పాలనపై ప్రశ్నలకు సమాధానం ఇవ్వడానికి చాలా ముఖ్యం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Total State Budget",
+            "te": "మొత్తం రాష్ట్ర బడ్జెట్"
+          },
+          {
+            "en": "₹3,32,205 crore",
+            "te": "రూ. 3,32,205 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Fiscal Deficit (GSDP %)",
+            "te": "ద్రవ్య లోటు (GSDP %)"
+          },
+          {
+            "en": "3.8%",
+            "te": "3.8%"
+          }
+        ],
+        [
+          {
+            "en": "NTR Bharosa Allocation",
+            "te": "NTR భరోసా కేటాయింపు"
+          },
+          {
+            "en": "₹27,719 crore",
+            "te": "రూ. 27,719 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Thalliki Vandanam Allocation",
+            "te": "తల్లికి వందనం కేటాయింపు"
+          },
+          {
+            "en": "₹8,456 crore",
+            "te": "రూ. 8,456 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Annadata Sukhibhava Allocation",
+            "te": "అన్నదాత సుఖీభవ కేటాయింపు"
+          },
+          {
+            "en": "₹6,600 crore",
+            "te": "రూ. 6,600 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PRS Legislative Research — Andhra Pradesh Budget Analysis 2026–27",
+          "u": "https://prsindia.org/budgets/states/andhra-pradesh-budget-analysis-2026-27"
+        },
+        {
+          "t": "Andhra Pradesh Finance Department — Budget 2026–27",
+          "u": "https://apfinance.gov.in/budget"
+        }
+      ],
+      "pics": [
+        {
+          "type": "bars",
+          "h": {
+            "en": "AP Welfare Scheme Budget Allocations 2026-27 (₹ in crore)",
+            "te": "AP సంక్షేమ పథక బడ్జెట్ కేటాయింపులు 2026-27 (రూ. కోట్లలో)"
+          },
+          "items": [
+            {
+              "i": "🛡️",
+              "t": {
+                "en": "NTR Bharosa: ₹27,719 cr",
+                "te": "NTR భరోసా: రూ. 27,719 కోట్లు"
+              }
+            },
+            {
+              "i": "📚",
+              "t": {
+                "en": "Thalliki Vandanam: ₹8,456 cr",
+                "te": "తల్లికి వందనం: రూ. 8,456 కోట్లు"
+              }
+            },
+            {
+              "i": "🌾",
+              "t": {
+                "en": "Annadata Sukhibhava: ₹6,600 cr",
+                "te": "అన్నదాత సుఖీభవ: రూ. 6,600 కోట్లు"
+              }
+            },
+            {
+              "i": "🏥",
+              "t": {
+                "en": "NTR Vaidya Seva: ₹4,000 cr",
+                "te": "NTR వైద్య సేవా: రూ. 4,000 కోట్లు"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Assuming unnotified manifesto commitments like Aadabidda Nidhi and Nirudyoga Bhruthi are active disbursement schemes.",
+        "te": "ఆడబిడ్డ నిధి మరియు నిరుద్యోగ భృతి వంటి అమలు కాని మేనిఫెస్టో హామీలను క్రియాశీల పంపిణీ పథకాలుగా భావించడం."
+      },
+      "tip": {
+        "en": "Memorize key budget deficit figures: Revenue Deficit at 1.11% of GSDP and Fiscal Deficit at 3.8%.",
+        "te": "ప్రధాన బడ్జెట్ లోటు గణాంకాలను గుర్తుంచుకోండి: GSDP లో రెవెన్యూ లోటు 1.11% మరియు ద్రవ్య లోటు 3.8%."
+      },
+      "mains": {
+        "en": "Analyze the fiscal implications of balancing extensive direct welfare commitments with capital infrastructure expenditure in state budgets, with special reference to Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్ ప్రత్యేక संदर्भంతో, రాష్ట్ర బడ్జెట్లలో విస్తృతమైన ప్రత్యక్ష సంక్షేమ హామీలను మూలధన మౌలిక సదుపాయాల వ్యయంతో సమతుల్యం చేయడం వల్ల కలిగే ఆర్థిక పరిణామాలను విశ్లేషించండి."
+      },
+      "src": {
+        "en": "Andhra Pradesh Budget Documents 2026–27; PRS Legislative Research",
+        "te": "ఆంధ్రప్రదేశ్ 2026–27 బడ్జెట్ పత్రాలు; PRS లెజిస్లేటివ్ రీసెర్చ్"
+      }
+    },
+    {
+      "id": "ap_infra_2026",
+      "kind": "article",
+      "color": "#0d1b2a",
+      "icon": "rocket",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding major infrastructure and industrial developments in Andhra Pradesh during 2026:\nI. Foundation stones were laid for the Arcelor Mittal Nippon Steel India steel plant and a major Google AI data centre.\nII. The South Coast Railway zone came into focus as part of the state's transport infrastructure expansion.\nIII. The construction of permanent housing quarters for MLAs, MLCs, and AIS officers in Amaravati has reached near-completion.\nWhich of the statements given above are correct?",
+          "te": "2026 సంవత్సరంలో ఆంధ్రప్రదేశ్‌లో జరిగిన ప్రధాన మౌలిక సదుపాయాలు మరియు పారిశ్రామిక అభివృద్ధికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఆర్సెలర్ మిట్టల్ నిప్పన్ స్టీల్ ఇండియా స్టీల్ ప్లాంట్ మరియు ఒక ప్రధాన గూగుల్ AI డేటా కేంద్రానికి శంకుస్థాపనలు చేయబడ్డాయి.\nII. రాష్ట్ర రవాణా మౌలిక సదుపాయాల విస్తరణలో భాగంగా సౌత్ కోస్ట్ రైల్వే జోన్ చర్చనీయమైంది.\nIII. అమరావతిలో ఎమ్మెల్యేలు, ఎమ్మెల్సీలు మరియు AIS అధికారుల శాశ్వత వసతి గృహాల నిర్మాణం దాదాపు పూర్తయింది.\nపై ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 3,
+        "why": {
+          "en": "Statement I is correct: foundation stones for Arcelor Mittal Nippon Steel plant and a $15 billion Google AI data centre were laid. Statement II is correct: South Coast Railway zone was a key highlight. Statement III is correct: 98% of work on MLA/MLC and AIS officers quarters in Amaravati has been completed. All three statements are correct.",
+          "te": "ప్రకటన I సరైనది: ఆర్సెలర్ మిట్టల్ నిప్పన్ స్టీల్ ప్లాంట్ మరియు 15 బిలియన్ డాలర్ల గూగుల్ AI డేటా సెంటర్‌కు శంకుస్థాపనలు జరిగాయి. ప్రకటన II సరైనది: సౌత్ కోస్ట్ రైల్వే జోన్ ప్రధాన ముఖ్యాంశం. ప్రకటన III సరైనది: అమరావతిలో ఎమ్మెల్యే/ఎమ్మెల్సీ మరియు AIS అధికారుల క్వార్టర్ల పనులు 98% పూర్తయ్యాయి. మూడు ప్రకటనలూ సరైనవే."
+        }
+      },
+      "tag": {
+        "en": "Infrastructure & Industry",
+        "te": "మౌలిక సదుపాయాలు & పరిశ్రమలు"
+      },
+      "title": {
+        "en": "Andhra Pradesh 2026 Year-Ender: Infrastructure Push, Amaravati Capital, and Industrial Milestones",
+        "te": "ఆంధ్రప్రదేశ్ 2026 ఇయర్ ఎండర్: మౌలిక సదుపాయాల ఊపు, అమరావతి రాజధాని మరియు పారిశ్రామిక మైలురాళ్లు"
+      },
+      "line": {
+        "en": "CNBC-TV18 review highlights ₹10 lakh crore CII investments, Bhogapuram airport, and capital construction progress.",
+        "te": "రూ. 10 లక్షల కోట్ల CII పెట్టుబడులు, భోగాపురం విమానాశ్రయం మరియు రాజధాని నిర్మాణ పురోగతిని హైలైట్ చేసిన CNBC-TV18 సమీక్ష."
+      },
+      "easy": [
+        {
+          "en": "The year 2026 marked a significant transformation in Andhra Pradesh's economic and infrastructural landscape under the TDP-led NDA administration. Key milestones include the inauguration of the over ₹5,000-crore Bhogapuram Airport, the operationalization of the South Coast Railway zone, and foundation stone laying for the ₹1.36 lakh-crore Arcelor Mittal Nippon Steel India plant and a $15 billion Google AI data centre. Furthermore, the CII Partnership Summit in November witnessed over 300 investment deals worth nearly ₹10 lakh crore.",
+          "te": "టీడీపీ నేతృత్వంలోని ఎన్‌డీఏ పాలనలో ఆంధ్రప్రదేశ్ ఆర్థిక మరియు మౌలిక సదుపాయాల రంగంలో 2026 సంవత్సరంలో గణనీయమైన మార్పు వచ్చింది. రూ. 5,000 కోట్లకు పైగా వ్యయంతో భోగాపురం విమానాశ్రయం ప్రారంభం, సౌత్ కోస్ట్ రైల్వే జోన్ పురోగతి, రూ. 1.36 లక్షల కోట్ల ఆర్సెలర్ మిట్టల్ నిప్పన్ స్టీల్ ప్లాంట్ మరియు 15 బిలియన్ డాలర్ల గూగుల్ AI డేటా సెంటర్‌కు శంకుస్థాపనలు జరగడం ప్రధాన మైలురాళ్లు. నవంబర్‌లో జరిగిన సీఐఐ భాగస్వామ్య సదస్సులో దాదాపు రూ. 10 లక్షల కోట్ల విలువైన 300 పైచిలుకు పెట్టుబడి ఒప్పందాలు కుదిరాయి."
+        },
+        {
+          "en": "In the state capital Amaravati, construction momentum saw substantial progress, with 98% of work completed on MLA, MLC, and All India Service (AIS) officers’ apartments. Ministerial and judicial bungalows achieved up to 60% completion. In the irrigation sector, Godavari River waters reached Anakapalli via the Polavaram Project Left Main Canal, while the government announced targets to complete 90% of the Polavaram project ahead of the 2027 Godavari Pushkaralu.",
+          "te": "రాష్ట్ర రాజధాని అమరావతిలో నిర్మాణ వేగం గణనీయంగా పురోగమించింది, ఎమ్మెల్యే, ఎమ్మెల్సీ మరియు ఆల్ ఇండియా సర్వీస్ (AIS) అధికారుల అపార్ట్‌మెంట్ల పనులు 98% పూర్తయ్యాయి. మంత్రులు మరియు న్యాయమూర్తుల బంగళాల నిర్మాణం 60% వరకు పూర్తయింది. నీటిపారుదల రంగంలో, పోలవరం ప్రాజెక్ట్ ఎడమ ప్రధాన కాలువ ద్వారా గోదావరి నది జలాలు అనకాపల్లి వరకు చేరగా, 2027 గోదావరి పుష్కరాల కంటే ముందే పోలవరం ప్రాజెక్ట్‌లో 90% పూర్తి చేస్తామని ప్రభుత్వం లక్ష్యంగా పెట్టుకుంది."
+        },
+        {
+          "en": "For APPSC aspirants, this comprehensive industrial and infrastructure push reflects state-level economic planning, strategic greenfield capital development, and inter-state trade corridors. Questions on industrial policies, capital formation, and regional irrigation projects are core components of the APPSC Group 1 and Group 2 economy and current affairs syllabus.",
+          "te": "ఏపీపీఎస్సీ అభ్యర్థులకు, ఈ సమగ్ర పారిశ్రామిక మరియు మౌలిక సదుపాయాల కల్పన రాష్ట్ర స్థాయి ఆర్థిక ప్రణాళిక, వ్యూహాత్మక గ్రీన్‌ఫీల్డ్ రాజధాని అభివృద్ధి మరియు అంతర్-రాష్ట్ర వాణిజ్య కారిడార్లను ప్రతిబింబిస్తుంది. పారిశ్రామిక విధానాలు, మూలధన నిర్మాణం మరియు ప్రాంతీయ నీటిపారుదల ప్రాజెక్ట్‌లపై ప్రశ్నలు ఏపీపీఎస్సీ గ్రూప్ 1 మరియు గ్రూప్ 2 ఆర్థిక వ్యవస్థ మరియు కరెంట్ అఫైర్స్ సిలబస్‌లో ప్రధాన భాగాలు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "CII Summit Investment Deals",
+            "te": "CII సదస్సు పెట్టుబడి ఒప్పందాలు"
+          },
+          {
+            "en": "Over 300 deals worth ₹10 lakh crore",
+            "te": "రూ. 10 లక్షల కోట్ల విలువైన 300 పైచిలుకు ఒప్పందాలు"
+          }
+        ],
+        [
+          {
+            "en": "Bhogapuram Airport Outlay",
+            "te": "భోగాపురం విమానాశ్రయ వ్యయం"
+          },
+          {
+            "en": "Over ₹5,000 crore",
+            "te": "రూ. 5,000 కోట్లకు పైగా"
+          }
+        ],
+        [
+          {
+            "en": "Amaravati AIS Quarters Progress",
+            "te": "అమరావతి AIS క్వార్టర్ల పురోగతి"
+          },
+          {
+            "en": "98% completed",
+            "te": "98% పూర్తయింది"
+          }
+        ],
+        [
+          {
+            "en": "Arcelor Mittal Steel Plant Outlay",
+            "te": "ఆర్సెలర్ మిట్టల్ స్టీల్ ప్లాంట్ వ్యయం"
+          },
+          {
+            "en": "₹1.36 lakh crore",
+            "te": "రూ. 1.36 లక్షల కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Google AI Data Centre Investment",
+            "te": "గూగుల్ AI డేటా సెంటర్ పెట్టుబడి"
+          },
+          {
+            "en": "$15 billion",
+            "te": "15 బిలియన్ డాలర్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "CNBC-TV18 Year-Ender Report",
+          "u": "https://www.cnbctv18.com/india/andhra-2026-infra-push-ndas-big-win-in-local-polls-in-focus-year-ender-el-nino-rainfall-politics-ai-data-centre-amaravati-20062538.htm"
+        }
+      ],
+      "pics": [
+        {
+          "type": "timeline",
+          "h": {
+            "en": "AP Infrastructure & Capital Milestones 2026",
+            "te": "AP మౌలిక సదుపాయాలు & రాజధాని మైలురాళ్లు 2026"
+          },
+          "items": [
+            {
+              "i": "🏗️",
+              "t": {
+                "en": "February 2026: Foundation for Quantum Valley & Budget presentation",
+                "te": "ఫిబ్రవరి 2026: క్వాంటమ్ వ్యాలీ శంకుస్థాపన & బడ్జెట్ సమర్పణ"
+              }
+            },
+            {
+              "i": "✈️",
+              "t": {
+                "en": "Mid 2026: Bhogapuram Airport & industrial steel plant groundwork",
+                "te": "మధ్య 2026: భోగాపురం విమానాశ్రయం & పారిశ్రామిక ఉక్కు కర్మాగార పనులు"
+              }
+            },
+            {
+              "i": "💻",
+              "t": {
+                "en": "Late 2026: Google AI data centre agreements & CII Partnership Summit",
+                "te": "చివరి 2026: గూగుల్ AI డేటా సెంటర్ ఒప్పందాలు & CII భాగస్వామ్య సదస్సు"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing original target deadlines for Amaravati trunk roads (originally set for 2026) with the revised timeline extending into subsequent years.",
+        "te": "అమరావతి ట్రంక్ రోడ్ల అసలైన లక్ష్య గడువును (వాస్తవానికి 2026కి సెట్ చేయబడింది) తదుపరి సంవత్సరాలకు పొడిగించిన సవరించిన కాలక్రమంతో గందరగోళానికి గురికావడం."
+      },
+      "tip": {
+        "en": "Remember the big-ticket industrial projects: ₹1.36 lakh-crore Arcelor Mittal plant and the $15 billion Google AI data centre.",
+        "te": "పెద్ద మొత్తంలో ఉన్న పారిశ్రామిక ప్రాజెక్ట్‌లను గుర్తుంచుకోండి: రూ. 1.36 లక్షల కోట్ల ఆర్సెలర్ మిట్టల్ ప్లాంట్ మరియు 15 బిలియన్ డాలర్ల గూగుల్ AI డేటా సెంటర్."
+      },
+      "mains": {
+        "en": "Examine how mega infrastructure projects and greenfield capital city development act as catalysts for regional economic growth and industrial transformation in Andhra Pradesh.",
+        "te": "మెగా మౌలిక సదుపాయాల ప్రాజెక్ట్‌లు మరియు గ్రీన్‌ఫీల్డ్ రాజధాని నగర అభివృద్ధి ఆంధ్రప్రదేశ్‌లో ప్రాంతీయ ఆర్థిక వృద్ధి మరియు పారిశ్రామిక పరివర్తనకు ఉత్ప్రేరకాలుగా ఎలా పనిచేస్తాయో పరిశీలించండి."
+      },
+      "src": {
+        "en": "CNBC-TV18 Year-Ender Analysis (30 December 2026)",
+        "te": "CNBC-TV18 ఇయర్-ఎండర్ విశ్లేషణ (30 డిసెంబర్ 2026)"
+      }
+    },
+    {
+      "id": "day_observance",
+      "kind": "day",
+      "color": "#2c3e50",
+      "icon": "calendar",
+      "mcq": {
+        "q": {
+          "en": "Consider the historical events and notable personalities associated with December 30:\nI. Netaji Subhas Chandra Bose raised India's independence flag in Port Blair on December 30, 1943.\nII. The All-India Muslim League was established in Dhaka on December 30, 1906.\nIII. Eminent Indian physicist and space research pioneer Dr. Vikram Sarabhai passed away on December 30, 1971.\nWhich of the statements given above are correct?",
+          "te": "డిసెంబర్ 30కి సంబంధించిన చారిత్రక సంఘటనలు మరియు ప్రముఖ వ్యక్తులను పరిశీలించండి:\nI. నేతాజీ సుభాష్ చంద్రబోస్ డిసెంబర్ 30, 1943న పోర్ట్ బ్లెయిర్‌లో భారతదేశ స్వాతంత్ర్య జెండాను ఆవిష్కరించారు.\nII. ఆల్ ఇండియా ముస్లిం లీగ్ డిసెంబర్ 30, 1906న ఢాకాలో స్థాపించబడింది.\nIII. ప్రముఖ భారతీయ భౌతిక శాస్త్రవేత్త మరియు అంతరిక్ష పరిశోధనా మార్గదర్శకుడు డాక్టర్ విక్రమ్ సారాభాయ్ డిసెంబర్ 30, 1971న కన్నుమూశారు.\nపై ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 3,
+        "why": {
+          "en": "Statement I is correct: Subhas Chandra Bose hoisted the flag in Port Blair on 30 December 1943. Statement II is correct: Muslim League was established on 30 December 1906 in Dhaka. Statement III is correct: Dr. Vikram Sarabhai passed away on 30 December 1971. All three statements are correct historical facts.",
+          "te": "ప్రకటన I సరైనది: సుభాష్ చంద్రబోస్ 30 డిసెంబర్ 1943న పోర్ట్ బ్లెయిర్‌లో జెండాను ఆవిష్కరించారు. ప్రకటన II సరైనది: ముస్లిం లీగ్ 30 డిసెంబర్ 1906న ఢాకాలో స్థాపించబడింది. ప్రకటన III సరైనది: డాక్టర్ విక్రమ్ సారాభాయ్ 30 డిసెంబర్ 1971న కన్నుమూశారు. మూడు ప్రకటనలూ సరైన చారిత్రక సత్యాలే."
+        }
+      },
+      "tag": {
+        "en": "Today in History",
+        "te": "చరిత్రలో ఈ రోజు"
+      },
+      "title": {
+        "en": "Historical Milestones of December 30: Freedom Struggle, Institutional Births, and Scientific Legacies",
+        "te": "డిసెంబర్ 30 చారిత్రక మైలురాళ్లు: స్వాతంత్ర్య పోరాటం, సంస్థల ఏర్పాటు మరియు శాస్త్రీయ వారసత్వం"
+      },
+      "line": {
+        "en": "Commemorating Subhas Chandra Bose's Port Blair flag hoisting, Muslim League foundation, and Dr. Vikram Sarabhai's death anniversary.",
+        "te": "సుభాష్ చంద్రబోస్ పోర్ట్ బ్లెయిర్ జెండా ఆవిష్కరణ, ముస్లిం లీగ్ స్థాపన మరియు డాక్టర్ విక్రమ్ సారాభాయ్ వర్ధంతి స్మరణ."
+      },
+      "easy": [
+        {
+          "en": "December 30 holds immense historical significance in modern Indian history, marked by major political, nationalist, and scientific events. On December 30, 1906, the All-India Muslim League was established in Dhaka during a meeting of the All India Muhammadan Educational Conference, shaping the trajectory of pre-independence Indian politics. Decades later, on December 30, 1943, Netaji Subhas Chandra Bose hoisted India's independence flag in Port Blair, Andaman and Nicobar Islands, symbolizing liberated Indian soil during World War II.",
+          "te": "ఆధునిక భారత చరిత్రలో డిసెంబర్ 30 అత్యంత చారిత్రక ప్రాముఖ్యతను కలిగి ఉంది, ఇది ప్రధాన రాజకీయ, జాతీయవాద మరియు శాస్త్రీయ సంఘటనలతో గుర్తుండిపోతుంది. 1906 డిసెంబర్ 30న ఆల్ ఇండియా ముహమ్మదన్ ఎడ్యుకేషనల్ కాన్ఫరెన్స్ సమావేశంలో ఢాకాలో ఆల్-ఇండియా ముస్లిం లీగ్ స్థాపించబడింది, ఇది స్వాతంత్ర్యానికి పూర్వ భారత రాజకీయ గమనాన్ని మార్చింది. దశాబ్దాల తరువాత, 1943 డిసెంబర్ 30న నేతాజీ సుభాష్ చంద్రబోస్ అండమాన్ మరియు నికోబార్ దీవులలోని పోర్ట్ బ్లెయిర్‌లో భారతదేశ స్వాతంత్ర్య జెండాను ఆవిష్కరించారు."
+        },
+        {
+          "en": "The date also marks solemn remembrances in the scientific and literary fields. Dr. Vikram Sarabhai, the visionary physicist widely regarded as the father of the Indian space programme, passed away on December 30, 1971. His pioneering efforts laid the robust foundation for space research and nuclear technology development in India, leading to the establishment of ISRO. Additionally, notable literary figures such as modern Hindi poet Dushyant Kumar passed away on this day in 1975.",
+          "te": "ఈ తేదీ శాస్త్రీయ మరియు సాహిత్య రంగాలలో కూడా ముఖ్యమైన స్మరణలను కలిగి ఉంది. భారతీయ అంతరిక్ష కార్యక్రమ పితామహుడుగా పరిగణించబడే ప్రముఖ భౌతిక శాస్త్రవేత్త డాక్టర్ విక్రమ్ సారాభాయ్ 1971 డిసెంబర్ 30న కన్నుమూశారు. భారతదేశంలో అంతరిక్ష పరిశోధన మరియు అణు సాంకేతిక అభివృద్ధికి ఆయన చేసిన మార్గదర్శక కృషి ISRO ఏర్పాటుకు దారితీసింది. అదనంగా, ఆధునిక హిందీ కవి దుష్యంత్ కుమార్ వంటి ప్రముఖ సాహిత్య ప్రముఖులు 1975లో ఇదే రోజున కన్నుమూశారు."
+        },
+        {
+          "en": "For APPSC aspirants, questions frequently test chronological precision regarding freedom movement milestones, institutional foundings, and scientific pioneers. Connecting Netaji's Andaman proclamation and Dr. Sarabhai's institutional legacy to modern Indian history and science syllabi is vital for prelims accuracy.",
+          "te": "ఏపీపీఎస్సీ అభ్యర్థులకు, స్వాతంత్ర్య ఉద్యమ మైలురాళ్లు, సంస్థల స్థాపనలు మరియు శాస్త్రీయ మార్గదర్శకుల గురించి కాలక్రమ ఖచ్చితత్వాన్ని ప్రశ్నలు తరచుగా పరీక్షిస్తాయి. నేతాజీ అండమాన్ ప్రకటన మరియు డాక్టర్ సారాభాయ్ సంస్థాగత వారసత్వాన్ని ఆధునిక భారత చరిత్ర మరియు శాస్త్ర సిలబస్‌కు అనుసంధానించడం ప్రిలిమ్స్ ఖచ్చితత్వానికి చాలా ముఖ్యం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Muslim League Foundation",
+            "te": "ముస్లిం లీగ్ స్థాపన"
+          },
+          {
+            "en": "30 December 1906 in Dhaka",
+            "te": "30 డిసెంబర్ 1906, ఢాకా"
+          }
+        ],
+        [
+          {
+            "en": "Netaji Port Blair Flag Hoisting",
+            "te": "నేతాజీ పోర్ట్ బ్లెయిర్ జెండా ఆవిష్కరణ"
+          },
+          {
+            "en": "30 December 1943",
+            "te": "30 డిసెంబర్ 1943"
+          }
+        ],
+        [
+          {
+            "en": "Dr. Vikram Sarabhai Passing",
+            "te": "డాక్టర్ విక్రమ్ సారాభాయ్ కన్నుమూత"
+          },
+          {
+            "en": "30 December 1971",
+            "te": "30 డిసెంబర్ 1971"
+          }
+        ],
+        [
+          {
+            "en": "Dushyant Kumar Passing",
+            "te": "దుష్యంత్ కుమార్ కన్నుమూత"
+          },
+          {
+            "en": "30 December 1975",
+            "te": "30 డిసెంబర్ 1975"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "India Online Pages History",
+          "u": "https://www.indiaonlinepages.com/articles/today-in-history-30-december-what-happened-on-this-day"
+        },
+        {
+          "t": "Itihas ke Panne",
+          "u": "https://www.itihaskepanne.com/en/30-december-in-history"
+        }
+      ],
+      "pics": [
+        {
+          "type": "timeline",
+          "h": {
+            "en": "December 30 Historical Chronology",
+            "te": "డిసెంబర్ 30 చారిత్రక కాలక్రమం"
+          },
+          "items": [
+            {
+              "i": "📜",
+              "t": {
+                "en": "1906: Establishment of All-India Muslim League in Dhaka",
+                "te": "1906: ఢాకాలో ఆల్-ఇండియా ముస్లిం లీగ్ స్థాపన"
+              }
+            },
+            {
+              "i": "🇮🇳",
+              "t": {
+                "en": "1943: Subhas Chandra Bose hoists flag in Port Blair",
+                "te": "1943: పోర్ట్ బ్లెయిర్‌లో జెండా ఆవిష్కరించిన సుభాష్ చంద్రబోస్"
+              }
+            },
+            {
+              "i": "🚀",
+              "t": {
+                "en": "1971: Passing of space pioneer Dr. Vikram Sarabhai",
+                "te": "1971: అంతరిక్ష మార్గదర్శకుడు డాక్టర్ విక్రమ్ సారాభాయ్ కన్నుమూత"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing the date of the Muslim League's founding (30 December 1906 in Dhaka) with its initial formation discussions or subsequent sessions.",
+        "te": "ముస్లిం లీగ్ స్థాపన తేదీని (30 డిసెంబర్ 1906 ఢాకా) దాని ప్రాథమిక చర్చలు లేదా తదుపరి సమావేశాలతో గందరగోళానికి గురికావడం."
+      },
+      "tip": {
+        "en": "Associate December 30 with two major nationalist milestones: Muslim League (1906) and Netaji's Port Blair flag hoisting (1943).",
+        "te": "డిసెంబర్ 30ని రెండు ప్రధాన జాతీయ మైలురాళ్లతో గుర్తుంచుకోండి: ముస్లిం లీగ్ (1906) మరియు నేతాజీ పోర్ట్ బ్లెయిర్ జెండా ఆవిష్కరణ (1943)."
+      },
+      "mains": {
+        "en": "Evaluate the geopolitical and historical impact of Subhas Chandra Bose's Azad Hind provisional government and its activities in the Andaman and Nicobar Islands during World War II.",
+        "te": "రెండవ ప్రపంచ యుద్ధ సమయంలో అండమాన్ మరియు నికోబార్ దీవులలో సుభాష్ చంద్రబోస్ ఆజాద్ హింద్ తాత్కాలిక ప్రభుత్వం మరియు దాని కార్యకలాపాల యొక్క భౌగోళික రాజకీయ మరియు చారిత్రక ప్రభావాన్ని అంచనా వేయండి."
+      },
+      "src": {
+        "en": "India Online Pages & Itihas ke Panne Archives (2026)",
+        "te": "ఇండియా ఆన్‌లైన్ పేజెస్ & ఇతిహాస్ కే పన్నే ఆర్కైవ్స్ (2026)"
+      }
+    },
+    {
+      "id": "policy_governance",
+      "kind": "day",
+      "color": "#34495e",
+      "icon": "shield",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding cooperative federalism and administrative governance in India:\nI. Article 263 of the Indian Constitution provides for the establishment of an Inter-State Council to facilitate coordination between states and the Centre.\nII. The National Conference of Chief Secretaries is an institutional mechanism aimed at promoting cooperative federalism and achieving development objectives like Viksit Bharat 2047.\nIII. NITI Aayog functions under the Chairpersonship of the President of India.\nWhich of the statements given above are correct?",
+          "te": "భారతదేశంలో సహకార సమాఖ్య మరియు పరిపాలనా పాలనకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. భారత రాజ్యాంగంలోని ఆర్టికల్ 263 రాష్ట్రాలు మరియు కేంద్రం మధ్య సమన్వయాన్ని సులభతరం చేయడానికి అంతర్-రాష్ట్ర మండలి ఏర్పాటుకు వీ కల్పిస్తుంది.\nII. ప్రధానమంత్రి నరేంద్ర మోదీ అధ్యక్షతన జరిగే ముఖ్య కార్యదర్శుల జాతీయ సదస్సు సహకార సమాఖ్యను ప్రోత్సహించడానికి మరియు వికసిత్ భారత్ 2047 లక్ష్యాలను సాధించడానికి ఉద్దేశించబడింది.\nIII. నీతి ఆయోగ్ భారతదేశ రాష్ట్రపతి అధ్యక్షతన పనిచేస్తుంది.\nపై ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statement I is correct: Article 263 provides for the Inter-State Council. Statement II is correct: The National Conference of Chief Secretaries promotes cooperative federalism for Viksit Bharat 2047. Statement III is incorrect because NITI Aayog functions under the Chairpersonship of the Prime Minister, not the President. Therefore, I and II only are correct.",
+          "te": "ప్రకటన I సరైనది: ఆర్టికల్ 263 అంతర్-రాష్ట్ర మండలికి వీ కల్పిస్తుంది. ప్రకటన II సరైనది: ముఖ్య కార్యదర్శుల జాతీయ సదస్సు వికసిత్ భారత్ 2047 కోసం సహకార సమాఖ్యను ప్రోత్సహిస్తుంది. ప్రకటన III తప్పు ఎందుకంటే నీతి ఆయోగ్ రాష్ట్రపతి కాదు, ప్రధానమంత్రి అధ్యక్షతన పనిచేస్తుంది. కాబట్టి I మరియు II మాత్రమే సరైనవి."
+        }
+      },
+      "tag": {
+        "en": "Polity & Governance",
+        "te": "పాలిటి & గవర్నెన్స్"
+      },
+      "title": {
+        "en": "Cooperative Federalism and Administrative Governance: Insights from National Chief Secretaries Conference",
+        "te": "సహకార సమాఖ్య మరియు పరిపాలనా పాలన: జాతీయ ముఖ్య కార్యదర్శుల సదస్సు అంతర్దృష్టులు"
+      },
+      "line": {
+        "en": "Sixth National Conference of Chief Secretaries focuses on Viksit Bharat 2047, export strategies, and administrative coordination.",
+        "te": "వికసిత్ భారత్ 2047, ఎగుమతి వ్యూహాలు మరియు పరిపాలనా సమన్వయంపై దృష్టి సారించిన ఆరవ జాతీయ ముఖ్య కార్యదర్శుల సదస్సు."
+      },
+      "easy": [
+        {
+          "en": "The sixth National Conference of Chief Secretaries, chaired by Prime Minister Narendra Modi in New Delhi, served as a crucial platform for reinforcing cooperative federalism and administrative synergy between the Centre and States. Discussions centered on achieving the developmental milestones of Viksit Bharat 2047, focusing on economic growth, district-specific export strategies, mining infrastructure, and strengthening state finances. States were particularly urged to develop internationally standard tourism destinations and expand export diversification.",
+          "te": "ప్రధానమంత్రి నరేంద్ర మోదీ అధ్యక్షతన న్యూఢిల్లీలో జరిగిన ఆరవ ముఖ్య కార్యదర్శుల జాతీయ సదస్సు, కేంద్రం మరియు రాష్ట్రాల మధ్య సహకార సమాఖ్య మరియు పరిపాలనా సమన్వయాన్ని బలోపేతం చేయడానికి కీలకమైన వేదికగా నిలిచింది. ఆర్థిక వృద్ధి, జిల్లా- నిర్దిష్ట ఎగుమతి వ్యూహాలు, మైనింగ్ మౌలిక సదుపాయాలు మరియు రాష్ట్ర ఆర్థికాలను బలోపేతం చేయడంపై దృష్టి సారించి వికసిత్ భారత్ 2047 అభివృద్ధి మైలురాళ్లను సాధించడంపై చర్చలు కేంద్రీకృతమయ్యాయి."
+        },
+        {
+          "en": "Cooperative federalism in India operates through institutional mechanisms like the Inter-State Council (established under Article 263 of the Constitution) and NITI Aayog, where the Prime Minister serves as Chairperson. These platforms enable states and the Union government to deliberate on policy implementation, share administrative best practices, and resolve developmental bottlenecks collectively. Such conferences ensure that federal governance remains responsive to grassroots economic and administrative needs.",
+          "te": "భారతదేశంలో సహకార సమాఖ్య అనేది రాజ్యాంగంలోని ఆర్టికల్ 263 కింద స్థాపించబడిన అంతర్-రాష్ట్ర మండలి మరియు ప్రధానమంత్రి అధ్యక్షతన పనిచేసే నీతి ఆయోగ్ వంటి సంస్థాగత విధానాల ద్వారా పనిచేస్తుంది. ఈ వేదికలు రాష్ట్రాలు మరియు కేంద్ర ప్రభుత్వం విధానాల అమలుపై చర్చించడానికి, పరిపాలనా ఉత్తమ పద్ధతులను పంచుకోవడానికి మరియు అభివృద్ధి అడ్డంకులను సమష్టిగా పరిష్కరించడానికి వీ కల్పిస్తాయి."
+        },
+        {
+          "en": "For APPSC aspirants, questions on federal structures, Centre-State relations, constitutional provisions like Article 263, and advisory bodies like NITI Aayog are foundational to Indian Polity and Governance syllabi. Understanding administrative conferences provides practical insights into executive policymaking and federal cooperation for Group 1 and Group 2 exams.",
+          "te": "ఏపీపీఎస్సీ అభ్యర్థులకు, సమాఖ్య నిర్మాణాలు, కేంద్ర-రాష్ట్ర సంబంధాలు, ఆర్టికల్ 263 వంటి రాజ్యాంగ నిబంధనలు మరియు నీతి ఆయోగ్ వంటి సలహా సంఘాలపై ప్రశ్నలు భారతీయ పాలిటి మరియు గవర్నెన్స్ సిలబస్‌కు ఆధారం. పరిపాలనా సదస్సులను అర్థం చేసుకోవడం గ్రూప్ 1 మరియు గ్రూప్ 2 పరీక్షలకు కార్యనిర్వాహక విధాన రూపకల్పన మరియు సమాఖ్య సహకారంపై ఆచరణాత్మక అంతర్దృష్టులను అందిస్తుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Conference Edition",
+            "te": "సదస్సు ఎడిషన్"
+          },
+          {
+            "en": "Sixth National Conference of Chief Secretaries",
+            "te": "ఆరవ ముఖ్య కార్యదర్శుల జాతీయ సదస్సు"
+          }
+        ],
+        [
+          {
+            "en": "Constitutional Provision for Inter-State Council",
+            "te": "అంతర్-రాష్ట్ర మండలికి రాజ్యాంగ నిబంధన"
+          },
+          {
+            "en": "Article 263",
+            "te": "ఆర్టికల్ 263"
+          }
+        ],
+        [
+          {
+            "en": "NITI Aayog Chairperson",
+            "te": "నీతి ఆయోగ్ చైర్‌పర్సన్"
+          },
+          {
+            "en": "Prime Minister of India",
+            "te": "భారత ప్రధానమంత్రి"
+          }
+        ],
+        [
+          {
+            "en": "First Chief Secretaries Conference",
+            "te": "మొదటి ముఖ్య కార్యదర్శుల సదస్సు"
+          },
+          {
+            "en": "June 2022 in Dharamshala",
+            "te": "జూన్ 2022, ధర్మశాల"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Testbook Current Affairs",
+          "u": "https://testbook.com/prep/current-affairs-28-december-2026"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Cooperative Federalism Governance Architecture",
+            "te": "సహకార సమాఖ్య పాలనా నిర్మాణం"
+          },
+          "items": [
+            {
+              "i": "🏛️",
+              "t": {
+                "en": "Constitutional Framework (Article 263 Inter-State Council)",
+                "te": "రాజ్యాంగ నిర్మాణం (ఆర్టికల్ 263 అంతర్-రాష్ట్ర మండలి)"
+              }
+            },
+            {
+              "i": "🤝",
+              "t": {
+                "en": "Advisory & Planning Bodies (NITI Aayog & Chief Secretaries Conferences)",
+                "te": "సలహా & ప్రణాళికా సంస్థలు (నీతి ఆయోగ్ & ముఖ్య కార్యదర్శుల సదస్సులు)"
+              }
+            },
+            {
+              "i": "📈",
+              "t": {
+                "en": "National Development Goals (Viksit Bharat 2047 implementation)",
+                "te": "జాతీయ అభివృద్ధి లక్ష్యాలు (వికసిత్ భారత్ 2047 అమలు)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing the Chairperson of NITI Aayog as the President of India instead of the Prime Minister.",
+        "te": "నీతి ఆయోగ్ చైర్‌పర్సన్‌ను ప్రధానమంత్రికి బదులుగా భారతదేశ రాష్ట్రపతిగా భావించడం."
+      },
+      "tip": {
+        "en": "Remember: Article 263 is for the Inter-State Council, while NITI Aayog is chaired by the Prime Minister.",
+        "te": "గుర్తుంచుకోండి: ఆర్టికల్ 263 అంతర్-రాష్ట్ర మండలికి సంబంధించినది, అయితే నీతి ఆయోగ్ అధ్యక్షుడిగా ప్రధానమంత్రి వ్యవహరిస్తారు."
+      },
+      "mains": {
+        "en": "Analyze the role of institutional forums like the National Conference of Chief Secretaries in fostering cooperative federalism and decentralized policy execution in India.",
+        "te": "భారతదేశంలో సహకార సమాఖ్యను మరియు వికేంద్రీకృత విధాన అమలును పెంపొందించడంలో ముఖ్య కార్యదర్శుల జాతీయ సదస్సు వంటి సంస్థాగత వేదికల పాత్రను విశ్లేషించండి."
+      },
+      "src": {
+        "en": "Testbook Current Affairs & Constitutional Framework (2026)",
+        "te": "టెస్ట్‌బుక్ కరెంట్ అఫైర్స్ & రాజ్యాంగ నిర్మాణం (2026)"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "adavi_thalli",
+      "q": {
+        "en": "Consider the following statements about the Adavi Thalli Baata initiative. Which of the statements are correct?",
+        "te": "అడవి తల్లి బాట కార్యక్రమానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి. వీటిలో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. The initiative targets road connectivity for 625 tribal habitations in Andhra Pradesh.",
+          "te": "ప్రకటన I: ఈ పథకం ఆంధ్రప్రదేశ్‌లోని 625 గిరిజన ఆవాసాలకు రోడ్డు సౌకర్యం కల్పించడాన్ని లక్ష్యంగా పెట్టుకుంది."
+        },
+        {
+          "en": "II. The project is financed entirely by the State without any Central contribution.",
+          "te": "ప్రకటన II: ఈ ప్రాజెక్టుకు కేంద్ర సహాయం లేకుండా రాష్ట్ర ప్రభుత్వం మాత్రమే నిధులు సమకూరుస్తుంది."
+        },
+        {
+          "en": "III. PM Janman and MGNREGS are among the funding sources.",
+          "te": "ప్రకటన III: PM-JANMAN, MGNREGS పథకాలు నిధుల వనరుల్లో ఉన్నాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "I and III are correct. The project targets 625 tribal habitations and draws on central schemes as well as State support. Statement II is incorrect because it is not State-funded alone.",
+        "te": "I మరియు III సరైనవి. ఈ ప్రాజెక్టు 625 గిరిజన ఆవాసాలను అనుసంధానించడంతో పాటు కేంద్ర పథకాలు, రాష్ట్ర నిధుల సహాయంతో అమలవుతుంది. ప్రకటన II తప్పు; రాష్ట్ర నిధులతో మాత్రమే ఇది అమలు కావడం లేదు."
+      }
+    },
+    {
+      "topic": "ap_schemes",
+      "q": {
+        "en": "With reference to the Andhra Pradesh Budget 2026–27, which of the following statements are correct?",
+        "te": "ఆంధ్రప్రదేశ్ 2026–27 బడ్జెట్‌కు సంబంధించి కింది ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. The 2026–27 Budget estimates total expenditure at ₹3,32,205 crore.",
+          "te": "ప్రకటన I: 2026–27 బడ్జెట్‌లో మొత్తం వ్యయం రూ.3,32,205 కోట్లుగా అంచనా వేశారు."
+        },
+        {
+          "en": "II. The fiscal deficit is budgeted at approximately 3.8% of GSDP.",
+          "te": "ప్రకటన II: ద్రవ్య లోటు GSDPలో సుమారు 3.8 శాతంగా అంచనా వేశారు."
+        },
+        {
+          "en": "III. The ₹8,456 crore allocation is for the NTR Bharosa pension scheme.",
+          "te": "ప్రకటన III: రూ.8,456 కోట్ల కేటాయింపు NTR భరోసా పింఛను పథకానికి సంబంధించినది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. The budget estimates expenditure at ₹3,32,205 crore and the fiscal deficit at about 3.8% of GSDP. The ₹8,456 crore allocation is for Thalliki Vandanam, not NTR Bharosa.",
+        "te": "I, II ప్రకటనలు సరైనవి. బడ్జెట్‌లో మొత్తం వ్యయం రూ.3,32,205 కోట్లు; ద్రవ్య లోటు GSDPలో సుమారు 3.8 శాతం. రూ.8,456 కోట్ల కేటాయింపు తల్లికి వందనం పథకానికి సంబంధించినది; NTR భరోసాకు కాదు."
+      }
+    },
+    {
+      "topic": "ap_infra_2026",
+      "q": {
+        "en": "Consider the following statements on major infrastructure and investment developments in Andhra Pradesh. Which are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లోని ప్రధాన మౌలిక సదుపాయాలు, పెట్టుబడి అభివృద్ధికి సంబంధించి కింది ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Andhra Pradesh announced major investment plans for an ArcelorMittal Nippon Steel project.",
+          "te": "ప్రకటన I: ఆంధ్రప్రదేశ్‌లో ఆర్సెలర్ మిట్టల్ నిప్పన్ స్టీల్ ప్రాజెక్టుకు సంబంధించిన భారీ పెట్టుబడి ప్రణాళిక ప్రకటించబడింది."
+        },
+        {
+          "en": "II. A Google AI data-centre investment proposal was reported for the State.",
+          "te": "ప్రకటన II: రాష్ట్రంలో గూగుల్ AI డేటా సెంటర్ పెట్టుబడి ప్రతిపాదనపై వార్తలు వచ్చాయి."
+        },
+        {
+          "en": "III. Bhogapuram greenfield airport is among the State's major infrastructure projects.",
+          "te": "ప్రకటన III: భోగాపురం గ్రీన్‌ఫీల్డ్ విమానాశ్రయం రాష్ట్రంలోని ప్రధాన మౌలిక సదుపాయాల ప్రాజెక్టుల్లో ఒకటి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements are correct as broad infrastructure/investment developments reported for Andhra Pradesh. The wording deliberately avoids treating a proposal as an operational facility.",
+        "te": "ఆంధ్రప్రదేశ్‌లో నివేదించిన పెట్టుబడి, మౌలిక సదుపాయాల అభివృద్ధికి సంబంధించిన మూడు ప్రకటనలూ సరైనవి. ప్రతిపాదనను ఇప్పటికే పనిచేస్తున్న కేంద్రంగా భావించకుండా ప్రశ్నను రూపొందించాం."
+      }
+    },
+    {
+      "topic": "day_observance",
+      "q": {
+        "en": "Consider the following historical events associated with 30 December. Which statements are correct?",
+        "te": "డిసెంబర్ 30తో సంబంధం ఉన్న చారిత్రక సంఘటనలకు సంబంధించి కింది ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. The All-India Muslim League was founded in Dhaka in 1906.",
+          "te": "ప్రకటన I: ఆల్-ఇండియా ముస్లిం లీగ్ 1906లో ఢాకాలో స్థాపించబడింది."
+        },
+        {
+          "en": "II. Subhas Chandra Bose hoisted the national flag at Port Blair in 1943.",
+          "te": "ప్రకటన II: సుభాష్ చంద్రబోస్ 1943లో పోర్ట్ బ్లెయిర్‌లో జాతీయ పతాకాన్ని ఆవిష్కరించారు."
+        },
+        {
+          "en": "III. Dr. Vikram Sarabhai passed away on 30 December 1971.",
+          "te": "ప్రకటన III: డాక్టర్ విక్రమ్ సారాభాయ్ 30 డిసెంబర్ 1971న కన్నుమూశారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements identify events associated with 30 December in 1906, 1943 and 1971 respectively.",
+        "te": "1906, 1943, 1971 సంవత్సరాల్లో డిసెంబర్ 30తో సంబంధం ఉన్న మూడు సంఘటనలూ సరైనవే."
+      }
+    },
+    {
+      "topic": "policy_governance",
+      "q": {
+        "en": "With reference to cooperative federalism and constitutional bodies, which statements are correct?",
+        "te": "సహకార సమాఖ్య, రాజ్యాంగ సంస్థలకు సంబంధించి కింది ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Article 263 provides for the establishment of an Inter-State Council.",
+          "te": "ప్రకటన I: ఆర్టికల్ 263 అంతర్‌రాష్ట్ర మండలి ఏర్పాటుకు అవకాశం కల్పిస్తుంది."
+        },
+        {
+          "en": "II. The Prime Minister is the Chairperson of NITI Aayog.",
+          "te": "ప్రకటన II: ప్రధానమంత్రి నీతి ఆయోగ్ అధ్యక్షుడిగా ఉంటారు."
+        },
+        {
+          "en": "III. The President of India is the Chairperson of NITI Aayog.",
+          "te": "ప్రకటన III: భారత రాష్ట్రపతి నీతి ఆయోగ్ అధ్యక్షుడిగా ఉంటారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Article 263 provides for an Inter-State Council and the Prime Minister chairs NITI Aayog. Statement III is incorrect.",
+        "te": "I, II ప్రకటనలు సరైనవి. ఆర్టికల్ 263 అంతర్‌రాష్ట్ర మండలికి అవకాశం కల్పిస్తుంది; నీతి ఆయోగ్‌కు ప్రధానమంత్రి అధ్యక్షత వహిస్తారు. III ప్రకటన తప్పు."
+      }
+    },
+    {
+      "topic": "ap_schemes",
+      "q": {
+        "en": "With reference to Andhra Pradesh's farmer and pension support schemes, which statements are correct?",
+        "te": "ఆంధ్రప్రదేశ్ రైతు సహాయ, పింఛను పథకాలకు సంబంధించి కింది ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Annadata Sukhibhava is an Andhra Pradesh farmer-support scheme.",
+          "te": "ప్రకటన I: అన్నదాత సుఖీభవ ఆంధ్రప్రదేశ్ రైతులకు ఆర్థిక సహాయం అందించే పథకం."
+        },
+        {
+          "en": "II. It combines State assistance with the PM-KISAN support to provide the stated annual benefit.",
+          "te": "ప్రకటన II: PM-KISAN సహాయంతో రాష్ట్ర ప్రభుత్వ సహాయాన్ని కలిపి వార్షిక ప్రయోజనం అందిస్తారు."
+        },
+        {
+          "en": "III. NTR Bharosa is a farmer investment scheme, not a social-security pension scheme.",
+          "te": "ప్రకటన III: NTR భరోసా సామాజిక భద్రతా పింఛను పథకం కాదు; రైతుల పెట్టుబడి సహాయ పథకం."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Annadata Sukhibhava supports farmers and combines State assistance with PM-KISAN. Statement III is incorrect: NTR Bharosa is a social-security pension scheme.",
+        "te": "I, II ప్రకటనలు సరైనవి. అన్నదాత సుఖీభవ రైతులకు సహాయం చేస్తుంది; PM-KISANతో రాష్ట్ర సహాయం కలుస్తుంది. III ప్రకటన తప్పు: NTR భరోసా సామాజిక భద్రతా పింఛను పథకం."
+      }
+    },
+    {
+      "topic": "adavi_thalli",
+      "q": {
+        "en": "Which statements correctly describe the objectives and coverage of Adavi Thalli Baata?",
+        "te": "అడవి తల్లి బాట లక్ష్యాలు, పరిధిని సరిగ్గా వివరించే ప్రకటనలు ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Adavi Thalli Baata aims to connect remote tribal habitations by road.",
+          "te": "ప్రకటన I: మారుమూల గిరిజన ఆవాసాలకు రోడ్డు సౌకర్యం కల్పించడం అడవి తల్లి బాట లక్ష్యం."
+        },
+        {
+          "en": "II. The reported target is 625 habitations in Andhra Pradesh.",
+          "te": "ప్రకటన II: ఆంధ్రప్రదేశ్‌లో 625 గిరిజన ఆవాసాలను అనుసంధానించడం ఈ ప్రాజెక్టు లక్ష్యం."
+        },
+        {
+          "en": "III. Its primary objective is to build software parks in tribal districts.",
+          "te": "ప్రకటన III: గిరిజన జిల్లాల్లో సాఫ్ట్‌వేర్ పార్కులు నిర్మించడం దీని ప్రధాన ఉద్దేశ్యం."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. The initiative concerns road connectivity for 625 tribal habitations; software parks are unrelated to its stated objective.",
+        "te": "I, II ప్రకటనలు సరైనవి. 625 గిరిజన ఆవాసాలకు రోడ్డు సౌకర్యం కల్పించడం ఈ కార్యక్రమం లక్ష్యం; సాఫ్ట్‌వేర్ పార్కులు దీని ఉద్దేశ్యం కాదు."
+      }
+    },
+    {
+      "topic": "ap_infra_2026",
+      "q": {
+        "en": "With reference to the Polavaram Project and the Left Main Canal, which statements are correct?",
+        "te": "పోలవరం ప్రాజెక్టు, ఎడమ ప్రధాన కాలువకు సంబంధించి కింది ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. The Polavaram Project includes a Left Main Canal.",
+          "te": "ప్రకటన I: పోలవరం ప్రాజెక్టులో ఎడమ ప్రధాన కాలువ ఉంది."
+        },
+        {
+          "en": "II. The reported 2026 water-reach milestone concerned Anakapalli in North Andhra.",
+          "te": "ప్రకటన II: 2026లో గోదావరి జలాలు ఉత్తరాంధ్రలోని అనకాపల్లికి చేరినట్లు నివేదించారు."
+        },
+        {
+          "en": "III. Anakapalli is part of the Rayalaseema region.",
+          "te": "ప్రకటన III: అనకాపల్లి రాయలసీమ ప్రాంతంలో ఉంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Anakapalli is in North Andhra, not Rayalaseema.",
+        "te": "I, II ప్రకటనలు సరైనవి. అనకాపల్లి ఉత్తరాంధ్రలో ఉంది; రాయలసీమలో లేదు."
+      }
+    },
+    {
+      "topic": "day_observance",
+      "q": {
+        "en": "Which statements correctly describe the Port Blair event and an important scientific anniversary on 30 December?",
+        "te": "పోర్ట్ బ్లెయిర్ సంఘటన, డిసెంబర్ 30న వచ్చే ప్రముఖ శాస్త్రవేత్త వర్ధంతికి సంబంధించి సరైన ప్రకటనలు ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Subhas Chandra Bose hoisted the flag at Port Blair on 30 December 1943.",
+          "te": "ప్రకటన I: సుభాష్ చంద్రబోస్ 30 డిసెంబర్ 1943న పోర్ట్ బ్లెయిర్‌లో జెండాను ఆవిష్కరించారు."
+        },
+        {
+          "en": "II. The event took place during the period of the Indian National Army's activities.",
+          "te": "ప్రకటన II: ఈ సంఘటన భారత జాతీయ సైన్యం కార్యకలాపాల కాలంలో జరిగింది."
+        },
+        {
+          "en": "III. Dr. Vikram Sarabhai passed away on 30 December 1971.",
+          "te": "ప్రకటన III: డాక్టర్ విక్రమ్ సారాభాయ్ 30 డిసెంబర్ 1971న కన్నుమూశారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements are correct: the Port Blair flag-hoisting event and Sarabhai's death anniversary both fall on 30 December in their respective years.",
+        "te": "మూడు ప్రకటనలూ సరైనవి. పోర్ట్ బ్లెయిర్‌లో జెండా ఆవిష్కరణ, సారాభాయ్ వర్ధంతి రెండూ ఆయా సంవత్సరాల్లో డిసెంబర్ 30న జరిగాయి."
+      }
+    },
+    {
+      "topic": "policy_governance",
+      "q": {
+        "en": "Which of the following constitutional provisions are correctly matched with their subject?",
+        "te": "కింది రాజ్యాంగ అధికరణాలను వాటి అంశాలతో సరిగ్గా జత చేసినవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Article 263 deals with the Inter-State Council.",
+          "te": "ప్రకటన I: ఆర్టికల్ 263 అంతర్‌రాష్ట్ర మండలికి సంబంధించినది."
+        },
+        {
+          "en": "II. Article 280 provides for the Finance Commission.",
+          "te": "ప్రకటన II: ఆర్టికల్ 280 ఆర్థిక సంఘం ఏర్పాటుకు సంబంధించినది."
+        },
+        {
+          "en": "III. Article 356 deals with the President's Rule in States.",
+          "te": "ప్రకటన III: ఆర్టికల్ 356 రాష్ట్రాల్లో రాష్ట్రపతి పాలనకు సంబంధించినది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three constitutional references are correctly matched: Article 263—Inter-State Council; Article 280—Finance Commission; Article 356—President's Rule.",
+        "te": "మూడు రాజ్యాంగ అధికరణాల అనుసంధానాలు సరైనవి: ఆర్టికల్ 263—అంతర్‌రాష్ట్ర మండలి; 280—ఆర్థిక సంఘం; 356—రాష్ట్రపతి పాలన."
+      }
+    }
+  ]
+}
+
+
