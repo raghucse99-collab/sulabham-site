@@ -20,7 +20,7 @@ API_GEMINI_FALLBACKS = [
 def post_json(url, payload, headers):
     """POST JSON with bounded retries for transient provider/network failures."""
     retryable_statuses = {408, 429, 500, 502, 503, 504}
-    max_attempts = 2
+    max_attempts = 3
     last_error = None
     for attempt in range(1, max_attempts + 1):
         req = urllib.request.Request(
@@ -39,8 +39,8 @@ def post_json(url, payload, headers):
             last_error = RuntimeError(f"Temporary API network failure: {exc}")
             if attempt == max_attempts:
                 raise last_error from exc
-        # Longer bounded backoff for provider capacity spikes: 15s, 30s, 60s.
-        delay = 10 * (2 ** (attempt - 1))
+        # Bounded exponential backoff for provider capacity spikes: 15s, then 30s.
+        delay = 15 * (2 ** (attempt - 1))
         print(f"Temporary API failure; retrying in {delay}s (attempt {attempt + 1}/{max_attempts}).")
         import time
         time.sleep(delay)
