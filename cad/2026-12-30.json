@@ -341,6 +341,54 @@
           "u": "https://theprint.in/india/parliament-passes-railways-amendment-bill-no-question-of-privatisation-asserts-vaishnaw/3139749/"
         }
       ]
+    },
+    {
+      "id": "explained_railways_bill_oversight",
+      "cat": "polity",
+      "title": {
+        "en": "Explained: Railways Bill — Faster Innovation, but Who Checks the Safeguards?",
+        "te": "వివరణ: రైల్వేస్ బిల్లు — వేగవంతమైన ఆధునికీకరణతో పాటు భద్రతా పర్యవేక్షణ ఎవరి బాధ్యత?"
+      },
+      "pts": [
+        {
+          "en": "What changes: the Bill creates a 'notified railway' framework. The Union government could prescribe separate rules for specified systems on construction, operation, certification, safety, financing and dispute resolution.",
+          "te": "ఏ మార్పు ప్రతిపాదించారు? 'నోటిఫైడ్ రైల్వే' వ్యవస్థను సృష్టించి, నిర్దిష్ట రైల్వేలకు నిర్మాణం, నిర్వహణ, ధృవీకరణ, భద్రత, ఆర్థిక వ్యవహారాలు, వివాద పరిష్కారంపై ప్రత్యేక నిబంధనలు రూపొందించే అధికారం కేంద్రానికి ఇవ్వాలని బిల్లు ప్రతిపాదిస్తోంది."
+        },
+        {
+          "en": "Government's case: Railway Minister Ashwini Vaishnaw argued that high-speed rail and emerging technologies need specialised operating and safety standards that conventional railway rules may not adequately address.",
+          "te": "ప్రభుత్వ వాదన: హైస్పీడ్ రైలు, కొత్త రవాణా సాంకేతికతలకు ప్రత్యేక నిర్వహణ మరియు భద్రతా ప్రమాణాలు అవసరమని, సాధారణ రైల్వే నిబంధనలు సరిపోకపోవచ్చని రైల్వే మంత్రి అశ్విని వైష్ణవ్ వాదించారు."
+        },
+        {
+          "en": "Opposition's concern: MPs questioned whether broad notified-railway powers could enable greater private participation, fragment passenger protections or weaken scrutiny; some sought detailed committee examination.",
+          "te": "ప్రతిపక్ష ఆందోళన: నోటిఫైడ్ రైల్వేలకు విస్తృత అధికారాలు ఇవ్వడం వల్ల ప్రైవేట్ భాగస్వామ్యం పెరగడం, ప్రయాణికుల హక్కులు/రక్షణలో భేదాలు రావడం లేదా పర్యవేక్షణ బలహీనపడే అవకాశం ఉందని కొందరు ఎంపీలు ప్రశ్నించారు; కమిటీ పరిశీలన కోరారు."
+        },
+        {
+          "en": "The real policy test (analysis): flexibility can support new technology, but public accountability depends on transparent rules, credible independent safety certification, clear passenger remedies and effective parliamentary oversight. These safeguards must be assessed in the rules and implementation, not assumed from the Bill's stated objectives.",
+          "te": "విధానపరమైన అసలు పరీక్ష (విశ్లేషణ): కొత్త సాంకేతికతకు సౌలభ్యం అవసరం. అయితే పారదర్శక నిబంధనలు, విశ్వసనీయ స్వతంత్ర భద్రతా ధృవీకరణ, ప్రయాణికులకు స్పష్టమైన పరిహార మార్గాలు, సమర్థవంతమైన పార్లమెంటరీ పర్యవేక్షణ ఉన్నప్పుడే ప్రజా జవాబుదారీతనం నిలుస్తుంది. బిల్లు లక్ష్యాలను చూసి ఈ భద్రతలు ఉన్నాయని ముందుగానే భావించకూడదు."
+        },
+        {
+          "en": "Status and exam link: both Houses passed the Bill on 29 December 2026. Passage is not the same as commencement; verify presidential assent and the Gazette commencement notification before describing provisions as operative law.",
+          "te": "ప్రస్తుత దశ మరియు పరీక్షా అనుసంధానం: 29 డిసెంబర్ 2026న పార్లమెంటు ఉభయ సభలు బిల్లును ఆమోదించాయి. సభల ఆమోదం మాత్రమే చట్టం అమల్లోకి వచ్చినట్లు కాదు; రాష్ట్రపతి ఆమోదం, గెజిట్‌లో అమలుతేదీ నోటిఫికేషన్‌ను పరిశీలించాలి."
+        }
+      ],
+      "exam": {
+        "en": "APPSC Polity: delegated legislation, executive rule-making, parliamentary oversight, federal concerns, public-private participation and independent safety regulation.",
+        "te": "ఏపీపీఎస్సీ పాలిటీ: ఉపచట్టాల రూపకల్పన, కార్యనిర్వాహక నిబంధనల అధికారం, పార్లమెంటరీ పర్యవేక్షణ, సమాఖ్య అంశాలు, ప్రభుత్వ-ప్రైవేట్ భాగస్వామ్యం, స్వతంత్ర భద్రతా నియంత్రణ."
+      },
+      "refs": [
+        {
+          "t": "PRS Legislative Research — Bill Summary: The Railways (Amendment) Bill, 2026 (28 December 2026)",
+          "u": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Summary_Railways_%28Amendment%29_Bill_2026.pdf"
+        },
+        {
+          "t": "PTI report — Parliamentary debate and opposing positions (ThePrint, 30 December 2026)",
+          "u": "https://theprint.in/india/parliament-passes-railways-amendment-bill-no-question-of-privatisation-asserts-vaishnaw/3139749/"
+        },
+        {
+          "t": "PIB — The Railways (Amendment) Bill, 2026: Enabling Rail Infrastructure and Strengthening Passenger Security (30 December 2026)",
+          "u": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161223&lang=1&reg=3"
+        }
+      ]
     }
   ],
   "quiz": [
