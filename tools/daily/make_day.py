@@ -273,7 +273,7 @@ h1{{font-family:AK;font-weight:800;font-size:110px;line-height:1;margin:26px 0 6
 <div class="bot"><div class="qbox" id="qb"><div class="ql">{Lb['q1']}</div><p class="qt">{e(L(q['q']))}</p>{st}{ops}</div>
 <div class="more">{Lb['more']}</div></div>
 <div class="foot"><div><b>{Lb['go']}</b><br>{SITE_URL}/{D.get('_qshort','today.html?tab=quiz')}</div><div style="font-size:50px">👉</div></div>
-</div><script>(function(){{var b=document.getElementById('qb'),f=31;while(b.scrollHeight>b.clientHeight+2&&f>22){{f--;document.documentElement.style.setProperty('--f',f+'px')}}}})();</script></body></html>"""
+</div><script>document.fonts.ready.then(function(){{var b=document.getElementById('qb'),f=31;while(b.scrollHeight>b.clientHeight+2&&f>18){{f--;document.documentElement.style.setProperty('--f',f+'px')}}window.__fit={{font:f,over:b.scrollHeight>b.clientHeight+2}};}});</script></body></html>"""
 
 def quiz_texts(D, m, cdir):
     L = lambda o: o[m]; Lb = QLAB[m]
@@ -373,7 +373,7 @@ li small{{display:block;font-size:.66em;color:#52677a;line-height:1.3;margin-top
 <h1>🌅 {h[0]}</h1><div class="sub">{h[1]}</div></div>
 <div class="bot" id="bx"><h2>{h[2]}</h2><ol>{rows('day', '🗓️')}</ol><h2>{h[3]}</h2><ol>{rows('article', '📰')}</ol></div>
 <div class="foot"><div><b>{h[4]}</b><br>{SITE_URL}/today.html</div><div style="font-size:50px">👉</div></div>
-</div><script>(function(){{var b=document.getElementById('bx'),f=32;while(b.scrollHeight>b.clientHeight+2&&f>18){{f--;document.documentElement.style.setProperty('--f',f+'px')}}}})();</script></body></html>"""
+</div><script>document.fonts.ready.then(function(){{var b=document.getElementById('bx'),f=32;while(b.scrollHeight>b.clientHeight+2&&f>16){{f--;document.documentElement.style.setProperty('--f',f+'px')}}window.__fit={{font:f,over:b.scrollHeight>b.clientHeight+2}};}});</script></body></html>"""
 
 def validate(D):
     assert D['date'] and D['day']['en'] and D['day']['te']
