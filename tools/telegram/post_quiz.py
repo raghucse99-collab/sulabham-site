@@ -36,6 +36,9 @@ def call(method, data=None, files=None):
                 req = urllib.request.Request(url, urllib.parse.urlencode({k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (list, dict)) else v) for k, v in (data or {}).items()}).encode())
             r = json.load(urllib.request.urlopen(req, timeout=60))
             if r.get('ok'): return r
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+            if _ == 4: raise SystemExit(f'{method} network failure after retries: {e}')
+            time.sleep(2 ** (_ + 1))
         except urllib.error.HTTPError as e:
             r = json.load(e)
             if e.code == 429: time.sleep(r.get('parameters', {}).get('retry_after', 5) + 1); continue
@@ -68,9 +71,11 @@ def find_chat():
 
 def polls(D, m, url):
     L = lambda o: o[m]; Lb = LAB[m]
+    start = int(os.environ.get('QUIZ_START_INDEX_' + m.upper(), os.environ.get('QUIZ_START_INDEX', '0')) or 0)
+    start = max(0, min(start, len(D['quiz'])))
     y, mo, d = D['date'].split('-')
     msg(f"{Lb['h']} | {int(d)}-{int(mo)}-{y}\n{Lb['n']}", md=True)
-    for i, q in enumerate(D['quiz']):
+    for i, q in enumerate(D['quiz'][start:], start):
         st = [L(x) for x in q.get('st', [])]
         full = f"{i+1}. {L(q['q'])}" + ('\n' + '\n'.join(st) if st else '')
         if len(full) <= 300: ques = full
