@@ -651,37 +651,45 @@
     {
       "topic": "national_railways_amendment_bill_2026",
       "q": {
-        "en": "Which of the following legislative measures was recently passed by Parliament to establish legal provisions for high-speed train networks and passenger safety?",
-        "te": "అధిక వేగవంతమైన రైలు నెట్‌వర్క్‌లు మరియు ప్రయాణీకుల భద్రత కోసం చట్టపరమైన నిబంధనలను ఏర్పాటు చేయడానికి పార్లమెంటు ఇటీవల ఏ శాసన చర్యను ఆమోదించింది?"
+        "en": "Consider the following statements about the Railways (Amendment) Bill 2026: Which of the statements are correct?",
+        "te": "రైల్వేస్ (సవరణ) బిల్లు 2026 గురించి క్రింది ప్రకటనలను పరిశీలించండి: ఏ ప్రకటనలు సరైనవి?"
       },
       "st": [
         {
-          "en": "I. Parliament passed the Railways (Amendment) Bill 2026 after approval by both Houses.",
-          "te": "I. రెండు సభల ఆమోదం తర్వాత పార్లమెంటు రైల్వేస్ (సవరణ) బిల్లు 2026ను ఆమోదించింది."
+          "en": "I. The Bill was passed by both Houses of Parliament.",
+          "te": "I. ఈ బిల్లును పార్లమెంటు ఉభయ సభలు ఆమోదించాయి."
+        },
+        {
+          "en": "II. It provides for legal provisions relating to high-speed train networks and railway safety.",
+          "te": "II. ఇది అధిక వేగ రైలు నెట్‌వర్క్‌లు మరియు రైల్వే భద్రతకు సంబంధించిన చట్టపరమైన నిబంధనలను కల్పిస్తుంది."
+        },
+        {
+          "en": "III. Passage by both Houses automatically means it is already in force as an Act.",
+          "te": "III. ఉభయ సభల ఆమోదం పొందిన వెంటనే అది చట్టంగా అమల్లోకి వచ్చినట్లే."
         }
       ],
       "o": [
         {
-          "en": "Motor Vehicles (Amendment) Bill",
-          "te": "మోటార్ వాహనాల (సవరణ) బిల్లు"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Railways (Amendment) Bill 2026",
-          "te": "రైల్వేస్ (సవరణ) బిల్లు 2026"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Constitution (132nd Amendment) Bill",
-          "te": "రాజ్యాంగ (132వ సవరణ) బిల్లు"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "Delimitation (Second) Bill",
-          "te": "నియోజకవర్గాల పునర్విభజన (రెండవ) బిల్లు"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 0,
       "why": {
-        "en": "The Bill was passed by the Rajya Sabha and then the Lok Sabha. Passage by Parliament does not by itself establish that the measure has received presidential assent or commenced as an Act; check the official Gazette for its legal status.",
-        "te": "ఈ బిల్లును రాజ్యసభ ఆమోదించిన తర్వాత లోక్‌సభ కూడా ఆమోదించింది. పార్లమెంటు ఆమోదం పొందిందనే కారణంతోనే రాష్ట్రపతి ఆమోదం లేదా చట్టం అమల్లోకి వచ్చినట్లు భావించరాదు; దాని చట్టపరమైన స్థితిని అధికారిక గెజిట్‌లో నిర్ధారించాలి."
+        "en": "Statements I and II are correct. Statement III is incorrect: passage by both Houses does not by itself establish presidential assent or commencement. Verify the Gazette for the Act's legal status. Trap: treating a Bill passed by Parliament as an Act already in force.",
+        "te": "I మరియు II ప్రకటనలు సరైనవి. III తప్పు: ఉభయ సభల ఆమోదం మాత్రమే రాష్ట్రపతి ఆమోదం లేదా చట్టం అమల్లోకి వచ్చినట్లు నిర్ధారించదు. చట్టపరమైన స్థితిని అధికారిక గెజిట్‌లో పరిశీలించాలి. పరీక్షా ఉచ్చు: పార్లమెంటు ఆమోదించిన బిల్లును ఇప్పటికే అమల్లో ఉన్న చట్టంగా భావించడం."
       }
     },
     {
@@ -731,37 +739,45 @@
     {
       "topic": "polity_dgp_empanelment_sc",
       "q": {
-        "en": "The Prakash Singh police-reforms case, frequently cited in judicial news regarding State Director General of Police (DGP) selections, primarily originated from which type of legal proceeding?",
-        "te": "రాష్ట్ర డైరెక్టర్ జనరల్ ఆఫ్ పోలీస్ (DGP) ఎంపికలకు సంబంధించి తరచుగా ప్రస్తావించబడే ప్రకాష్ సింగ్ పోలీసు సంస్కరణల కేసు ప్రాథమికంగా ఏ రకమైన న్యాయపరమైన చర్యగా ప్రారంభమైంది?"
+        "en": "Consider the following statements about the Prakash Singh police-reforms case: Which of the statements are correct?",
+        "te": "ప్రకాష్ సింగ్ పోలీసు సంస్కరణల కేసు గురించి క్రింది ప్రకటనలను పరిశీలించండి: ఏ ప్రకటనలు సరైనవి?"
       },
       "st": [
         {
-          "en": "I. Writ Petition (Civil) No. 310 of 1996 in the Supreme Court.",
-          "te": "I. సుప్రీంకోర్టులో రిట్ పిటిషన్ (సివిల్) నెం. 310/1996."
+          "en": "I. The case was instituted as Writ Petition (Civil) No. 310 of 1996 before the Supreme Court.",
+          "te": "I. ఈ కేసు సుప్రీంకోర్టులో రిట్ పిటిషన్ (సివిల్) నెం. 310/1996గా దాఖలైంది."
+        },
+        {
+          "en": "II. It became a landmark case concerning police reforms and police leadership selection.",
+          "te": "II. ఇది పోలీసు సంస్కరణలు మరియు పోలీసు నాయకత్వ ఎంపికకు సంబంధించిన కీలకమైన కేసుగా మారింది."
+        },
+        {
+          "en": "III. It originated as a criminal appeal under the Code of Criminal Procedure.",
+          "te": "III. ఇది క్రిమినల్ ప్రొసీజర్ కోడ్ కింద క్రిమినల్ అప్పీల్‌గా ప్రారంభమైంది."
         }
       ],
       "o": [
         {
-          "en": "Special Leave Petition on tax disputes",
-          "te": "పన్ను వివాదాలపై స్పెషల్ లీవ్ పిటిషన్"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Writ Petition (Civil) No. 310 of 1996",
-          "te": "రిట్ పిటిషన్ (సివిల్) నెం. 310/1996"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Criminal Appeal under Section 379 CrPC",
-          "te": "సెక్షన్ 379 CrPC కింద క్రిమినల్ అప్పీల్"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "Presidential Reference under Article 143",
-          "te": "అధికరణ 143 కింద రాష్ట్రపతి సూచన"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 0,
       "why": {
-        "en": "The correct answer is Writ Petition (Civil) No. 310 of 1996, which forms the bedrock of landmark police administrative reforms directed by the Supreme Court. Trap: Confusing civil writ petitions on police reforms with criminal appeals.",
-        "te": "సరైన సమాధానం రిట్ పిటిషన్ (సివిల్) నెం. 310/1996, ఇది సుప్రీంకోర్టు ఆదేశించిన చారిత్రాత్మక పోలీసు పరిపాలనా సంస్కరణలకు మూలస్తంభం. పరీక్షా ఉచ్చు: పోలీసు సంస్కరణల సివిల్ రిట్ పిటిషన్లను క్రిమినల్ అప్పీళ్లతో గందరగోళానికి గురిచేయడం."
+        "en": "Statements I and II are correct. The Prakash Singh matter originated as Writ Petition (Civil) No. 310 of 1996 and became a landmark police-reforms case. Statement III is incorrect because it was not initiated as a criminal appeal. Trap: confusing the procedural form of a public-law writ case with a criminal appeal.",
+        "te": "I మరియు II ప్రకటనలు సరైనవి. ప్రకాష్ సింగ్ కేసు రిట్ పిటిషన్ (సివిల్) నెం. 310/1996గా ప్రారంభమై పోలీసు సంస్కరణలకు సంబంధించిన కీలక కేసుగా మారింది. III తప్పు; ఇది క్రిమినల్ అప్పీల్‌గా ప్రారంభం కాలేదు. పరీక్షా ఉచ్చు: ప్రజా న్యాయానికి సంబంధించిన రిట్ కేసును క్రిమినల్ అప్పీల్‌తో గందరగోళం చేయడం."
       }
     }
   ]
