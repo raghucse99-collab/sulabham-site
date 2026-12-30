@@ -350,6 +350,21 @@ async def main(src):
                     pc['items'] = [{'i': '📊', 't': x['t']} for x in pc['items']]
                 else:
                     it['pics'].remove(pc)
+    # Gemini can occasionally emit an incomplete dots visual. The documented schema
+    # requires groups[]. Convert a usable labelled items[] payload to a flow;
+    # otherwise drop only the malformed optional visual, never fail the whole edition.
+    for it in D.get('items', []):
+        for pc in list(it.get('pics', [])):
+            if pc.get('type') == 'dots' and not isinstance(pc.get('groups'), list):
+                labelled = pc.get('items')
+                if isinstance(labelled, list) and labelled and all(
+                    isinstance(x, dict) and isinstance(x.get('t'), dict) for x in labelled
+                ):
+                    pc['type'] = 'flow'
+                    pc['items'] = [{'i': '•', 't': x['t']} for x in labelled]
+                    pc.pop('groups', None)
+                else:
+                    it['pics'].remove(pc)
     validate(D)
     if D.get('quiz'): validate_quiz(D)
     validate_words(D)
