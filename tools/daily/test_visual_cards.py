@@ -4,7 +4,6 @@ import asyncio
 import base64
 import os
 import sys
-import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -32,8 +31,10 @@ PICS = [
 ]
 SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="560" height="240"><rect width="560" height="240" fill="#dcebf5"/><circle cx="280" cy="120" r="70" fill="#1d4f91"/></svg>'
 MAP_SRC = base64.b64encode(SVG.encode()).decode()
+OUT_DIR = ROOT / "test-results"
 
 async def main(browser):
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     for lang in ("en", "te"):
         pics = [dict(p) for p in PICS]
         pics[-1]["src"] = pics[-1]["src"].format(m=MAP_SRC)
@@ -46,11 +47,9 @@ async def main(browser):
         page = await browser.new_page(viewport={"width": 1080, "height": 1350})
         await page.set_content(html)
         await page.wait_for_timeout(150)
-        with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as f:
-            out = f.name
-        await page.screenshot(path=out, full_page=True)
-        assert os.path.getsize(out) > 10_000, f"{lang}: screenshot unexpectedly small"
-        os.unlink(out)
+        out = OUT_DIR / f"visual-card-{lang}.png"
+        await page.screenshot(path=str(out), full_page=True)
+        assert out.stat().st_size > 10_000, f"{lang}: screenshot unexpectedly small"
         await page.close()
 
 if __name__ == "__main__":
