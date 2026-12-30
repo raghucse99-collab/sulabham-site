@@ -992,7 +992,7 @@ table.repeat-weekly-chart.reverse-number-week-table{display:table!important;widt
  <div class="open-digit-controls"><label for="openDigit">Open digit</label><select id="openDigit" class="field"><option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option></select><button type="button" id="runOpenDigitSearch" class="primary-btn">Search 10 Jodis</button></div>
  <div id="openDigitSummary" class="open-digit-summary" aria-live="polite">Choose an open digit to view its matching గత నమూనాలు Jodis.</div>
 </div>
-<div class="tabs"><button class="tab active" data-view="jodi">Jodi Chart</button><button class="tab" data-view="panel">Panel Chart</button><button class="tab" data-view="target-linked">Number+n Search</button><button class="tab" data-view="reverse-number">Reverse Number+n</button><button class="tab" data-view="reverse-chain">Reverse Number+n Chain</button><button class="tab" data-view="friday-monday">Friday–Monday Progression</button><button class="tab" data-view="repeat">Repeat Logic</button><button class="tab" data-view="linked">Linked Jodi Logic</button><button class="tab" data-view="saturday-chain">Saturday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="friday-chain">Friday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="opposite-single-gap">Opposite Single + Same Gap</button><button class="tab" data-view="monday-opposite-two-week">Monday Opposite · 2 Week Chart</button><button class="tab" data-view="marked-pair-test">Marked Pair Logic · All Charts</button><button class="tab" data-view="directional-jodi">Directional Jodi Sequence · All Directions</button></div>
+<div class="tabs"><button class="tab active" data-view="jodi">Jodi Chart</button><button class="tab" data-view="panel">Panel Chart</button><button class="tab" data-view="target-linked">Number+n Search</button><button class="tab" data-view="duplicate-gap-1234">Duplicate Jodi → 1, 2, 3, 4 Gap Logic</button><button class="tab" data-view="reverse-number">Reverse Number+n</button><button class="tab" data-view="reverse-chain">Reverse Number+n Chain</button><button class="tab" data-view="friday-monday">Friday–Monday Progression</button><button class="tab" data-view="repeat">Repeat Logic</button><button class="tab" data-view="linked">Linked Jodi Logic</button><button class="tab" data-view="saturday-chain">Saturday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="friday-chain">Friday +10 / Variable-Gap Pattern Search (Selected Market)</button><button class="tab" data-view="opposite-single-gap">Opposite Single + Same Gap</button><button class="tab" data-view="monday-opposite-two-week">Monday Opposite · 2 Week Chart</button><button class="tab" data-view="marked-pair-test">Marked Pair Logic · All Charts</button><button class="tab" data-view="directional-jodi">Directional Jodi Sequence · All Directions</button></div>
 <div class="summary"><span class="pill" id="count">0 records</span><span class="pill" id="targetStats" hidden></span></div>
 <div id="tableArea" class="table-wrap"><div class="empty"><strong>Loading chart records…</strong>Please wait while the latest published data is loaded.</div></div>
 <div id="currentChartLabel" class="current-chart-label" aria-live="polite">Time Bazar</div>
@@ -2274,6 +2274,65 @@ function renderChart(){
   }).join('');
   $('count').textContent=reverseMatches.length+' exact reverse matches · '+groupedReverse.size+' matched row pairs · offset +'+targetSearch.offset;
   $('tableArea').innerHTML='<div class="repeat-page"><h3>REVERSE NUMBER+n · '+esc(m?.name||selected).toUpperCase()+'</h3><p class="repeat-explain">Finds the entered Jodi in its original filtered-result row, moves exactly +'+targetSearch.offset+' playing rows, and checks for its digit-reversed Jodi. Fully closed weeks do not consume the gap. The matching rule is separate from Number+n; the weekly chart keeps the original weekday positions and highlights.</p>'+(reverseCards||'<div class="empty">No exact reverse Jodi matches were found at this Number+n offset.</div>')+'</div>';
+  return;
+ }
+
+ if(view==='duplicate-gap-1234'){
+  // Independent Number+n duplicate-to-progressive-gap analysis.
+  // Source is ONLY the generated Number+n selected weekly rows.
+  stats.hidden=true;
+  if(!targetSearch){
+   $('count').textContent='Number+n search required';
+   $('tableArea').innerHTML='<div class="empty"><strong>Enter a Number+n search first.</strong> For example, enter 12+3, 28+7, or 05+10, then choose this logic.</div>';
+   return;
+  }
+  if(targetSearch.error){
+   $('count').textContent='Invalid Number+n search';
+   $('tableArea').innerHTML='<div class="empty">'+esc(targetSearch.error)+'</div>';
+   return;
+  }
+  const filteredRows=targetSearch.selectedIndexes.map(i=>({row:targetSearchRows[i],sourceIndex:targetSearchRowsWithSource[i]?.index??i}))
+   .filter(x=>x.row&&(yr==='all'||String(x.row.date||'').includes(yr)));
+  const days=targetSearchDays,valid=v=>/^\\d{2}$/.test(String(v??'').trim());
+  const rowValues=filteredRows.map(x=>days.map(d=>String(x.row[d+' Jodi']??'').trim()).filter(valid));
+  const rowSets=rowValues.map(v=>new Set(v));
+  const results=[],seen=new Set(),MAX=1000;
+  for(let start=0;start<filteredRows.length;start++){
+   const counts=new Map();
+   rowValues[start].forEach(j=>counts.set(j,(counts.get(j)||0)+1));
+   const duplicates=[...counts].filter(([,n])=>n>1).map(([j])=>j);
+   for(const duplicate of duplicates){
+    const one=start+1;
+    if(one>=rowSets.length||!rowSets[one].has(duplicate))continue;
+    const chain=[{from:start,to:one,jodi:duplicate,gap:1}];
+    function extend(from,step){
+     if(step>4||results.length>=MAX)return;
+     const to=from+step;
+     if(to>=rowSets.length)return;
+     for(const jodi of rowSets[from]){
+      if(!rowSets[to].has(jodi))continue;
+      chain.push({from,to,jodi,gap:step});
+      if(step===4){
+       const key=start+':'+duplicate+':'+chain.map(x=>x.from+'>'+x.to+':'+x.jodi).join('|');
+       if(!seen.has(key)){seen.add(key);results.push({start,duplicate,steps:chain.slice()});}
+      }else extend(to,step+1);
+      chain.pop();
+     }
+    }
+    extend(one,2);
+   }
+  }
+  const cards=results.slice(0,200).map((p,n)=>{
+   const marks=new Map();marks.set(p.start,new Set([p.duplicate]));
+   p.steps.forEach(st=>{if(!marks.has(st.from))marks.set(st.from,new Set());if(!marks.has(st.to))marks.set(st.to,new Set());marks.get(st.from).add(st.jodi);marks.get(st.to).add(st.jodi);});
+   const linkRows=p.steps.map((st,k)=>'<div class="repeat-step"><b class="repeat-step-num">Step '+(k+2)+'</b><strong class="repeat-step-jodi">'+esc(st.jodi)+'</strong><span>Filtered row '+(st.from+1)+' → '+(st.to+1)+'<br>'+esc(filteredRows[st.from].row.date||'')+' → '+esc(filteredRows[st.to].row.date||'')+'</span><b>Gap '+st.gap+'</b></div>').join('');
+   const first='<div class="repeat-step"><b class="repeat-step-num">Step 1</b><strong class="repeat-step-jodi">'+esc(p.duplicate)+'</strong><span>Repeated within filtered row '+(p.start+1)+' · '+esc(filteredRows[p.start].row.date||'')+'</span><b>Duplicate</b></div>';
+   const end=p.steps[3].to;
+   const table='<div class="repeat-chart-scroll"><table class="repeat-weekly-chart"><thead><tr><th>Filtered row / Week</th>'+days.map(d=>'<th>'+d+'</th>').join('')+'</tr></thead><tbody>'+Array.from({length:end-p.start+1},(_,k)=>p.start+k).map(ix=>{const item=filteredRows[ix];return '<tr><td class="repeat-week-date"><b>Result '+(ix+1)+'</b><small>Chart row '+(item.sourceIndex+1)+'<br>'+esc(item.row.date||'')+'</small></td>'+days.map(d=>{const v=String(item.row[d+' Jodi']??'').trim(),hit=marks.get(ix)?.has(v);return '<td class="'+(hit?'repeat-hit':'')+'">'+(valid(v)?(hit?'<strong>'+esc(v)+'</strong>':esc(v)):'·')+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';
+   return '<section class="repeat-pattern-card"><div class="repeat-card-head"><strong>#'+(n+1)+' · DUPLICATE → PROGRESSIVE GAP 1, 2, 3, 4</strong><span>Final 5-step chain</span></div><div class="repeat-steps">'+first+linkRows+'</div><details class="repeat-history" open><summary>SHOW MATCHED NUMBER+n WEEKLY LINES</summary>'+table+'</details></section>';
+  }).join('');
+  $('count').textContent=results.length+' complete five-step patterns · Number+n '+targetSearch.target+'+'+targetSearch.offset;
+  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(m?.name||selected).toUpperCase()+' · DUPLICATE JODI + PROGRESSIVE GAP LOGIC</h3><p class="repeat-explain">Uses only the generated Number+n filtered weekly rows. Step 1: a Jodi repeats in the same row. Step 2: that Jodi appears 1 row below. Step 3: a Jodi from Step 2 appears 2 rows below. Step 4: a Jodi from Step 3 appears 3 rows below. Step 5: a Jodi from Step 4 appears 4 rows below. Matches may be in any weekday column. Historical chart analysis only; not a prediction.</p>'+(cards||'<div class="empty">No complete five-step patterns found in the selected Number+n results.</div>')+(results.length>200?'<p>Showing first 200 patterns.</p>':'')+'</div>';
   return;
  }
  if(view==='target-linked'||$('daySearch').value==='target-linked'||document.querySelector('.tab[data-view="target-linked"]')?.classList.contains('active')){
