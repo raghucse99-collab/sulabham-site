@@ -139,12 +139,18 @@ def validate_quiz(D):
     # not isolated names, dates, places or amounts.
     statement_count = sum(1 for q in Q if isinstance(q.get('st'), list) and len(q['st']) >= 3)
     assert statement_count >= 7, f'quiz: only {statement_count}/10 questions have 3+ statements; require at least 7 for APPSC Group 2/1 depth'
-    assert len({q.get('topic') for q in Q}) >= min(5, len(ids)), 'quiz: questions must cover all five morning news items (or every item when fewer are configured)'
+    topic_counts = {item_id: sum(1 for q in Q if q.get('topic') == item_id) for item_id in ids}
+    assert all(count == 2 for count in topic_counts.values()), f'quiz: expected exactly 2 questions per morning item; got {topic_counts}'
+    answer_counts = [sum(1 for q in Q if q.get('a') == answer) for answer in range(4)]
+    assert all(1 <= count <= 4 for count in answer_counts), f'quiz: correct answers must be spread across a-d; got {answer_counts}'
     ids = {it['id'] for it in D['items']}
     for i, q in enumerate(Q):
         w = f'quiz Q{i+1}'
         for k in ('q', 'why'): assert q.get(k, {}).get('en') and q[k].get('te'), f'{w}: {k} needs en+te'
         assert isinstance(q.get('st'), list) and 3 <= len(q['st']) <= 4, f'{w}: needs 3-4 bilingual statements in st (not answer options)'
+        st_en_all = [x.get('en', '').strip().casefold() for x in q.get('st', [])]
+        st_te_all = [x.get('te', '').strip().casefold() for x in q.get('st', [])]
+        assert len(set(st_en_all)) == len(st_en_all) and len(set(st_te_all)) == len(st_te_all), f'{w}: statements must be unique in both languages'
         labels = []
         for x in q.get('st', []):
             assert x.get('en') and x.get('te'), f'{w}: st needs en+te'
