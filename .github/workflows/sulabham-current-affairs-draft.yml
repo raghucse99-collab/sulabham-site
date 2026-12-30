@@ -46,7 +46,7 @@ jobs:
           if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
             TASK="$INPUT_TASK"
             DATE="$INPUT_DATE"
-          elif [[ "$SCHEDULE" == "15 2 * * *" ]]; then
+          elif [[ "$SCHEDULE" == "15 2 * * *" || "$SCHEDULE" == "45 2 * * *" ]]; then
             TASK=morning
             DATE=""
           else
