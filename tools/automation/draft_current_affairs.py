@@ -175,7 +175,7 @@ If fewer than 6 distinct items are supported, return an error object rather than
         ]
         prompt = """Create a draft Sulabham morning Today JSON for DATE.
 Follow tools/daily/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te},
-words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article), quiz (exactly 10).
+words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article), quiz (exactly 10). WORDS RULE: choose five useful, reusable English vocabulary words/phrases that people can use in everyday speaking, writing and editorials. Never use scheme names, programme names, people, places, acronyms or topic labels as vocabulary. Prefer verbs, adjectives and general nouns from the day's explanations (e.g. accelerate, allocate, coordinate, significant, momentum) rather than technical jargon. Each word must appear in an item's English text; give a simple English meaning, natural Telugu meaning, and a fresh example sentence grounded in that day's topic.
 Each item: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
 mcq:{q:{en,te},st:[{en,te}],o:[four {en,te}],a:0-3,why:{en,te}},
 tag:{en,te}, title:{en,te}, line:{en,te},
