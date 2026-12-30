@@ -321,7 +321,11 @@ def validate_words(D):
     assert len(W) == 5, 'words: exactly 5 words of the day'
     for i, w in enumerate(W):
         for k in ('w', 'te', 'en', 'ex'): assert str(w.get(k, '')).strip(), f'words[{i}]: needs {k}'
-        assert w.get('topic') in ids, f'words[{i}]: topic must be one of the item ids'
+        # topic is optional metadata and is not used by the word-card renderer.
+        # Keep the five bilingual vocabulary entries if Gemini supplies a stale/nonexistent
+        # topic id; discard only that invalid metadata rather than blocking the edition.
+        if w.get('topic') not in ids:
+            w.pop('topic', None)
 
 def words_text(D, cdir):
     W = D.get('words')
