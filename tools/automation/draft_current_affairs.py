@@ -254,7 +254,42 @@ BILINGUAL AND FACTUAL CONTROL:
     unique = {source["url"]: source for source in sources}
     if len(unique) < 5:
         raise SystemExit("Not enough source pages with retrieved content; stopping without a draft.")
-    draft = gemini_json(prompt, list(unique.values())[:16], gemini)
+    source_bundle = list(unique.values())[:16]
+    draft = gemini_json(prompt, source_bundle, gemini)
+    # A focused repair pass enforces APPSC statement-question depth when needed.
+    if args.task == "morning" and isinstance(draft.get("quiz"), list):
+        statement_count = sum(
+            1 for q in draft["quiz"]
+            if isinstance(q, dict) and isinstance(q.get("st"), list) and len(q["st"]) >= 3
+        )
+        if len(draft["quiz"]) == 10 and statement_count < 7:
+            print(f"Quiz depth check: {statement_count}/10; requesting one focused repair.")
+            repair_prompt = (
+                "Return ONLY a JSON object with one key, quiz, containing exactly 10 rewritten "
+                "bilingual APPSC Group 2/Group 1 practice questions. At least 7 questions MUST "
+                "have 3 or 4 meaningful statements in st. Every question must have topic matching "
+                "one supplied item id, q:{en,te}, st:[{en,te}], exactly four o:[{en,te}], "
+                "a integer 0-3, and why:{en,te}. Keep English and Telugu equivalent. Use ONLY "
+                "the supplied item content and source extracts; do not add facts. Make options "
+                "plausible, mutually distinct and exactly one correct. Include statement-combination, "
+                "application, chronology or institutional-role reasoning. Return JSON only. DATE=" + args.date +
+                "\nITEMS AND EXISTING QUIZ:\n" +
+                json.dumps({"items": draft.get("items", []), "quiz": draft["quiz"]}, ensure_ascii=False)
+            )
+            repaired = gemini_json(repair_prompt, source_bundle, gemini)
+            repaired_quiz = repaired.get("quiz")
+            repaired_count = sum(
+                1 for q in repaired_quiz
+                if isinstance(q, dict) and isinstance(q.get("st"), list) and len(q["st"]) >= 3
+            ) if isinstance(repaired_quiz, list) else 0
+            if isinstance(repaired_quiz, list) and len(repaired_quiz) == 10 and repaired_count >= 7:
+                draft["quiz"] = repaired_quiz
+                print(f"Quiz depth repair passed: {repaired_count}/10 statement-based questions.")
+            else:
+                raise SystemExit(
+                    f"Quiz depth repair did not meet APPSC requirement "
+                    f"({repaired_count}/10); stopping without publishing."
+                )
     if draft.get("error"):
         raise SystemExit("Draft stopped safely: " + draft.get("reason", draft["error"]))
     if draft.get("date") != args.date:
