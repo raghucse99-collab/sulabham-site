@@ -74,6 +74,40 @@ async def test_real_edition(browser):
             await page.close()
 
 
+
+async def test_summary_and_quiz(browser):
+    """Check real morning summary and quiz posters in both languages for clipping."""
+    import json
+    data = json.loads((ROOT / "days" / "2026-12-30.json").read_text(encoding="utf-8"))
+    for lang in ("en", "te"):
+        for kind, html, selector in (
+            ("summary", daily.summary_page(data, lang), "#bx"),
+            ("quiz", daily.quiz_page(data, lang), "#qb"),
+        ):
+            page = await browser.new_page(viewport={"width": 1080, "height": 1350})
+            await page.set_content(html)
+            await page.evaluate("document.fonts.ready")
+            await page.wait_for_timeout(180)
+            metrics = await page.evaluate("""selector => {
+                const card = document.querySelector('.card');
+                const box = document.querySelector(selector);
+                return {
+                    width: card.offsetWidth, height: card.offsetHeight,
+                    client: box.clientHeight, scroll: box.scrollHeight,
+                    bottom: box.getBoundingClientRect().bottom,
+                    cardBottom: card.getBoundingClientRect().bottom,
+                    visibleText: box.innerText.length
+                };
+            }""", selector)
+            assert metrics["width"] == 1080 and metrics["height"] == 1350, f"{kind}/{lang}: wrong poster size {metrics}"
+            assert metrics["scroll"] <= metrics["client"] + 2, f"{kind}/{lang}: content is clipped {metrics}"
+            assert metrics["bottom"] <= metrics["cardBottom"] + 2, f"{kind}/{lang}: content extends outside poster {metrics}"
+            assert metrics["visibleText"] > 150, f"{kind}/{lang}: unexpectedly little content {metrics}"
+            out = OUT_DIR / f"real-{kind}-{lang}.png"
+            await page.screenshot(path=str(out), full_page=True)
+            assert out.stat().st_size > 10_000, f"{kind}/{lang}: screenshot unexpectedly small"
+            await page.close()
+
 async def main(browser):
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for lang in ("en", "te"):
@@ -114,6 +148,7 @@ async def main(browser):
             assert out.stat().st_size > 10_000, f"{lang}/{kind}: screenshot unexpectedly small"
             await page.close()
     await test_real_edition(browser)
+    await test_summary_and_quiz(browser)
 
 if __name__ == "__main__":
     from playwright.async_api import async_playwright
