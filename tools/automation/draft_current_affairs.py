@@ -20,7 +20,7 @@ API_GEMINI_FALLBACKS = [
 def post_json(url, payload, headers):
     """POST JSON with bounded retries for transient provider/network failures."""
     retryable_statuses = {408, 429, 500, 502, 503, 504}
-    max_attempts = 4
+    max_attempts = 2
     last_error = None
     for attempt in range(1, max_attempts + 1):
         req = urllib.request.Request(
@@ -40,7 +40,7 @@ def post_json(url, payload, headers):
             if attempt == max_attempts:
                 raise last_error from exc
         # Longer bounded backoff for provider capacity spikes: 15s, 30s, 60s.
-        delay = 15 * (2 ** (attempt - 1))
+        delay = 10 * (2 ** (attempt - 1))
         print(f"Temporary API failure; retrying in {delay}s (attempt {attempt + 1}/{max_attempts}).")
         import time
         time.sleep(delay)
@@ -88,7 +88,7 @@ def gemini_json(prompt, sources, key, compact_retry=False):
             break
         except RuntimeError as exc:
             message = str(exc)
-            capacity_error = any(token in message for token in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED"))
+            capacity_error = any(token in message for token in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED", "Temporary API network failure", "timed out"))
             if not capacity_error or model_index == len(model_urls) - 1:
                 raise
             print(f"Gemini model {model_index} unavailable after retries; trying next configured model.")
