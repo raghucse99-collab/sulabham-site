@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Fail the draft workflow if generated bilingual cards or exports are missing/invalid."""
 import json
-import os
 import sys
 from pathlib import Path
 
@@ -24,15 +23,19 @@ def main():
         raise SystemExit(f"Expected at least 5 content items; found {len(items)}.")
     if not card_dir.is_dir():
         raise SystemExit(f"Rendered card directory is missing: {card_dir}")
-    expected = [card_dir / f"{item['id']}-{lang}.png" for item in items for lang in ("en", "te")]
-    expected += [card_dir / f"summary-{lang}.png" for lang in ("en", "te")]
+    is_evening = edition_path.parent.name == "cad"
+    expected = [card_dir / f"summary-{lang}.png" for lang in ("en", "te")]
+    if is_evening:
+        expected += [card_dir / f"ca-{lang}.txt" for lang in ("en", "te")]
+    else:
+        expected += [card_dir / f"{item['id']}-{lang}.png" for item in items for lang in ("en", "te")]
+        expected += [card_dir / f"captions-{lang}.txt" for lang in ("en", "te")]
+        if data.get("words"):
+            expected += [card_dir / f"words-{lang}.txt" for lang in ("en", "te")]
     if data.get("quiz"):
         expected += [card_dir / f"quiz-{lang}.png" for lang in ("en", "te")]
         expected += [card_dir / f"quiz-{lang}.txt" for lang in ("en", "te")]
         expected += [card_dir / f"quiz-polls-{lang}.txt" for lang in ("en", "te")]
-    expected += [card_dir / f"captions-{lang}.txt" for lang in ("en", "te")]
-    if data.get("words"):
-        expected += [card_dir / f"words-{lang}.txt" for lang in ("en", "te")]
     missing = [str(path) for path in expected if not path.is_file() or path.stat().st_size == 0]
     if missing:
         raise SystemExit("Missing or empty generated outputs:\\n" + "\\n".join(missing))
@@ -45,9 +48,10 @@ def main():
                     raise SystemExit(f"{path}: expected 1080x1350, got {image.size}.")
         except Exception as exc:
             raise SystemExit(f"Invalid poster image {path}: {exc}") from exc
-    print(f"Output verification passed: {len(items)} bilingual topics, summaries, "
-          f"{'quiz and polls, ' if data.get('quiz') else ''}captions, and "
-          f"{'vocabulary, ' if data.get('words') else ''}all image dimensions.")
+    print(f"Output verification passed: {len(items)} items, summaries, "
+          f"{'quiz and polls, ' if data.get('quiz') else ''}"
+          f"{'current-affairs text exports, ' if is_evening else 'bilingual cards, captions, '}"
+          f"{'vocabulary, ' if data.get('words') and not is_evening else ''}all image dimensions.")
     print("Date:", date)
 
 
