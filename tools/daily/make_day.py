@@ -338,6 +338,18 @@ def words_text(D, cdir):
 async def main(src):
     global CAPDIR
     D = json.load(open(src, encoding='utf-8'))
+    # Gemini may choose a bars visual but omit numeric values. Preserve its
+    # bilingual labels as a flow instead of crashing the entire morning edition.
+    for it in D.get('items', []):
+        for pc in it.get('pics', []):
+            if pc.get('type') == 'bars' and any(
+                not isinstance(x.get('v'), (int, float)) for x in pc.get('items', [])
+            ):
+                if all(isinstance(x, dict) and x.get('t') for x in pc.get('items', [])):
+                    pc['type'] = 'flow'
+                    pc['items'] = [{'i': '📊', 't': x['t']} for x in pc['items']]
+                else:
+                    it['pics'].remove(pc)
     validate(D)
     if D.get('quiz'): validate_quiz(D)
     validate_words(D)
