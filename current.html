@@ -1089,14 +1089,15 @@ function chrome(){var x=t();document.documentElement.lang=med;["eb","h1","lede",
   $("mt").innerHTML=[["day","daily"],["week","weekly"],["month","monthly"]].map(function(a){return'<button type="button" role="tab" data-tab="'+a[0]+'" aria-selected="'+(tab===a[0])+'"><b>'+x[a[1]]+'</b><small>'+x[a[1]+"S"]+'</small></button>'}).join("");
   stats()}
 /* ---- pictures ---- */
-function pic(p){var h='<figure class="pic"><p class="ph">'+t().pic+(p.h?' · '+esc(L(p.h)):'')+'</p>';
-  if(p.type==="map")h+='<img src="'+esc(String(p.src||"").replace("{m}",med))+'" alt="'+esc(L(p.h)||"map")+'" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)">';
-    else if(p.type==="mindmap"){var MMC=["#1d4f91","#9b2c2c","#1f7a55","#a86b00","#7a3b8f","#2c6e8f","#8a4b14"];h+='<div class="mm"><div class="mm-c">'+esc(L(p.c))+'</div><div class="mm-b">'+p.br.map(function(b,i){return'<div class="mm-n" style="--mc:'+MMC[i%MMC.length]+'"><b>'+esc(L(b.t))+'</b>'+(b.l&&b.l.length?'<ul>'+b.l.map(function(z){return"<li>"+esc(L(z))+"</li>"}).join("")+'</ul>':'')+'</div>'}).join("")+'</div></div>'}
-    else if(p.type==="timeline")h+='<ol class="tl">'+p.items.map(function(x){return'<li'+(x.hl?' class="hl"':'')+'><b>'+esc(x.y)+'</b><span>'+esc(L(x.t))+'</span></li>'}).join("")+'</ol>';
-  else if(p.type==="flow")h+='<div class="flow">'+p.items.map(function(x,i){return(i?'<span class="ar">→</span>':'')+'<div class="st">'+(x.i?'<i>'+x.i+'</i>':'')+esc(L(x.t))+'</div>'}).join("")+'</div>';
-  else if(p.type==="compare")h+='<div class="cmp">'+[p.a,p.b].map(function(c){return'<div><h5>'+esc(L(c.h))+'</h5><ul>'+c.l.map(function(x){return"<li>"+esc(L(x))+"</li>"}).join("")+'</ul></div>'}).join("")+'</div>';
-  else if(p.type==="dots")h+='<div class="dots">'+p.groups.map(function(g){var d="";for(var i=0;i<g.n;i++)d+='<span class="d" style="--dc:'+g.color+'"></span>';return'<div class="g">'+d+'<span><b>'+g.n+'</b> '+esc(L(g.t))+'</span></div>'}).join("")+'</div>';
-  else if(p.type==="bars"){var mx=Math.max.apply(null,p.items.map(function(x){return x.v}));h+='<div class="bars">'+p.items.map(function(x){return'<div class="r"><span>'+esc(L(x.t))+'</span><span class="tr"><span class="fl" style="width:'+(100*x.v/mx).toFixed(1)+'%"></span><span class="vv">'+esc(x.vl||x.v)+'</span></span></div>'}).join("")+'</div>'}
+function pic(p){
+  var title=p.h||p.label,h='<figure class="pic"><p class="ph">'+t().pic+(title?' · '+esc(L(title)):'')+'</p>';
+  if(p.type==="map"&&p.src)h+='<img src="'+esc(String(p.src).replace("{m}",med))+'" alt="'+esc(L(title)||"map")+'" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)">';
+  else if(p.type==="mindmap"&&Array.isArray(p.br)) {var MMC=["#1d4f91","#9b2c2c","#1f7a55","#a86b00","#7a3b8f","#2c6e8f","#8a4b14"];h+='<div class="mm"><div class="mm-c">'+esc(L(p.c))+'</div><div class="mm-b">'+p.br.map(function(b,i){return'<div class="mm-n" style="--mc:'+MMC[i%MMC.length]+'"><b>'+esc(L(b.t))+'</b>'+(b.l&&b.l.length?'<ul>'+b.l.map(function(z){return"<li>"+esc(L(z))+"</li>"}).join("")+'</ul>':'')+'</div>'}).join("")+'</div></div>'}
+  else if(p.type==="timeline"&&Array.isArray(p.items))h+='<ol class="tl">'+p.items.map(function(x){return'<li'+(x.hl?' class="hl"':'')+'><b>'+esc(x.y)+'</b><span>'+esc(L(x.t))+'</span></li>'}).join("")+'</ol>';
+  else if(p.type==="flow"&&Array.isArray(p.items))h+='<div class="flow">'+p.items.map(function(x,i){return(i?'<span class="ar">→</span>':'')+'<div class="st">'+(x.i?'<i>'+x.i+'</i>':'')+esc(L(x.t))+'</div>'}).join("")+'</div>';
+  else if(p.type==="compare"&&p.a&&p.b&&Array.isArray(p.a.l)&&Array.isArray(p.b.l))h+='<div class="cmp">'+[p.a,p.b].map(function(c){return'<div><h5>'+esc(L(c.h))+'</h5><ul>'+c.l.map(function(x){return"<li>"+esc(L(x))+"</li>"}).join("")+'</ul></div>'}).join("")+'</div>';
+  else if(p.type==="dots"&&Array.isArray(p.groups))h+='<div class="dots">'+p.groups.map(function(g){var d="";for(var i=0;i<g.n;i++)d+='<span class="d" style="--dc:'+g.color+'"></span>';return'<div class="g">'+d+'<span><b>'+g.n+'</b> '+esc(L(g.t))+'</span></div>'}).join("")+'</div>';
+  else if(p.type==="bars"&&Array.isArray(p.items)&&p.items.length){var mx=Math.max.apply(null,p.items.map(function(x){return x.v}));h+='<div class="bars">'+p.items.map(function(x){return'<div class="r"><span>'+esc(L(x.t))+'</span><span class="tr"><span class="fl" style="width:'+(100*x.v/mx).toFixed(1)+'%"></span><span class="vv">'+esc(x.vl||x.v)+'</span></span></div>'}).join("")+'</div>'}
   if(p.cap)h+='<figcaption class="cap">'+esc(L(p.cap))+'</figcaption>';return h+'</figure>'}
 /* ---- quiz engine ---- */
 function qload(){QA={};try{QA=JSON.parse(ls(qctx.key)||"{}")||{}}catch(e){}}
