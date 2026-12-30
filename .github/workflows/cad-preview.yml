@@ -66,8 +66,10 @@ jobs:
             python -c 'import datetime,sys; datetime.date.fromisoformat(sys.argv[1])' "$(basename "$file" .json)"
             python3 tools/cad/make_cad.py "$file"
             date="$(basename "$file" .json)"
+            mkdir -p "/tmp/cad-review-artifacts/$date"
             for output in summary-en.png summary-te.png quiz-en.png quiz-te.png ca-en.txt ca-te.txt quiz-en.txt quiz-te.txt quiz-polls-en.txt quiz-polls-te.txt; do
               test -s "cards/cad/$date/$output"
+              cp "cards/cad/$date/$output" "/tmp/cad-review-artifacts/$date/$output"
             done
             echo "::endgroup::"
           done < /tmp/cad-editions.txt
@@ -77,17 +79,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: cad-review-previews-pr-${{ github.event.pull_request.number }}
-          path: |
-            cards/cad/*/summary-en.png
-            cards/cad/*/summary-te.png
-            cards/cad/*/quiz-en.png
-            cards/cad/*/quiz-te.png
-            cards/cad/*/ca-en.txt
-            cards/cad/*/ca-te.txt
-            cards/cad/*/quiz-en.txt
-            cards/cad/*/quiz-te.txt
-            cards/cad/*/quiz-polls-en.txt
-            cards/cad/*/quiz-polls-te.txt
+          path: /tmp/cad-review-artifacts/
           if-no-files-found: error
           retention-days: 14
 
