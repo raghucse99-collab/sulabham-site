@@ -14,8 +14,10 @@ on:
   push:
     branches:
       - content-review/morning-2026-12-29-run-52439643913-1
+      - content-review/morning-2026-12-30-run-52697828497-1
     paths:
       - days/2026-12-29.json
+      - days/2026-12-30.json
 
 permissions:
   contents: write
@@ -48,7 +50,7 @@ jobs:
 
       - name: Validate and render existing edition
         env:
-          EDITION_DATE: ${{ inputs.date || '2026-12-29' }}
+          EDITION_DATE: ${{ inputs.date || '2026-12-30' }}
         run: |
           python -c 'import datetime,sys; datetime.date.fromisoformat(sys.argv[1])' "$EDITION_DATE"
           test -f "days/$EDITION_DATE.json"
@@ -58,7 +60,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_BRANCH: ${{ inputs.source_branch || github.ref_name }}
-          EDITION_DATE: ${{ inputs.date || '2026-12-29' }}
+          EDITION_DATE: ${{ inputs.date || '2026-12-30' }}
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
