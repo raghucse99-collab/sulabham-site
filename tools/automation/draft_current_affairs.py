@@ -64,7 +64,7 @@ def research(query, key):
     return items
 
 
-def gemini_json(prompt, sources, key):
+def gemini_json(prompt, sources, key, compact_retry=False):
     instructions = (
         "You are Sulabham's APPSC exam editorial assistant. Use ONLY supplied source extracts. "
         "Never invent facts, dates, statistics, themes or citations. If evidence is insufficient, "
@@ -76,7 +76,7 @@ def gemini_json(prompt, sources, key):
         "systemInstruction": {"parts": [{"text": instructions}]},
         "contents": [{"role": "user", "parts": [{"text": prompt + "\n\nSOURCE EXTRACTS:\n" +
                     json.dumps(sources, ensure_ascii=False)}]}],
-        "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 24000}
+        "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 30000}
     }
     result = None
     model_urls = [API_GEMINI, *API_GEMINI_FALLBACKS]
@@ -108,7 +108,22 @@ def gemini_json(prompt, sources, key):
     except json.JSONDecodeError as exc:
         reason = candidate.get("finishReason", "unknown")
         if reason == "MAX_TOKENS":
-            raise RuntimeError("Gemini output reached its token limit; compact retry required.") from exc
+            if not compact_retry:
+                print("Gemini response hit MAX_TOKENS; retrying once with compact source extracts while preserving the required JSON schema and editorial depth.")
+                compact_sources = [
+                    {**source, "content": (source.get("content") or "")[:2200]}
+                    for source in sources[:10]
+                ]
+                compact_prompt = prompt + """
+
+COMPACT RETRY INSTRUCTION:
+Return the complete required JSON object, not a partial response. Preserve every required item,
+word and quiz count, bilingual English/Telugu fields, statement-based APPSC difficulty, and schema.
+Reduce only verbosity: keep paragraphs focused, quiz explanations concise, and facts to the strongest
+verified points. Do not omit required fields, invent content, or use placeholders.
+"""
+                return gemini_json(compact_prompt, compact_sources, key, compact_retry=True)
+            raise RuntimeError("Gemini output exceeded the token limit on both the standard and compact attempts.") from exc
         # Gemini occasionally returns almost-valid JSON despite JSON response mode.
         # Repair syntax only; downstream schema/content validators remain mandatory.
         try:
