@@ -144,8 +144,14 @@ def validate_quiz(D):
     for i, q in enumerate(Q):
         w = f'quiz Q{i+1}'
         for k in ('q', 'why'): assert q.get(k, {}).get('en') and q[k].get('te'), f'{w}: {k} needs en+te'
-        for x in q.get('st', []): assert x.get('en') and x.get('te'), f'{w}: st needs en+te'
+        assert isinstance(q.get('st'), list) and 3 <= len(q['st']) <= 4, f'{w}: needs 3-4 bilingual statements in st (not answer options)'
+        for j, x in enumerate(q.get('st', [])):
+            assert x.get('en') and x.get('te'), f'{w}: st needs en+te'
+            assert re.match(r'^(?:[IVX]+[.)]|ప్రకటన\s*[IVX]+\s*[:.)])', x['en'].strip() if j < 4 else x['te'].strip(), re.I), f'{w}: each st must be a labelled I/II/III statement'
         assert len(q['o']) == 4 and all(o.get('en') and o.get('te') for o in q['o']), f'{w}: 4 options en+te'
+        st_en = {x['en'].strip().casefold() for x in q['st']}
+        opt_en = {o['en'].strip().casefold() for o in q['o']}
+        assert not st_en.intersection(opt_en), f'{w}: st contains duplicated answer options; put statements in st and combinations in o'
         assert 0 <= q['a'] < 4, f'{w}: a must be 0-3'
         assert q.get('topic') in ids, f'{w}: topic must be one of the item ids'
 
