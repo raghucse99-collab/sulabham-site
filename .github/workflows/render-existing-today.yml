@@ -60,7 +60,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SOURCE_BRANCH: ${{ inputs.source_branch || github.ref_name }}
-          EDITION_DATE: ${{ inputs.date || '2026-12-29' }}
+          EDITION_DATE: ${{ inputs.date || '2026-12-30' }}
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
