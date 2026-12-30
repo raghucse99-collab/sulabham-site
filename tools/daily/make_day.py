@@ -1,7 +1,7 @@
 # Sulabham daily: validate a day JSON, update days/index.json, make poster cards + captions.
 # usage (from repo root): python3 tools/daily/make_day.py days/YYYY-MM-DD.json
 # output: cards/YYYY-MM-DD/<id>-en.png, <id>-te.png, captions-en.txt, captions-te.txt
-import asyncio, base64, html, json, os, sys
+import asyncio, base64, html, json, os, re, sys
 from playwright.async_api import async_playwright
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'maps'))
 import render as MAPS
