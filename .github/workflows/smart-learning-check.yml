@@ -7,7 +7,7 @@ on:
       - "tools/learning/**"
       - ".github/workflows/smart-learning-check.yml"
   push:
-    branches: [main]
+    branches: [main, feature/group2-smart-learning-engine-2026-12-30]
     paths:
       - "learn-group2.html"
       - "tools/learning/**"
