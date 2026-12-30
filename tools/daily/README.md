@@ -57,7 +57,7 @@ Every item must have at least one picture in `pics` (articles: 1–2). Choose th
 Use a map whenever the topic involves places — it is the fastest way for aspirants to understand "where". Only verified numbers in pictures. Look at the Today page pictures of 2026-10-17 as the model.
 
 ## Words of the day (required — 5 words)
-Add a `"words"` array of exactly **5** English words or terms that appear in today's items and that aspirants find hard (e.g. *impunity, landfall, desilting, runoff, statutory*). Prefer words that are used in the news now and recur in editorials and exam questions; no very easy words.
+Add a `"words"` array of exactly **5** useful, reusable English vocabulary words that appear in today's item text. The purpose is to improve students' everyday speaking and writing as well as editorial reading. Choose common but valuable verbs, adjectives and nouns (e.g. *accelerate, allocate, coordinate, significant, momentum*). **Never use scheme/programme names, people, places, acronyms or topic labels** as vocabulary. Avoid words that are only useful for memorising today's news. Prefer words students can naturally use in conversations, essays, answers and editorials.
 - Format: `{"w":"Impunity","en":"escaping punishment","te":"శిక్ష నుంచి తప్పించుకోవడం","ex":"<one sentence from/based on today's news using the word>","topic":"<item id>"}`
 - `te` = natural Telugu meaning (not a transliteration); `en` = a short simple English meaning; `ex` = a real example sentence linked to today's topic.
 - make_day.py validates them and writes `cards/<date>/words-en.txt`, `words-te.txt`. The Today page shows them as a table (Word · Telugu meaning · Example) at the top of "Today's importance".
