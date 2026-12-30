@@ -32,6 +32,48 @@ SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="560" height="240"><rect wi
 MAP_SRC = base64.b64encode(SVG.encode()).decode()
 OUT_DIR = ROOT / "test-results"
 
+async def test_real_edition(browser):
+    """Render the actual 30 Dec 2026 morning items through the production page() function."""
+    import json
+    edition_path = ROOT / "days" / "2026-12-30.json"
+    if not edition_path.is_file():
+        raise AssertionError("Real-edition fixture days/2026-12-30.json is missing")
+    data = json.loads(edition_path.read_text(encoding="utf-8"))
+    assert len(data.get("items", [])) == 5, "Expected the five real morning items"
+    for item in data["items"]:
+        assert item.get("pics"), f"{item['id']}: no explanatory visual to test"
+        for lang in ("en", "te"):
+            page = await browser.new_page(viewport={"width": 1080, "height": 1350})
+            await page.set_content(daily.page(data, item, lang))
+            await page.evaluate("document.fonts.ready")
+            await page.wait_for_timeout(180)
+            result = await page.evaluate("""() => {
+                const card = document.querySelector('.card');
+                const visual = document.querySelector('.visuals');
+                const facts = document.querySelector('.facts');
+                const trap = document.querySelector('.trap');
+                const fit = window.__fit || {};
+                return {
+                    card: {w: card.offsetWidth, h: card.offsetHeight, scroll: card.scrollHeight},
+                    visual: visual ? {client: visual.clientHeight, scroll: visual.scrollHeight,
+                        bottom: visual.getBoundingClientRect().bottom} : null,
+                    facts: facts ? {client: facts.clientHeight, scroll: facts.scrollHeight,
+                        children: facts.children.length} : null,
+                    trapVisible: !!trap && trap.getBoundingClientRect().bottom <= card.getBoundingClientRect().bottom,
+                    fit
+                };
+            }""")
+            assert result["card"]["w"] == 1080 and result["card"]["h"] == 1350, f"{item['id']}/{lang}: wrong poster dimensions {result}"
+            assert result["visual"] is not None, f"{item['id']}/{lang}: missing rendered visual"
+            assert result["visual"]["scroll"] <= result["visual"]["client"] + 2, f"{item['id']}/{lang}: diagram is clipped {result}"
+            assert result["visual"]["bottom"] <= 1352, f"{item['id']}/{lang}: visual falls outside poster {result}"
+            assert result["trapVisible"], f"{item['id']}/{lang}: exam trap is clipped {result}"
+            out = OUT_DIR / f"real-{item['id']}-{lang}.png"
+            await page.screenshot(path=str(out), full_page=True)
+            assert out.stat().st_size > 10_000, f"{item['id']}/{lang}: screenshot unexpectedly small"
+            await page.close()
+
+
 async def main(browser):
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for lang in ("en", "te"):
