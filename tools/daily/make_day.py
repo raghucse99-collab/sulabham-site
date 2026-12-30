@@ -299,7 +299,7 @@ def validate(D):
         assert it['kind'] in ('day', 'article')
         def bi(o, where):
             assert isinstance(o, dict) and o.get('en') and o.get('te'), f"{it['id']}: {where} needs en+te"
-            assert not re.search(r'[\\u4e00-\\u9fff]', o['te']), f"{it['id']}: {where} Telugu contains unexpected CJK characters"
+            assert not re.search(r'[\u4e00-\u9fff]', o['te']), f"{it['id']}: {where} Telugu contains unexpected CJK characters"
         for k in ('tag', 'title', 'line', 'trap', 'tip', 'mains', 'src'):
             if k in it: bi(it[k], k)
         for p in it['easy']: bi(p, 'easy')
@@ -328,7 +328,7 @@ def validate_words(D):
     assert len(W) == 5, 'words: exactly 5 words of the day'
     for i, w in enumerate(W):
         for k in ('w', 'te', 'en', 'ex'): assert str(w.get(k, '')).strip(), f'words[{i}]: needs {k}'
-        assert not re.search(r'[\\u4e00-\\u9fff]', w['te']), f'words[{i}]: Telugu contains unexpected CJK characters'
+        assert not re.search(r'[\u4e00-\u9fff]', w['te']), f'words[{i}]: Telugu contains unexpected CJK characters'
         # topic is optional metadata and is not used by the word-card renderer.
         # Keep the five bilingual vocabulary entries if Gemini supplies a stale/nonexistent
         # topic id; discard only that invalid metadata rather than blocking the edition.
