@@ -183,9 +183,11 @@ easy: array of 2-3 objects each exactly {en:"English paragraph",te:"Telugu parag
 facts: array of 4-7 two-element arrays, each [ {en:fact label English,te:fact label Telugu}, {en:fact value English,te:fact value Telugu} ], matching the validator's [bilingual key, bilingual value] structure; refs:[{t,u}] exact supplied https URLs,
 pics: an array containing at least one OBJECT (never a string). Use this exact valid flow shape: [{"type":"flow","h":{"en":"Process title","te":"ప్రక్రియ శీర్షిక"},"items":[{"i":"🌱","t":{"en":"Step one","te":"మొదటి దశ"}},{"i":"💧","t":{"en":"Step two","te":"రెండవ దశ"}}]}]. Each pic must be a JSON object with type timeline, flow, compare, dots, bars, map, or mindmap and the required fields from tools/daily/README.md. For flow, h and each items[].t must be bilingual objects {en,te}; items[].i is one emoji. Never return a bare string in pics.
 Include trap:{en,te}, tip:{en,te}, mains:{en,te}, src:{en,te} when supported.
-Every word topic and quiz topic must match an item id. Quiz: topic, q:{en,te}, st:[{en,te}],
-o:[four {en,te}], a: integer 0-3, why:{en,te}. Use original statement/application questions,
-explain answer and trap, spread answers a-d. Keep every explanation concise. Never invent.
+Every word topic and quiz topic must match an item id. Quiz: topic, q:{en,te},
+st:[3-4 bilingual STATEMENTS only, each written as "I. ...", "II. ...", "III. ..." (never put answer choices in st)],
+o:[exactly four bilingual ANSWER OPTIONS only, normally combinations such as "I and II only", "I and III only", "II and III only", "I, II and III"],
+a: integer 0-3, why:{en,te}. Every question must be an APPSC statement-based/application question; do not use one-line recall questions.
+At least one statement per question must test a common misconception. Ensure st contains only numbered factual statements and o contains only answer choices; NEVER copy options into st. Verify the correct combination against the statements before setting a. Spread correct answers across a-d. Keep explanations concise. Never invent.
 If sources cannot support the full edition, return an error object rather than padding.""".replace("DATE", day.isoformat())
     # Owner-approved editorial depth rules: enforce the CONTENT_STANDARD in the actual model prompt,
     # not only in documentation. Keep the existing JSON schema and page renderer unchanged.
