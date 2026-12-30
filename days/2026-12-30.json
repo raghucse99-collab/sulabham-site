@@ -6,39 +6,34 @@
   },
   "words": [
     {
-      "w": "Adavi Thalli Baata",
-      "en": "An Andhra Pradesh tribal road connectivity initiative linking 625 habitations.",
-      "te": "625 గిరిజన గూడేలకు రోడ్డు సౌకర్యం కల్పించే ఆంధ్రప్రదేశ్ గిరిజన రోడ్డు అనుసంధాన పథకం.",
-      "ex": "Deputy Chief Minister Pawan Kalyan ordered the fast-tracking of the Adavi Thalli Baata tribal road project.",
-      "topic": "adavi_thalli"
+      "w": "Accelerate",
+      "en": "To make a process or activity happen faster.",
+      "te": "ఒక పని లేదా ప్రక్రియ వేగంగా జరిగేలా చేయడం.",
+      "ex": "Officials must accelerate road works while completing the required forest clearances."
     },
     {
-      "w": "Super Six",
-      "en": "Major welfare commitments of the Andhra Pradesh government including agricultural and educational subsidies.",
-      "te": "వ్యవసాయ మరియు విద్యా రాయితీలతో కూడిన ఆంధ్రప్రదేశ్ ప్రభుత్వ ప్రధాన సంక్షేమ హామీలు.",
-      "ex": "The Super Six commitments include schemes like Thalliki Vandanam and Annadata Sukhibhava.",
-      "topic": "supersix"
+      "w": "Allocation",
+      "en": "Money or resources set aside for a particular purpose.",
+      "te": "ఒక నిర్దిష్ట అవసరానికి కేటాయించిన నిధులు లేదా వనరులు.",
+      "ex": "The allocation for rural roads should be tracked separately from the amount actually spent."
     },
     {
-      "w": "NTR Bharosa",
-      "en": "Andhra Pradesh's major social-security pension scheme for vulnerable groups.",
-      "te": "బలహీన వర్గాల కోసం ఆంధ్రప్రదేశ్ ప్రధాన సామాజిక భద్రతా పింఛను పథకం.",
-      "ex": "NTR Bharosa pensions provide ₹4,000 monthly for old age and widow beneficiaries.",
-      "topic": "ntr_bharosa"
+      "w": "Coordination",
+      "en": "Different people or departments working together effectively.",
+      "te": "వేర్వేరు వ్యక్తులు లేదా శాఖలు సమన్వయంతో కలిసి పనిచేయడం.",
+      "ex": "Coordination between forest and rural development departments can prevent project delays."
     },
     {
-      "w": "Annadata Sukhibhava",
-      "en": "Farmer investment support scheme adding state assistance to PM-KISAN funds.",
-      "te": "PM-KISAN నిధులకు రాష్ట్ర సహాయాన్ని జోడించే రైతు పెట్టుబడి మద్దతు పథకం.",
-      "ex": "Eligible farmers receive ₹20,000 annually under Annadata Sukhibhava.",
-      "topic": "annadata"
+      "w": "Implementation",
+      "en": "The process of putting a plan, policy or decision into practice.",
+      "te": "ఒక ప్రణాళిక, విధానం లేదా నిర్ణయాన్ని ఆచరణలో పెట్టే ప్రక్రియ.",
+      "ex": "Successful implementation requires clear responsibilities and regular progress reviews."
     },
     {
-      "w": "Thalliki Vandanam",
-      "en": "School education welfare scheme providing financial assistance to mothers of students.",
-      "te": "విద్యార్థుల తల్లులకు ఆర్థిక సహాయం అందించే పాఠశాల విద్య సంక్షేమ పథకం.",
-      "ex": "Thalliki Vandanam allocates ₹15,000 annually per eligible student.",
-      "topic": "thalliki"
+      "w": "Connectivity",
+      "en": "The state of being linked or joined, especially by roads or communication.",
+      "te": "రోడ్లు లేదా సమాచార మార్గాల ద్వారా ప్రాంతాలు అనుసంధానమై ఉండే స్థితి.",
+      "ex": "Better road connectivity can improve access to schools, hospitals and markets."
     }
   ],
   "items": [
