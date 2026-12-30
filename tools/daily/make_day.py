@@ -154,7 +154,7 @@ def validate_quiz(D):
         labels = []
         for x in q.get('st', []):
             assert x.get('en') and x.get('te'), f'{w}: st needs en+te'
-            match = re.match(r'^([IVX]+)[.)]\\s+', x['en'].strip(), re.I)
+            match = re.match(r'^([IVX]+)[.)]\s+', x['en'].strip(), re.I)
             assert match, f'{w}: each English statement must start with a Roman numeral label (I., II., III., IV.)'
             labels.append(match.group(1).upper())
         expected_labels = ['I', 'II', 'III', 'IV'][:len(q['st'])]
