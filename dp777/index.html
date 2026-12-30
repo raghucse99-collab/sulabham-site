@@ -2293,7 +2293,7 @@ function renderChart(){
   }
   const filteredRows=targetSearch.selectedIndexes.map(i=>({row:targetSearchRows[i],sourceIndex:targetSearchRowsWithSource[i]?.index??i}))
    .filter(x=>x.row&&(yr==='all'||String(x.row.date||'').includes(yr)));
-  const days=targetSearchDays,valid=v=>/^\\d{2}$/.test(String(v??'').trim());
+  const days=targetSearchDays,valid=v=>/^\d{2}$/.test(String(v??'').trim());
   const rowValues=filteredRows.map(x=>days.map(d=>String(x.row[d+' Jodi']??'').trim()).filter(valid));
   const rowSets=rowValues.map(v=>new Set(v));
   const results=[],seen=new Set(),MAX=1000;
