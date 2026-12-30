@@ -226,8 +226,9 @@ SOURCE AND EDITORIAL METHOD:
 
 VISUAL TEACHING:
 - Select the visual by learning purpose: timeline for chronology; flow for cause/process/authority chain; compare for similar concepts; mindmap for a topic's branches; bars/dots for verified numbers; map for places.
-- Each visual must teach a relationship, include concise bilingual labels, and use only facts present in the source extracts. Prefer one clear phone-readable diagram over decorative imagery. Do not create a visual just to satisfy a quota if the topic cannot support one; for morning, include at least one meaningful visual for each item when supported by facts.
-- Add a short explanation in easy[] or pts[] telling the learner how to read the diagram and what distinction/process to notice.
+- Each visual must teach a relationship, include concise bilingual labels, and use only facts present in the source extracts. It must be an explanatory visual, not merely a decorative icon, headline card or list of text. Choose the most informative form: a map for locations/regions, a timeline for dated milestones, bars/dots for verified quantities, a comparison for similar schemes/statuses, a flow for a real process, and a mindmap for connected concepts.
+- For every morning item, include at least one meaningful, phone-readable visual whenever the source supports it. Add a short explanation in easy[] or pts[] immediately before/after the visual explaining what it shows, how to read it, and the exam-relevant relationship or distinction. Do not repeat the title as the diagram heading or fill the visual with long paragraphs. Keep labels short and readable in both languages.
+- Use a second visual only when it adds a different learning benefit (for example, a map plus a timeline); never add a second diagram just to increase quantity. The poster artwork/icon does not count as the explanatory visual.
 
 QUIZ VALIDATION BY REASONING (not just JSON shape):
 - Difficulty target: APPSC Group 2 standard with Group 1-quality reasoning. Do NOT produce school-level or one-line fact-recall questions.
