@@ -64,6 +64,24 @@ h1{font-family:AK;font-weight:800;font-size:var(--h,92px);line-height:1.04;margi
 .row:first-child{padding-top:0}
 .k{flex:0 0 31%;font-weight:600;color:#52677a}
 .v{flex:1}
+.visuals{margin-top:12px;max-height:330px;overflow:hidden;border:2px solid #d6dfe5;border-radius:14px;padding:12px 16px;background:#fff}
+.visuals .vh{font-size:22px;font-weight:700;color:#16324a;margin:0 0 8px}
+.visuals .vcap{font-size:18px;color:#52677a;margin:8px 0 0;line-height:1.25}
+.vflow{display:flex;align-items:stretch;gap:6px;justify-content:center}
+.vflow .vs{flex:1;border:2px solid var(--c);border-radius:10px;padding:8px;text-align:center;font-size:20px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}
+.vflow .va{align-self:center;font-size:25px;font-weight:800;color:var(--c)}
+.vtl{list-style:none;margin:0;padding:0 0 0 6px;display:grid;gap:5px}
+.vtl li{display:grid;grid-template-columns:135px 1fr;gap:12px;align-items:start;font-size:19px;line-height:1.22}
+.vtl b{color:var(--c);font-weight:800}
+.vcmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vcmp>div{background:#f6f8f9;border-top:5px solid var(--c);border-radius:8px;padding:8px;font-size:18px}
+.vcmp h4{margin:0 0 4px;font-size:20px}.vcmp ul{margin:0;padding-left:18px}
+.vbars{display:grid;gap:6px}.vbar{display:grid;grid-template-columns:34% 1fr;gap:8px;align-items:center;font-size:18px}
+.vtrack{height:22px;background:#e5ebef;border-radius:6px;overflow:hidden;position:relative}.vfill{height:100%;background:var(--c);border-radius:6px}.vval{position:absolute;right:5px;top:1px;font-size:15px;font-weight:800;color:#16324a}
+.vmm{text-align:center}.vmmc{display:inline-block;background:#16324a;color:#fff;border-radius:9px;padding:7px 12px;font-size:20px;font-weight:700}
+.vbranches{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:8px}.vbranch{border:2px solid var(--c);border-top-width:5px;border-radius:8px;padding:6px;font-size:16px}.vbranch b{display:block;color:var(--c);font-size:18px}.vbranch ul{margin:3px 0 0;padding-left:16px}
+.vdots{display:grid;gap:7px}.vdotrow{display:flex;align-items:center;gap:5px;font-size:18px}.vdot{width:15px;height:15px;border-radius:50%;display:inline-block}
+.visuals img{display:block;width:100%;max-height:250px;object-fit:contain}
 .trap{margin-top:22px;background:#fbe9e7;border-left:10px solid #b3322b;border-radius:12px;padding:16px 22px;font-size:var(--t,27px);line-height:1.4}
 .trap b{color:#b3322b}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#16324a;color:#fff;padding:24px 56px;margin-top:28px;font-size:24px}
@@ -78,6 +96,57 @@ MON = {'en': ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV',
 
 def e(s): return html.escape(s, quote=False)
 
+def visual_html(it, m):
+    """Render the same bilingual diagram types used on the Today page into shareable topic cards."""
+    L = lambda o: o[m] if o else ''
+    out = []
+    palette = ['#1d4f91', '#9b2c2c', '#1f7a55', '#a86b00', '#7a3b8f', '#2c6e8f']
+    for p in it.get('pics', []):
+        typ = p.get('type')
+        h = f'<div class="vh">{e(L(p.get("h")))}</div>' if p.get('h') else ''
+        body = ''
+        if typ == 'map' and p.get('src'):
+            body = f'<img src="{e(p["src"].replace("{m}", m))}" alt="{e(L(p.get("h")) or "map")}">'
+        elif typ == 'flow':
+            body = '<div class="vflow">' + ''.join(
+                (('<span class="va">→</span>' if i else '') +
+                 f'<div class="vs" style="--c:{it["color"]}">{(x.get("i", "") + " ") if x.get("i") else ""}{e(L(x["t"]))}</div>')
+                for i, x in enumerate(p.get('items', []))
+            ) + '</div>'
+        elif typ == 'timeline':
+            body = '<ol class="vtl">' + ''.join(
+                f'<li><b>{e(str(x.get("y", "")))}</b><span>{e(L(x["t"]))}</span></li>'
+                for x in p.get('items', [])
+            ) + '</ol>'
+        elif typ == 'compare':
+            body = '<div class="vcmp">' + ''.join(
+                f'<div style="--c:{palette[i]}"><h4>{e(L(c["h"]))}</h4><ul>' +
+                ''.join(f'<li>{e(L(x))}</li>' for x in c.get('l', [])) + '</ul></div>'
+                for i, c in enumerate((p.get('a', {}), p.get('b', {})))
+            ) + '</div>'
+        elif typ == 'bars':
+            items = p.get('items', [])
+            mx = max([x.get('v', 0) for x in items] or [1]) or 1
+            body = '<div class="vbars">' + ''.join(
+                f'<div class="vbar"><span>{e(L(x["t"]))}</span><span class="vtrack"><span class="vfill" style="display:block;width:{100*x.get("v",0)/mx:.1f}%;--c:{it["color"]}"></span><span class="vval">{e(str(x.get("vl", x.get("v", ""))))}</span></span></div>'
+                for x in items
+            ) + '</div>'
+        elif typ == 'dots':
+            body = '<div class="vdots">' + ''.join(
+                '<div class="vdotrow">' + ''.join(f'<i class="vdot" style="background:{e(g.get("color", it["color"]))}"></i>' for _ in range(min(int(g.get("n", 0)), 24))) +
+                f'<b>{int(g.get("n", 0))}</b> {e(L(g["t"]))}</div>' for g in p.get('groups', [])
+            ) + '</div>'
+        elif typ == 'mindmap':
+            body = f'<div class="vmm"><div class="vmmc">{e(L(p.get("c")))}</div><div class="vbranches">' + ''.join(
+                f'<div class="vbranch" style="--c:{palette[i % len(palette)]}"><b>{e(L(b["t"]))}</b><ul>' +
+                ''.join(f'<li>{e(L(x))}</li>' for x in b.get('l', [])) + '</ul></div>'
+                for i, b in enumerate(p.get('br', []))
+            ) + '</div></div>'
+        if body:
+            cap = f'<p class="vcap">{e(L(p.get("cap")))}</p>' if p.get('cap') else ''
+            out.append(f'<section class="visuals">{h}{body}{cap}</section>')
+    return ''.join(out)
+
 def page(D, it, m):
     L = lambda o: o[m] if o else ''
     y, mo, d = D['date'].split('-')
@@ -85,12 +154,13 @@ def page(D, it, m):
     facts = ''.join(f'<div class="row"><div class="k">{e(L(k))}</div><div class="v">{e(L(v))}</div></div>' for k, v in [it['facts'][i] for i in it.get('cf', range(min(5, len(it.get('facts', [])))))])
     src = f'<span class="src">{e(L(it["src"]))}</span>' if it.get('src') else ''
     trap = f'<div class="trap"><b>{LAB[m]["trap"]}</b> {e(L(it["trap"]))}</div>' if it.get('trap') else ''
+    visuals = visual_html(it, m)
     return f"""<!doctype html><html class="{m}"><head><meta charset="utf-8"><style>{FONTS}{CSS}</style></head>
 <body class="{m}"><div class="card" style="--c:{it['color']}">
 <div class="top"><svg class="art" viewBox="0 0 400 400">{ART.get(it.get('icon') or it['id'], ART['calendar'])}</svg>
 <div class="brand"><img src="{LOGO}" alt="">{'<span>సులభం</span>' if m=='te' else '<span>Sula<b>bham</b></span>'}</div><div class="date">{date}</div>
 {src}<span class="tag">{e(L(it['tag']))}</span><h1>{e(L(it['title']))}</h1><p class="line">{e(L(it['line']))}</p></div>
-<div class="bot"><div class="facts">{facts}</div>{trap}</div>
+<div class="bot"><div class="facts">{facts}</div>{visuals}{trap}</div>
 <div class="foot"><div><b>{LAB[m]['more']}</b><br>{SITE_URL}/today.html</div><div class="r">{LAB[m]['join']}</div></div>
 </div>
 <script>
