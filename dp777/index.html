@@ -2325,6 +2325,50 @@ function renderChart(){
    }
    if(results.length>=MAX)break;
   }
+  // Reverse-Jodi chain: Step 1 has a reverse pair in one row;
+  // each later step finds the reverse of any Jodi from the previous step row
+  // at the exact progressive gap (1, 2, 3, 4).
+  const reverseResults=[],reverseSeen=new Set();
+  const reverseOf=j=>String(j).split('').reverse().join('');
+  for(let start=0;start<filteredRows.length&&reverseResults.length<MAX;start++){
+   const firstPairs=[];
+   for(const jodi of rowSets[start]){
+    const rev=reverseOf(jodi);
+    if(jodi!==rev&&rowSets[start].has(rev)&&jodi<rev)firstPairs.push([jodi,rev]);
+   }
+   for(const pair of firstPairs){
+    const chain=[];
+    function extendReverse(from,step){
+     if(step>4||reverseResults.length>=MAX)return;
+     const to=from+step;
+     if(to>=rowSets.length)return;
+     for(const jodi of rowSets[from]){
+      const rev=reverseOf(jodi);
+      if(jodi===rev||!rowSets[to].has(rev))continue;
+      chain.push({from,to,jodi,reverse:rev,gap:step});
+      if(step===4){
+       const key=start+':'+pair.join('/')+':'+chain.map(x=>x.from+'>'+x.to+':'+x.jodi+'/'+x.reverse).join('|');
+       if(!reverseSeen.has(key)){reverseSeen.add(key);reverseResults.push({start,pair,steps:chain.slice()});}
+      }else extendReverse(to,step+1);
+      chain.pop();
+      if(reverseResults.length>=MAX)return;
+     }
+    }
+    extendReverse(start,1);
+    if(reverseResults.length>=MAX)break;
+   }
+  }
+  const reverseCards=reverseResults.slice(0,200).map((p,n)=>{
+   const marks=new Map();
+   const add=(ix,j)=>{if(!marks.has(ix))marks.set(ix,new Set());marks.get(ix).add(j);};
+   p.pair.forEach(j=>add(p.start,j));
+   p.steps.forEach(st=>{add(st.from,st.jodi);add(st.from,st.reverse);add(st.to,st.jodi);add(st.to,st.reverse);});
+   const first='<div class="repeat-step"><b class="repeat-step-num">Step 1 · Reverse pair</b><strong class="repeat-step-jodi">'+esc(p.pair[0]+' ↔ '+p.pair[1])+'</strong><span>Both Jodis occur in filtered row '+(p.start+1)+' · '+esc(filteredRows[p.start].row.date||'')+'</span><b>Same row</b></div>';
+   const links=p.steps.map((st,k)=>'<div class="repeat-step"><b class="repeat-step-num">Step '+(k+2)+' · Reverse match</b><strong class="repeat-step-jodi">'+esc(st.jodi+' ↔ '+st.reverse)+'</strong><span>Filtered row '+(st.from+1)+' → '+(st.to+1)+'<br>'+esc(filteredRows[st.from].row.date||'')+' → '+esc(filteredRows[st.to].row.date||'')+'</span><b>Gap '+st.gap+'</b></div>').join('');
+   const end=p.steps[3].to;
+   const table='<div class="repeat-chart-scroll"><table class="repeat-weekly-chart"><thead><tr><th>Filtered row / Week</th>'+days.map(d=>'<th>'+d+'</th>').join('')+'</tr></thead><tbody>'+Array.from({length:end-p.start+1},(_,k)=>p.start+k).map(ix=>{const item=filteredRows[ix];return '<tr><td class="repeat-week-date"><b>Result '+(ix+1)+'</b><small>Chart row '+(item.sourceIndex+1)+'<br>'+esc(item.row.date||'')+'</small></td>'+days.map(d=>{const v=String(item.row[d+' Jodi']??'').trim(),hit=marks.get(ix)?.has(v);return '<td class="'+(hit?'repeat-hit':'')+'">'+(valid(v)?(hit?'<strong>'+esc(v)+'</strong>':esc(v)):'·')+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';
+   return '<section class="repeat-pattern-card"><div class="repeat-card-head"><strong>#'+(n+1)+' · REVERSE JODI → PROGRESSIVE GAP 1, 2, 3, 4</strong><span>Reverse 5-step chain</span></div><div class="repeat-steps">'+first+links+'</div><details class="repeat-history" open><summary>SHOW MATCHED NUMBER+n WEEKLY LINES</summary>'+table+'</details></section>';
+  }).join('');
   const cards=results.slice(0,200).map((p,n)=>{
    const marks=new Map();
    marks.set(p.start,new Set([p.duplicate]));
@@ -2335,8 +2379,8 @@ function renderChart(){
    const table='<div class="repeat-chart-scroll"><table class="repeat-weekly-chart"><thead><tr><th>Filtered row / Week</th>'+days.map(d=>'<th>'+d+'</th>').join('')+'</tr></thead><tbody>'+Array.from({length:end-p.start+1},(_,k)=>p.start+k).map(ix=>{const item=filteredRows[ix];return '<tr><td class="repeat-week-date"><b>Result '+(ix+1)+'</b><small>Chart row '+(item.sourceIndex+1)+'<br>'+esc(item.row.date||'')+'</small></td>'+days.map(d=>{const v=String(item.row[d+' Jodi']??'').trim(),hit=marks.get(ix)?.has(v);return '<td class="'+(hit?'repeat-hit':'')+'">'+(valid(v)?(hit?'<strong>'+esc(v)+'</strong>':esc(v)):'·')+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';
    return '<section class="repeat-pattern-card"><div class="repeat-card-head"><strong>#'+(n+1)+' · DUPLICATE → PROGRESSIVE GAP 1, 2, 3, 4</strong><span>Final 5-step chain</span></div><div class="repeat-steps">'+first+linkRows+'</div><details class="repeat-history" open><summary>SHOW MATCHED NUMBER+n WEEKLY LINES</summary>'+table+'</details></section>';
   }).join('');
-  $('count').textContent=results.length+' complete five-step patterns · Number+n '+targetSearch.target+'+'+targetSearch.offset;
-  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(m?.name||selected).toUpperCase()+' · DUPLICATE JODI + PROGRESSIVE GAP LOGIC</h3>'+(cards||'<div class="empty">No complete five-step patterns found in the selected Number+n results.</div>')+(results.length>200?'<p>Showing first 200 patterns.</p>':'')+'</div>';
+  $('count').textContent=(results.length+reverseResults.length)+' complete five-step patterns · Number+n '+targetSearch.target+'+'+targetSearch.offset;
+  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(m?.name||selected).toUpperCase()+' · DUPLICATE JODI + PROGRESSIVE GAP LOGIC</h3>'+(cards+reverseCards||'<div class="empty">No complete five-step patterns found in the selected Number+n results.</div>')+(results.length>200?'<p>Showing first 200 patterns.</p>':'')+'</div>';
   return;
  }
  if(view==='target-linked'||$('daySearch').value==='target-linked'||document.querySelector('.tab[data-view="target-linked"]')?.classList.contains('active')){
