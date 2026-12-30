@@ -70,8 +70,8 @@ body{{width:1080px;height:1350px;font-family:{'NT,NS' if m=='te' else 'NS,NT'},s
 h1{{font-family:AK;font-weight:800;font-size:88px;line-height:1.05;margin:24px 0 6px}}
 .sub{{font-size:30px;opacity:.92}}
 .bot{{flex:1;min-height:0;padding:28px 56px 0;overflow:hidden}}
-ol{{list-style:none;margin:0;padding:0;font-size:var(--f,34px);line-height:1.3}}
-li{{display:flex;gap:18px;align-items:flex-start;padding:.38em 0;border-bottom:2px solid #d6dfe5}}
+ol{{list-style:none;margin:0;padding:0;font-size:var(--f,27px);line-height:1.16}}
+li{{display:flex;gap:18px;align-items:flex-start;padding:.22em 0;border-bottom:2px solid #d6dfe5}}
 li .em{{flex:0 0 auto;font-size:1.15em}}
 li b{{display:block;font-weight:600}}
 li small{{display:block;font-size:.62em;color:#52677a;font-weight:600;letter-spacing:.03em}}
@@ -82,7 +82,7 @@ li small{{display:block;font-size:.62em;color:#52677a;font-weight:600;letter-spa
 <h1>📰 {h[0]}</h1><div class="sub">{h[1]}</div></div>
 <div class="bot" id="bx"><ol>{rows}</ol></div>
 <div class="foot"><div><b>{h[2]}</b><br>{M.SITE_URL}/current.html</div><div style="font-size:50px">👉</div></div>
-</div><script>(function(){{var b=document.getElementById('bx'),f=34;while(b.scrollHeight>b.clientHeight+2&&f>20){{f--;document.documentElement.style.setProperty('--f',f+'px')}}}})();</script></body></html>"""
+</div><script>(function(){{var b=document.getElementById('bx'),f=27;while(b.scrollHeight>b.clientHeight+2&&f>20){{f--;document.documentElement.style.setProperty('--f',f+'px')}}}})();</script></body></html>"""
 
 def ca_text(D, m, cdir):
     y, mo, d = D['date'].split('-'); date = f"{int(d)} {M.MON[m][int(mo)-1]} {y}"
