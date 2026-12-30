@@ -233,7 +233,7 @@ var esc=function(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").
 var L=function(o){return o?(o[med]||o.en):""};
 var t=function(){return T[med]};
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
-function getJ(u){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function getJ(u){var path=String(u).replace(/^\/+/,"");return fetch(path,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error("site data HTTP "+r.status);return r.json()}).catch(function(first){var mirror="https://raw.githubusercontent.com/raghucse99-collab/sulabham-site/main/"+path;return fetch(mirror,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("data mirror HTTP "+r.status);return r.json()}).catch(function(second){throw new Error("Could not load "+path+" from site or data mirror: "+(second&&second.message||first&&first.message||"network error"))})})}
 /* ---- progress: streak + scores ---- */
 function done(){try{return JSON.parse(ls("sul_cad_done")||"{}")||{}}catch(e){return{}}}
 function markDone(d,c,n){var o=done();o[d]=[c,n];ls("sul_cad_done",JSON.stringify(o))}
