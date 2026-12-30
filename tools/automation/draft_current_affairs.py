@@ -155,8 +155,12 @@ def main():
         queries = [
             f"Andhra Pradesh government policy scheme news {day.isoformat()}",
             f"India government polity Supreme Court RBI economy news {day.isoformat()}",
-            f"India environment science technology international relations news {day.isoformat()}",
-            f"India official reports indices appointments awards major sports news {day.isoformat()}"
+            f"India environment climate geography agriculture water disaster news {day.isoformat()}",
+            f"India science technology health AI space cybersecurity defence research news {day.isoformat()}",
+            f"India international relations diplomacy security society social justice education public administration ethics news {day.isoformat()}",
+            f"India editorials Explained committee reports expert debates important public policy discussions {day.isoformat()}",
+            f"Andhra Pradesh current affairs history culture geography agriculture environment economy education health governance {day.isoformat()}",
+            f"India official reports indices appointments awards sports important days news {day.isoformat()}"
         ]
         prompt = """Create a draft Sulabham evening current-affairs JSON for DATE.
 Follow tools/cad/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te}, items (6-12, target 8-10), quiz (exactly 10).
@@ -172,8 +176,12 @@ If fewer than 6 distinct items are supported, return an error object rather than
             f"India Parliament bills acts ordinances winter session current status {day.isoformat()}",
             f"India Supreme Court High Court important judgments pending cases constitutional issues current status {day.isoformat()}",
             f"India economy RBI banking inflation employment budget taxation government reports policy {day.isoformat()}",
-            f"India important days anniversaries born died on {day.strftime('%B %d')} official theme {day.year}",
-            f"India national current affairs governance federalism constitutional bodies administration public policy {day.isoformat()}"
+            f"India geography climate environment ecology agriculture water resources disaster management current affairs {day.isoformat()}",
+            f"India science technology health space AI biotechnology cybersecurity defence current affairs {day.isoformat()}",
+            f"India international relations diplomacy security society social justice education public administration ethics current affairs {day.isoformat()}",
+            f"India editorials Explained committee reports expert debates important public policy discussions {day.isoformat()}",
+            f"Andhra Pradesh current affairs history culture geography agriculture environment economy education health governance {day.isoformat()}",
+            f"India important days anniversaries born died on {day.strftime('%B %d')} official theme {day.year}"
         ]
         prompt = """Create a draft Sulabham morning Today JSON for DATE.
 Follow tools/daily/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te},
@@ -199,6 +207,12 @@ If sources cannot support the full edition, return an error object rather than p
     depth_rules = """
 
 MANDATORY SULABHAM EDITORIAL QUALITY GATE — apply to EVERY item, in BOTH languages.
+VISUAL EXPLANATION — mandatory for every item that includes pics:
+- Select a visual that teaches the actual concept: timeline for chronology/legal stages; flow for procedure or cause-effect; map for location; compare for similar institutions/policies; bars/dots only for verified comparable quantities; mindmap for connected branches; mechanism diagram for science/technology.
+- Every visual title and label must be bilingual, concise and readable on a phone. Include dates, units, direction, legend and source-supported values where needed. Never add decorative imagery in place of an explanation.
+- Immediately after the visual content, explain in BOTH languages: (1) What this picture shows; (2) How to read it, including arrows/stages/colours/markers/units; (3) Remember this — the central concept or exam trap. Use one simple everyday example where it clarifies the concept.
+- Never imply that budget allocation equals expenditure, a proposed project is completed, a Bill is in force before commencement, or correlation proves causation.
+
 Audience: APPSC Group 2 first, Group 1 depth where relevant. Do not imitate or copy newspaper/coaching text; write original, source-grounded teaching material.
 
 DEPTH (do not reduce this to generic 2-line summaries):
