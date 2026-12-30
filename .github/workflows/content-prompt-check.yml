@@ -7,6 +7,8 @@ on:
       - "tools/automation/verify_daily_output.py"
       - "tools/daily/make_day.py"
       - "tools/daily/test_visual_cards.py"
+      - "days/*.json"
+      - "cad/*.json"
       - "tools/cad/make_cad.py"
       - ".github/workflows/sulabham-current-affairs-draft.yml"
       - ".github/workflows/content-prompt-check.yml"
