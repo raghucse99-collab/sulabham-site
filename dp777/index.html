@@ -2293,7 +2293,7 @@ function renderChart(){
   }
   const filteredRows=targetSearch.selectedIndexes.map(i=>({row:targetSearchRows[i],sourceIndex:targetSearchRowsWithSource[i]?.index??i}))
    .filter(x=>x.row&&(yr==='all'||String(x.row.date||'').includes(yr)));
-  const days=targetSearchDays,valid=v=>/^\d{2}$/.test(String(v??'').trim());
+  const days=targetSearchDays,valid=v=>/^\\d{2}$/.test(String(v??'').trim());
   const rowValues=filteredRows.map(x=>days.map(d=>String(x.row[d+' Jodi']??'').trim()).filter(valid));
   const rowSets=rowValues.map(v=>new Set(v));
   const results=[],seen=new Set(),MAX=1000;
@@ -2302,9 +2302,9 @@ function renderChart(){
    rowValues[start].forEach(j=>counts.set(j,(counts.get(j)||0)+1));
    const duplicates=[...counts].filter(([,n])=>n>1).map(([j])=>j);
    for(const duplicate of duplicates){
-    const one=start+1;
-    if(one>=rowSets.length||!rowSets[one].has(duplicate))continue;
-    const chain=[{from:start,to:one,jodi:duplicate,gap:1}];
+    // Step 1 only establishes the starting row and its duplicated Jodi.
+    // Every following step may select ANY Jodi from the entire prior row.
+    const chain=[];
     function extend(from,step){
      if(step>4||results.length>=MAX)return;
      const to=from+step;
@@ -2317,13 +2317,17 @@ function renderChart(){
        if(!seen.has(key)){seen.add(key);results.push({start,duplicate,steps:chain.slice()});}
       }else extend(to,step+1);
       chain.pop();
+      if(results.length>=MAX)return;
      }
     }
-    extend(one,2);
+    extend(start,1);
+    if(results.length>=MAX)break;
    }
+   if(results.length>=MAX)break;
   }
   const cards=results.slice(0,200).map((p,n)=>{
-   const marks=new Map();marks.set(p.start,new Set([p.duplicate]));
+   const marks=new Map();
+   marks.set(p.start,new Set([p.duplicate]));
    p.steps.forEach(st=>{if(!marks.has(st.from))marks.set(st.from,new Set());if(!marks.has(st.to))marks.set(st.to,new Set());marks.get(st.from).add(st.jodi);marks.get(st.to).add(st.jodi);});
    const linkRows=p.steps.map((st,k)=>'<div class="repeat-step"><b class="repeat-step-num">Step '+(k+2)+'</b><strong class="repeat-step-jodi">'+esc(st.jodi)+'</strong><span>Filtered row '+(st.from+1)+' → '+(st.to+1)+'<br>'+esc(filteredRows[st.from].row.date||'')+' → '+esc(filteredRows[st.to].row.date||'')+'</span><b>Gap '+st.gap+'</b></div>').join('');
    const first='<div class="repeat-step"><b class="repeat-step-num">Step 1</b><strong class="repeat-step-jodi">'+esc(p.duplicate)+'</strong><span>Repeated within filtered row '+(p.start+1)+' · '+esc(filteredRows[p.start].row.date||'')+'</span><b>Duplicate</b></div>';
@@ -2332,7 +2336,7 @@ function renderChart(){
    return '<section class="repeat-pattern-card"><div class="repeat-card-head"><strong>#'+(n+1)+' · DUPLICATE → PROGRESSIVE GAP 1, 2, 3, 4</strong><span>Final 5-step chain</span></div><div class="repeat-steps">'+first+linkRows+'</div><details class="repeat-history" open><summary>SHOW MATCHED NUMBER+n WEEKLY LINES</summary>'+table+'</details></section>';
   }).join('');
   $('count').textContent=results.length+' complete five-step patterns · Number+n '+targetSearch.target+'+'+targetSearch.offset;
-  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(m?.name||selected).toUpperCase()+' · DUPLICATE JODI + PROGRESSIVE GAP LOGIC</h3><p class="repeat-explain">Uses only the generated Number+n filtered weekly rows. Step 1: a Jodi repeats in the same row. Step 2: that Jodi appears 1 row below. Step 3: a Jodi from Step 2 appears 2 rows below. Step 4: a Jodi from Step 3 appears 3 rows below. Step 5: a Jodi from Step 4 appears 4 rows below. Matches may be in any weekday column. Historical chart analysis only; not a prediction.</p>'+(cards||'<div class="empty">No complete five-step patterns found in the selected Number+n results.</div>')+(results.length>200?'<p>Showing first 200 patterns.</p>':'')+'</div>';
+  $('tableArea').innerHTML='<div class="repeat-page"><h3>'+esc(m?.name||selected).toUpperCase()+' · DUPLICATE JODI + PROGRESSIVE GAP LOGIC</h3><p class="repeat-explain">Uses only the generated Number+n filtered weekly rows. Step 1: a Jodi repeats in the same row. Step 2: any Jodi from the Step 1 row appears 1 row below. Step 3: any Jodi from the Step 2 row appears 2 rows below. Step 4: any Jodi from the Step 3 row appears 3 rows below. Step 5: any Jodi from the Step 4 row appears 4 rows below. The Jodi may change or remain the same between steps, and matches may be in any weekday column. Historical chart analysis only; not a prediction.</p>'+(cards||'<div class="empty">No complete five-step patterns found in the selected Number+n results.</div>')+(results.length>200?'<p>Showing first 200 patterns.</p>':'')+'</div>';
   return;
  }
  if(view==='target-linked'||$('daySearch').value==='target-linked'||document.querySelector('.tab[data-view="target-linked"]')?.classList.contains('active')){
