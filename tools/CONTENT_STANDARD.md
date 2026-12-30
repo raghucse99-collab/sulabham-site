@@ -41,6 +41,23 @@ The learner is average-level: never assume advanced terminology; never oversimpl
 - Prefer logical, meaningful connections over artificial or confusing codes; Telugu-friendly codes where they work better.
 - End every memory section with a closed-book recall exercise (fill the list, put in order, match, "what does each letter stand for"), answers given separately.
 
+
+## 1A. Current-affairs coverage — all APPSC subjects and ongoing debates
+Daily editions must scan the full APPSC syllabus, not only AP schemes or routine governance. Across morning, evening, weekly and monthly coverage, actively consider: History and culture; Geography; Constitution and Polity; Governance and public administration; Economy; Agriculture and rural development; Environment, ecology and climate; Science, technology and innovation; Health; International Relations; Defence and internal security; Society, social justice and education; Ethics, integrity and accountability; and Andhra Pradesh developments across these subjects.
+
+- Morning and evening research must include dedicated searches for current editorials, Explained articles, important public discussions, committee findings and expert debates across these subjects. Select only issues with clear public importance, credible evidence and APPSC syllabus value; do not force a quota or add weak filler.
+- For every selected issue, identify the central question, background, present status, evidence, competing arguments (with attribution), affected groups/institutions, implications and unresolved next steps. Separate verified facts from an author's/editorial's view and from Sulabham's analysis. Never present an opinion as settled fact.
+- Keep a rolling subject-coverage check against the official syllabus. If a subject has been neglected in recent editions, prioritise a genuinely current, well-sourced issue from it when available. Weekly/monthly reviews should show which syllabus areas were covered and which remain untouched; do not claim complete syllabus coverage from news alone.
+- Officer's perspective must be accurate and practical: competent authority, verified legal basis, process, records/evidence, safeguards, citizen impact, grievance/appeal route, implementation challenge and accountability. Do not invent powers, forms, timelines or procedures.
+
+## 1B. Beginner-friendly explanation and visual teaching
+Every item must be understandable to a learner who is new to the topic while retaining APPSC-level depth. Explain technical terms at first use, use short sentences and one familiar example, and build from what → why → how → result → exam connection. English and Telugu must carry the same facts and reasoning.
+
+- A visual is a teaching aid, not decoration. Choose the right form: legal/process flow for Bills and cases; timeline for history and legal stages; map for place-based issues; cause-effect flow for economy/environment; comparison for similar institutions or policies; mechanism diagram for science/technology; chart only for verified comparable numbers.
+- Every visual must have readable bilingual labels, a clear title, direction/arrows or units/legend where relevant, and no unsupported values. Keep it phone-readable; split a crowded visual rather than shrinking text.
+- Explain each visual in both languages immediately with: **What this picture shows**, **How to read it** (including arrows, stages, colours, map markers or comparisons), and **Remember this** (the key concept or exam distinction). Never assume the picture explains itself.
+- For legal/current issues, show the exact stage and sequence (proposal → Bill → passage → assent → commencement/rules only where those steps actually occurred). For data visuals, state what the numbers measure and what they do NOT prove.
+
 ## 2. Exam orientation
 - Prioritise **Group 2**; use Group 1 depth as an extension where relevant.
 - Base analysis on the official syllabus, notifications, previous papers and official answer keys (repo: Group1_Syllabus_07_2026.pdf, Group2_Notification_37_2026.pdf, ASO_Notification_20_2026.pdf; Group 1 Prelims 17 Mar 2024 and ASO 29 Apr 2025 are model papers).
