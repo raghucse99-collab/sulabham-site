@@ -1,0 +1,26 @@
+name: Smart Learning quality check
+on:
+  pull_request:
+    paths:
+      - "learn-group2.html"
+      - "index.html"
+      - "tools/learning/**"
+      - ".github/workflows/smart-learning-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "learn-group2.html"
+      - "tools/learning/**"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate lesson structure and JavaScript
+        run: python tools/learning/test_smart_learning.py
