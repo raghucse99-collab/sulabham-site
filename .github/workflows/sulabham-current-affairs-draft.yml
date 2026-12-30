@@ -2,7 +2,8 @@ name: Sulabham current-affairs draft research
 
 on:
   schedule:
-    - cron: "15 2 * * *"   # 07:45 Asia/Kolkata
+    - cron: "15 2 * * *"   # 07:45 Asia/Kolkata primary morning run
+    - cron: "45 2 * * *"   # 08:15 Asia/Kolkata morning fallback
     - cron: "20 13 * * *"  # 18:50 Asia/Kolkata primary evening run
     - cron: "50 13 * * *"  # 19:20 Asia/Kolkata evening fallback
   workflow_dispatch:
@@ -59,18 +60,21 @@ jobs:
           echo "task=$TASK" >> "$GITHUB_OUTPUT"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
 
-      - name: Prevent duplicate evening review PR
+      - name: Prevent duplicate scheduled review PR
         id: dedupe
-        if: steps.vars.outputs.task == 'evening'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EDITION_DATE: ${{ steps.vars.outputs.date }}
         shell: bash
         run: |
-          TITLE="Review Daily Current Affairs: $EDITION_DATE"
+          if [[ "${{ steps.vars.outputs.task }}" == "morning" ]]; then
+            TITLE="Review Today edition: $EDITION_DATE"
+          else
+            TITLE="Review Daily Current Affairs: $EDITION_DATE"
+          fi
           COUNT="$(gh pr list --state open --base main --json title --jq "[.[] | select(.title == \"$TITLE\")] | length")"
           if [[ "$COUNT" -gt 0 ]]; then
-            echo "An evening review PR already exists for $EDITION_DATE; skipping duplicate fallback run."
+            echo "A review PR already exists for $EDITION_DATE; skipping duplicate scheduled or manual run."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
