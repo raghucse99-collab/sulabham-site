@@ -45,12 +45,12 @@
       ],
       "refs": [
         {
-          "t": "Infusion Notes AP Schemes",
-          "u": "https://www.infusionnotes.com/andhra-pradesh-government-schemes"
+          "t": "Andhra Pradesh Budget Speech 2026-27",
+          "u": "https://sz9hqtwyx4u8lkom.public.blob.vercel-storage.com/sources/state-ap-budget-speech-2026-27.pdf"
         },
         {
-          "t": "Plutus Academy SASCI",
-          "u": "https://plutusacademy.com/andhra-pradesh-to-unlock-%E2%82%B93525-crore-under-sasci-scheme-with-reforms-by-dec-2026"
+          "t": "PRS Andhra Pradesh Budget Analysis 2026-27",
+          "u": "https://prsindia.org/files/budget/budget_state/andhra-pradesh/2026/Budget_Analysis_2026-27-AP.pdf"
         }
       ]
     },
@@ -112,12 +112,12 @@
           "te": "ప్రకాష్ సింగ్ పోలీసు సంస్కరణల కేసులో (డిసెంబర్ 1, 2026), అర్హత గల లెవెల్-16 అధికారుల జాబితాను మాత్రమే రాష్ట్రాలు యూపీఎస్సీకి పంపాలని సుప్రీంకోర్టు తీర్పునిచ్చింది."
         },
         {
-          "en": "Level-15 officers are considered only if no eligible Level-16 officer is available or if recorded in writing by the committee.",
-          "te": "లెవెల్-16 అధికారులు అందుబాటులో లేనప్పుడు లేదా కమిటీ రాతపూర్వక కారణాలతో ధృవీకరిస్తేనే లెవెల్-15 అధికారులను పరిగణలోకి తీసుకుంటారు."
+          "en": "Level-15 officers may be considered only if no eligible Level-16 officer is available, or if the Empanelment Committee finds none suitable for reasons recorded in writing.",
+          "te": "అర్హతగల లెవెల్-16 అధికారి అందుబాటులో లేకపోతే లేదా ఎవరూ తగినవారు కాదని ఎంప్యానెల్‌మెంట్ కమిటీ లిఖితపూర్వక కారణాలతో నిర్ణయిస్తే మాత్రమే లెవెల్-15 అధికారులను పరిగణించవచ్చు."
         },
         {
-          "en": "States are strictly prohibited from forwarding a combined list of Level-15 and Level-16 officers or altering the proposal once submitted.",
-          "te": "లెవెల్-15 మరియు లెవెల్-16 అధికారుల సంయుక్త జాబితాను పంపడం లేదా సమర్పించిన తర్వాత ప్రతిపాదనను మార్చడంపై రాష్ట్రాలపై పూర్తి నిషేధం ఉంది."
+          "en": "States must not forward a combined Level-16 and Level-15 list. After forwarding a proposal, the State cannot alter or enlarge it without the Supreme Court's leave.",
+          "te": "లెవెల్-16, లెవెల్-15 అధికారుల ఉమ్మడి జాబితాను రాష్ట్రాలు పంపకూడదు. ప్రతిపాదనను పంపిన తర్వాత సుప్రీంకోర్టు అనుమతి లేకుండా దానిని మార్చడం లేదా విస్తరించడం వీలుకాదు."
         },
         {
           "en": "The ruling aims to standardise police leadership selection and prevent executive interference in appointing the Head of Police Force (HoPF).",
@@ -139,8 +139,8 @@
       ],
       "refs": [
         {
-          "t": "Veritect Legal News Roundup",
-          "u": "https://veritect.ai/legal-news/2026-w49-legal-roundup"
+          "t": "Supreme Court of India judgment, 1 December 2026",
+          "u": "https://www.sci.gov.in/sci-get-pdf/?diary_no=799721996&from=latest_judgements_order&order_date=2026-12-01&type=j"
         }
       ]
     },
@@ -184,8 +184,8 @@
       ],
       "refs": [
         {
-          "t": "Supreme Court Cases Facebook Post",
-          "u": "https://www.facebook.com/Supremecourtcases/posts/in-its-december-2026-monetary-policy-review-the-reserve-bank-of-india-rbi-increa/1579469430875957"
+          "t": "Reserve Bank of India — Monetary Policy Statement, 4 December 2026",
+          "u": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
         }
       ]
     },
@@ -216,8 +216,8 @@
       },
       "refs": [
         {
-          "t": "Times of India School Assembly Headlines",
-          "u": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms"
+          "t": "FIDE — World Rapid Championship 2026 official report",
+          "u": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
         }
       ]
     },
@@ -261,8 +261,8 @@
       ],
       "refs": [
         {
-          "t": "TenNews Technology Dialogue 2026",
-          "u": "https://tennews.in/india-advances-global-tech-diplomacy-cooperation-through-technology-2026"
+          "t": "Press Information Bureau — Technology Dialogue 2026",
+          "u": "https://www.pib.gov.in/"
         }
       ]
     },
@@ -275,16 +275,16 @@
       },
       "pts": [
         {
-          "en": "India's environmental technologies market is valued at approximately $23 billion, growing at a robust compound annual growth rate.",
-          "te": "భారతదేశ పర్యావరణ సాంకేతిక మార్కెట్ సుమారు $23 బిలియన్లుగా ఉంది మరియు స్థిరమైన వృద్ధి రేటును కనబరుస్తోంది."
+          "en": "India's environmental governance combines national standards and laws with implementation by specialised central and state institutions.",
+          "te": "భారతదేశ పర్యావరణ పరిపాలనలో జాతీయ ప్రమాణాలు, చట్టాలతో పాటు కేంద్ర మరియు రాష్ట్ర స్థాయి ప్రత్యేక సంస్థల అమలు వ్యవస్థ కూడా ఉంటుంది."
         },
         {
           "en": "Key environmental legislation includes the Environment Protection Act 1986, Forest Conservation Act 1980, and Wildlife Protection Act 1972.",
           "te": "పర్యావరణ పరిరక్షణ చట్టం 1986, అటవీ సంరక్షణ చట్టం 1980 మరియు వన్యప్రాణుల సంరక్షణ చట్టం 1972 వంటి ప్రధాన చట్టాలు అమలులో ఉన్నాయి."
         },
         {
-          "en": "Water and wastewater treatment represents the largest environmental technology sector for imports and industrial applications in India.",
-          "te": "భారతదేశంలో నీరు మరియు మురుగునీటి శుద్ధి రంగం దిగుమతులు మరియు పారిశ్రామిక అనువర్తనాల పరంగా అతిపెద్ద పర్యావరణ సాంకేతిక రంగా ఉంది."
+          "en": "The Central Pollution Control Board coordinates with State Pollution Control Boards and Pollution Control Committees in carrying out its statutory functions.",
+          "te": "కేంద్ర కాలుష్య నియంత్రణ మండలి తన చట్టబద్ధ విధుల నిర్వహణలో రాష్ట్ర కాలుష్య నియంత్రణ మండళ్లు మరియు కాలుష్య నియంత్రణ కమిటీలతో సమన్వయం చేస్తుంది."
         },
         {
           "en": "The Central Pollution Control Board (CPCB) coordinates with State Pollution Control Boards to enforce emission standards across 17 highly polluting industrial categories.",
@@ -297,8 +297,8 @@
       },
       "refs": [
         {
-          "t": "US ITA India Environmental Technology Guide",
-          "u": "https://www.trade.gov/country-commercial-guides/india-environmental-technology"
+          "t": "Central Pollution Control Board — official website",
+          "u": "https://cpcb.nic.in/"
         }
       ]
     },
@@ -311,16 +311,16 @@
       },
       "pts": [
         {
-          "en": "The Rajya Sabha passed the Railways (Amendment) Bill 2026 to introduce legal provisions for high-speed train networks and modern passenger safety.",
-          "te": "అధిక వేగవంతమైన రైలు నెట్‌వర్క్‌లు మరియు ఆధునిక ప్రయాణీకుల భద్రత కోసం చట్టపరమైన నిబంధనలను ప్రవేశపెట్టడానికి రాజ్యసభ రైల్వేస్ (సవరణ) బిల్లు 2026ను ఆమోదించింది."
+          "en": "The Rajya Sabha and Lok Sabha passed the Railways (Amendment) Bill 2026, which seeks a legal framework for high-speed rail and emerging transport technologies.",
+          "te": "హై-స్పీడ్ రైలు మరియు అభివృద్ధి చెందుతున్న రవాణా సాంకేతికతలకు చట్టపరమైన వ్యవస్థను కల్పించేందుకు ఉద్దేశించిన రైల్వేస్ (సవరణ) బిల్లు 2026ను రాజ్యసభ, లోక్‌సభ ఆమోదించాయి."
         },
         {
           "en": "The legislation incorporates stringent penal provisions for offences relating to railway property damage and security breaches.",
           "te": "రైల్వే ఆస్తి నష్టం మరియు భద్రతా ఉల్లంఘనలకు సంబంధించిన నేరాలకు ఈ చట్టం కఠినమైన శిక్షాస్మృతి నిబంధనలను చేర్చింది."
         },
         {
-          "en": "Recent winter operations demonstrated operational resilience with special rail services evacuating thousands of stranded passengers during heavy snowfall in Kashmir.",
-          "te": "కాశ్మీర్‌లో భారీ హిమపాతంలో చిక్కుకున్న వేలాది మంది ప్రయాణికులను ప్రత్యేక రైళ్లు సురక్షితంగా రక్షించడంలో రైల్వే శాఖ సామర్థ్యాన్ని ప్రదర్శించింది."
+          "en": "The Bill also proposes measures to strengthen passenger safety and address offences involving railway property. Its commencement and final enacted text should be checked against the Gazette.",
+          "te": "ప్రయాణికుల భద్రతను బలోపేతం చేయడం, రైల్వే ఆస్తికి సంబంధించిన నేరాలను ఎదుర్కోవడం వంటి చర్యలను కూడా ఈ బిల్లు ప్రతిపాదిస్తుంది. అమలు ప్రారంభ తేదీ, తుది చట్ట పాఠ్యాన్ని గెజిట్‌తో నిర్ధారించాలి."
         }
       ],
       "exam": {
@@ -329,8 +329,12 @@
       },
       "refs": [
         {
-          "t": "SelfStudys School Assembly News Headlines",
-          "u": "https://www.selfstudys.com/update/school-assembly-news-headlines-today-30-december-2026-pranav-vs-historic-chess-victory-railway-reforms-chinas-99-space-launches-and-sports-updates"
+          "t": "Press Information Bureau — Railways (Amendment) Bill, 2026",
+          "u": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161223&lang=2&reg=48"
+        },
+        {
+          "t": "Press Trust of India report on passage by both Houses",
+          "u": "https://theprint.in/india/parliament-passes-railways-amendment-bill-no-question-of-privatisation-asserts-vaishnaw/3139749/"
         }
       ]
     }
@@ -427,8 +431,8 @@
     {
       "topic": "polity_dgp_empanelment_sc",
       "q": {
-        "en": "Consider the following statements regarding the Supreme Court's December 2026 ruling on State DGP empanelment:\nI. States must forward a combined list of Level-15 and Level-16 officers to the UPSC.\nII. Level-15 officers are considered only if no eligible Level-16 officer is available or if justified in writing.\nIII. Once a proposal is forwarded to the UPSC, the state cannot alter or enlarge it without court leave.\nWhich of the statements given above are correct?",
-        "te": "రాష్ట్ర డిజిపి ఎంపికపై డిసెంబర్ 2026 సుప్రీంకోర్టు తీర్పునకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. రాష్ట్రాలు లెవెల్-15 మరియు లెవెల్-16 అధికారుల సంయుక్త జాబితాను యూపీఎస్సీకి పంపాలి.\nII. లెవెల్-16 అధికారులు లేనప్పుడు లేదా రాతపూర్వక కారణాలు ఉన్నప్పుడే లెవెల్-15 అధికారులను పరిగణలోకి తీసుకుంటారు.\nIII. ఒకసారి ప్రతిపాదన పంపిన తర్వాత కోర్టు అనుమతి లేకుండా రాష్ట్రం దానిని మార్చలేవు.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+        "en": "Consider the following statements regarding the Supreme Court's December 2026 ruling on State DGP empanelment:\nI. States must forward a combined list of Level-15 and Level-16 officers to the UPSC.\nII. Level-15 officers are considered only if no eligible Level-16 officer is available or if the Empanelment Committee records reasons that no Level-16 officer is suitable.\nIII. Once a proposal is forwarded to the UPSC, the state cannot alter or enlarge it without court leave.\nWhich of the statements given above are correct?",
+        "te": "రాష్ట్ర DGP ఎంపికకు సంబంధించి సుప్రీంకోర్టు మార్గదర్శకాల ప్రకారం, లెవెల్-15 అధికారులను ఎప్పుడు పరిగణించవచ్చు?"
       },
       "st": [
         {
@@ -464,8 +468,8 @@
       ],
       "a": 1,
       "why": {
-        "en": "Statements II and III are correct. Statement I is incorrect because the Supreme Court explicitly prohibited states from forwarding a combined list of Level-15 and Level-16 tiers. Trap: Assuming states have discretionary authority to mix seniority tiers.",
-        "te": "ప్రకటనలు II మరియు III సరైనవి. ప్రకటన I తప్పు, ఎందుకంటే లెవెల్-15 మరియు లెవెల్-16 అధికారుల సంయుక్త జాబితాను పంపడాన్ని సుప్రీంకోర్టు స్పష్టంగా నిషేధించింది. పరీక్షా ఉచ్చు: సీనియర్ అధికారుల జాబితాను కలపడానికి రాష్ట్రాలకు అభీష్టానుసార అధికారాలు ఉన్నాయని భావించడం."
+        "en": "Statement II is correct only with the precise qualification: Level-15 officers may be considered if no eligible Level-16 officer is available, or if the Empanelment Committee finds none suitable for reasons recorded in writing. Statement III is correct: the State cannot alter or enlarge a forwarded proposal without the Supreme Court's leave. A combined list is prohibited.",
+        "te": "ప్రకటన IIకి ముఖ్యమైన షరతు ఉంది: అర్హతగల లెవెల్-16 అధికారి అందుబాటులో లేకపోతే లేదా ఎవరూ తగినవారు కాదని ఎంప్యానెల్‌మెంట్ కమిటీ లిఖితపూర్వక కారణాలతో నిర్ణయిస్తే మాత్రమే లెవెల్-15 అధికారులను పరిగణించవచ్చు. ప్రకటన III కూడా సరైనది: పంపిన ప్రతిపాదనను సుప్రీంకోర్టు అనుమతి లేకుండా రాష్ట్రం మార్చడం లేదా విస్తరించడం వీలుకాదు. ఉమ్మడి జాబితా నిషేధించబడింది."
       }
     },
     {
@@ -603,8 +607,8 @@
     {
       "topic": "env_environmental_tech_market_india",
       "q": {
-        "en": "Consider the following statements regarding India's environmental technology sector:\nI. Water and wastewater treatment represents the largest environmental technology sector for imports in India.\nII. The Central Pollution Control Board (CPCB) operates independently of state pollution control boards.\nIII. India's complex environmental regulations include major acts like the Environment Protection Act 1986.\nWhich of the statements given above are correct?",
-        "te": "భారతదేశ పర్యావరణ సాంకేతిక రంగానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. భారతదేశంలో దిగుమతుల పరంగా నీరు మరియు మురుగునీటి శుద్ధి అతిపెద్ద పర్యావరణ సాంకేతిక రంగా ఉంది.\nII. కేంద్ర కాలుష్య నియంత్రణ మండలి (CPCB) రాష్ట్ర కాలుష్య నియంత్రణ బోర్డుల నుండి స్వతంత్రంగా పనిచేస్తుంది.\nIII. భారతదేశంలోని పర్యావరణ నిబంధనలలో పర్యావరణ పరిరక్షణ చట్టం 1986 వంటి ప్రధాన చట్టాలు ఉన్నాయి.\nపైన పేర్కొన్న ప్రకటనలలో ఏది సరైనది?"
+        "en": "Consider the following statements about India's pollution-control framework:\nI. CPCB coordinates with State Pollution Control Boards and Pollution Control Committees in carrying out its statutory functions.\nII. CPCB operates entirely independently of state pollution-control institutions.\nIII. The Environment (Protection) Act, 1986 is a key part of India's environmental legal framework.\nWhich of the statements given above are correct?",
+        "te": "భారతదేశ కాలుష్య నియంత్రణ వ్యవస్థకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. CPCB తన చట్టబద్ధ విధుల నిర్వహణలో రాష్ట్ర కాలుష్య నియంత్రణ మండళ్లు, కాలుష్య నియంత్రణ కమిటీలతో సమన్వయం చేస్తుంది.\nII. CPCB రాష్ట్ర కాలుష్య నియంత్రణ సంస్థలతో సంబంధం లేకుండా పూర్తిగా స్వతంత్రంగా పనిచేస్తుంది.\nIII. పర్యావరణ (పరిరక్షణ) చట్టం, 1986 భారత పర్యావరణ చట్టపరమైన వ్యవస్థలో ముఖ్యమైన భాగం.\nపైన పేర్కొన్న ప్రకటనలలో ఏవి సరైనవి?"
       },
       "st": [
         {
@@ -640,8 +644,8 @@
       ],
       "a": 1,
       "why": {
-        "en": "Statements I and III are correct. Statement II is incorrect because CPCB coordinates closely with State Pollution Control Boards (SPCBs), which handle local enforcement and compliance. Trap: Assuming federal environmental agencies bypass state bodies entirely.",
-        "te": "ప్రకటనలు I మరియు III సరైనవి. ప్రకటన II తప్పు, ఎందుకంటే CPCB స్థానిక అమలు మరియు అనుసరణ కోసం రాష్ట్ర కాలుష్య నియంత్రణ బోర్డులతో (SPCBs) కలిసి సమన్వయంతో పనిచేస్తుంది. పరీక్షా ఉచ్చు: కేంద్ర సంస్థలు రాష్ట్ర సంస్థలను పూర్తిగా దాటవేస్తాయని భావించడం."
+        "en": "Statements I and III are correct. CPCB's statutory role includes coordination with State Pollution Control Boards and Pollution Control Committees; it does not operate in isolation from them. The Environment (Protection) Act, 1986 is a major umbrella law.",
+        "te": "ప్రకటనలు I మరియు III సరైనవి. CPCB చట్టబద్ధ పాత్రలో రాష్ట్ర కాలుష్య నియంత్రణ మండళ్లు, కాలుష్య నియంత్రణ కమిటీలతో సమన్వయం చేయడం కూడా ఉంటుంది; వాటి నుంచి పూర్తిగా వేరుగా పనిచేయదు. పర్యావరణ (పరిరక్షణ) చట్టం, 1986 ఒక ముఖ్యమైన సమగ్ర చట్టం."
       }
     },
     {
@@ -652,8 +656,8 @@
       },
       "st": [
         {
-          "en": "Railways (Amendment) Bill 2026 passed by Rajya Sabha.",
-          "te": "రాజ్యసభ ద్వారా ఆమోదించబడిన రైల్వేస్ (సవరణ) బిల్లు 2026."
+          "en": "Parliament passed the Railways (Amendment) Bill 2026 after approval by both Houses.",
+          "te": "రెండు సభల ఆమోదం తర్వాత పార్లమెంటు రైల్వేస్ (సవరణ) బిల్లు 2026ను ఆమోదించింది."
         }
       ],
       "o": [
@@ -676,8 +680,8 @@
       ],
       "a": 1,
       "why": {
-        "en": "The correct answer is the Railways (Amendment) Bill 2026, which introduces legal provisions for high-speed trains and stringent penalties for railway property offences. Trap: Confusing railway reforms with motor vehicle or delimitation bills.",
-        "te": "సరైన సమాధానం రైల్వేస్ (సవరణ) బిల్లు 2026, ఇది హై-స్పీడ్ రైళ్లకు చట్టపరమైన నిబంధనలను మరియు రైల్వే ఆస్తి నేరాలకు కఠినమైన శిక్షలను తెస్తుంది. పరీక్షా ఉచ్చు: రైల్వే సంస్కరణలను మోటార్ వెహికల్ లేదా డీలిమిటేషన్ బిల్లులతో గందరగోళానికి గురిచేయడం."
+        "en": "The Bill was passed by the Rajya Sabha and then the Lok Sabha. Passage by Parliament does not by itself establish that the measure has received presidential assent or commenced as an Act; check the official Gazette for its legal status.",
+        "te": "ఈ బిల్లును రాజ్యసభ ఆమోదించిన తర్వాత లోక్‌సభ కూడా ఆమోదించింది. పార్లమెంటు ఆమోదం పొందిందనే కారణంతోనే రాష్ట్రపతి ఆమోదం లేదా చట్టం అమల్లోకి వచ్చినట్లు భావించరాదు; దాని చట్టపరమైన స్థితిని అధికారిక గెజిట్‌లో నిర్ధారించాలి."
       }
     },
     {
