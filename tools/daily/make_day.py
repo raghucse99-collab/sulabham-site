@@ -151,8 +151,10 @@ def validate_quiz(D):
         assert len(q['o']) == 4 and all(o.get('en') and o.get('te') for o in q['o']), f'{w}: 4 options en+te'
         st_en = {x['en'].strip().casefold() for x in q['st']}
         opt_en = {o['en'].strip().casefold() for o in q['o']}
+        opt_te = {o['te'].strip().casefold() for o in q['o']}
+        assert len(opt_en) == 4 and len(opt_te) == 4, f'{w}: answer options must be unique in both languages'
         assert not st_en.intersection(opt_en), f'{w}: st contains duplicated answer options; put statements in st and combinations in o'
-        assert 0 <= q['a'] < 4, f'{w}: a must be 0-3'
+        assert isinstance(q.get('a'), int) and not isinstance(q.get('a'), bool) and 0 <= q['a'] < 4, f'{w}: a must be integer 0-3'
         assert q.get('topic') in ids, f'{w}: topic must be one of the item ids'
 
 def quiz_page(D, m):
