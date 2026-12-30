@@ -113,6 +113,7 @@ async def main(browser):
             await page.screenshot(path=str(out), full_page=True)
             assert out.stat().st_size > 10_000, f"{lang}/{kind}: screenshot unexpectedly small"
             await page.close()
+    await test_real_edition(browser)
 
 if __name__ == "__main__":
     from playwright.async_api import async_playwright
