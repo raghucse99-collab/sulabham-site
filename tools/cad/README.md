@@ -15,7 +15,8 @@ Telegram posting is automatic (GitHub Action) when a NEW file is pushed — neve
   (2) national polity & governance — constitutional bodies, SC judgments, new Acts/rules; (3) economy — RBI, budget, schemes, indices & reports;
   (4) international relations involving India; (5) science & tech, defence, environment, health; (6) awards, persons, important days, major sports.
   No filler: no celebrity/film news, minor sports, crime, party quarrels, stock-market moves. Neutral on politics.
-- Simple language: short sentences, explain any term. Telugu: natural, simple Telugu like Eenadu/Sakshi exam pages; keep official names/acronyms in English.
+- Simple language: explain every technical term at first use; build what → why → how → result → APPSC link, using one familiar example. Telugu: natural, simple Telugu like Eenadu/Sakshi exam pages; keep official names/acronyms in English. English and Telugu must have equal facts and reasoning.
+- For every visual, add a bilingual explanation immediately below/in the item: “What this picture shows”, “How to read it” (arrows, stages, colours, markers, units or comparisons), and “Remember this”. Visuals must teach, be phone-readable, and use only verified data. Choose flow/timeline/map/comparison/chart/mechanism according to the topic; never use decoration as explanation.
 - Quizzes/tests follow the APPSC Group 1 Prelims pattern: mostly statement-based ("Consider the following statements… I/II/III" with
   combination options), match List-I/List-II, chronological order, "which is INCORRECT", application questions. Max 20% simple one-liners.
   Spread correct answers across (a)–(d). Every option plausible. Each `why` explains the answer and names the trap.
