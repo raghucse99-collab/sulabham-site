@@ -168,14 +168,19 @@ o:[four {en,te}], a: integer 0-3, why:{en,te}. Original APPSC-pattern questions;
 If fewer than 6 distinct items are supported, return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
     else:
         queries = [
-            f"Andhra Pradesh important news government schemes policy {day.isoformat()}",
+            f"Andhra Pradesh government important news schemes policy budget governance {day.isoformat()}",
+            f"India Parliament bills acts ordinances winter session current status {day.isoformat()}",
+            f"India Supreme Court High Court important judgments pending cases constitutional issues current status {day.isoformat()}",
+            f"India economy RBI banking inflation employment budget taxation government reports policy {day.isoformat()}",
             f"India important days anniversaries born died on {day.strftime('%B %d')} official theme {day.year}",
-            f"India explained current affairs polity economy environment science {day.isoformat()}",
-            f"APPSC relevant India international relations reports judgments {day.isoformat()}"
+            f"India national current affairs governance federalism constitutional bodies administration public policy {day.isoformat()}"
         ]
         prompt = """Create a draft Sulabham morning Today JSON for DATE.
 Follow tools/daily/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te},
-words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article), quiz (exactly 10). WORDS RULE: choose five useful, reusable English vocabulary words/phrases that people can use in everyday speaking, writing and editorials. Never use scheme names, programme names, people, places, acronyms or topic labels as vocabulary. Prefer verbs, adjectives and general nouns from the day's explanations (e.g. accelerate, allocate, coordinate, significant, momentum) rather than technical jargon. Each word must appear in an item's English text; give a simple English meaning, natural Telugu meaning, and a fresh example sentence grounded in that day's topic.
+words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article), quiz (exactly 10).
+Editorial balance is mandatory: the 3 article items must include at least 2 high-value NATIONAL India topics and at least 1 Andhra Pradesh topic when a genuinely important, source-supported AP development exists. If no AP item meets the exam-value and evidence threshold, use a third national topic rather than filler. Never let AP-only news dominate the morning edition.
+National topic search is mandatory every morning: Parliament Bills and their exact legislative status; Supreme Court/High Court judgments and important pending litigation (clearly distinguish a pending case, interim order, final judgment and appeal); constitutional provisions, federalism, governance and public administration; economy including RBI, banking, inflation, taxation/GST, employment, budget, reports and indices. Choose only current, significant and source-verified developments.
+For every Bill/case/policy item explain: what is happening now and its status/date; background and chronology; relevant constitutional Article/Act/Section (only if verified); institutions/authorities and their powers; procedure, safeguards and practical administrative/citizen impact; arguments or stakeholder positions with attribution; APPSC static syllabus link and an officer-level application. Do not present a pending proposal as law or a pending case as a settled judgment. WORDS RULE: choose five useful, reusable English vocabulary words/phrases that people can use in everyday speaking, writing and editorials. Never use scheme names, programme names, people, places, acronyms or topic labels as vocabulary. Prefer verbs, adjectives and general nouns from the day's explanations (e.g. accelerate, allocate, coordinate, significant, momentum) rather than technical jargon. Each word must appear in an item's English text; give a simple English meaning, natural Telugu meaning, and a fresh example sentence grounded in that day's topic.
 Each item: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
 mcq:{q:{en,te},st:[{en,te}],o:[four {en,te}],a:0-3,why:{en,te}},
 tag:{en,te}, title:{en,te}, line:{en,te},
