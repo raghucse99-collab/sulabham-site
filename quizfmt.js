@@ -32,7 +32,7 @@
     /* Remove the repeated statement block from the prompt. The first statement is
        the anchor; use the final question instruction as the end marker. This also
        handles minor wording differences between q.q and q.st (including Telugu). */
-    if(sts.length){var sm=/(?:^|\n)\s*I[.)]\s/.exec(qt),first=sm?sm.index:-1,tail=-1;
+    if(sts.length){var sm=/(?:^|[\\s:])(I[.)]\\s)/.exec(qt),first=sm?sm.index+sm[0].length-sm[1].length:-1,tail=-1;
       if(first>=0){var marks=["Which of the statements","Which statements","పై ప్రకటనల్లో","పైన ఇవ్వబడిన ప్రకటనలలో","పై వాక్యాల్లో"];
         marks.forEach(function(mark){var at=qt.indexOf(mark,first);if(at>=0&&(tail<0||at<tail))tail=at});
         if(tail>=0)qt=qt.slice(0,first).trim()+" "+qt.slice(tail).trim()}}
