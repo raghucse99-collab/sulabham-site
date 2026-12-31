@@ -1432,23 +1432,23 @@
       }
     },
     {
-      "topic": "item_5",
+      "topic": "item_6",
       "q": {
-        "en": "Which of the following is the most accurate interpretation of the special-category capital subsidy under AP MSME Policy 4.0?",
-        "te": "AP MSME పాలసీ 4.0లోని ప్రత్యేక కేటగిరీ మూలధన సబ్సిడీకి సరైన వివరణ ఏది?"
+        "en": "Consider the following statements about the East India Company charter of 1600:\nI. Elizabeth I granted the royal charter on 31 December 1600.\nII. The charter gave the company an exclusive trading privilege for 15 years.\nIII. The charter immediately established British territorial rule over India.\nWhich of the statements given above are correct?",
+        "te": "1600లో ఈస్ట్ ఇండియా కంపెనీకి ఇచ్చిన చార్టర్‌కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఎలిజబెత్‌–I 1600 డిసెంబర్‌ 31న రాజ చార్టర్‌ మంజూరు చేసింది.\nII. ఈ చార్టర్‌ కంపెనీకి 15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఇచ్చింది.\nIII. ఈ చార్టర్‌ వెంటనే భారతదేశంపై బ్రిటిష్‌ భూభాగ పాలనను స్థాపించింది.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
       },
       "st": [
         {
-          "en": "I. The subsidy rate and cap depend on the eligible activity, enterprise category and slab.",
-          "te": "I. సబ్సిడీ శాతం, గరిష్ట పరిమితి అర్హ కార్యకలాపం, సంస్థ కేటగిరీ, స్లాబ్‌పై ఆధారపడతాయి."
+          "en": "I. Elizabeth I granted the royal charter on 31 December 1600.",
+          "te": "I. ఎలిజబెత్‌–I 1600 డిసెంబర్‌ 31న రాజ చార్టర్‌ మంజూరు చేసింది."
         },
         {
-          "en": "II. The policy tables show different ceilings for micro and small units.",
-          "te": "II. పాలసీ పట్టికల్లో సూక్ష్మ, చిన్న యూనిట్లకు వేర్వేరు గరిష్ట పరిమితులు ఉన్నాయి."
+          "en": "II. The charter gave the company an exclusive trading privilege for 15 years.",
+          "te": "II. ఈ చార్టర్‌ కంపెనీకి 15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఇచ్చింది."
         },
         {
-          "en": "III. A single ₹45-lakh cap applies to every special-category enterprise irrespective of size.",
-          "te": "III. పరిమాణంతో సంబంధం లేకుండా ప్రతి ప్రత్యేక కేటగిరీ సంస్థకు ₹45 లక్షల ఒకే పరిమితి వర్తిస్తుంది."
+          "en": "III. The charter immediately established British territorial rule over India.",
+          "te": "III. ఈ చార్టర్‌ వెంటనే భారతదేశంపై బ్రిటిష్‌ భూభాగ పాలనను స్థాపించింది."
         }
       ],
       "o": [
@@ -1471,8 +1471,8 @@
       ],
       "a": 0,
       "why": {
-        "en": "I and II are correct. The policy is slab-based and its subsidy ceilings vary. III is incorrect because there is no universal ₹45-lakh cap for all enterprise sizes.",
-        "te": "I, II సరైనవి. పాలసీలో స్లాబ్‌ ఆధారంగా సబ్సిడీ పరిమితులు మారుతాయి. III తప్పు; అన్ని సంస్థల పరిమాణాలకు ₹45 లక్షల ఒకే పరిమితి లేదు."
+        "en": "Statements I and II are correct. The charter dated 31 December 1600 incorporated the London merchants trading to the East Indies and granted an exclusive trading privilege for 15 years. Statement III is incorrect: a trading charter was not the same as territorial sovereignty over India.",
+        "te": "I, II ప్రకటనలు సరైనవి. 1600 డిసెంబర్‌ 31 చార్టర్‌ తూర్పు ఇండీస్‌తో వాణిజ్యం చేసే లండన్‌ వ్యాపారుల సంస్థను ఏర్పాటు చేసి, 15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఇచ్చింది. III తప్పు: వాణిజ్య చార్టర్‌ అనేది భారతదేశంపై భూభాగ సార్వభౌమాధికారానికి సమానం కాదు."
       }
     }
   ]
