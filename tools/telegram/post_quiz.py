@@ -21,29 +21,46 @@ LAB = {'te': {'h': '📝 *సులభం · నేటి క్విజ్*', 
               'end': '✅ Full quiz with explanations & your score:', 'see': '(see statements above)'}}
 
 def call(method, data=None, files=None):
+    """Send one Telegram API request without replaying an ambiguous delivery.
+
+    sendMessage, sendPhoto and sendPoll are non-idempotent: if the connection
+    drops after Telegram accepted a request, replaying it can create duplicates.
+    Retry only explicit HTTP 429 responses, which Telegram confirms were rate
+    limited. For transport errors, fail with an uncertainty message instead.
+    """
     url = f'https://api.telegram.org/bot{TOKEN}/{method}'
-    for _ in range(5):
+    for attempt in range(5):
         try:
             if files:
                 bd = uuid.uuid4().hex; body = b''
                 for k, v in (data or {}).items():
-                    body += f'--{bd}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+                    body += f'--{bd}\\r\\nContent-Disposition: form-data; name="{k}"\\r\\n\\r\\n{v}\\r\\n'.encode()
                 for k, path in files.items():
-                    body += f'--{bd}\r\nContent-Disposition: form-data; name="{k}"; filename="{os.path.basename(path)}"\r\nContent-Type: image/png\r\n\r\n'.encode() + open(path, 'rb').read() + b'\r\n'
-                body += f'--{bd}--\r\n'.encode()
+                    body += f'--{bd}\\r\\nContent-Disposition: form-data; name="{k}"; filename="{os.path.basename(path)}"\\r\\nContent-Type: image/png\\r\\n\\r\\n'.encode() + open(path, 'rb').read() + b'\\r\\n'
+                body += f'--{bd}--\\r\\n'.encode()
                 req = urllib.request.Request(url, body, {'Content-Type': f'multipart/form-data; boundary={bd}'})
             else:
                 req = urllib.request.Request(url, urllib.parse.urlencode({k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (list, dict)) else v) for k, v in (data or {}).items()}).encode())
             r = json.load(urllib.request.urlopen(req, timeout=60))
             if r.get('ok'): return r
-        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
-            if _ == 4: raise SystemExit(f'{method} network failure after retries: {e}')
-            time.sleep(2 ** (_ + 1))
-        except urllib.error.HTTPError as e:
-            r = json.load(e)
-            if e.code == 429: time.sleep(r.get('parameters', {}).get('retry_after', 5) + 1); continue
             raise SystemExit(f'{method} failed: {r}')
-    raise SystemExit(f'{method} failed after retries')
+        except urllib.error.HTTPError as e:
+            try:
+                response = json.load(e)
+            except Exception:
+                response = {'description': str(e)}
+            if e.code == 429 and attempt < 4:
+                wait = response.get('parameters', {}).get('retry_after', 5) + 1
+                print(f'{method} rate limited; retrying after {wait}s')
+                time.sleep(wait)
+                continue
+            raise SystemExit(f'{method} failed: {response}')
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+            raise SystemExit(
+                f'{method} delivery status is uncertain after a network error: {e}. '
+                'Request was not retried to avoid duplicate Telegram messages or polls.'
+            )
+    raise SystemExit(f'{method} failed after rate-limit retries')
 
 def api(method, **p): return call(method, p)
 def msg(text, md=False):
