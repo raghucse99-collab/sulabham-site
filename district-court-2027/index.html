@@ -34,6 +34,22 @@
 <div class="card"><span class="tag">Notification 9/2026</span><h3>Process Server</h3><p>Review qualification, language and physical/field-duty conditions if specified.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798638119_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 <div class="card"><span class="tag">Notification 10/2026</span><h3>Office Subordinate</h3><p>Check qualification, district-language requirements, age rules and the separate existing-staff window.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 </div></section>
+<section id="typist-verified"><h2 class="heading">Verified details · Typist</h2><p class="sub">Notification No.3/2026-RC · 136 posts · checked against the official High Court PDF.</p><div class="grid">
+<div class="card"><span class="tag">Pay scale</span><h3>₹25,220–₹80,910</h3><p>Contributory Pension Scheme.</p></div>
+<div class="card"><span class="tag">Qualification</span><h3>Degree + English Typewriting Higher Grade</h3><p>Bachelor’s Degree, A.P. Government Technical Examination in English Typewriting-Higher Grade (or equivalent), and computer operation knowledge/qualification.</p></div>
+<div class="card"><span class="tag">Age</span><h3>18–44 years</h3><p>As on 01-07-2026; relaxations as per notification.</p></div>
+<div class="card"><span class="tag">CBT</span><h3>80 questions · 90 minutes</h3><p>40 General Knowledge + 40 General English. 80 marks. GK paper in English and Telugu.</p></div>
+<div class="card"><span class="tag">Typing skill test</span><h3>50 marks</h3><p>Only candidates qualifying in CBT are called. CBT marks are for shortlisting only; final merit is based on skill-test marks. Typing-test mode/details to be uploaded later.</p></div>
+<div class="card"><span class="tag">District vacancies</span><h3>Kurnool: 21 · Ananthapuramu: 20</h3><p>State total: 136 posts.</p></div>
+</div><p class="small">CBT syllabus: GK—Indian art, culture, dance & music; history & national movement; geography; agriculture & environment; economy; polity & Constitution; day-to-day science; scientific research; awards; personalities & institutions; sports; India & AP current affairs. English—reading comprehension, error spotting, cloze, para/sentence jumbles, fill in the blanks/sentence completion, synonyms/antonyms, idioms & phrases, one-word substitution. Category qualifying marks: OC/EWS 40%, BC 35%, SC/ST/PwBD 30%.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798637606_0.pdf" target="_blank" rel="noopener">Read Notification 3/2026 – official PDF ↗</a></section>
+<section id="process-server-verified"><h2 class="heading">Verified details · Process Server</h2><p class="sub">Notification No.9/2026-RC · 213 posts · checked against the official High Court PDF.</p><div class="grid">
+<div class="card"><span class="tag">Pay scale</span><h3>₹23,780–₹76,730</h3><p>Contributory Pension Scheme.</p></div>
+<div class="card"><span class="tag">Qualification</span><h3>SSC / 10th Class</h3><p>Pass in SSC or equivalent, with adequate knowledge of the language(s) required for the district of appointment.</p></div>
+<div class="card"><span class="tag">Age</span><h3>18–44 years</h3><p>As on 01-07-2026; relaxations as per notification.</p></div>
+<div class="card"><span class="tag">CBT</span><h3>80 questions · 90 minutes</h3><p>40 General Knowledge + 10 General English + 30 Mental Ability. 80 marks; SSC standard.</p></div>
+<div class="card"><span class="tag">Merit</span><h3>CBT marks</h3><p>Merit list based on computer-based examination marks; multi-shift scores are normalised.</p></div>
+<div class="card"><span class="tag">District vacancies</span><h3>Kurnool: 38 · Ananthapuramu: 32</h3><p>State total: 213 posts.</p></div>
+</div><p class="small">Mental Ability topics include coding/decoding, syllogism, statement-conclusion, analogy, number series, problem solving, Venn diagrams, decision making, space visualisation, directions/relationships, similarities/differences, embedded figures, mirror images, pattern completion and figure matrix. English: one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases. GK includes Indian art/culture, history, geography, agriculture/environment, economy, polity, scientific research, awards, personalities, sports and India/AP current affairs. Qualifying marks: OC/EWS 40%, BC 35%, SC/ST/PwBD 30%.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638119_0.pdf" target="_blank" rel="noopener">Read Notification 9/2026 – official PDF ↗</a></section>
 <section id="junior-assistant-verified"><h2 class="heading">Verified details · Junior Assistant</h2><p class="sub">Notification No.2/2026-RC · 292 posts · details checked against the uploaded official notification and vacancy image.</p><div class="grid">
 <div class="card"><span class="tag">Pay scale</span><h3>₹25,220 – ₹80,910</h3><p>Contributory Pension Scheme as stated in the notification.</p></div>
 <div class="card"><span class="tag">Qualification</span><h3>Any Bachelor’s Degree</h3><p>Degree from a recognised university plus computer operation knowledge/qualification.</p></div>
@@ -105,7 +121,23 @@
  function draw(){
   const h=Number(hours.value),p=post.value;
   const extra=special[p]||[];
-  const subjects=(p==='Junior Assistant' || p==='Field Assistant') ? [
+  const subjects=p==='Typist' ? [
+   ['General Knowledge','Study Indian art, culture, dance and music; history; geography; agriculture and environment; economy; polity; science; awards; personalities; sports and current affairs.'],
+   ['General English','Comprehension, error spotting, cloze, jumbles, fill in the blanks, synonyms/antonyms, idioms and one-word substitution.'],
+   ['Typing skill','Daily English typewriting practice; final skill-test mode/details are to be announced by the High Court.'],
+   ['Computer operation','Revise computer-operation basics relevant to the qualification.'],
+   ['Timed CBT practice','Practise 80 MCQs in 90 minutes and review errors.'],
+   ['Skill test readiness','Maintain typing accuracy and speed; follow official instructions when released.'],
+   ['Weekly review','Revise weak areas and record typing accuracy/speed.']
+  ] : p==='Process Server' ? [
+   ['General Knowledge','Study Indian art/culture, history, geography, agriculture/environment, economy, polity, science/research, awards, personalities, sports and current affairs.'],
+   ['General English','One-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.'],
+   ['Mental Ability: verbal','Coding-decoding, syllogism, statement-conclusion, analogy, number series, problem solving and Venn diagrams.'],
+   ['Mental Ability: non-verbal','Space visualisation, directions/relationships, similarities/differences, embedded figures, mirror images, pattern completion and figure matrix.'],
+   ['Timed CBT practice','Practise 80 questions in 90 minutes: 40 GK, 10 English and 30 Mental Ability.'],
+   ['Language readiness','Check district language requirements for the district selected.'],
+   ['Weekly review','Take a timed practice set and revise mistakes.']
+  ] : (p==='Junior Assistant' || p==='Field Assistant') ? [
    ['General Knowledge: Art, culture & history','Art, culture, dance and music; Indian history and national movement.'],
    ['General Knowledge: Geography & environment','Geography, agriculture and environment.'],
    ['General Knowledge: Economy & polity','Economy, polity and Constitution.'],
@@ -130,7 +162,7 @@
    ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
    ['General English','Practise one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.']
   ] : base.slice();
-  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
+  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant' && p!=='Typist' && p!=='Process Server'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
   out.innerHTML='<b>'+p+' · '+h+' hours/day</b><p class="small">Suggested daily split: '+Math.round(h*.35*60)+' min core subject · '+Math.round(h*.25*60)+' min practice · '+Math.round(h*.2*60)+' min language/current affairs · '+Math.round(h*.2*60)+' min revision.</p>'+(extra.length?'<p><b>Post-specific practice:</b> '+extra[0]+'</p>':'')+'<p class="small">Repeat this 7-day cycle, increasing timed practice after the official scheme is confirmed.</p>';
   tasks.innerHTML='';
   const items=subjects.map(x=>x[0]+': '+x[1]).concat(extra);
