@@ -34,6 +34,22 @@
 <div class="card"><span class="tag">Notification 9/2026</span><h3>Process Server</h3><p>Review qualification, language and physical/field-duty conditions if specified.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798638119_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 <div class="card"><span class="tag">Notification 10/2026</span><h3>Office Subordinate</h3><p>Check qualification, district-language requirements, age rules and the separate existing-staff window.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 </div></section>
+<section id="junior-assistant-verified"><h2 class="heading">Verified details · Junior Assistant</h2><p class="sub">Notification No.2/2026-RC · 292 posts · details checked against the uploaded official notification and vacancy image.</p><div class="grid">
+<div class="card"><span class="tag">Pay scale</span><h3>₹25,220 – ₹80,910</h3><p>Contributory Pension Scheme as stated in the notification.</p></div>
+<div class="card"><span class="tag">Qualification</span><h3>Any Bachelor’s Degree</h3><p>Degree from a recognised university plus computer operation knowledge/qualification.</p></div>
+<div class="card"><span class="tag">Age as on 01-07-2026</span><h3>18–44 years</h3><p>Upper-age relaxation: SC/ST/BC/EWS +5 years; PwBD +10 years; Ex-Servicemen as per rules.</p></div>
+<div class="card"><span class="tag">Computer-based test</span><h3>80 MCQs · 80 marks · 90 minutes</h3><p>40 General Knowledge (English & Telugu; English version final) + 40 General English. Degree standard.</p></div>
+<div class="card"><span class="tag">Qualifying marks</span><h3>OC/EWS 40% · BC 35%</h3><p>SC/ST/PwBD 30%. Ex-Servicemen and Sports: as per category. Merit is based on CBT marks; multi-shift scores are normalised.</p></div>
+<div class="card"><span class="tag">District vacancy examples</span><h3>Kurnool: 52 · Anantapur: 40</h3><p>These are district totals shown in the supplied Junior Assistant vacancy table. State total: 292.</p></div>
+</div><p class="small">Syllabus: GK—art, culture, dance & music; history and national movement; geography; agriculture & environment; economy; polity; day-to-day science; scientific research; awards; personalities and institutions; sports; India & AP current affairs. English—comprehension, error spotting, cloze, para/sentence jumbles, fill in the blanks, sentence completion, synonyms/antonyms, idioms and phrases, one-word substitution.</p><p class="small">Reservation/local status: 95% local and 5% open as stated; district-language requirements apply. The notification also specifies fee, test-centre preferences, document uploads and security deposit of ₹10,000 at appointment. Check the PDF for full category-wise rules.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798637556_0.pdf" target="_blank" rel="noopener">Read Notification 2/2026 – complete official PDF ↗</a></section>
+<section id="field-assistant-verified"><h2 class="heading">Verified details · Field Assistant</h2><p class="sub">Notification No.4/2026-RC · 85 posts · details checked against the uploaded official PDF and vacancy image.</p><div class="grid">
+<div class="card"><span class="tag">Pay scale</span><h3>₹25,220 – ₹80,910</h3><p>Contributory Pension Scheme as stated in the notification.</p></div>
+<div class="card"><span class="tag">Qualification</span><h3>Bachelor’s Degree</h3><p>Degree from a recognised university or equivalent.</p></div>
+<div class="card"><span class="tag">Age as on 01-07-2026</span><h3>18–44 years</h3><p>Upper-age relaxation: SC/ST/BC/EWS +5 years; PwBD +10 years; Ex-Servicemen as per rules.</p></div>
+<div class="card"><span class="tag">Computer-based test</span><h3>80 MCQs · 80 marks · 90 minutes</h3><p>40 General Knowledge (English & Telugu; English version final) + 40 General English. Degree standard.</p></div>
+<div class="card"><span class="tag">Qualifying marks</span><h3>OC/EWS 40% · BC 35%</h3><p>SC/ST/PwBD 30%. Ex-Servicemen and Sports: as per category. Merit is based on CBT marks; multi-shift scores are normalised.</p></div>
+<div class="card"><span class="tag">District vacancy examples</span><h3>Kurnool: 17 · Anantapur: 11</h3><p>These are district totals shown in the supplied Field Assistant vacancy table. State total: 85.</p></div>
+</div><p class="small">Syllabus: GK—art, culture, dance & music; history and national movement; geography; agriculture & environment; economy; polity; day-to-day science; scientific research; awards; personalities and institutions; sports; India & AP current affairs. English—comprehension, error spotting, cloze, para/sentence jumbles, fill in the blanks, sentence completion, synonyms/antonyms, idioms and phrases, one-word substitution.</p><p class="small">Reservation/local status: 95% local and 5% open as stated; district-language requirements apply. The notification specifies a ₹10,000 security deposit at appointment and the detailed reservation/document rules. Verify the official PDF before applying.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798637997_0.pdf" target="_blank" rel="noopener">Read Notification 4/2026 – complete official PDF ↗</a></section>
 <section id="stenographer-verified"><h2 class="heading">Verified details · Stenographer Grade-III</h2><p class="sub">Based on Notification No.1/2026-RC only.</p><div class="grid">
 <div class="card"><span class="tag">Educational qualification</span><h3>Degree + technical qualifications</h3><p>Bachelor’s Degree; English Typewriting-Higher Grade and English Shorthand-Higher Grade (or equivalent). Lower Grade may be considered if Higher Grade candidates are unavailable. Computer-operation knowledge/qualification is also required.</p></div>
 <div class="card"><span class="tag">Written test</span><h3>80 questions · 90 minutes</h3><p>40 General Knowledge + 40 General English, objective type, 80 marks. GK paper in English and Telugu; English version prevails in case of ambiguity.</p></div>
@@ -89,7 +105,15 @@
  function draw(){
   const h=Number(hours.value),p=post.value;
   const extra=special[p]||[];
-  const subjects=p==='Stenographer Grade-III' ? [
+  const subjects=(p==='Junior Assistant' || p==='Field Assistant') ? [
+   ['General Knowledge: Art, culture & history','Art, culture, dance and music; Indian history and national movement.'],
+   ['General Knowledge: Geography & environment','Geography, agriculture and environment.'],
+   ['General Knowledge: Economy & polity','Economy, polity and Constitution.'],
+   ['General Knowledge: Science & current affairs','Day-to-day science, scientific research, awards, personalities, institutions, sports, India and AP current affairs.'],
+   ['General English: comprehension','Reading comprehension, cloze tests and sentence completion.'],
+   ['General English: grammar & vocabulary','Error spotting, para/sentence jumbles, fill in the blanks, synonyms/antonyms, idioms and one-word substitution.'],
+   ['Timed CBT practice','Practise 80 objective questions in 90 minutes and review errors.']
+  ] : p==='Stenographer Grade-III' ? [
    ['General Knowledge','Prepare the complete GK topics specified in Notification 1/2026.'],
    ['General English','Reading comprehension, error spotting, cloze tests, jumbles, fill-in-the-blanks, synonyms/antonyms, idioms and one-word substitution.'],
    ['Shorthand practice','Daily shorthand dictation and transcription into longhand using a computer.'],
@@ -106,7 +130,7 @@
    ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
    ['General English','Practise one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.']
   ] : base.slice();
-  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
+  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
   out.innerHTML='<b>'+p+' · '+h+' hours/day</b><p class="small">Suggested daily split: '+Math.round(h*.35*60)+' min core subject · '+Math.round(h*.25*60)+' min practice · '+Math.round(h*.2*60)+' min language/current affairs · '+Math.round(h*.2*60)+' min revision.</p>'+(extra.length?'<p><b>Post-specific practice:</b> '+extra[0]+'</p>':'')+'<p class="small">Repeat this 7-day cycle, increasing timed practice after the official scheme is confirmed.</p>';
   tasks.innerHTML='';
   const items=subjects.map(x=>x[0]+': '+x[1]).concat(extra);
