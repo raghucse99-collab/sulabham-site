@@ -1,0 +1,1367 @@
+{
+  "date": "2026-12-31",
+  "day": {
+    "en": "Thursday, December 31, 2026",
+    "te": "గురువారం, 31 12 2026"
+  },
+  "words": [
+    {
+      "w": "NTR Bharosa",
+      "en": "A major social security pension scheme in Andhra Pradesh supporting elderly, widows, and disabled citizens.",
+      "te": "వృద్ధులు, విధవలు మరియు దివ్యాంగులకు మద్దతునిచ్చే ఆంధ్రప్రదేశ్ లోని ప్రముఖ సామాజిక భద్రతా పింఛన్ పథకం.",
+      "ex": "NTR Bharosa pension rates have been increased to ₹4,000 per month for old age and widows.",
+      "topic": "item_3"
+    },
+    {
+      "w": "Thalliki Vandanam",
+      "en": "A welfare scheme in Andhra Pradesh providing financial assistance to mothers for schooling their children.",
+      "te": "పిల్లలను పాఠశాలలకు పంపే తల్లులకు ఆర్థిక సహాయం అందించే ఆంధ్రప్రదేశ్ సంక్షేమ పథకం.",
+      "ex": "Thalliki Vandanam provides ₹15,000 annually per eligible student in the state budget.",
+      "topic": "item_4"
+    },
+    {
+      "w": "Annadata Sukhibhava",
+      "en": "Financial investment support scheme for farmer families in Andhra Pradesh combining state and central funds.",
+      "te": "రాష్ట్ర మరియు కేంద్ర నిధులను మిళితం చేస్తూ ఆంధ్రప్రదేశ్ లోని రైతు కుటుంబాలకు ఆర్థిక పెట్టుబడి సహాయ పథకం.",
+      "ex": "Annadata Sukhibhava provides ₹20,000 yearly per eligible farmer family including PM-KISAN.",
+      "topic": "item_3"
+    },
+    {
+      "w": "New Year's Eve",
+      "en": "The final day of the Gregorian calendar year observed globally on December 31.",
+      "te": "గ్రెగోరియన్ కేలండర్ సంవత్సరపు చివరి రోజు, దీనిని ప్రపంచవ్యాప్తంగా డిసెంబర్ 31న పాటిస్తారు.",
+      "ex": "New Year's Eve marks the conclusion of December 2026 and transitions into the new year.",
+      "topic": "item_2"
+    },
+    {
+      "w": "MSME Policy 4.0",
+      "en": "Industrial development policy of Andhra Pradesh providing capital investment subsidies for new enterprises.",
+      "te": "కొత్త పరిశ్రమలకు మూలధన పెట్టుబడి సబ్సిడీలను అందించే ఆంధ్రప్రదేశ్ పారిశ్రామిక అభివృద్ధి విధానం.",
+      "ex": "MSME Policy 4.0 offers enhanced capital subsidies for women and special category entrepreneurs.",
+      "topic": "item_5"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_1",
+      "kind": "day",
+      "color": "#1b4d3e",
+      "icon": "calendar",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding New Year's Eve and calendar transitions in December:\nI. December is the twelfth and final month of the Gregorian calendar, containing exactly 31 days.\nII. New Year's Eve falls on December 31, which marks the last day of the calendar year.\nIII. The Gregorian calendar month of December 2026 begins on a Tuesday and ends on a Thursday.\nWhich of the statements given above are correct?",
+          "te": "డిసెంబర్‌లోని నూతన సంవత్సర పురాత్రి మరియు కేలండర్ మార్పులకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. డిసెంబర్ గ్రెగోరియన్ కేలండర్‌లోని పన్నెండవ మరియు చివరి నెల, ఇది ზუსტად 31 రోజులను కలిగి ఉంటుంది.\nII. నూతన సంవత్సర పురాత్రి డిసెంబర్ 31న వస్తుంది, ఇది కేలండర్ సంవత్సరపు చివరి రోజును సూచిస్తుంది.\nIII. 2026 డిసెంబర్ గ్రెగోరియన్ కేలండర్ నెల మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I. December is the twelfth and final month of the Gregorian calendar, containing exactly 31 days.",
+            "te": "I. డిసెంబర్ గ్రెగోరియన్ కేలండర్‌లోని పన్నెండవ మరియు చివరి నెల, ఇది ზუსტად 31 రోజులను కలిగి ఉంటుంది."
+          },
+          {
+            "en": "II. New Year's Eve falls on December 31, which marks the last day of the calendar year.",
+            "te": "II. నూతన సంవత్సర పురాత్రి డిసెంబర్ 31న వస్తుంది, ఇది కేలండర్ సంవత్సరపు చివరి రోజును సూచిస్తుంది."
+          },
+          {
+            "en": "III. The Gregorian calendar month of December 2026 begins on a Tuesday and ends on a Thursday.",
+            "te": "III. 2026 డిసెంబర్ గ్రెగోరియన్ కేలండర్ నెల మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 3,
+        "why": {
+          "en": "All three statements are factually correct as per the official calendar data for December 2026. December is the 12th month with 31 days, starts on Tuesday and ends on Thursday, and Dec 31 is New Year's Eve.",
+          "te": "2026 డిసెంబర్ యొక్క అధికారిక కేలండర్ డేటా ప్రకారం మూడు ప్రకటనలు వాస్తవంగా సరైనవే. డిసెంబర్ 31 రోజులతో కూడిన 12వ నెల, మంగళవారం మొదలై గురువారం ముగుస్తుంది మరియు డిసెంబర్ 31 నూతన సంవత్సర పురాత్రి."
+        }
+      },
+      "tag": {
+        "en": "Historical & Calendar Observance",
+        "te": "చారిత్రక & కేలండర్ ఆచరణ"
+      },
+      "title": {
+        "en": "New Year's Eve 2026: Concluding December",
+        "te": "నూతన సంవత్సర పురాత్రి 2026: డిసెంబర్ ముగింపు"
+      },
+      "line": {
+        "en": "Marking the final day of the calendar year and reflecting on annual observances.",
+        "te": "కేలండర్ సంవత్సరపు చివరి రోజును గుర్తించడం మరియు వార్షిక ఆచారాలను సమీక్షించడం."
+      },
+      "easy": [
+        {
+          "en": "December 31 marks New Year's Eve, the final day of the Gregorian calendar year. Across the globe, this date concludes a month rich in national and international observances spanning human rights, national security, scientific achievements, and governance.",
+          "te": "డిసెంబర్ 31 నూతన సంవత్సర పురాత్రిని సూచిస్తుంది, ఇది గ్రెగోరియన్ కేలండర్ సంవత్సరపు చివరి రోజు. ప్రపంచవ్యాప్తంగా, ఈ తేదీ మానవ హక్కులు, జాతీయ భద్రత, శాస్త్రీయ విజయాలు మరియు పాలనను కవర్ చేసే జాతీయ మరియు అంతర్జాతీయ ఆచారాలతో కూడిన నెల ముగింపును సూచిస్తుంది."
+        },
+        {
+          "en": "In structural calendar terms, December 2026 consists of 31 days, beginning on a Tuesday and concluding on a Thursday. It encapsulates numerous historic milestones commemorated during the month, including Vijay Diwas, Armed Forces Flag Day, and National Mathematics Day.",
+          "te": "నిర్మాణాత్మక కేలండర్ పరంగా, 2026 డిసెంబర్ 31 రోజులను కలిగి ఉంటుంది, ఇది మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది. ఇది విజయ్ దివస్, సాయుధ దళాల జెండా దినోత్సవం మరియు జాతీయ గణిత దినోత్సవంతో సహా ఈ నెలలో స్మరించుకున్న అనేక చారిత్రక మైలురాళ్లను కలిగి ఉంది."
+        },
+        {
+          "en": "For competitive examination aspirants, understanding calendar structures, fiscal years, and the timing of annual socio-economic schemes provides essential chronological context for general studies preparation.",
+          "te": "పోటీ పరీక్షల అభ్యర్థులకు, కేలండర్ నిర్మాణాలు, ఆర్థిక సంవత్సరాలు మరియు వార్షిక సామాజిక-ఆర్థిక పథకాల సమయాన్ని అర్థం చేసుకోవడం జనరల్ స్టడీస్ తయారీకి అవసరమైన కాలక్రమానుసారమైన సందర్భాన్ని అందిస్తుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Calendar Month",
+            "te": "కేలండర్ నెల"
+          },
+          {
+            "en": "December (12th month)",
+            "te": "డిసెంబర్ (12వ నెల)"
+          }
+        ],
+        [
+          {
+            "en": "Total Days",
+            "te": "మొత్తం రోజులు"
+          },
+          {
+            "en": "31 days",
+            "te": "31 రోజులు"
+          }
+        ],
+        [
+          {
+            "en": "First Day of Dec 2026",
+            "te": "డిసెంబర్ 2026 మొదటి రోజు"
+          },
+          {
+            "en": "Tuesday",
+            "te": "మంగళవారం"
+          }
+        ],
+        [
+          {
+            "en": "Last Day of Dec 2026",
+            "te": "డిసెంబర్ 2026 చివరి రోజు"
+          },
+          {
+            "en": "Thursday",
+            "te": "గురువారం"
+          }
+        ],
+        [
+          {
+            "en": "Significance",
+            "te": "ప్రాముఖ్యత"
+          },
+          {
+            "en": "New Year's Eve",
+            "te": "నూతన సంవత్సర పురాత్రి"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Important Days in December 2026: Calendar, Events & Holidays - Vedantu",
+          "u": "https://www.vedantu.com/general-knowledge/days-and-dates-in-december"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "December Calendar Chronology",
+            "te": "డిసెంబర్ కేలండర్ కాలక్రమం"
+          },
+          "items": [
+            {
+              "i": "📅",
+              "t": {
+                "en": "Starts Dec 1 (Tuesday)",
+                "te": "డిసెంబర్ 1 ప్రారంభం (మంగళవారం)"
+              }
+            },
+            {
+              "i": "⚖️",
+              "t": {
+                "en": "Mid-month observances",
+                "te": "నెల మధ్య ఆచరణలు"
+              }
+            },
+            {
+              "i": "🎆",
+              "t": {
+                "en": "Ends Dec 31 (Thursday)",
+                "te": "డిసెంబర్ 31 ముగింపు (గురువారం)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing the observance date of New Year's Eve with statutory closing dates of financial years.",
+        "te": "నూతన సంవత్సర పురాత్రి తేదీని ఆర్థిక సంవత్సరాల చట్టపరమైన ముగింపు తేదీలతో గందరగోళానికి గురిచేయడం."
+      },
+      "tip": {
+        "en": "Remember that December is the final month with 31 days, ending on Thursday in 2026.",
+        "te": "డిసెంబర్ 31 రోజులతో కూడిన చివరి నెల అని, 2026లో గురువారం ముగుస్తుందని గుర్తుంచుకోండి."
+      },
+      "mains": {
+        "en": "Examine the significance of chronological tracking and administrative year-end reviews in governance and public policy planning.",
+        "te": "పరిపాలన మరియు ప్రజా విధాన ప్రణాళికలో కాలక్రమానుసారమైన ట్రాకింగ్ మరియు పరిపాలనా సంవత్సరపు ముగింపు సమీక్షల ప్రాముఖ్యతను పరిశీలించండి."
+      },
+      "src": {
+        "en": "Vedantu / Jagran Josh December 2026 Calendars",
+        "te": "వేదాంతు / జాగరణ్ జోష్ డిసెంబర్ 2026 కేలండర్లు"
+      }
+    },
+    {
+      "id": "item_2",
+      "kind": "day",
+      "color": "#2c3e50",
+      "icon": "calendar",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding the month of December 2026 and its institutional observances:\nI. December 2026 begins on a Tuesday and concludes on a Thursday across 31 days.\nII. National Consumer Day is observed on December 24 to mark the enactment of the Consumer Protection Act.\nIII. Good Governance Day is commemorated on December 25 on the birth anniversary of former Prime Minister Atal Bihari Vajpayee.\nWhich of the statements given above are correct?",
+          "te": "2026 డిసెంబర్ నెల మరియు దాని సంస్థాగత ఆచరణలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. 2026 డిసెంబర్ 31 రోజులలో మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది.\nII. వినియోగదారుల రక్షణ చట్టం అమలును గుర్తుచేయడానికి డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవాన్ని జరుపుకుంటారు.\nIII. మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినం సందర్భంగా డిసెంబర్ 25న సుపరిపాలన దినోత్సవాన్ని నిర్వహిస్తారు.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I. December 2026 begins on a Tuesday and concludes on a Thursday across 31 days.",
+            "te": "I. 2026 డిసెంబర్ 31 రోజులలో మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది."
+          },
+          {
+            "en": "II. National Consumer Day is observed on December 24 to mark the enactment of the Consumer Protection Act.",
+            "te": "II. వినియోగదారుల రక్షణ చట్టం అమలును గుర్తుచేయడానికి డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవాన్ని జరుపుకుంటారు."
+          },
+          {
+            "en": "III. Good Governance Day is commemorated on December 25 on the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
+            "te": "III. మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినం సందర్భంగా డిసెంబర్ 25న సుపరిపాలన దినోత్సవాన్ని నిర్వహిస్తారు."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 3,
+        "why": {
+          "en": "All three statements are correct. December 2026 has 31 days starting Tuesday, Dec 24 marks National Consumer Day (Consumer Protection Act, 1986), and Dec 25 is Good Governance Day.",
+          "te": "మూడు ప్రకటనలు సరైనవే. 2026 డిసెంబర్ మంగళవారం ప్రారంభమై 31 రోజులు కలిగి ఉంది, డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవం (వినియోగదారుల రక్షణ చట్టం, 1986) మరియు డిసెంబర్ 25న సుపరిపాలన దినోత్సవం జరుపుకుంటారు."
+        }
+      },
+      "tag": {
+        "en": "National Observances",
+        "te": "జాతీయ ఆచరణలు"
+      },
+      "title": {
+        "en": "December Institutional Milestones & Governance",
+        "te": "డిసెంబర్ సంస్థాగత మైలురాళ్లు & పాలన"
+      },
+      "line": {
+        "en": "Reviewing key national days in December including Consumer Protection and Good Governance.",
+        "te": "వినియోగదారుల రక్షణ మరియు సుపరిపాలనతో సహా డిసెంబర్ లోని కీలక జాతీయ దినాలను సమీక్షించడం."
+      },
+      "easy": [
+        {
+          "en": "The closing days of December feature critical national commemorations that reinforce administrative accountability and citizens' legal rights. National Consumer Day on December 24 commemorates the enactment of the landmark Consumer Protection Act, highlighting consumer rights and grievance redressal mechanisms in India.",
+          "te": "డిసెంబర్ చివరి రోజులు పరిపాలనా జవాబుదారీతనం మరియు పౌరుల చట్టపరమైన హక్కులను బలపరిచే కీలకమైన జాతీయ జ్ఞాపకాలను కలిగి ఉంటాయి. డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవం మైలురాయి అయిన వినియోగదారుల రక్షణ చట్టం అమలును గుర్తుచేస్తుంది, భారతదేశంలో వినియోగదారుల హక్కులు మరియు ఫిర్యాదుల పరిష్కార విధానాలను హైలైట్ చేస్తుంది."
+        },
+        {
+          "en": "Following this, Good Governance Day on December 25 marks the birth anniversary of former Prime Minister Atal Bihari Vajpayee. The observance emphasizes transparent, efficient public administration, digital governance integration, and responsive service delivery across governmental tiers.",
+          "te": "దీనిని అనుసరించి, డిసెంబర్ 25న సుపరిపాలన దినోత్సవం మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినాన్ని సూచిస్తుంది. ఈ ఆచరణ పారదర్శక, సమర్థవంతమైన ప్రజా పరిపాలన, డిజిటల్ పాలన ఏకీకరణ మరియు ప్రభుత్వ శ్రేణులలో స్పందనతో కూడిన సేవా డెలివరీని నొక్కి చెబుతుంది."
+        },
+        {
+          "en": "For APPSC aspirants, these observances link directly to Indian Polity syllabi concerning administrative reforms, consumer welfare statutes, and constitutional principles of good governance.",
+          "te": "APPSC అభ్యర్థులకు, ఈ ఆచరణలు పరిపాలనా సంస్కరణలు, వినియోగదారుల సంక్షేమ చట్టాలు మరియు సుపరిపాలన యొక్క రాజ్యాంగ సూత్రాలకు సంబంధించిన ఇండియన్ పాలిటీ సిలబస్‌తో నేరుగా అనుసంధానించబడి ఉంటాయి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Consumer Day Date",
+            "te": "వినియోగదారుల దినోత్సవ తేదీ"
+          },
+          {
+            "en": "December 24",
+            "te": "డిసెంబర్ 24"
+          }
+        ],
+        [
+          {
+            "en": "Consumer Protection Act",
+            "te": "వినియోగదారుల రక్షణ చట్టం"
+          },
+          {
+            "en": "Enacted in 1986",
+            "te": "1986లో అమలు చేయబడింది"
+          }
+        ],
+        [
+          {
+            "en": "Good Governance Day",
+            "te": "సుపరిపాలన దినోత్సవం"
+          },
+          {
+            "en": "December 25",
+            "te": "డిసెంబర్ 25"
+          }
+        ],
+        [
+          {
+            "en": "Assoc. Personality",
+            "te": "సంబంధిత వ్యక్తి"
+          },
+          {
+            "en": "Atal Bihari Vajpayee",
+            "te": "అటల్ బిహారీ వాజ్‌పేయి"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Important Days in December 2026: National and International Days - Jagran Josh",
+          "u": "https://www.jagranjosh.com/general-knowledge/important-days-and-dates-in-december-1574940741-1"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Governance & Rights Timeline",
+            "te": "పాలన & హక్కుల కాలక్రమం"
+          },
+          "items": [
+            {
+              "i": "🛡️",
+              "t": {
+                "en": "Dec 24: Consumer Protection",
+                "te": "డిసెంబర్ 24: వినియోగదారుల రక్షణ"
+              }
+            },
+            {
+              "i": "🏛️",
+              "t": {
+                "en": "Dec 25: Good Governance",
+                "te": "డిసెంబర్ 25: సుపరిపాలన"
+              }
+            },
+            {
+              "i": "📈",
+              "t": {
+                "en": "Administrative Reform",
+                "te": "పరిపాలనా సంస్కరణ"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing National Consumer Day (Dec 24) with World Consumer Rights Day (March 15).",
+        "te": "జాతీయ వినియోగదారుల దినోత్సవాన్ని (డిసెంబర్ 24) ప్రపంచ వినియోగదారుల హక్కుల దినోత్సవంతో (మార్చి 15) గందరగోళానికి గురిచేయడం."
+      },
+      "tip": {
+        "en": "Remember: Consumer Day on Dec 24 precedes Good Governance Day on Dec 25.",
+        "te": "గుర్తుంచుకోండి: డిసెంబర్ 24న వినియోగదారుల దినోత్సవం, డిసెంబర్ 25న సుపరిపాలన దినోత్సవం వస్తాయి."
+      },
+      "mains": {
+        "en": "Discuss the role of consumer protection laws and transparent public administration in strengthening Indian democracy.",
+        "te": "భారతీయ ప్రజాస్వామ్యాన్ని బలోపేతం చేయడంలో వినియోగదారుల రక్షణ చట్టాలు మరియు పారదర్శక ప్రజా పరిపాలన పాత్రను చర్చించండి."
+      },
+      "src": {
+        "en": "Jagran Josh / NDTV Profit December 2026 Reports",
+        "te": "జాగరణ్ జోష్ / ఎన్‌డిటివి ప్రాఫిట్ డిసెంబర్ 2026 నివేదికలు"
+      }
+    },
+    {
+      "id": "item_3",
+      "kind": "article",
+      "color": "#8b0000",
+      "icon": "rupee",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding the major welfare and pension schemes in Andhra Pradesh for 2026:\nI. The NTR Bharosa pension scheme provides ₹4,000 per month for old age and widow pensions, and higher amounts for specific categories such as disability.\nII. Annadata Sukhibhava provides financial investment support to eligible farmers, combining state support with the central PM-KISAN scheme to reach a total of ₹20,000 annually.\nIII. All welfare disbursements under NTR Bharosa are exclusively distributed in cash at home without any bank account linkage.\nWhich of the statements given above are correct?",
+          "te": "2026 కోసం ఆంధ్రప్రదేశ్ లోని ప్రధాన సంక్షేమ మరియు పింఛన్ పథకాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. NTR భరోసా పింఛన్ పథకం వృద్ధాప్య మరియు విధవ పింఛన్ల కోసం నెలకు ₹4,000 మరియు వైకల్యం వంటి నిర్దిష్ట వర్గాలకు ఎక్కువ మొత్తాలను అందిస్తుంది.\nII. అన్నదాత సుఖీభవ అర్హులైన రైతులకు రాష్ట్ర మద్దతును కేంద్ర PM-KISAN పథకంతో అనుసంధానించి ఏటా మొత్తం ₹20,000 ఆర్థిక పెట్టుబడి సహాయాన్ని అందిస్తుంది.\nIII. NTR భరోసా కింద అన్ని సంక్షేమ పంపిణీలు ఏ బ్యాంక్ ఖాతా అనుసంధానం లేకుండా కేవలం ఇంట్లోనే నగదు రూపంలో మాత్రమే పంపిణీ చేయబడతాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I. The NTR Bharosa pension scheme provides ₹4,000 per month for old age and widow pensions, and higher amounts for specific categories such as disability.",
+            "te": "I. NTR భరోసా పింఛన్ పథకం వృద్ధాప్య మరియు విధవ పింఛన్ల కోసం నెలకు ₹4,000 మరియు వైకల్యం వంటి నిర్దిష్ట వర్గాలకు ఎక్కువ మొత్తాలను అందిస్తుంది."
+          },
+          {
+            "en": "II. Annadata Sukhibhava provides financial investment support to eligible farmers, combining state support with the central PM-KISAN scheme to reach a total of ₹20,000 annually.",
+            "te": "II. అన్నదాత సుఖీభవ అర్హులైన రైతులకు రాష్ట్ర మద్దతును కేంద్ర PM-KISAN పథకంతో అనుసంధానించి ఏటా మొత్తం ₹20,000 ఆర్థిక పెట్టుబడి సహాయాన్ని అందిస్తుంది."
+          },
+          {
+            "en": "III. All welfare disbursements under NTR Bharosa are exclusively distributed in cash at home without any bank account linkage.",
+            "te": "III. NTR భరోసా కింద అన్ని సంక్షేమ పంపిణీలు ఏ బ్యాంక్ ఖాతా అనుసంధానం లేకుండా కేవలం ఇంట్లోనే నగదు రూపంలో మాత్రమే పంపిణీ చేయబడతాయి."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct as NTR Bharosa provides ₹4,000/month and Annadata Sukhibhava provides ₹20,000/year. Statement III is incorrect because central assistance portions are routed through Aadhaar-linked bank accounts while state shares are disbursed at home.",
+          "te": "ప్రకటనలు I మరియు II సరైనవి, ఎందుకంటే NTR భరోసా నెలకు ₹4,000 మరియు అన్నదాత సుఖీభవ సంవత్సరానికి ₹20,000 అందిస్తుంది. ప్రకటన III తప్పు, ఎందుకంటే కేంద్ర సహాయ భాగాలు ఆధార్-లింక్డ్ బ్యాంక్ ఖాతాల ద్వారా మరియు రాష్ట్ర వాటా ఇంట్లోనే పంపిణీ చేయబడతాయి."
+        }
+      },
+      "tag": {
+        "en": "Andhra Pradesh Welfare Schemes",
+        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ పథకాలు"
+      },
+      "title": {
+        "en": "Andhra Pradesh Welfare Architecture 2026: NTR Bharosa & Annadata Sukhibhava",
+        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ నిర్మాణం 2026: NTR భరోసా & అన్నదాత సుఖీభవ"
+      },
+      "line": {
+        "en": "Comprehensive analysis of social security pensions and farmer investment support schemes in AP.",
+        "te": "AP లో సామాజిక భద్రతా పింఛన్లు మరియు రైతు పెట్టుబడి సహాయ పథకాల సమగ్ర విశ్లేషణ."
+      },
+      "easy": [
+        {
+          "en": "The Andhra Pradesh government's fiscal framework for 2026-27 prioritizes direct social security and agricultural support through flagship initiatives such as the NTR Bharosa Pension Scheme and Annadata Sukhibhava. These programmes form core components of the state's welfare commitments, targeting vulnerable demographic segments and agrarian livelihoods.",
+          "te": "2026-27 కోసం ఆంధ్రప్రదేశ్ ప్రభుత్వ ఆర్థిక విధానం NTR భరోసా పింఛన్ పథకం మరియు అన్నదాత సుఖీభవ వంటి ప్రధాన కార్యక్రమాల ద్వారా ప్రత్యక్ష సామాజిక భద్రత మరియు వ్యవసాయ మద్దతుకు ప్రాధాన్యత ఇస్తుంది. ఈ కార్యక్రమాలు రాష్ట్ర సంక్షేమ నిబద్ధతలలో కోర్ భాగాలుగా ఏర్పడి, బలహీన వర్గాల జనాభా మరియు వ్యవసాయ జీవనోపాధులను లక్ష్యంగా చేసుకుంటాయి."
+        },
+        {
+          "en": "Under NTR Bharosa, monthly disbursements stand at ₹4,000 for old-age and widow beneficiaries, and ₹6,000 for individuals with disabilities. Administrative mechanisms combine home-based cash delivery with Aadhaar-linked bank account transfers for central allocations. Simultaneously, Annadata Sukhibhava integrates ₹6,000 from the central PM-KISAN initiative with state funding to disburse ₹20,000 annually to eligible farmer families.",
+          "te": "NTR భరోసా కింద, వృద్ధాప్య మరియు విధవ లబ్ధిదారులకు నెలకు ₹4,000 మరియు వైకల్యం ఉన్న వ్యక్తులకు ₹6,000 నెలవారీ పంపిణీ చేయబడుతుంది. పరిపాలనా విధానాలు కేంద్ర కేటాయింపుల కోసం ఆధార్-లింక్డ్ బ్యాంక్ ఖాతా బదిలీలతో ఇళ్ల వద్దే నగదు డెలివరీని మిళితం చేస్తాయి. అదే సమయంలో, అన్నదాత సుఖీభవ కేంద్ర PM-KISAN చొరవ నుండి ₹6,000 రాష్ట్ర నిధులతో అనుసంధానించి అర్హులైన రైతు కుటుంబాలకు ఏటా ₹20,000 అందజేస్తుంది."
+        },
+        {
+          "en": "For APPSC aspirants, analyzing these welfare mechanisms provides critical insight into fiscal deficit management, cooperative federalism in centrally sponsored schemes, and state-level distributive justice frameworks tied to the GSDP.",
+          "te": "APPSC అభ్యర్థులకు, ఈ సంక్షేమ విధానాలను విశ్లేషించడం వల్ల ఆర్థిక లోటు నిర్వహణ, కేంద్ర ప్రాయోజిత పథకాలలో సహకార సమాఖ్య విధానం మరియు GSDPకి ముడిపడి ఉన్న రాష్ట్ర స్థాయి పంపిణీ న్యాయ వ్యవస్థలపై కీలకమైన అంతర్దృష్టి లభిస్తుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "NTR Bharosa Pension (Old Age)",
+            "te": "NTR భరోసా పింఛన్ (వృద్ధాప్యం)"
+          },
+          {
+            "en": "₹4,000 per month",
+            "te": "నెలకు ₹4,000"
+          }
+        ],
+        [
+          {
+            "en": "NTR Bharosa Pension (Disability)",
+            "te": "NTR భరోసా పింఛన్ (వైకల్యం)"
+          },
+          {
+            "en": "₹6,000 per month",
+            "te": "నెలకు ₹6,000"
+          }
+        ],
+        [
+          {
+            "en": "Annadata Sukhibhava Total",
+            "te": "అన్నదాత సుఖీభవ మొత్తం"
+          },
+          {
+            "en": "₹20,000 per year",
+            "te": "సంవత్సరానికి ₹20,000"
+          }
+        ],
+        [
+          {
+            "en": "PM-KISAN Central Share",
+            "te": "PM-KISAN కేంద్ర వాటా"
+          },
+          {
+            "en": "₹6,000 per year",
+            "te": "సంవత్సరానికి ₹6,000"
+          }
+        ],
+        [
+          {
+            "en": "Pensions Budget Allocation",
+            "te": "పింఛన్ల బడ్జెట్ కేటాయింపు"
+          },
+          {
+            "en": "₹27,719 crore",
+            "te": "₹27,719 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "AP Govt Schemes 2026: Complete List of Welfare Programmes - Govt Schemes India",
+          "u": "https://govtschemesindia.info/ap-govt-schemes"
+        },
+        {
+          "t": "Andhra Pradesh Government Schemes 2026: Live List, Subsidies - NIIR",
+          "u": "https://www.niir.org/government-schemes/andhra-pradesh"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Annadata Sukhibhava Funding Flow",
+            "te": "అన్నదాత సుఖీభవ నిధుల ప్రవాహం"
+          },
+          "items": [
+            {
+              "i": "🏛️",
+              "t": {
+                "en": "Central PM-KISAN (₹6k)",
+                "te": "కేంద్ర PM-KISAN (₹6వేలు)"
+              }
+            },
+            {
+              "i": "🌾",
+              "t": {
+                "en": "State Addition",
+                "te": "రాష్ట్ర అదనపు మొత్తం"
+              }
+            },
+            {
+              "i": "💰",
+              "t": {
+                "en": "Total Support (₹20k/yr)",
+                "te": "మొత్తం మద్దతు (సంవత్సరానికి ₹20వేలు)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Assuming Annadata Sukhibhava is entirely centrally funded without state augmentation.",
+        "te": "అన్నదాత సుఖీభవ పూర్తిగా కేంద్ర నిధులతోనే నడుస్తుందని, రాష్ట్ర అదనపు నిధులు ఉండవని భావించడం."
+      },
+      "tip": {
+        "en": "Remember: NTR Bharosa base pension is ₹4,000, while Annadata Sukhibhava total is ₹20,000.",
+        "te": "గుర్తుంచుకోండి: NTR భరోసా ప్రాథమిక పింఛన్ ₹4,000, అయితే అన్నదాత సుఖీభవ మొత్తం ₹20,000."
+      },
+      "mains": {
+        "en": "Analyze the socioeconomic impact of direct benefit transfer and social security pension schemes on poverty alleviation in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో దారిద్య్ర నిర్మూలనపై ప్రత్యక్ష ప్రయోజన బదిలీ మరియు సామాజిక భద్రతా పింఛన్ పథకాల సామాజిక ఆర్థిక ప్రభావాన్ని విశ్లేషించండి."
+      },
+      "src": {
+        "en": "NIIR / Govt Schemes India AP Reports 2026",
+        "te": "NIIR / ప్రభుత్వ పథకాలు ఇండియా AP నివేదికలు 2026"
+      }
+    },
+    {
+      "id": "item_4",
+      "kind": "article",
+      "color": "#003366",
+      "icon": "leaf",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding educational and household welfare schemes in Andhra Pradesh:\nI. Thalliki Vandanam provides ₹15,000 annually per eligible student to support schooling expenses, with a portion allocated for school upkeep.\nII. Deepam 2.0 provides qualifying households with three free LPG cylinder refills annually.\nIII. Stree Shakti provides free travel for women and girls exclusively on luxury interstate AC buses operated by APSRTC.\nWhich of the statements given above are correct?",
+          "te": "ఆంధ్రప్రదేశ్‌లోని విద్యా మరియు కుటుంబ సంక్షేమ పథకాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. తల్లికి వందనం పాఠశాల ఖర్చులకు మద్దతుగా అర్హులైన ప్రతి విద్యార్థికి ఏటా ₹15,000 అందిస్తుంది, ఇందులో కొంత భాగం పాఠశాల నిర్వహణకు కేటాయించబడుతుంది.\nII. దీపం 2.0 అర్హత గల కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది.\nIII.స్త్రీ శక్తి APSRTC ద్వారా నడిచే లగ్జరీ ఇంటర్‌స్టేట్ AC బస్సులలో మాత్రమే మహిళలు మరియు బాలికలకు ఉచిత ప్రయాణాన్ని అందిస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I. Thalliki Vandanam provides ₹15,000 annually per eligible student to support schooling expenses, with a portion allocated for school upkeep.",
+            "te": "I. తల్లికి వందనం పాఠశాల ఖర్చులకు మద్దతుగా అర్హులైన ప్రతి విద్యార్థికి ఏటా ₹15,000 అందిస్తుంది, ఇందులో కొంత భాగం పాఠశాల నిర్వహణకు కేటాయించబడుతుంది."
+          },
+          {
+            "en": "II. Deepam 2.0 provides qualifying households with three free LPG cylinder refills annually.",
+            "te": "II. దీపం 2.0 అర్హత గల కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది."
+          },
+          {
+            "en": "III. Stree Shakti provides free travel for women and girls exclusively on luxury interstate AC buses operated by APSRTC.",
+            "te": "III. స్త్రీ శక్తి APSRTC ద్వారా నడిచే లగ్జరీ ఇంటర్‌స్టేట్ AC బస్సులలో మాత్రమే మహిళలు మరియు బాలికలకు ఉచిత ప్రయాణాన్ని అందిస్తుంది."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. Statement III is incorrect because Stree Shakti provides free travel on non-luxury APSRTC buses inside the state, excluding luxury and interstate services.",
+          "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు, ఎందుకంటే స్త్రీ శక్తి లగ్జరీ మరియు ఇంటర్‌స్టేట్ సేవలను మినహాయించి రాష్ట్రంలోని నాన్-లగ్జరీ APSRTC బస్సులలో ఉచిత ప్రయాణాన్ని అందిస్తుంది."
+        }
+      },
+      "tag": {
+        "en": "Education & Household Welfare",
+        "te": "విద్య & కుటుంబ సంక్షేమం"
+      },
+      "title": {
+        "en": "Thalliki Vandanam & Deepam 2.0: Human Capital & Energy Security in AP",
+        "te": "తల్లికి వందనం & దీపం 2.0: AP లో మానవ మూలధనం & ఇంధన భద్రత"
+      },
+      "line": {
+        "en": "Examining educational grants, free LPG refills, and public transport welfare schemes in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో విద్యా గ్రాంట్లు, ఉచిత LPG రీఫిల్స్ మరియు ప్రజా రవాణా సంక్షేమ పథకాలను పరిశీలించడం."
+      },
+      "easy": [
+        {
+          "en": "Andhra Pradesh's welfare architecture emphasizes human capital formation and household energy security through schemes like Thalliki Vandanam and Deepam 2.0. Thalliki Vandanam allocates ₹15,000 annually per student from Class 1 to Intermediate, easing household financial barriers and encouraging school retention.",
+          "te": "ఆంధ్రప్రదేశ్ సంక్షేమ నిర్మాణం తల్లికి వందనం మరియు దీపం 2.0 వంటి పథకాల ద్వారా మానవ మూలధన నిర్మాణం మరియు గృహ ఇంధన భద్రతకు ప్రాధాన్యత ఇస్తుంది. తల్లికి వందనం 1వ తరగతి నుండి ఇంటర్మీడియట్ వరకు ప్రతి విద్యార్థికి సంవత్సరానికి ₹15,000 కేటాయిస్తుంది, ఇది గృహ ఆర్థిక అడ్డంకులను తొలగించి పాఠశాలలో విద్యార్థులు కొనసాగేలా ప్రోత్సహిస్తుంది."
+        },
+        {
+          "en": "Concurrently, Deepam 2.0 provides three free LPG cylinder refills annually to eligible rice-card holding families, directly addressing clean cooking fuel access and reducing household expenditure on domestic energy. The Stree Shakti scheme complements this by enabling free travel for women, girls, and transgender persons on non-luxury APSRTC buses within the state.",
+          "te": "అదే సమయంలో, దీపం 2.0 అర్హత గల రైస్-కార్డ్ కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది, ఇది స్వచ్ఛమైన వంట ఇంధన ప్రాప్యతను నేరుగా పరిష్కరిస్తుంది మరియు గృహ ఇంధన ఖర్చులను తగ్గిస్తుంది. స్త్రీ శక్తి పథకం రాష్ట్రంలోని నాన్-లగ్జరీ APSRTC బస్సులలో మహిళలు, బాలికలు మరియు ట్రాన్స్‌జెండర్ వ్యక్తులకు ఉచిత ప్రయాణాన్ని కల్పించడం ద్వారా దీనిని పూర్తి చేస్తుంది."
+        },
+        {
+          "en": "For APPSC aspirants, these initiatives connect directly with socio-economic development planning, women's empowerment indicators, and the evaluation of targeted subsidy delivery models in state governance.",
+          "te": "APPSC అభ్యర్థులకు, ఈ కార్యక్రమాలు సామాజిక-ఆర్థిక అభివృద్ధి ప్రణాళిక, మహిళా సాధికారత సూచికలు మరియు రాష్ట్ర పాలనలో లక్షిత సబ్సిడీ డెలివరీ నమూనాల మూల్యాంకనంతో నేరుగా అనుసంధానించబడి ఉంటాయి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Thalliki Vandanam Grant",
+            "te": "తల్లికి వందనం గ్రాంటు"
+          },
+          {
+            "en": "₹15,000 per student/year",
+            "te": "విద్యార్థికి సంవత్సరానికి ₹15,000"
+          }
+        ],
+        [
+          {
+            "en": "Deepam 2.0 Benefit",
+            "te": "దీపం 2.0 ప్రయోజనం"
+          },
+          {
+            "en": "3 free LPG refills/year",
+            "te": "సంవత్సరానికి 3 ఉచిత LPG రీఫిల్స్"
+          }
+        ],
+        [
+          {
+            "en": "Stree Shakti Scope",
+            "te": "స్త్రీ శక్తి పరిధి"
+          },
+          {
+            "en": "Free travel on non-luxury buses",
+            "te": "నాన్-లగ్జరీ బస్సులలో ఉచిత ప్రయాణం"
+          }
+        ],
+        [
+          {
+            "en": "Talliki Vandanam Budget",
+            "te": "తల్లికి వందనం బడ్జెట్"
+          },
+          {
+            "en": "₹8,456 crore",
+            "te": "₹8,456 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Andhra Pradesh Government Schemes 2026–27: Complete List & Benefits - Infusion Notes",
+          "u": "https://www.infusionnotes.com/andhra-pradesh-government-schemes"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Household Welfare Schemes Breakdown",
+            "te": "గృహ సంక్షేమ పథకాల విభజన"
+          },
+          "items": [
+            {
+              "i": "📚",
+              "t": {
+                "en": "Thalliki Vandanam (Education)",
+                "te": "తల్లికి వందనం (విద్య)"
+              }
+            },
+            {
+              "i": "🔥",
+              "t": {
+                "en": "Deepam 2.0 (LPG Refills)",
+                "te": "దీపం 2.0 (LPG రీఫిల్స్)"
+              }
+            },
+            {
+              "i": "🚌",
+              "t": {
+                "en": "Stree Shakti (Bus Transit)",
+                "te": "స్త్రీ శక్తి (బస్సు ప్రయాణం)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Assuming Stree Shakti applies to all luxury and interstate bus services operated by APSRTC.",
+        "te": "స్త్రీ శక్తి APSRTC ద్వారా నడిచే అన్ని లగ్జరీ మరియు ఇంటర్‌స్టేట్ బస్సులకు వర్తిస్తుందని భావించడం."
+      },
+      "tip": {
+        "en": "Remember: Deepam 2.0 covers exactly 3 free LPG refills per year for rice-card holders.",
+        "te": "గుర్తుంచుకోండి: దీపం 2.0 రైస్-కార్డ్దారులకు సంవత్సరానికి సరిగ్గా 3 ఉచిత LPG రీఫిల్స్‌ను అందిస్తుంది."
+      },
+      "mains": {
+        "en": "Evaluate the role of educational scholarships and clean energy subsidies in improving Human Development Index (HDI) parameters in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో మానవ అభివృద్ధి సూచిక (HDI) ప్రమాణాలను మెరుగుపరచడంలో విద్యాకార శీలకాలు మరియు స్వచ్ఛమైన ఇంధన సబ్సిడీల పాత్రను అంచనా వేయండి."
+      },
+      "src": {
+        "en": "Infusion Notes / NIIR AP Welfare Reports 2026",
+        "te": "ఇన్ఫ్యూషన్ నోట్స్ / NIIR AP సంక్షేమ నివేదికలు 2026"
+      }
+    },
+    {
+      "id": "item_5",
+      "kind": "article",
+      "color": "#4a148c",
+      "icon": "shield",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding industrial development and MSME policies in Andhra Pradesh for 2026:\nI. The MSME and Entrepreneur Development Policy 4.0 provides capital investment subsidies for new manufacturing and service units.\nII. Special-category micro and small units wholly owned by women or SC, ST, BC, and minority entrepreneurs are eligible for enhanced subsidy caps up to ₹45 lakh.\nIII. All industrial subsidies under Policy 4.0 are disbursed without any verification of plant establishment or fixed capital investment.\nWhich of the statements given above are correct?",
+          "te": "2026 కోసం ఆంధ్రప్రదేశ్‌లో పారిశ్రామిక అభివృద్ధి మరియు MSME విధానాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. MSME మరియు ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0 కొత్త తయారీ మరియు సేవా యూనిట్లకు మూలధన పెట్టుబడి సబ్సిడీలను అందిస్తుంది.\nII. మహిళలు లేదా SC, ST, BC మరియు మైనారిటీ వ్యవస్థాపకుల పూర్తి యాజమాన్యంలో ఉన్న ప్రత్యేక కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లు ₹45 లక్షల వరకు మెరుగైన సబ్సిడీ పరిమితులకు అర్హులు.\nIII. పాలసీ 4.0 కింద అన్ని పారిశ్రామిక సబ్సిడీలు ప్లాంట్ ఏర్పాటు లేదా స్థిర మూలధన పెట్టుబడి యొక్క ఎటువంటి ధృవీకరణ లేకుండా పంపిణీ చేయబడతాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I. The MSME and Entrepreneur Development Policy 4.0 provides capital investment subsidies for new manufacturing and service units.",
+            "te": "I. MSME మరియు ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0 కొత్త తయారీ మరియు సేవా యూనిట్లకు మూలధన పెట్టుబడి సబ్సిడీలను అందిస్తుంది."
+          },
+          {
+            "en": "II. Special-category micro and small units wholly owned by women or SC, ST, BC, and minority entrepreneurs are eligible for enhanced subsidy caps up to ₹45 lakh.",
+            "te": "II. మహిళలు లేదా SC, ST, BC మరియు మైనారిటీ వ్యవస్థాపకుల పూర్తి యాజమాన్యంలో ఉన్న ప్రత్యేక కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లు ₹45 లక్షల వరకు మెరుగైన సబ్సిడీ పరిమితులకు అర్హులు."
+          },
+          {
+            "en": "III. All industrial subsidies under Policy 4.0 are disbursed without any verification of plant establishment or fixed capital investment.",
+            "te": "III. పాలసీ 4.0 కింద అన్ని పారిశ్రామిక సబ్సిడీలు ప్లాంట్ ఏర్పాటు లేదా స్థిర మూలధన పెట్టుబడి యొక్క ఎటువంటి ధృవీకరణ లేకుండా పంపిణీ చేయబడతాయి."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct as Policy 4.0 provides fixed capital investment subsidies with up to ₹45 lakh for special category micro units. Statement III is incorrect because subsidies require strict verification of fixed capital investment and unit establishment.",
+          "te": "ప్రకటనలు I మరియు II సరైనవి, ఎందుకంటే పాలసీ 4.0 ప్రత్యేక కేటగిరీ సూక్ష్మ యూనిట్లకు ₹45 లక్షల వరకు స్థిర మూలధన పెట్టుబడి సబ్సిడీలను అందిస్తుంది. ప్రకటన III తప్పు, ఎందుకంటే సబ్సిడీలకు స్థిర మూలధన పెట్టుబడి మరియు యూనిట్ ఏర్పాటు యొక్క ఖచ్చితమైన ధృవీకరణ అవసరం."
+        }
+      },
+      "tag": {
+        "en": "Industrial Policy & MSMEs",
+        "te": "పారిశ్రామిక విధానం & MSMEలు"
+      },
+      "title": {
+        "en": "Andhra Pradesh MSME & Entrepreneur Development Policy 4.0",
+        "te": "ఆంధ్రప్రదేశ్ MSME & ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0"
+      },
+      "line": {
+        "en": "Analyzing capital investment subsidies and special category incentives under AP industrial policy.",
+        "te": "AP పారిశ్రామిక విధానం క్రింద మూలధన పెట్టుబడి సబ్సిడీలు మరియు ప్రత్యేక కేటగిరీ ప్రోత్సాహకాలను విశ్లేషించడం."
+      },
+      "easy": [
+        {
+          "en": "Industrial growth in Andhra Pradesh is guided by the MSME and Entrepreneur Development Policy 4.0 (2024-29), which establishes a structured framework for capital investment subsidies. The policy aims to stimulate local manufacturing, foster grassroots entrepreneurship, and generate employment across districts.",
+          "te": "ఆంధ్రప్రదేశ్‌లో పారిశ్రామిక వృద్ధి MSME మరియు ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0 (2024-29) ద్వారా మార్గనిర్దేశం చేయబడుతుంది, ఇది మూలధన పెట్టుబడి సబ్సిడీల కోసం ఒక నిర్మాణాత్మక ఫ్రేమ్‌వర్క్‌ను ఏర్పరుస్తుంది. ఈ విధానం స్థానిక తయారీని ప్రోత్సహించడానికి, అట్టడుగు స్థాయి వ్యవస్థాపకతను పెంపొందించడానికి మరియు జిల్లాల్లో ఉపాధిని సృష్టించడానికి లక్ష్యంగా పెట్టుకుంది."
+        },
+        {
+          "en": "Under the amended operational guidelines, general category units receive fixed capital investment subsidies, while special-category micro and small units—wholly owned by women, SC, ST, backward classes, minorities, specially-abled, or transgender entrepreneurs—qualify for enhanced caps up to ₹45 lakh. This targeted approach seeks to bridge structural equity gaps in industrial participation.",
+          "te": "సవరించిన మార్గదర్శకాల ప్రకారం, సాధారణ కేటగిరీ యూనిట్లు స్థిర మూలధన పెట్టుబడి సబ్సిడీలను పొందుతాయి, అయితే మహిళలు, SC, ST, వెనుకబడిన తరగతులు, మైనారిటీలు, దివ్యాంగులు లేదా ట్రాన్స్‌జెండర్ వ్యవస్థాపకుల పూర్తి యాజమాన్యంలో ఉన్న ప్రత్యేక కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లు ₹45 లక్షల వరకు మెరుగైన పరిమితులకు అర్హులు. ఈ లక్షిత విధానం పారిశ్రామిక భాగస్వామ్యంలో నిర్మాణపరమైన అసమానతలను పూడ్చడానికి ప్రయత్నిస్తుంది."
+        },
+        {
+          "en": "For APPSC aspirants, this policy links directly to Indian Economy syllabi covering industrial policy resolution, MSME sector promotion, and decentralized economic development in Andhra Pradesh.",
+          "te": "APPSC అభ్యర్థులకు, ఈ విధానం పారిశ్రామిక విధాన తీర్మానం, MSME రంగ ప్రోత్సాహం మరియు ఆంధ్రప్రదేశ్‌లో వికేంద్రీకృత ఆర్థిక అభివృద్ధిని కవర్ చేసే ఇండియన్ ఎకానమీ సిలబస్‌తో నేరుగా అనుసంధానించబడి ఉంటుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Policy Period",
+            "te": "విధాన కాలం"
+          },
+          {
+            "en": "MSME Policy 4.0 (2024–29)",
+            "te": "MSME పాలసీ 4.0 (2024–29)"
+          }
+        ],
+        [
+          {
+            "en": "Special Category Micro Cap",
+            "te": "ప్రత్యేక కేటగిరీ సూక్ష్మ పరిమితి"
+          },
+          {
+            "en": "Up to ₹45 lakh subsidy",
+            "te": "₹45 లక్షల వరకు సబ్సిడీ"
+          }
+        ],
+        [
+          {
+            "en": "Eligible Special Groups",
+            "te": "అర్హత గల ప్రత్యేక వర్గాలు"
+          },
+          {
+            "en": "Women, SC, ST, BC, Minorities",
+            "te": "మహిళలు, SC, ST, BC, మైనారిటీలు"
+          }
+        ],
+        [
+          {
+            "en": "Primary Objective",
+            "te": "ప్రధాన ఉద్దేశ్యం"
+          },
+          {
+            "en": "Fixed capital investment subsidy",
+            "te": "స్థిర మూలధన పెట్టుబడి సబ్సిడీ"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Andhra Pradesh Government Schemes 2026: Live List, Subsidies - NIIR",
+          "u": "https://www.niir.org/government-schemes/andhra-pradesh"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "MSME Subsidy Structure",
+            "te": "MSME సబ్సిడీ నిర్మాణం"
+          },
+          "items": [
+            {
+              "i": "🏭",
+              "t": {
+                "en": "New Industrial Unit Setup",
+                "te": "కొత్త పారిశ్రామిక యూనిట్ ఏర్పాటు"
+              }
+            },
+            {
+              "i": "📋",
+              "t": {
+                "en": "Category Verification",
+                "te": "వర్గ ధృవీకరణ"
+              }
+            },
+            {
+              "i": "💵",
+              "t": {
+                "en": "Subsidy Payout (Up to ₹45L)",
+                "te": "సబ్సిడీ చెల్లింపు (₹45 లక్షల వరకు)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Assuming general category and special category micro enterprises receive identical maximum subsidy caps.",
+        "te": "సాధారణ కేటగిరీ మరియు ప్రత్యేక కేటగిరీ సూక్ష్మ పరిశ్రమలు ఒకే విధమైన గరిష్ట సబ్సిడీ పరిమితులను పొందుతాయని భావించడం."
+      },
+      "tip": {
+        "en": "Remember: Special category micro units owned by women or SC/ST/BC/minorities get up to ₹45 lakh subsidy.",
+        "te": "గుర్తుంచుకోండి: మహిళలు లేదా SC/ST/BC/మైనారిటీల యాజమాన్యంలోని ప్రత్యేక కేటగిరీ సూక్ష్మ యూనిట్లు ₹45 లక్షల వరకు సబ్సిడీ పొందుతాయి."
+      },
+      "mains": {
+        "en": "Examine the role of targeted capital subsidies and MSME policies in fostering inclusive industrialization and women entrepreneurship in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో సమ్మిళిత పారిశ్రామికీకరణ మరియు మహిళా వ్యవస్థాపకతను పెంపొందించడంలో లక్షిత మూలధన సబ్సిడీలు మరియు MSME విధానాల పాత్రను పరిశీలించండి."
+      },
+      "src": {
+        "en": "NIIR / AP MSME Policy 4.0 Orders 2026",
+        "te": "NIIR / AP MSME పాలసీ 4.0 ఉత్తర్వులు 2026"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "item_1",
+      "q": {
+        "en": "Consider the following statements regarding the calendar month of December 2026:\nI. December is the twelfth and final month of the Gregorian calendar.\nII. The month contains exactly 31 days, beginning on a Tuesday and ending on a Thursday.\nIII. New Year's Eve is observed on December 31, marking the final day of the calendar year.\nWhich of the statements given above are correct?",
+        "te": "2026 డిసెంబర్ కేలండర్ నెలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. డిసెంబర్ గ్రెగోరియన్ కేలండర్‌లోని పన్నెండవ మరియు చివరి నెల.\nII. ఈ నెల సరిగ్గా 31 రోజులను కలిగి ఉంటుంది, మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది.\nIII. నూతన సంవత్సర పురాత్రి డిసెంబర్ 31న పాటించబడుతుంది, ఇది కేలండర్ సంవత్సరపు చివరి రోజును సూచిస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. December is the twelfth and final month of the Gregorian calendar.",
+          "te": "I. డిసెంబర్ గ్రెగోరియన్ కేలండర్‌లోని పన్నెండవ మరియు చివరి నెల."
+        },
+        {
+          "en": "II. The month contains exactly 31 days, beginning on a Tuesday and ending on a Thursday.",
+          "te": "II. ఈ నెల సరిగ్గా 31 రోజులను కలిగి ఉంటుంది, మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది."
+        },
+        {
+          "en": "III. New Year's Eve is observed on December 31, marking the final day of the calendar year.",
+          "te": "III. నూతన సంవత్సర పురాత్రి డిసెంబర్ 31న పాటించబడుతుంది, ఇది కేలండర్ సంవత్సరపు చివరి రోజును సూచిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements are correct. December 2026 is the 12th month with 31 days, starting on Tuesday and ending on Thursday, and Dec 31 is New Year's Eve. Exam trap: confusing day alignments.",
+        "te": "మూడు ప్రకటనలు సరైనవే. 2026 డిసెంబర్ 31 రోజులతో కూడిన 12వ నెల, మంగళవారం మొదలై గురువారం ముగుస్తుంది మరియు డిసెంబర్ 31 నూతన సంవత్సర పురాత్రి."
+      }
+    },
+    {
+      "topic": "item_2",
+      "q": {
+        "en": "Consider the following statements regarding December national observances:\nI. National Consumer Day is observed on December 24 to commemorate the enactment of the Consumer Protection Act, 1986.\nII. Good Governance Day is celebrated on December 25 on the birth anniversary of former Prime Minister Atal Bihari Vajpayee.\nIII. Both observances fall in the month of January rather than December.\nWhich of the statements given above are correct?",
+        "te": "డిసెంబర్ జాతీయ ఆచరణలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. వినియోగదారుల రక్షణ చట్టం, 1986 అమలును గుర్తుచేయడానికి డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవాన్ని జరుపుకుంటారు.\nII. మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినం సందర్భంగా డిసెంబర్ 25న సుపరిపాలన దినోత్సవాన్ని నిర్వహిస్తారు.\nIII. ఈ రెండు ఆచరణలు డిసెంబర్ కాకుండా జనవరి నెలలో వస్తాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. National Consumer Day is observed on December 24 to commemorate the enactment of the Consumer Protection Act, 1986.",
+          "te": "I. వినియోగదారుల రక్షణ చట్టం, 1986 అమలును గుర్తుచేయడానికి డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవాన్ని జరుపుకుంటారు."
+        },
+        {
+          "en": "II. Good Governance Day is celebrated on December 25 on the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
+          "te": "II. మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినం సందర్భంగా డిసెంబర్ 25న సుపరిపాలన దినోత్సవాన్ని నిర్వహిస్తారు."
+        },
+        {
+          "en": "III. Both observances fall in the month of January rather than December.",
+          "te": "III. ఈ రెండు ఆచరణలు డిసెంబర్ కాకుండా జనవరి నెలలో వస్తాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (Dec 24 Consumer Day, Dec 25 Good Governance Day). Statement III is incorrect as both occur in December. Exam trap: misattributing dates to January.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (డిసెంబర్ 24 వినియోగదారుల దినోత్సవం, డిసెంబర్ 25 సుపరిపాలన దినోత్సవం). ప్రకటన III తప్పు ఎందుకంటే రెండు డిసెంబర్లోనే వస్తాయి."
+      }
+    },
+    {
+      "topic": "item_3",
+      "q": {
+        "en": "Consider the following statements regarding the NTR Bharosa pension scheme in Andhra Pradesh:\nI. The scheme provides a monthly pension of ₹4,000 for old age and widow beneficiaries.\nII. Beneficiaries with eligible disabilities receive higher monthly pensions of ₹6,000.\nIII. All pension disbursements are handled exclusively by central government ministries without state involvement.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లోని NTR భరోసా పింఛన్ పథకానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఈ పథకం వృద్ధాప్య మరియు విధవ లబ్ధిదారులకు నెలకు ₹4,000 పింఛన్ అందిస్తుంది.\nII. అర్హత గల వైకల్యాలున్న లబ్ధిదారులు నెలకు ₹6,000 ఎక్కువ పింఛన్ పొందుతారు.\nIII. అన్ని పింఛన్ పంపిణీలను రాష్ట్ర ప్రమేయం లేకుండా కేవలం కేంద్ర ప్రభుత్వ మంత్రిత్వ శాఖలే నిర్వహిస్తాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The scheme provides a monthly pension of ₹4,000 for old age and widow beneficiaries.",
+          "te": "I. ఈ పథకం వృద్ధాప్య మరియు విధవ లబ్ధిదారులకు నెలకు ₹4,000 పింఛన్ అందిస్తుంది."
+        },
+        {
+          "en": "II. Beneficiaries with eligible disabilities receive higher monthly pensions of ₹6,000.",
+          "te": "II. అర్హత గల వైకల్యాలున్న లబ్ధిదారులు నెలకు ₹6,000 ఎక్కువ పింఛన్ పొందుతారు."
+        },
+        {
+          "en": "III. All pension disbursements are handled exclusively by central government ministries without state involvement.",
+          "te": "III. అన్ని పింఛన్ పంపిణీలను రాష్ట్ర ప్రమేయం లేకుండా కేవలం కేంద్ర ప్రభుత్వ మంత్రిత్వ శాఖలే నిర్వహిస్తాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (₹4,000 old age/widow, ₹6,000 disability). Statement III is incorrect because NTR Bharosa is a major state government social security scheme. Exam trap: confusing state and central welfare roles.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (₹4,000 వృద్ధాప్యం/విధవ, ₹6,000 వైకల్యం). ప్రకటన III తప్పు ఎందుకంటే NTR భరోసా అనేది ఒక ప్రధాన రాష్ట్ర ప్రభుత్వ సామాజిక భద్రతా పథకం."
+      }
+    },
+    {
+      "topic": "item_3",
+      "q": {
+        "en": "Consider the following statements regarding the Annadata Sukhibhava scheme:\nI. It provides a total financial investment support of ₹20,000 annually to eligible farmer families.\nII. The scheme integrates central assistance from the PM-KISAN initiative with state-level funding.\nIII. Tenant farmers and small and marginal farmers are completely excluded from receiving any benefits under this scheme.\nWhich of the statements given above are correct?",
+        "te": "అన్నదాత సుఖీభవ పథకానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఇది అర్హులైన రైతు కుటుంబాలకు ఏటా మొత్తం ₹20,000 ఆర్థిక పెట్టుబడి సహాయాన్ని అందిస్తుంది.\nII. ఈ పథకం PM-KISAN చొరవ నుండి కేంద్ర సహాయాన్ని రాష్ట్ర స్థాయి నిధులతో అనుసంధానిస్తుంది.\nIII. కౌలు రైతులు మరియు చిన్న, సన్నకారు రైతులు ఈ పథకం కింద ఎలాంటి ప్రయోజనాలను పొందకుండా పూర్తిగా మినాయించబడ్డారు.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. It provides a total financial investment support of ₹20,000 annually to eligible farmer families.",
+          "te": "I. ఇది అర్హులైన రైతు కుటుంబాలకు ఏటా మొత్తం ₹20,000 ఆర్థిక పెట్టుబడి సహాయాన్ని అందిస్తుంది."
+        },
+        {
+          "en": "II. The scheme integrates central assistance from the PM-KISAN initiative with state-level funding.",
+          "te": "II. ఈ పథకం PM-KISAN చొరవ నుండి కేంద్ర సహాయాన్ని రాష్ట్ర స్థాయి నిధులతో అనుసంధానిస్తుంది."
+        },
+        {
+          "en": "III. Tenant farmers and small and marginal farmers are completely excluded from receiving any benefits under this scheme.",
+          "te": "III. కౌలు రైతులు మరియు చిన్న, సన్నకారు రైతులు ఈ పథకం కింద ఎలాంటి ప్రయోజనాలను పొందకుండా పూర్తిగా మినాయించబడ్డారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (₹20,000 total support combining PM-KISAN). Statement III is incorrect because tenant farmers and small/marginal farmers are eligible. Exam trap: misidentifying beneficiary inclusion criteria.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (PM-KISAN తో కలిపి మొత్తం ₹20,000 మద్దతు). ప్రకటన III తప్పు ఎందుకంటే కౌలు రైతులు మరియు చిన్న/సన్నకారు రైతులు అర్హులు."
+      }
+    },
+    {
+      "topic": "item_4",
+      "q": {
+        "en": "Consider the following statements regarding the Thalliki Vandanam scheme in Andhra Pradesh:\nI. The scheme provides financial assistance of ₹15,000 annually per eligible student to support schooling expenses.\nII. A portion of the allocated amount is structured for school maintenance and upkeep funds.\nIII. The scheme restricts assistance strictly to families with more than five children.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లోని తల్లికి వందనం పథకానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. పాఠశాల ఖర్చులకు మద్దతుగా అర్హులైన ప్రతి విద్యార్థికి ఈ పథకం ఏటా ₹15,000 ఆర్థిక సహాయం అందిస్తుంది.\nII. కేటాయించిన మొత్తంలో కొంత భాగం పాఠశాల నిర్వహణ మరియు అప్కీప్ నిధుల కోసం రూపొందించబడింది.\nIII. ఈ పథకం ఐదు కంటే ఎక్కువ పిల్లలు ఉన్న కుటుంబాలకు మాత్రమే సహాయాన్ని కఠినంగా పరిమితం చేస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The scheme provides financial assistance of ₹15,000 annually per eligible student to support schooling expenses.",
+          "te": "I. పాఠశాల ఖర్చులకు మద్దతుగా అర్హులైన ప్రతి విద్యార్థికి ఈ పథకం ఏటా ₹15,000 ఆర్థిక సహాయం అందిస్తుంది."
+        },
+        {
+          "en": "II. A portion of the allocated amount is structured for school maintenance and upkeep funds.",
+          "te": "II. కేటాయించిన మొత్తంలో కొంత భాగం పాఠశాల నిర్వహణ మరియు అప్కీప్ నిధుల కోసం రూపొందించబడింది."
+        },
+        {
+          "en": "III. The scheme restricts assistance strictly to families with more than five children.",
+          "te": "III. ఈ పథకం ఐదు కంటే ఎక్కువ పిల్లలు ఉన్న కుటుంబాలకు మాత్రమే సహాయాన్ని కఠినంగా పరిమితం చేస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (₹15,000/year, school maintenance deduction/allocation). Statement III is incorrect as there is no cap on children per family. Exam trap: confusing family child limits.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (సంవత్సరానికి ₹15,000, పాఠశాల నిర్వహణ కేటాయింపు). ప్రకటన III తప్పు ఎందుకంటే కుటుంబానికి పిల్లల పరిమితి లేదు."
+      }
+    },
+    {
+      "topic": "item_4",
+      "q": {
+        "en": "Consider the following statements regarding Deepam 2.0 and Stree Shakti schemes:\nI. Deepam 2.0 provides qualifying rice-card households with three free LPG cylinder refills annually.\nII. Stree Shakti offers free travel for women, girls, and transgender persons on non-luxury APSRTC buses within the state.\nIII. Both schemes are restricted exclusively to commercial transport and industrial manufacturing units.\nWhich of the statements given above are correct?",
+        "te": "దీపం 2.0 మరియు స్త్రీ శక్తి పథకాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. దీపం 2.0 అర్హత గల రైస్-కార్డ్ కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది.\nII. స్త్రీ శక్తి రాష్ట్రంలోని నాన్-లగ్జరీ APSRTC బస్సులలో మహిళలు, బాలికలు మరియు ట్రాన్స్‌జెండర్ వ్యక్తులకు ఉచిత ప్రయాణాన్ని అందిస్తుంది.\nIII. ఈ రెండు పథకాలు వాణిజ్య రవాణా మరియు పారిశ్రామిక తయారీ యూనిట్లకు మాత్రమే పరిమితం చేయబడ్డాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. Deepam 2.0 provides qualifying rice-card households with three free LPG cylinder refills annually.",
+          "te": "I. దీపం 2.0 అర్హత గల రైస్-కార్డ్ కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది."
+        },
+        {
+          "en": "II. Stree Shakti offers free travel for women, girls, and transgender persons on non-luxury APSRTC buses within the state.",
+          "te": "II. స్త్రీ శక్తి రాష్ట్రంలోని నాన్-లగ్జరీ APSRTC బస్సులలో మహిళలు, బాలికలు మరియు ట్రాన్స్‌జెండర్ వ్యక్తులకు ఉచిత ప్రయాణాన్ని అందిస్తుంది."
+        },
+        {
+          "en": "III. Both schemes are restricted exclusively to commercial transport and industrial manufacturing units.",
+          "te": "III. ఈ రెండు పథకాలు వాణిజ్య రవాణా మరియు పారిశ్రామిక తయారీ యూనిట్లకు మాత్రమే పరిమితం చేయబడ్డాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (3 free LPG refills, non-luxury APSRTC free bus travel). Statement III is incorrect as these are household and citizen welfare schemes, not industrial units. Exam trap: misclassifying welfare beneficiaries.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (3 ఉచిత LPG రీఫిల్స్, నాన్-లగ్జరీ APSRTC ఉచిత బస్సు ప్రయాణం). ప్రకటన III తప్పు ఎందుకంటే ఇవి గృహ మరియు పౌర సంక్షేమ పథకాలు."
+      }
+    },
+    {
+      "topic": "item_5",
+      "q": {
+        "en": "Consider the following statements regarding the MSME and Entrepreneur Development Policy 4.0 in Andhra Pradesh:\nI. The policy provides capital investment subsidies for new micro, small, and medium manufacturing and service units.\nII. Special-category micro and small units wholly owned by women, SC, ST, BC, and minority entrepreneurs are eligible for enhanced subsidy caps up to ₹45 lakh.\nIII. General category enterprises and special category enterprises receive identical subsidy limits without any differentiation.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లోని MSME మరియు ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0 కి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఈ విధానం కొత్త సూక్ష్మ, చిన్న మరియు మధ్యతరహా తయారీ మరియు సేవా యూనిట్లకు మూలధన పెట్టుబడి సబ్సిడీలను అందిస్తుంది.\nII. మహిళలు, SC, ST, BC మరియు మైనారిటీ వ్యవస్థాపకుల పూర్తి యాజమాన్యంలో ఉన్న ప్రత్యేక కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లు ₹45 లక్షల వరకు మెరుగైన సబ్సిడీ పరిమితులకు అర్హులు.\nIII. సాధారణ కేటగిరీ ఎంటర్‌ప్రైజెస్‌ మరియు ప్రత్యేక కేటగిరీ ఎంటర్‌ప్రైజెస్‌ ఎటువంటి భేదం లేకుండా ఒకే విధమైన సబ్సిడీ పరిమితులను పొందుతాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The policy provides capital investment subsidies for new micro, small, and medium manufacturing and service units.",
+          "te": "I. ఈ విధానం కొత్త సూక్ష్మ, చిన్న మరియు మధ్యతరహా తయారీ మరియు సేవా యూనిట్లకు మూలధన పెట్టుబడి సబ్సిడీలను అందిస్తుంది."
+        },
+        {
+          "en": "II. Special-category micro and small units wholly owned by women, SC, ST, BC, and minority entrepreneurs are eligible for enhanced subsidy caps up to ₹45 lakh.",
+          "te": "II. మహిళలు, SC, ST, BC మరియు మైనారిటీ వ్యవస్థాపకుల పూర్తి యాజమాన్యంలో ఉన్న ప్రత్యేక కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లు ₹45 లక్షల వరకు మెరుగైన సబ్సిడీ పరిమితులకు అర్హులు."
+        },
+        {
+          "en": "III. General category enterprises and special category enterprises receive identical subsidy limits without any differentiation.",
+          "te": "III. సాధారణ కేటగిరీ ఎంటర్‌ప్రైజెస్‌ మరియు ప్రత్యేక కేటగిరీ ఎంటర్‌ప్రైజెస్‌ ఎటువంటి భేదం లేకుండా ఒకే విధమైన సబ్సిడీ పరిమితులను పొందుతాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (fixed capital investment subsidies, ₹45 lakh special category cap). Statement III is incorrect because special categories receive enhanced caps (almost double general category). Exam trap: assuming uniform subsidy ceilings.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (స్థిర మూలధన పెట్టుబడి సబ్సిడీలు, ₹45 లక్షల ప్రత్యేక కేటగిరీ పరిమితి). ప్రకటన III తప్పు ఎందుకంటే ప్రత్యేక వర్గాలు మెరుగైన పరిమితులను పొందుతాయి."
+      }
+    },
+    {
+      "topic": "item_3",
+      "q": {
+        "en": "Consider the following statements regarding social security and agricultural support in Andhra Pradesh:\nI. The state budget for 2026-27 allocates substantial funds for NTR Bharosa pensions and Annadata Sukhibhava.\nII. Pension disbursements under NTR Bharosa feature a monthly base of ₹4,000 for senior citizens.\nIII. The state government implements welfare commitments entirely independent of central schemes without any co-funding.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లో సామాజిక భద్రత మరియు వ్యవసాయ మద్దతుకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. 2026-27 రాష్ట్ర బడ్జెట్ NTR భరోసా పింఛన్లు మరియు అన్నదాత సుఖీభవ కోసం గణనీయమైన నిధులను కేటాయించింది.\nII. NTR భరోసా కింద పింఛన్ పంపిణీ సీనియర్ సిటిజన్లకు నెలవారీ ప్రాతిపదికన ₹4,000 కలిగి ఉంది.\nIII. రాష్ట్ర ప్రభుత్వం కేంద్ర పథకాలతో ఎలాంటి సహ-ఫండింగ్ లేకుండా పూర్తిగా స్వతంత్రంగా సంక్షేమ నిబద్ధతలను అమలు చేస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The state budget for 2026-27 allocates substantial funds for NTR Bharosa pensions and Annadata Sukhibhava.",
+          "te": "I. 2026-27 రాష్ట్ర బడ్జెట్ NTR భరోసా పింఛన్లు మరియు అన్నదాత సుఖీభవ కోసం గణనీయమైన నిధులను గణనీయంగా కేటాయించింది."
+        },
+        {
+          "en": "II. Pension disbursements under NTR Bharosa feature a monthly base of ₹4,000 for senior citizens.",
+          "te": "II. NTR భరోసా కింద పింఛన్ పంపిణీ సీనియర్ సిటిజన్లకు నెలవారీ ప్రాతిపదికన ₹4,000 కలిగి ఉంది."
+        },
+        {
+          "en": "III. The state government implements welfare commitments entirely independent of schemes like PM-KISAN.",
+          "te": "III. రాష్ట్ర ప్రభుత్వం PM-KISAN వంటి పథకాలతో సంబంధం లేకుండా పూర్తిగా స్వతంత్రంగా సంక్షేమ నిబద్ధతలను అమలు చేస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (budget allocations and ₹4,000 old age pension). Statement III is incorrect because Annadata Sukhibhava directly integrates central PM-KISAN funding. Exam trap: ignoring federal co-funding in agriculture schemes.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (బడ్జెట్ కేటాయింపులు మరియు ₹4,000 వృద్ధాప్య పింఛన్). ప్రకటన III తప్పు ఎందుకంటే అన్నదాత సుఖీభవ కేంద్ర PM-KISAN నిధులను నేరుగా అనుసంధానిస్తుంది."
+      }
+    },
+    {
+      "topic": "item_4",
+      "q": {
+        "en": "Consider the following statements regarding women and child welfare initiatives in Andhra Pradesh:\nI. Thalliki Vandanam provides financial assistance to mothers to support children's education from Class 1 to Intermediate.\nII. Deepam 2.0 ensures three free LPG cylinder refills annually for eligible households.\nIII. Stree Shakti provides free bus transit exclusively on air-conditioned interstate luxury coaches.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లో మహిళా మరియు శిశు సంక్షేమ కార్యక్రమాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. తల్లికి వందనం 1వ తరగతి నుండి ఇంటర్మీడియట్ వరకు పిల్లల చదువుకు మద్దతుగా తల్లులకు ఆర్థిక సహాయం అందిస్తుంది.\nII. దీపం 2.0 అర్హత గల కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను నిర్ధారిస్తుంది.\nIII. స్త్రీ శక్తి ఎయిర్ కండిషన్డ్ ఇంటర్‌స్టేట్ లగ్జరీ కోచ్‌లలో మాత్రమే ఉచిత బస్సు ప్రయాణాన్ని అందిస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. Thalliki Vandanam provides financial assistance to mothers to support children's education from Class 1 to Intermediate.",
+          "te": "I. తల్లికి వందనం 1వ తరగతి నుండి ఇంటర్మీడియట్ వరకు పిల్లల చదువుకు మద్దతుగా తల్లులకు ఆర్థిక సహాయం అందిస్తుంది."
+        },
+        {
+          "en": "II. Deepam 2.0 ensures three free LPG cylinder refills annually for eligible households.",
+          "te": "II. దీపం 2.0 అర్హత గల కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను నిర్ధారిస్తుంది."
+        },
+        {
+          "en": "III. Stree Shakti provides free bus transit exclusively on air-conditioned interstate luxury coaches.",
+          "te": "III. స్త్రీ శక్తి ఎయిర్ కండిషన్డ్ ఇంటర్‌స్టేట్ లగ్జరీ కోచ్‌లలో మాత్రమే ఉచిత బస్సు ప్రయాణాన్ని అందిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (Thalliki Vandanam for Class 1-Intermediate, Deepam 2.0 with 3 refills). Statement III is incorrect as Stree Shakti excludes luxury and interstate services. Exam trap: misstating transport scheme vehicle eligibility.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (తరగతి 1-ఇంటర్మీడియట్ కోసం తల్లికి వందనం, 3 రీఫిల్స్‌తో దీపం 2.0). ప్రకటన III తప్పు ఎందుకంటే స్త్రీ శక్తి లగ్జరీ మరియు ఇంటర్‌స్టేట్ సేవలను మినహాయಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "topic": "item_5",
+      "q": {
+        "en": "Consider the following statements regarding industrial promotion and MSME incentives in Andhra Pradesh:\nI. The MSME and Entrepreneur Development Policy 4.0 provides structured capital investment subsidies.\nII. Special category micro and small units owned by women or marginalized communities receive higher subsidy ceilings.\nIII. The policy provides 100% subsidies on all personal luxury expenditures of industrial promoters.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లో పారిశ్రామిక ప్రోత్సాహం మరియు MSME ప్రోత్సాహకాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. MSME మరియు ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0 నిర్మాణాత్మక మూలధన పెట్టుబడి సబ్సిడీలను అందిస్తుంది.\nII. మహిళలు లేదా అణగారిన వర్గాల యాజమాన్యంలోని ప్రత్యేక కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లు అధిక సబ్సిడీ పరిమితులను పొందుతాయి.\nIII. ఈ విధానం పారిశ్రామిక ప్రమోటర్ల వ్యక్తిగత లగ్జరీ ఖర్చులన్నింటిపై 100% సబ్సిడీలను అందిస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The MSME and Entrepreneur Development Policy 4.0 provides structured capital investment subsidies.",
+          "te": "I. MSME మరియు ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0 నిర్మాణాత్మక మూలధన పెట్టుబడి సబ్సిడీలను అందిస్తుంది."
+        },
+        {
+          "en": "II. Special category micro and small units owned by women or marginalized communities receive higher subsidy ceilings.",
+          "te": "II. మహిళలు లేదా అణగారిన వర్గాల యాజమాన్యంలోని ప్రత్యేక కేటగిరీ సూక్ష్మ మరియు చిన్న యూనిట్లు అధిక సబ్సిడీ పరిమితులను పొందుతాయి."
+        },
+        {
+          "en": "III. The policy provides 100% subsidies on all personal luxury expenditures of industrial promoters.",
+          "te": "III. ఈ విధానం పారిశ్రామిక ప్రమోటర్ల వ్యక్తిగత లగ్జరీ ఖర్చులన్నింటిపై 100% సబ్సిడీలను అందిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (capital investment subsidies and special category enhanced caps). Statement III is incorrect as subsidies apply to fixed capital investment of manufacturing/service units, not personal luxury. Exam trap: absurd extension of industrial policy scope.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (మూలధన పెట్టుబడి సబ్సిడీలు మరియు ప్రత్యేక కేటగిరీ మెరుగైన పరిమితులు). ప్రకటన III తప్పు ఎందుకంటే సబ్సిడీలు వ్యక్తిగత లగ్జరీకి కాకుండా ప్లాంట్ స్థిర మూలధన పెట్టుబడికి వర్తిస్తాయి."
+      }
+    }
+  ]
+}
