@@ -29,6 +29,13 @@
   function heads(qt){var h=HEAD[lang()].slice(),m=qt.match(/(List[- ]?I|జాబితా[- ]?I)\s*(\([^)]*\))/),k=qt.match(/(List[- ]?II|జాబితా[- ]?II)\s*(\([^)]*\))/);
     if(m)h[0]+=" "+m[2];if(k)h[1]+=" "+k[2];return h}
   function stem0(q,L,esc,cls){var qt=L(q.q)||"",sts=(q.st||[]).map(function(x){return L(x)||""});
+    /* Remove the repeated statement block from the prompt. The first statement is
+       the anchor; use the final question instruction as the end marker. This also
+       handles minor wording differences between q.q and q.st (including Telugu). */
+    if(sts.length){var sm=/(?:^|\\n)\\s*I[.)]\\s/.exec(qt),first=sm?sm.index:-1,tail=-1;
+      if(first>=0){var marks=["Which of the statements","Which statements","పై ప్రకటనల్లో","పైన ఇవ్వబడిన ప్రకటనలలో","పై వాక్యాల్లో"];
+        marks.forEach(function(mark){var at=qt.indexOf(mark,first);if(at>=0&&(tail<0||at<tail))tail=at});
+        if(tail>=0)qt=qt.slice(0,first).trim()+" "+qt.slice(tail).trim()}}
     /* case 1: lists written inside the question text */
     var m=qt.match(/^([\s\S]*?)(?:List[- ]?I|జాబితా[- ]?I)\s*:\s*([\s\S]*?)\s*(?:List[- ]?II|జాబితా[- ]?II)\s*:\s*([\s\S]*)$/);
     if(m&&!sts.length){var a=split(m[2],LET),b=split(m[3],NUM);
