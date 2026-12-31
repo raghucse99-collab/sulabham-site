@@ -2312,7 +2312,7 @@ function renderChart(){
      for(const jodi of rowSets[from]){
       if(!rowSets[to].has(jodi))continue;
       chain.push({from,to,jodi,gap:step});
-      if(step>=4){
+      if(step>=3){
        const key=start+':'+duplicate+':'+chain.map(x=>x.from+'>'+x.to+':'+x.jodi).join('|');
        if(!seen.has(key)){seen.add(key);results.push({start,duplicate,steps:chain.slice()});}
       }
@@ -2347,7 +2347,7 @@ function renderChart(){
       const rev=reverseOf(jodi);
       if(jodi===rev||!rowSets[to].has(rev))continue;
       chain.push({from,to,jodi,reverse:rev,gap:step});
-      if(step>=4){
+      if(step>=3){
        const key=start+':'+pair.join('/')+':'+chain.map(x=>x.from+'>'+x.to+':'+x.jodi+'/'+x.reverse).join('|');
        if(!reverseSeen.has(key)){reverseSeen.add(key);reverseResults.push({start,pair,steps:chain.slice()});}
       }
