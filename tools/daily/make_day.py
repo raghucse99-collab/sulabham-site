@@ -60,7 +60,9 @@ h1{font-family:AK;font-weight:800;font-size:var(--h,92px);line-height:1.04;margi
 .line{font-size:var(--l,33px);line-height:1.4;margin:20px 0 0;max-width:900px;position:relative;z-index:1}
 .bot{flex:1;display:flex;flex-direction:column;padding:34px 56px 0;min-height:0}
 .facts{flex:1;min-height:0;overflow:hidden;font-size:var(--f,29px);line-height:1.38}
+html.en .facts{font-size:24px}
 .row{display:flex;gap:22px;padding:13px 0;border-bottom:2px solid #e3e9ee}
+html.en .row{padding:8px 0}
 .row:first-child{padding-top:0}
 .k{flex:0 0 31%;font-weight:600;color:#52677a}
 .v{flex:1}
