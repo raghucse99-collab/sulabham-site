@@ -99,6 +99,14 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Preflight Python syntax and required project files
+        if: steps.dedupe.outputs.skip != 'true'
+        run: |
+          python -m py_compile tools/automation/draft_current_affairs.py tools/daily/make_day.py tools/cad/make_cad.py tools/automation/build_visual_review.py
+          test -f tools/CONTENT_STANDARD.md
+          test -f tools/daily/README.md
+          test -f tools/cad/README.md
+
       - name: Install resilient JSON parser
         if: steps.dedupe.outputs.skip != 'true'
         run: python -m pip install json-repair
@@ -134,6 +142,15 @@ jobs:
           mkdir -p cad
           cp "/tmp/sulabham-evening-${{ steps.vars.outputs.date }}.json" "cad/${{ steps.vars.outputs.date }}.json"
           python tools/cad/make_cad.py "cad/${{ steps.vars.outputs.date }}.json"
+
+      - name: Verify generated edition assets
+        if: steps.dedupe.outputs.skip != 'true'
+        run: |
+          if [[ "${{ steps.vars.outputs.task }}" == "morning" ]]; then
+            python tools/automation/verify_daily_output.py "days/${{ steps.vars.outputs.date }}.json" "cards/${{ steps.vars.outputs.date }}"
+          else
+            python tools/automation/verify_daily_output.py "cad/${{ steps.vars.outputs.date }}.json" "cards/cad/${{ steps.vars.outputs.date }}"
+          fi
 
       - name: Build phone-friendly bilingual visual review
         if: steps.dedupe.outputs.skip != 'true'

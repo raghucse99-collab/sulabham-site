@@ -228,8 +228,12 @@ def main():
         queries = [
             f"Andhra Pradesh government policy scheme news {day.isoformat()}",
             f"India government polity Supreme Court RBI economy news {day.isoformat()}",
-            f"India environment science technology international relations news {day.isoformat()}",
-            f"India official reports indices appointments awards major sports news {day.isoformat()}"
+            f"India environment climate geography agriculture water disaster news {day.isoformat()}",
+            f"India science technology health AI space cybersecurity defence research news {day.isoformat()}",
+            f"India international relations diplomacy security society social justice education public administration ethics news {day.isoformat()}",
+            f"India editorials Explained committee reports expert debates important public policy discussions {day.isoformat()}",
+            f"Andhra Pradesh current affairs history culture geography agriculture environment economy education health governance {day.isoformat()}",
+            f"India official reports indices appointments awards sports important days news {day.isoformat()}"
         ]
         prompt = """Create a draft Sulabham evening current-affairs JSON for DATE.
 Follow tools/cad/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te}, items (6-12, target 8-10), quiz (exactly 10).
@@ -241,14 +245,23 @@ o:[four {en,te}], a: integer 0-3, why:{en,te}. Original APPSC-pattern questions;
 If fewer than 6 distinct items are supported, return an error object rather than padding or inventing.""".replace("DATE", day.isoformat())
     else:
         queries = [
-            f"Andhra Pradesh important news government schemes policy {day.isoformat()}",
-            f"India important days anniversaries born died on {day.strftime('%B %d')} official theme {day.year}",
-            f"India explained current affairs polity economy environment science {day.isoformat()}",
-            f"APPSC relevant India international relations reports judgments {day.isoformat()}"
+            f"Andhra Pradesh government important news schemes policy budget governance {day.isoformat()}",
+            f"India Parliament bills acts ordinances winter session current status {day.isoformat()}",
+            f"India Supreme Court High Court important judgments pending cases constitutional issues current status {day.isoformat()}",
+            f"India economy RBI banking inflation employment budget taxation government reports policy {day.isoformat()}",
+            f"India geography climate environment ecology agriculture water resources disaster management current affairs {day.isoformat()}",
+            f"India science technology health space AI biotechnology cybersecurity defence current affairs {day.isoformat()}",
+            f"India international relations diplomacy security society social justice education public administration ethics current affairs {day.isoformat()}",
+            f"India editorials Explained committee reports expert debates important public policy discussions {day.isoformat()}",
+            f"Andhra Pradesh current affairs history culture geography agriculture environment economy education health governance {day.isoformat()}",
+            f"India important days anniversaries born died on {day.strftime('%B %d')} official theme {day.year}"
         ]
         prompt = """Create a draft Sulabham morning Today JSON for DATE.
 Follow tools/daily/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te},
 words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article), quiz (exactly 10).
+Editorial balance is mandatory: the 3 article items must include at least 2 high-value NATIONAL India topics and at least 1 Andhra Pradesh topic when a genuinely important, source-supported AP development exists. If no AP item meets the exam-value and evidence threshold, use a third national topic rather than filler. Never let AP-only news dominate the morning edition.
+National topic search is mandatory every morning: Parliament Bills and their exact legislative status; Supreme Court/High Court judgments and important pending litigation (clearly distinguish a pending case, interim order, final judgment and appeal); constitutional provisions, federalism, governance and public administration; economy including RBI, banking, inflation, taxation/GST, employment, budget, reports and indices. Choose only current, significant and source-verified developments.
+For every Bill/case/policy item explain: what is happening now and its status/date; background and chronology; relevant constitutional Article/Act/Section (only if verified); institutions/authorities and their powers; procedure, safeguards and practical administrative/citizen impact; arguments or stakeholder positions with attribution; APPSC static syllabus link and an officer-level application. Do not present a pending proposal as law or a pending case as a settled judgment. WORDS RULE: choose five useful, reusable English vocabulary words/phrases that people can use in everyday speaking, writing and editorials. Never use scheme names, programme names, people, places, acronyms or topic labels as vocabulary. Prefer verbs, adjectives and general nouns from the day's explanations (e.g. accelerate, allocate, coordinate, significant, momentum) rather than technical jargon. Each word must appear in an item's English text; give a simple English meaning, natural Telugu meaning, and a fresh example sentence grounded in that day's topic.
 Each item: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
 mcq:{q:{en,te},st:[{en,te}],o:[four {en,te}],a:0-3,why:{en,te}},
 tag:{en,te}, title:{en,te}, line:{en,te},
@@ -267,6 +280,12 @@ If sources cannot support the full edition, return an error object rather than p
     depth_rules = """
 
 MANDATORY SULABHAM EDITORIAL QUALITY GATE — apply to EVERY item, in BOTH languages.
+VISUAL EXPLANATION — mandatory for every item that includes pics:
+- Select a visual that teaches the actual concept: timeline for chronology/legal stages; flow for procedure or cause-effect; map for location; compare for similar institutions/policies; bars/dots only for verified comparable quantities; mindmap for connected branches; mechanism diagram for science/technology.
+- Every visual title and label must be bilingual, concise and readable on a phone. Include dates, units, direction, legend and source-supported values where needed. Never add decorative imagery in place of an explanation.
+- Immediately after the visual content, explain in BOTH languages: (1) What this picture shows; (2) How to read it, including arrows/stages/colours/markers/units; (3) Remember this — the central concept or exam trap. Use one simple everyday example where it clarifies the concept.
+- Never imply that budget allocation equals expenditure, a proposed project is completed, a Bill is in force before commencement, or correlation proves causation.
+
 Audience: APPSC Group 2 first, Group 1 depth where relevant. Do not imitate or copy newspaper/coaching text; write original, source-grounded teaching material.
 
 DEPTH (do not reduce this to generic 2-line summaries):
@@ -299,8 +318,9 @@ SOURCE AND EDITORIAL METHOD:
 
 VISUAL TEACHING:
 - Select the visual by learning purpose: timeline for chronology; flow for cause/process/authority chain; compare for similar concepts; mindmap for a topic's branches; bars/dots for verified numbers; map for places.
-- Each visual must teach a relationship, include concise bilingual labels, and use only facts present in the source extracts. Prefer one clear phone-readable diagram over decorative imagery. Do not create a visual just to satisfy a quota if the topic cannot support one; for morning, include at least one meaningful visual for each item when supported by facts.
-- Add a short explanation in easy[] or pts[] telling the learner how to read the diagram and what distinction/process to notice.
+- Each visual must teach a relationship, include concise bilingual labels, and use only facts present in the source extracts. It must be an explanatory visual, not merely a decorative icon, headline card or list of text. Choose the most informative form: a map for locations/regions, a timeline for dated milestones, bars/dots for verified quantities, a comparison for similar schemes/statuses, a flow for a real process, and a mindmap for connected concepts.
+- For every morning item, include at least one meaningful, phone-readable visual whenever the source supports it. Add a short explanation in easy[] or pts[] immediately before/after the visual explaining what it shows, how to read it, and the exam-relevant relationship or distinction. Do not repeat the title as the diagram heading or fill the visual with long paragraphs. Keep labels short and readable in both languages.
+- Use a second visual only when it adds a different learning benefit (for example, a map plus a timeline); never add a second diagram just to increase quantity. The poster artwork/icon does not count as the explanatory visual.
 
 QUIZ VALIDATION BY REASONING (not just JSON shape):
 - Difficulty target: APPSC Group 2 standard with Group 1-quality reasoning. Do NOT produce school-level or one-line fact-recall questions.

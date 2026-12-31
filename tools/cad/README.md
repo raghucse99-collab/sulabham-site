@@ -11,11 +11,12 @@ Telegram posting is automatic (GitHub Action) when a NEW file is pushed — neve
 - Research with web search using the current date. Every fact, number and date must come from a page you actually read.
   Source priority: PIB (pib.gov.in), official ministry / RBI / ECI / AP government sites and gazettes, The Hindu & The Indian Express,
   All India Radio (newsonair.gov.in); for AP news also Eenadu / Sakshi / The Hindu AP edition. Coaching sites only to cross-check.
-- Topic priority (APPSC value): (1) Andhra Pradesh — schemes, G.O.s, budget/economy, AP persons, AP geography/environment;
-  (2) national polity & governance — constitutional bodies, SC judgments, new Acts/rules; (3) economy — RBI, budget, schemes, indices & reports;
-  (4) international relations involving India; (5) science & tech, defence, environment, health; (6) awards, persons, important days, major sports.
-  No filler: no celebrity/film news, minor sports, crime, party quarrels, stock-market moves. Neutral on politics.
-- Simple language: short sentences, explain any term. Telugu: natural, simple Telugu like Eenadu/Sakshi exam pages; keep official names/acronyms in English.
+- Topic priority: cover all APPSC syllabus subjects across editions — History/culture, Geography, Polity/Constitution, governance/public administration, Economy, agriculture/rural development, environment/climate, science/technology, health, international relations, defence/internal security, society/social justice/education and ethics/accountability — alongside Andhra Pradesh developments in every relevant subject. Do not restrict AP coverage to schemes or national coverage to polity/economy.
+- Research editorials, Explained articles, committee findings and important public debates. Extract the central question, background, present status, evidence, attributed viewpoints, implications and unresolved issues. Clearly separate facts, stakeholder positions and analysis; never present editorial opinion as fact.
+- Keep a rolling subject-coverage check against the official APPSC syllabus; prioritise neglected areas only when a credible, current issue exists. No forced quotas or filler.
+- No filler: no celebrity/film news, minor sports, crime, party quarrels, stock-market moves. Neutral on politics.
+- Simple language: explain every technical term at first use; build what → why → how → result → APPSC link, using one familiar example. Telugu: natural, simple Telugu like Eenadu/Sakshi exam pages; keep official names/acronyms in English. English and Telugu must have equal facts and reasoning.
+- For every visual, add a bilingual explanation immediately below/in the item: “What this picture shows”, “How to read it” (arrows, stages, colours, markers, units or comparisons), and “Remember this”. Visuals must teach, be phone-readable, and use only verified data. Choose flow/timeline/map/comparison/chart/mechanism according to the topic; never use decoration as explanation.
 - Quizzes/tests follow the APPSC Group 1 Prelims pattern: mostly statement-based ("Consider the following statements… I/II/III" with
   combination options), match List-I/List-II, chronological order, "which is INCORRECT", application questions. Max 20% simple one-liners.
   Spread correct answers across (a)–(d). Every option plausible. Each `why` explains the answer and names the trap.

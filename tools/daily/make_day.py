@@ -66,6 +66,24 @@ html.en .row{padding:8px 0}
 .row:first-child{padding-top:0}
 .k{flex:0 0 31%;font-weight:600;color:#52677a}
 .v{flex:1}
+.visuals{margin-top:12px;max-height:330px;overflow:hidden;border:2px solid #d6dfe5;border-radius:14px;padding:12px 16px;background:#fff}
+.visuals .vh{font-size:22px;font-weight:700;color:#16324a;margin:0 0 8px}
+.visuals .vcap{font-size:18px;color:#52677a;margin:8px 0 0;line-height:1.25}
+.vflow{display:flex;align-items:stretch;gap:6px;justify-content:center}
+.vflow .vs{flex:1;border:2px solid var(--c);border-radius:10px;padding:8px;text-align:center;font-size:20px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}
+.vflow .va{align-self:center;font-size:25px;font-weight:800;color:var(--c)}
+.vtl{list-style:none;margin:0;padding:0 0 0 6px;display:grid;gap:5px}
+.vtl li{display:grid;grid-template-columns:135px 1fr;gap:12px;align-items:start;font-size:19px;line-height:1.22}
+.vtl b{color:var(--c);font-weight:800}
+.vcmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vcmp>div{background:#f6f8f9;border-top:5px solid var(--c);border-radius:8px;padding:8px;font-size:18px}
+.vcmp h4{margin:0 0 4px;font-size:20px}.vcmp ul{margin:0;padding-left:18px}
+.vbars{display:grid;gap:6px}.vbar{display:grid;grid-template-columns:34% 1fr;gap:8px;align-items:center;font-size:18px}
+.vtrack{height:22px;background:#e5ebef;border-radius:6px;overflow:hidden;position:relative}.vfill{height:100%;background:var(--c);border-radius:6px}.vval{position:absolute;right:5px;top:1px;font-size:15px;font-weight:800;color:#16324a}
+.vmm{text-align:center}.vmmc{display:inline-block;background:#16324a;color:#fff;border-radius:9px;padding:7px 12px;font-size:20px;font-weight:700}
+.vbranches{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:8px}.vbranch{border:2px solid var(--c);border-top-width:5px;border-radius:8px;padding:6px;font-size:16px}.vbranch b{display:block;color:var(--c);font-size:18px}.vbranch ul{margin:3px 0 0;padding-left:16px}
+.vdots{display:grid;gap:7px}.vdotrow{display:flex;align-items:center;gap:5px;font-size:18px}.vdot{width:15px;height:15px;border-radius:50%;display:inline-block}
+.visuals img{display:block;width:100%;max-height:250px;object-fit:contain}
 .trap{margin-top:22px;background:#fbe9e7;border-left:10px solid #b3322b;border-radius:12px;padding:16px 22px;font-size:var(--t,27px);line-height:1.4}
 .trap b{color:#b3322b}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#16324a;color:#fff;padding:24px 56px;margin-top:28px;font-size:24px}
@@ -80,6 +98,57 @@ MON = {'en': ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV',
 
 def e(s): return html.escape(s, quote=False)
 
+def visual_html(it, m):
+    """Render the same bilingual diagram types used on the Today page into shareable topic cards."""
+    L = lambda o: o[m] if o else ''
+    out = []
+    palette = ['#1d4f91', '#9b2c2c', '#1f7a55', '#a86b00', '#7a3b8f', '#2c6e8f']
+    for p in it.get('pics', []):
+        typ = p.get('type')
+        h = f'<div class="vh">{e(L(p.get("h")))}</div>' if p.get('h') else ''
+        body = ''
+        if typ == 'map' and p.get('src'):
+            body = f'<img src="{e(p["src"].replace("{m}", m))}" alt="{e(L(p.get("h")) or "map")}">'
+        elif typ == 'flow':
+            body = '<div class="vflow">' + ''.join(
+                (('<span class="va">→</span>' if i else '') +
+                 f'<div class="vs" style="--c:{it["color"]}">{(x.get("i", "") + " ") if x.get("i") else ""}{e(L(x["t"]))}</div>')
+                for i, x in enumerate(p.get('items', []))
+            ) + '</div>'
+        elif typ == 'timeline':
+            body = '<ol class="vtl">' + ''.join(
+                f'<li><b>{e(str(x.get("y", "")))}</b><span>{e(L(x["t"]))}</span></li>'
+                for x in p.get('items', [])
+            ) + '</ol>'
+        elif typ == 'compare':
+            body = '<div class="vcmp">' + ''.join(
+                f'<div style="--c:{palette[i]}"><h4>{e(L(c["h"]))}</h4><ul>' +
+                ''.join(f'<li>{e(L(x))}</li>' for x in c.get('l', [])) + '</ul></div>'
+                for i, c in enumerate((p.get('a', {}), p.get('b', {})))
+            ) + '</div>'
+        elif typ == 'bars':
+            items = p.get('items', [])
+            mx = max([x.get('v', 0) for x in items] or [1]) or 1
+            body = '<div class="vbars">' + ''.join(
+                f'<div class="vbar"><span>{e(L(x["t"]))}</span><span class="vtrack"><span class="vfill" style="display:block;width:{100*x.get("v",0)/mx:.1f}%;--c:{it["color"]}"></span><span class="vval">{e(str(x.get("vl", x.get("v", ""))))}</span></span></div>'
+                for x in items
+            ) + '</div>'
+        elif typ == 'dots':
+            body = '<div class="vdots">' + ''.join(
+                '<div class="vdotrow">' + ''.join(f'<i class="vdot" style="background:{e(g.get("color", it["color"]))}"></i>' for _ in range(min(int(g.get("n", 0)), 24))) +
+                f'<b>{int(g.get("n", 0))}</b> {e(L(g["t"]))}</div>' for g in p.get('groups', [])
+            ) + '</div>'
+        elif typ == 'mindmap':
+            body = f'<div class="vmm"><div class="vmmc">{e(L(p.get("c")))}</div><div class="vbranches">' + ''.join(
+                f'<div class="vbranch" style="--c:{palette[i % len(palette)]}"><b>{e(L(b["t"]))}</b><ul>' +
+                ''.join(f'<li>{e(L(x))}</li>' for x in b.get('l', [])) + '</ul></div>'
+                for i, b in enumerate(p.get('br', []))
+            ) + '</div></div>'
+        if body:
+            cap = f'<p class="vcap">{e(L(p.get("cap")))}</p>' if p.get('cap') else ''
+            out.append(f'<section class="visuals">{h}{body}{cap}</section>')
+    return ''.join(out)
+
 def page(D, it, m):
     L = lambda o: o[m] if o else ''
     y, mo, d = D['date'].split('-')
@@ -87,12 +156,13 @@ def page(D, it, m):
     facts = ''.join(f'<div class="row"><div class="k">{e(L(k))}</div><div class="v">{e(L(v))}</div></div>' for k, v in [it['facts'][i] for i in it.get('cf', range(min(5, len(it.get('facts', [])))))])
     src = f'<span class="src">{e(L(it["src"]))}</span>' if it.get('src') else ''
     trap = f'<div class="trap"><b>{LAB[m]["trap"]}</b> {e(L(it["trap"]))}</div>' if it.get('trap') else ''
+    visuals = visual_html(it, m)
     return f"""<!doctype html><html class="{m}"><head><meta charset="utf-8"><style>{FONTS}{CSS}</style></head>
 <body class="{m}"><div class="card" style="--c:{it['color']}">
 <div class="top"><svg class="art" viewBox="0 0 400 400">{ART.get(it.get('icon') or it['id'], ART['calendar'])}</svg>
 <div class="brand"><img src="{LOGO}" alt="">{'<span>సులభం</span>' if m=='te' else '<span>Sula<b>bham</b></span>'}</div><div class="date">{date}</div>
 {src}<span class="tag">{e(L(it['tag']))}</span><h1>{e(L(it['title']))}</h1><p class="line">{e(L(it['line']))}</p></div>
-<div class="bot"><div class="facts">{facts}</div>{trap}</div>
+<div class="bot"><div class="facts">{facts}</div>{visuals}{trap}</div>
 <div class="foot"><div><b>{LAB[m]['more']}</b><br>{SITE_URL}/today.html</div><div class="r">{LAB[m]['join']}</div></div>
 </div>
 <script>
@@ -140,20 +210,35 @@ def validate_quiz(D):
     # not isolated names, dates, places or amounts.
     statement_count = sum(1 for q in Q if isinstance(q.get('st'), list) and len(q['st']) >= 3)
     assert statement_count >= 7, f'quiz: only {statement_count}/10 questions have 3+ statements; require at least 7 for APPSC Group 2/1 depth'
-    assert len({q.get('topic') for q in Q}) >= min(5, len(ids)), 'quiz: questions must cover all five morning news items (or every item when fewer are configured)'
-    ids = {it['id'] for it in D['items']}
+    # Morning has exactly five items and two questions per item. Evening has 6-12
+    # items but only ten questions, so this morning-only distribution rule must not apply.
+    if len(ids) == 5:
+        topic_counts = {item_id: sum(1 for q in Q if q.get('topic') == item_id) for item_id in ids}
+        assert all(count == 2 for count in topic_counts.values()), f'quiz: expected exactly 2 questions per morning item; got {topic_counts}'
+    answer_counts = [sum(1 for q in Q if q.get('a') == answer) for answer in range(4)]
+    assert all(1 <= count <= 4 for count in answer_counts), f'quiz: correct answers must be spread across a-d; got {answer_counts}'
     for i, q in enumerate(Q):
         w = f'quiz Q{i+1}'
         for k in ('q', 'why'): assert q.get(k, {}).get('en') and q[k].get('te'), f'{w}: {k} needs en+te'
         assert isinstance(q.get('st'), list) and 3 <= len(q['st']) <= 4, f'{w}: needs 3-4 bilingual statements in st (not answer options)'
-        for j, x in enumerate(q.get('st', [])):
+        st_en_all = [x.get('en', '').strip().casefold() for x in q.get('st', [])]
+        st_te_all = [x.get('te', '').strip().casefold() for x in q.get('st', [])]
+        assert len(set(st_en_all)) == len(st_en_all) and len(set(st_te_all)) == len(st_te_all), f'{w}: statements must be unique in both languages'
+        labels = []
+        for x in q.get('st', []):
             assert x.get('en') and x.get('te'), f'{w}: st needs en+te'
-            assert re.match(r'^(?:[IVX]+[.)]|ప్రకటన\s*[IVX]+\s*[:.)])', x['en'].strip() if j < 4 else x['te'].strip(), re.I), f'{w}: each st must be a labelled I/II/III statement'
+            match = re.match(r'^([IVX]+)[.)]\s+', x['en'].strip(), re.I)
+            assert match, f'{w}: each English statement must start with a Roman numeral label (I., II., III., IV.)'
+            labels.append(match.group(1).upper())
+        expected_labels = ['I', 'II', 'III', 'IV'][:len(q['st'])]
+        assert labels == expected_labels, f'{w}: statement labels must be unique and ordered as {expected_labels}'
         assert len(q['o']) == 4 and all(o.get('en') and o.get('te') for o in q['o']), f'{w}: 4 options en+te'
         st_en = {x['en'].strip().casefold() for x in q['st']}
         opt_en = {o['en'].strip().casefold() for o in q['o']}
+        opt_te = {o['te'].strip().casefold() for o in q['o']}
+        assert len(opt_en) == 4 and len(opt_te) == 4, f'{w}: answer options must be unique in both languages'
         assert not st_en.intersection(opt_en), f'{w}: st contains duplicated answer options; put statements in st and combinations in o'
-        assert 0 <= q['a'] < 4, f'{w}: a must be 0-3'
+        assert isinstance(q.get('a'), int) and not isinstance(q.get('a'), bool) and 0 <= q['a'] < 4, f'{w}: a must be integer 0-3'
         assert q.get('topic') in ids, f'{w}: topic must be one of the item ids'
 
 def quiz_page(D, m):
@@ -189,7 +274,7 @@ h1{{font-family:AK;font-weight:800;font-size:110px;line-height:1;margin:26px 0 6
 <div class="bot"><div class="qbox" id="qb"><div class="ql">{Lb['q1']}</div><p class="qt">{e(L(q['q']))}</p>{st}{ops}</div>
 <div class="more">{Lb['more']}</div></div>
 <div class="foot"><div><b>{Lb['go']}</b><br>{SITE_URL}/{D.get('_qshort','today.html?tab=quiz')}</div><div style="font-size:50px">👉</div></div>
-</div><script>(function(){{var b=document.getElementById('qb'),f=31;while(b.scrollHeight>b.clientHeight+2&&f>22){{f--;document.documentElement.style.setProperty('--f',f+'px')}}}})();</script></body></html>"""
+</div><script>document.fonts.ready.then(function(){{var b=document.getElementById('qb'),f=31;while(b.scrollHeight>b.clientHeight+2&&f>18){{f--;document.documentElement.style.setProperty('--f',f+'px')}}window.__fit={{font:f,over:b.scrollHeight>b.clientHeight+2}};}});</script></body></html>"""
 
 def quiz_texts(D, m, cdir):
     L = lambda o: o[m]; Lb = QLAB[m]
@@ -293,7 +378,7 @@ li small{{display:block;font-size:.66em;color:#52677a;line-height:1.3;margin-top
 <h1>🌅 {h[0]}</h1><div class="sub">{h[1]}</div></div>
 <div class="bot" id="bx">{day_section}{article_section}</div>
 <div class="foot"><div><b>{h[4]}</b><br>{SITE_URL}/today.html</div><div style="font-size:50px">👉</div></div>
-</div><script>(function(){{var b=document.getElementById('bx'),f=32;while(b.scrollHeight>b.clientHeight+2&&f>18){{f--;document.documentElement.style.setProperty('--f',f+'px')}}}})();</script></body></html>"""
+</div><script>document.fonts.ready.then(function(){{var b=document.getElementById('bx'),f=32;while(b.scrollHeight>b.clientHeight+2&&f>16){{f--;document.documentElement.style.setProperty('--f',f+'px')}}window.__fit={{font:f,over:b.scrollHeight>b.clientHeight+2}};}});</script></body></html>"""
 
 def validate(D):
     assert D['date'] and D['day']['en'] and D['day']['te']

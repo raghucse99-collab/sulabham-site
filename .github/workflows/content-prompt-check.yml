@@ -4,6 +4,13 @@ on:
   pull_request:
     paths:
       - "tools/automation/draft_current_affairs.py"
+      - "tools/automation/verify_daily_output.py"
+      - "tools/daily/make_day.py"
+      - "tools/daily/test_visual_cards.py"
+      - "days/*.json"
+      - "cad/*.json"
+      - "tools/cad/make_cad.py"
+      - ".github/workflows/sulabham-current-affairs-draft.yml"
       - ".github/workflows/content-prompt-check.yml"
 
 permissions:
@@ -17,5 +24,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Compile generator without calling external APIs
-        run: python -m py_compile tools/automation/draft_current_affairs.py
+      - name: Compile current-affairs pipeline without calling external APIs
+        run: |
+          python -m py_compile tools/automation/draft_current_affairs.py tools/automation/verify_daily_output.py tools/daily/make_day.py tools/daily/test_visual_cards.py tools/cad/make_cad.py
+      - name: Install Chromium smoke-test dependency
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Render bilingual diagram-card smoke test
+        run: python tools/daily/test_visual_cards.py
+      - name: Upload bilingual diagram-card screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bilingual-diagram-card-previews
+          path: test-results/*.png
+          if-no-files-found: warn
