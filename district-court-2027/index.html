@@ -34,13 +34,21 @@
 <div class="card"><span class="tag">Notification 9/2026</span><h3>Process Server</h3><p>Review qualification, language and physical/field-duty conditions if specified.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798638119_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 <div class="card"><span class="tag">Notification 10/2026</span><h3>Office Subordinate</h3><p>Check qualification, district-language requirements, age rules and the separate existing-staff window.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 </div></section>
-<section id="planner"><h2 class="heading">Your personal preparation plan</h2><p class="sub">Select a post and available daily study time. This creates a starter routine; update it when the official exam scheme is confirmed.</p>
+<section id="office-subordinate-verified"><h2 class="heading">Verified details · Office Subordinate</h2><p class="sub">These facts are transcribed from Notification No.10/2026-RC only. They must not be applied to the other nine posts.</p><div class="grid">
+<div class="card"><span class="tag">Eligibility</span><h3>7th Class qualification</h3><p>Must have passed 7th Class or equivalent. Candidates who failed Intermediate may be eligible; candidates with qualifications higher than Intermediate are not eligible under this notification.</p></div>
+<div class="card"><span class="tag">Age as on 01-07-2026</span><h3>18 to below 44 years</h3><p>Upper-age relaxation: 5 years for SC/ST/BC/EWS; 10 years for PwBD. Other specified service relaxations apply as stated in the notification.</p></div>
+<div class="card"><span class="tag">Written test</span><h3>80 questions · 90 minutes</h3><p>Computer-based objective test: 50 General Knowledge + 30 General English. One mark per question; 80 marks total.</p></div>
+<div class="card"><span class="tag">Official syllabus</span><h3>GK + General English</h3><p>GK: Indian art/culture/dance/music, history & national movement, geography, agriculture & environment, economy, polity & Constitution, scientific research, awards, personalities/institutions, sports and India/AP current affairs. English: one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.</p></div>
+<div class="card"><span class="tag">District vacancy examples</span><h3>Kurnool: 131 · Ananthapuramu: 113</h3><p>YSR Kadapa: 46. These are Office Subordinate district totals in Notification 10/2026, not totals for all ten posts.</p></div>
+<div class="card"><span class="tag">Local language</span><h3>Kurnool: Telugu</h3><p>Ananthapuramu: Telugu and Kannada. The notification states adequate knowledge of the district language(s) is required, with a provision where sufficient candidates with all listed languages are unavailable.</p></div>
+</div><p class="small">Selection merit is based on computer-based examination marks. Minimum qualifying marks and other conditions vary by category; check the official PDF. Local-candidate rules and document requirements are also specified in the notification.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="noopener">Read Notification 10/2026 – complete official PDF ↗</a></section>
+<section id="planner"><h2 class="heading">Your personal preparation plan</h2><p class="sub">Select a post and available daily study time. This creates a starter routine. Office Subordinate uses the syllabus verified from Notification 10/2026; other posts remain provisional until their PDFs are checked.</p>
 <div class="planner"><label for="post">Target post</label><select id="post"><option>Junior Assistant</option><option>Typist</option><option>Stenographer Grade-III</option><option>Copyist</option><option>Office Subordinate</option><option>Process Server</option><option>Record Assistant</option><option>Examiner</option><option>Field Assistant</option><option>Driver (Light Vehicle)</option></select>
 <label for="hours">Study time per day</label><select id="hours"><option value="2">2 hours</option><option value="3" selected>3 hours</option><option value="4">4 hours</option><option value="5">5 hours</option><option value="6">6 hours</option></select>
 <div class="planout" id="planout" aria-live="polite"></div>
 <div class="ticklist" id="tasks"></div>
 <p class="small">Your selections and checklist are saved only in this browser on this device. No account or server sync is active yet.</p></div></section>
-<section><h2 class="heading">Common foundation – 7-day cycle</h2><div class="grid">
+<section><h2 class="heading">Starter foundation – 7-day cycle</h2><div class="grid">
 <div class="card"><h3>Day 1 · General Knowledge</h3><p>Indian history, geography, polity and Andhra Pradesh basics.</p></div>
 <div class="card"><h3>Day 2 · Current Affairs</h3><p>Recent national, Andhra Pradesh and important government developments.</p></div>
 <div class="card"><h3>Day 3 · Arithmetic</h3><p>Number system, percentages, ratio, averages, time and work.</p></div>
@@ -49,7 +57,7 @@
 <div class="card"><h3>Day 6 · Computer & language</h3><p>Basic computer awareness and Telugu/English language practice as relevant to the post.</p></div>
 <div class="card"><h3>Day 7 · Test and revision</h3><p>Timed practice, error analysis and revision of weak topics.</p></div>
 </div></section>
-<div class="disclaimer"><b>Important:</b> This is a preparation aid, not an official recruitment website. We have not assumed a common exam pattern for all ten posts. Eligibility, syllabus, marks, negative marking, skill tests, age relaxation, district vacancies and application conditions must be taken from the respective official notification and later corrigenda.</div>
+<div class="disclaimer"><b>Important:</b> This is a preparation aid, not an official recruitment website. The verified Office Subordinate details above apply only to Notification 10/2026. We have not assumed a common exam pattern for all ten posts. Eligibility, syllabus, marks, negative marking, skill tests, age relaxation, district vacancies and application conditions must be taken from the respective official notification and later corrigenda.</div>
 </main>
 <footer><div class="wrap">Sulabham – independent learning resource. Not affiliated with the High Court of Andhra Pradesh. <a href="/">Return to Sulabham home</a>.</div></footer>
 <script>
@@ -74,8 +82,16 @@
  function draw(){
   const h=Number(hours.value),p=post.value;
   const extra=special[p]||[];
-  const subjects=base.slice();
-  const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';
+  const subjects=p==='Office Subordinate' ? [
+   ['GK: Indian art, culture, dance & music','Study the topics named in Notification 10/2026.'],
+   ['GK: History & national movement','Cover Indian history and the Indian National Movement.'],
+   ['GK: Geography, agriculture & environment','Revise Indian geography, agriculture and environment.'],
+   ['GK: Economy, polity & Constitution','Focus on Indian economy, polity and Constitution basics.'],
+   ['GK: Science, awards, personalities & sports','Cover scientific research, awards, personalities, institutions and sports.'],
+   ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
+   ['General English','Practise one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.']
+  ] : base.slice();
+  if(p!=='Office Subordinate'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
   out.innerHTML='<b>'+p+' · '+h+' hours/day</b><p class="small">Suggested daily split: '+Math.round(h*.35*60)+' min core subject · '+Math.round(h*.25*60)+' min practice · '+Math.round(h*.2*60)+' min language/current affairs · '+Math.round(h*.2*60)+' min revision.</p>'+(extra.length?'<p><b>Post-specific practice:</b> '+extra[0]+'</p>':'')+'<p class="small">Repeat this 7-day cycle, increasing timed practice after the official scheme is confirmed.</p>';
   tasks.innerHTML='';
   const items=subjects.map(x=>x[0]+': '+x[1]).concat(extra);
