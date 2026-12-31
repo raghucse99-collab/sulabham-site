@@ -100,8 +100,7 @@ var hs=92;
 var fs=29,ts=27,ls=33;
 function over(){{return f.scrollHeight>f.clientHeight+2}}
 while(h1.getBoundingClientRect().height>hs*2.2&&hs>64){{hs-=4;r.setProperty('--h',hs+'px')}}
-var n=0;while(over()&&n<12){{n++;if(fs>25){{fs-=1;r.setProperty('--f',fs+'px')}}if(ts>24&&n%2){{ts-=1;r.setProperty('--t',ts+'px')}}if(ls>29&&n%3==0){{ls-=1;r.setProperty('--l',ls+'px')}}}}
-while(over()&&f.children.length>2){{f.removeChild(f.lastElementChild)}}
+var n=0;while(over()&&n<24){{n++;if(fs>20){{fs-=1;r.setProperty('--f',fs+'px')}}if(ts>20&&n%2){{ts-=1;r.setProperty('--t',ts+'px')}}if(ls>26&&n%3==0){{ls-=1;r.setProperty('--l',ls+'px')}}}}
 window.__fit={{hs:hs,fs:fs,ts:ts,ls:ls,over:over()}};}})();
 </script></body></html>"""
 
@@ -263,6 +262,10 @@ def summary_page(D, m):
     if not D.get('quiz'): h = h[:4] + ({'en': 'Read the full explanations', 'te': 'పూర్తి వివరణలు చదవండి'}[m],)
     def rows(kind, em):
         return ''.join(f'<li><span class="em">{em}</span><span><b>{e(it["title"][m])}</b><small>{e(it["line"][m])}</small></span></li>' for it in D['items'] if it['kind'] == kind)
+    day_rows = rows('day', '🗓️')
+    article_rows = rows('article', '📰')
+    day_section = f'<h2>{h[2]}</h2><ol>{day_rows}</ol>' if day_rows else ''
+    article_section = f'<h2>{h[3]}</h2><ol>{article_rows}</ol>' if article_rows else ''
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{FONTS}
 *{{box-sizing:border-box}}html,body{{margin:0}}
 body{{width:1080px;height:1350px;font-family:{'NT,NS' if m=='te' else 'NS,NT'},sans-serif;color:#16324a;background:#f6f8f9}}
@@ -286,7 +289,7 @@ li small{{display:block;font-size:.66em;color:#52677a;line-height:1.3;margin-top
 </style></head><body><div class="card">
 <div class="top"><div class="brand"><img src="{LOGO}" alt="">{'<span>సులభం</span>' if m=='te' else '<span>Sulabham</span>'}</div><div class="date">{date}</div>
 <h1>🌅 {h[0]}</h1><div class="sub">{h[1]}</div></div>
-<div class="bot" id="bx"><h2>{h[2]}</h2><ol>{rows('day', '🗓️')}</ol><h2>{h[3]}</h2><ol>{rows('article', '📰')}</ol></div>
+<div class="bot" id="bx">{day_section}{article_section}</div>
 <div class="foot"><div><b>{h[4]}</b><br>{SITE_URL}/today.html</div><div style="font-size:50px">👉</div></div>
 </div><script>(function(){{var b=document.getElementById('bx'),f=32;while(b.scrollHeight>b.clientHeight+2&&f>18){{f--;document.documentElement.style.setProperty('--f',f+'px')}}}})();</script></body></html>"""
 
