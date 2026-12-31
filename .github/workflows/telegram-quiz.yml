@@ -16,8 +16,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
+      - name: Prepare poster images
+        run: |
+          python3 -m pip install --quiet cairosvg
+          find cards/cad -type f -name 'summary-*.svg' -print0 | while IFS= read -r -d '' svg; do
+            png="${svg%.svg}.png"
+            if [ ! -s "$png" ]; then
+              python3 -c 'import cairosvg,sys; cairosvg.svg2png(url=sys.argv[1],write_to=sys.argv[2],output_width=1080)' "$svg" "$png"
+            fi
+          done
       - name: Post quiz polls
         env:
+          REQUIRE_POSTER_IMAGES: '1'
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           QUIZ_LANG: ${{ vars.QUIZ_LANG }}
@@ -33,6 +43,7 @@ jobs:
               files="$files $(awk 'NR==1{print $1}' tools/telegram/post-now.txt | tr -d '\r')"
               L2=$(awk 'NR==1 && $2 ~ /^(te|en|both)$/ {print $2}' tools/telegram/post-now.txt); if [ -n "$L2" ]; then export QUIZ_LANG=$L2; fi
               START=$(awk 'NR==1 && $3 ~ /^[0-9]+$/ {print $3}' tools/telegram/post-now.txt); if [ -n "$START" ]; then export QUIZ_START_INDEX=$START; fi
+              MODE=$(awk 'NR==1 {print $4}' tools/telegram/post-now.txt); if [ "$MODE" = "poster" ]; then export POSTER_ONLY=1; fi
             fi
           fi
           for f in $files; do [ -f "$f" ] || continue; python3 tools/telegram/post_quiz.py "$f" 2>&1 | sed "s/$TG_TOKEN/***/g" | tee -a tools/telegram/last_run.txt; test ${PIPESTATUS[0]} -eq 0; done
