@@ -29,6 +29,13 @@
   function heads(qt){var h=HEAD[lang()].slice(),m=qt.match(/(List[- ]?I|జాబితా[- ]?I)\s*(\([^)]*\))/),k=qt.match(/(List[- ]?II|జాబితా[- ]?II)\s*(\([^)]*\))/);
     if(m)h[0]+=" "+m[2];if(k)h[1]+=" "+k[2];return h}
   function stem0(q,L,esc,cls){var qt=L(q.q)||"",sts=(q.st||[]).map(function(x){return L(x)||""});
+    /* If the full statements are also repeated inside the question prompt, keep the
+       introductory instruction and the final question only. Render each statement once
+       from q.st below. This works for both English and Telugu and leaves non-duplicated
+       question formats unchanged. */
+    if(sts.length){var first=qt.indexOf(sts[0]),last=-1,all=first>=0;
+      sts.forEach(function(x){var at=qt.indexOf(x);if(at<0)all=false;else last=Math.max(last,at+x.length)});
+      if(all&&last>=first){var intro=qt.slice(0,first).trim(),ending=qt.slice(last).trim();qt=[intro,ending].filter(Boolean).join("\\n")}}
     /* case 1: lists written inside the question text */
     var m=qt.match(/^([\s\S]*?)(?:List[- ]?I|జాబితా[- ]?I)\s*:\s*([\s\S]*?)\s*(?:List[- ]?II|జాబితా[- ]?II)\s*:\s*([\s\S]*)$/);
     if(m&&!sts.length){var a=split(m[2],LET),b=split(m[3],NUM);
