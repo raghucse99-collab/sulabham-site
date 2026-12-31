@@ -6,245 +6,207 @@
   },
   "words": [
     {
-      "w": "NTR Bharosa",
-      "en": "A major social security pension scheme in Andhra Pradesh supporting elderly, widows, and disabled citizens.",
-      "te": "వృద్ధులు, విధవలు మరియు దివ్యాంగులకు మద్దతునిచ్చే ఆంధ్రప్రదేశ్ లోని ప్రముఖ సామాజిక భద్రతా పింఛన్ పథకం.",
-      "ex": "NTR Bharosa pension rates have been increased to ₹4,000 per month for old age and widows.",
-      "topic": "item_3"
+      "w": "Financial trail",
+      "en": "The record of money moving through accounts or transactions, used to identify how an illegal activity is funded.",
+      "te": "ఒక అక్రమ కార్యకలాపానికి నిధులు ఎక్కడి నుంచి వస్తున్నాయో గుర్తించేందుకు ఆర్థిక లావాదేవీలను అనుసరించే దర్యాప్తు మార్గం.",
+      "ex": "Investigators followed the financial trail behind the trafficking network.",
+      "topic": "item_1"
     },
     {
-      "w": "Thalliki Vandanam",
-      "en": "A welfare scheme in Andhra Pradesh providing financial assistance to mothers for schooling their children.",
-      "te": "పిల్లలను పాఠశాలలకు పంపే తల్లులకు ఆర్థిక సహాయం అందించే ఆంధ్రప్రదేశ్ సంక్షేమ పథకం.",
-      "ex": "Thalliki Vandanam provides ₹15,000 annually per eligible student in the state budget.",
-      "topic": "item_4"
+      "w": "Due process",
+      "en": "Fair legal procedures that authorities must follow before restricting a person's rights.",
+      "te": "వ్యక్తి హక్కులను పరిమితం చేసే ముందు అధికారులు తప్పనిసరిగా అనుసరించాల్సిన న్యాయపరమైన సముచిత ప్రక్రియ.",
+      "ex": "Enforcement action must follow due process.",
+      "topic": "item_1"
     },
     {
-      "w": "Annadata Sukhibhava",
-      "en": "Financial investment support scheme for farmer families in Andhra Pradesh combining state and central funds.",
-      "te": "రాష్ట్ర మరియు కేంద్ర నిధులను మిళితం చేస్తూ ఆంధ్రప్రదేశ్ లోని రైతు కుటుంబాలకు ఆర్థిక పెట్టుబడి సహాయ పథకం.",
-      "ex": "Annadata Sukhibhava provides ₹20,000 yearly per eligible farmer family including PM-KISAN.",
-      "topic": "item_3"
-    },
-    {
-      "w": "New Year's Eve",
-      "en": "The final day of the Gregorian calendar year observed globally on December 31.",
-      "te": "గ్రెగోరియన్ కేలండర్ సంవత్సరపు చివరి రోజు, దీనిని ప్రపంచవ్యాప్తంగా డిసెంబర్ 31న పాటిస్తారు.",
-      "ex": "New Year's Eve marks the conclusion of December 2026 and transitions into the new year.",
+      "w": "Fatality",
+      "en": "A death resulting from an accident, disaster or other event.",
+      "te": "ప్రమాదం లేదా ఇతర ఘటన వల్ల సంభవించిన మరణం.",
+      "ex": "The State aims to reduce road fatalities in 2027.",
       "topic": "item_2"
     },
     {
-      "w": "MSME Policy 4.0",
-      "en": "Industrial development policy of Andhra Pradesh providing capital investment subsidies for new enterprises.",
-      "te": "కొత్త పరిశ్రమలకు మూలధన పెట్టుబడి సబ్సిడీలను అందించే ఆంధ్రప్రదేశ్ పారిశ్రామిక అభివృద్ధి విధానం.",
-      "ex": "MSME Policy 4.0 offers enhanced capital subsidies for women and special category entrepreneurs.",
+      "w": "Inter-departmental coordination",
+      "en": "Cooperation among different government departments to achieve a shared objective.",
+      "te": "ఒకే లక్ష్యాన్ని సాధించేందుకు వివిధ ప్రభుత్వ శాఖలు పరస్పరం సమన్వయంతో పనిచేయడం.",
+      "ex": "Road safety requires inter-departmental coordination.",
+      "topic": "item_2"
+    },
+    {
+      "w": "Capital subsidy",
+      "en": "Government financial support linked to eligible investment in fixed assets.",
+      "te": "అర్హత కలిగిన స్థిర ఆస్తుల పెట్టుబడికి ప్రభుత్వం అందించే ఆర్థిక ప్రోత్సాహకం.",
+      "ex": "The industrial policy offers capital subsidies to eligible units.",
       "topic": "item_5"
     }
   ],
   "items": [
     {
       "id": "item_1",
-      "kind": "day",
-      "color": "#1b4d3e",
-      "icon": "calendar",
-      "mcq": {
-        "q": {
-          "en": "Consider the following statements regarding New Year's Eve and calendar transitions in December:\nI. December is the twelfth and final month of the Gregorian calendar, containing exactly 31 days.\nII. New Year's Eve falls on December 31, which marks the last day of the calendar year.\nIII. The Gregorian calendar month of December 2026 begins on a Tuesday and ends on a Thursday.\nWhich of the statements given above are correct?",
-          "te": "డిసెంబర్‌లోని నూతన సంవత్సర పురాత్రి మరియు కేలండర్ మార్పులకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. డిసెంబర్ గ్రెగోరియన్ కేలండర్‌లోని పన్నెండవ మరియు చివరి నెల, ఇది ზუსტად 31 రోజులను కలిగి ఉంటుంది.\nII. నూతన సంవత్సర పురాత్రి డిసెంబర్ 31న వస్తుంది, ఇది కేలండర్ సంవత్సరపు చివరి రోజును సూచిస్తుంది.\nIII. 2026 డిసెంబర్ గ్రెగోరియన్ కేలండర్ నెల మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
-        },
-        "st": [
-          {
-            "en": "I. December is the twelfth and final month of the Gregorian calendar, containing exactly 31 days.",
-            "te": "I. డిసెంబర్ గ్రెగోరియన్ కేలండర్‌లోని పన్నెండవ మరియు చివరి నెల, ఇది ზუსტად 31 రోజులను కలిగి ఉంటుంది."
-          },
-          {
-            "en": "II. New Year's Eve falls on December 31, which marks the last day of the calendar year.",
-            "te": "II. నూతన సంవత్సర పురాత్రి డిసెంబర్ 31న వస్తుంది, ఇది కేలండర్ సంవత్సరపు చివరి రోజును సూచిస్తుంది."
-          },
-          {
-            "en": "III. The Gregorian calendar month of December 2026 begins on a Tuesday and ends on a Thursday.",
-            "te": "III. 2026 డిసెంబర్ గ్రెగోరియన్ కేలండర్ నెల మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది."
-          }
-        ],
-        "o": [
-          {
-            "en": "I and II only",
-            "te": "I మరియు II మాత్రమే"
-          },
-          {
-            "en": "II and III only",
-            "te": "II మరియు III మాత్రమే"
-          },
-          {
-            "en": "I and III only",
-            "te": "I మరియు III మాత్రమే"
-          },
-          {
-            "en": "I, II and III",
-            "te": "I, II మరియు III"
-          }
-        ],
-        "a": 3,
-        "why": {
-          "en": "All three statements are factually correct as per the official calendar data for December 2026. December is the 12th month with 31 days, starts on Tuesday and ends on Thursday, and Dec 31 is New Year's Eve.",
-          "te": "2026 డిసెంబర్ యొక్క అధికారిక కేలండర్ డేటా ప్రకారం మూడు ప్రకటనలు వాస్తవంగా సరైనవే. డిసెంబర్ 31 రోజులతో కూడిన 12వ నెల, మంగళవారం మొదలై గురువారం ముగుస్తుంది మరియు డిసెంబర్ 31 నూతన సంవత్సర పురాత్రి."
-        }
-      },
+      "kind": "article",
+      "color": "#7b2d26",
+      "icon": "shield",
       "tag": {
-        "en": "Historical & Calendar Observance",
-        "te": "చారిత్రక & కేలండర్ ఆచరణ"
+        "en": "Andhra Pradesh · Drug Control",
+        "te": "ఆంధ్రప్రదేశ్ · మాదకద్రవ్యాల నియంత్రణ"
       },
       "title": {
-        "en": "New Year's Eve 2026: Concluding December",
-        "te": "నూతన సంవత్సర పురాత్రి 2026: డిసెంబర్ ముగింపు"
+        "en": "EAGLE launches Operation Spider against drug networks",
+        "te": "డ్రగ్స్‌ నెట్‌వర్క్‌లపై ఈగల్‌ ‘ఆపరేషన్‌ స్పైడర్‌’ ప్రారంభం"
       },
       "line": {
-        "en": "Marking the final day of the calendar year and reflecting on annual observances.",
-        "te": "కేలండర్ సంవత్సరపు చివరి రోజును గుర్తించడం మరియు వార్షిక ఆచారాలను సమీక్షించడం."
+        "en": "A new statewide drive targets street-level drug distribution and the financial networks supporting trafficking.",
+        "te": "వీధి స్థాయిలో మాదకద్రవ్యాల విక్రయం, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లను లక్ష్యంగా రాష్ట్రవ్యాప్త ప్రత్యేక చర్య."
       },
       "easy": [
         {
-          "en": "December 31 marks New Year's Eve, the final day of the Gregorian calendar year. Across the globe, this date concludes a month rich in national and international observances spanning human rights, national security, scientific achievements, and governance.",
-          "te": "డిసెంబర్ 31 నూతన సంవత్సర పురాత్రిని సూచిస్తుంది, ఇది గ్రెగోరియన్ కేలండర్ సంవత్సరపు చివరి రోజు. ప్రపంచవ్యాప్తంగా, ఈ తేదీ మానవ హక్కులు, జాతీయ భద్రత, శాస్త్రీయ విజయాలు మరియు పాలనను కవర్ చేసే జాతీయ మరియు అంతర్జాతీయ ఆచారాలతో కూడిన నెల ముగింపును సూచిస్తుంది."
+          "en": "Andhra Pradesh’s Elite Anti-Narcotics Group for Law Enforcement (EAGLE) announced Operation Spider from 31 December 2026. The drive is intended to move beyond individual seizures and arrests by targeting street-level sellers, suppliers, financiers and the wider networks that sustain illegal drug distribution.",
+          "te": "ఆంధ్రప్రదేశ్‌ ఎలైట్‌ యాంటీ నార్కోటిక్స్‌ గ్రూప్‌ ఫర్‌ లా ఎన్‌ఫోర్స్‌మెంట్‌ (EAGLE) 2026 డిసెంబర్‌ 31 నుంచి ‘ఆపరేషన్‌ స్పైడర్‌’ను ప్రారంభించింది. వ్యక్తిగత స్వాధీనాలు, అరెస్టులకే పరిమితం కాకుండా వీధి స్థాయి విక్రేతలు, సరఫరాదారులు, ఆర్థిక సహకారులు, అక్రమ మాదకద్రవ్యాల పంపిణీకి మద్దతిచ్చే విస్తృత నెట్‌వర్క్‌లను లక్ష్యంగా చేసుకోవడం దీని ఉద్దేశం."
         },
         {
-          "en": "In structural calendar terms, December 2026 consists of 31 days, beginning on a Tuesday and concluding on a Thursday. It encapsulates numerous historic milestones commemorated during the month, including Vijay Diwas, Armed Forces Flag Day, and National Mathematics Day.",
-          "te": "నిర్మాణాత్మక కేలండర్ పరంగా, 2026 డిసెంబర్ 31 రోజులను కలిగి ఉంటుంది, ఇది మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది. ఇది విజయ్ దివస్, సాయుధ దళాల జెండా దినోత్సవం మరియు జాతీయ గణిత దినోత్సవంతో సహా ఈ నెలలో స్మరించుకున్న అనేక చారిత్రక మైలురాళ్లను కలిగి ఉంది."
+          "en": "Figures released by EAGLE and reported by the media show that ganja seizures fell from 43,843 kg in 2025 to 27,713 kg in 2026, a reported decline of 37%. Registered NDPS cases fell from 1,721 to 1,268 (26%). These are enforcement statistics; a fall in seizures alone should not be interpreted as proof that drug use or trafficking has disappeared.",
+          "te": "ఈగల్‌ విడుదల చేసిన గణాంకాలను ఉటంకిస్తూ వచ్చిన వార్తల ప్రకారం, గంజాయి స్వాధీనాలు 2025లో 43,843 కిలోల నుంచి 2026లో 27,713 కిలోలకు తగ్గాయి. ఇది 37 శాతం తగ్గుదల. NDPS కేసులు 1,721 నుంచి 1,268కు (26 శాతం) తగ్గినట్లు నివేదించారు. ఇవి అమలు చర్యలకు సంబంధించిన గణాంకాలు మాత్రమే; స్వాధీనాలు తగ్గాయని చెప్పడం వల్ల మాదకద్రవ్యాల వినియోగం లేదా అక్రమ రవాణా పూర్తిగా అంతరించిందని అర్థం కాదు."
         },
         {
-          "en": "For competitive examination aspirants, understanding calendar structures, fiscal years, and the timing of annual socio-economic schemes provides essential chronological context for general studies preparation.",
-          "te": "పోటీ పరీక్షల అభ్యర్థులకు, కేలండర్ నిర్మాణాలు, ఆర్థిక సంవత్సరాలు మరియు వార్షిక సామాజిక-ఆర్థిక పథకాల సమయాన్ని అర్థం చేసుకోవడం జనరల్ స్టడీస్ తయారీకి అవసరమైన కాలక్రమానుసారమైన సందర్భాన్ని అందిస్తుంది."
+          "en": "The agency has also reported that assets worth ₹10.24 crore were frozen or seized in 18 cases and that preventive detention provisions under the PIT NDPS Act were invoked in 276 cases. The policy question for governance is how enforcement, financial investigation, due process, prevention and rehabilitation can work together.",
+          "te": "18 కేసుల్లో ₹10.24 కోట్ల విలువైన ఆస్తులను స్తంభింపజేయడం లేదా స్వాధీనం చేసుకోవడం జరిగిందని, PIT NDPS చట్టం కింద 276 సందర్భాల్లో ముందస్తు నిర్బంధ నిబంధనలను వినియోగించామని సంస్థ తెలిపినట్లు వార్తలు పేర్కొన్నాయి. పాలనాపరంగా ముఖ్యమైన ప్రశ్న ఏమిటంటే—చట్ట అమలు, ఆర్థిక దర్యాప్తు, న్యాయ ప్రక్రియ, నివారణ, పునరావాసం సమన్వయంతో ఎలా సాగాలి అన్నది."
         }
       ],
       "facts": [
         [
           {
-            "en": "Calendar Month",
-            "te": "కేలండర్ నెల"
+            "en": "Operation",
+            "te": "ఆపరేషన్‌"
           },
           {
-            "en": "December (12th month)",
-            "te": "డిసెంబర్ (12వ నెల)"
+            "en": "Operation Spider",
+            "te": "ఆపరేషన్‌ స్పైడర్‌"
           }
         ],
         [
           {
-            "en": "Total Days",
-            "te": "మొత్తం రోజులు"
+            "en": "Launch date",
+            "te": "ప్రారంభ తేదీ"
           },
           {
-            "en": "31 days",
-            "te": "31 రోజులు"
+            "en": "31 December 2026",
+            "te": "31 డిసెంబర్‌ 2026"
           }
         ],
         [
           {
-            "en": "First Day of Dec 2026",
-            "te": "డిసెంబర్ 2026 మొదటి రోజు"
+            "en": "Ganja seizures (2025 → 2026)",
+            "te": "గంజాయి స్వాధీనాలు (2025 → 2026)"
           },
           {
-            "en": "Tuesday",
-            "te": "మంగళవారం"
+            "en": "43,843 kg → 27,713 kg (−37%)",
+            "te": "43,843 కిలోలు → 27,713 కిలోలు (−37%)"
           }
         ],
         [
           {
-            "en": "Last Day of Dec 2026",
-            "te": "డిసెంబర్ 2026 చివరి రోజు"
+            "en": "NDPS cases (2025 → 2026)",
+            "te": "NDPS కేసులు (2025 → 2026)"
           },
           {
-            "en": "Thursday",
-            "te": "గురువారం"
+            "en": "1,721 → 1,268 (−26%)",
+            "te": "1,721 → 1,268 (−26%)"
           }
         ],
         [
           {
-            "en": "Significance",
-            "te": "ప్రాముఖ్యత"
+            "en": "Assets frozen/seized",
+            "te": "స్తంభింపజేసిన / స్వాధీనం చేసిన ఆస్తులు"
           },
           {
-            "en": "New Year's Eve",
-            "te": "నూతన సంవత్సర పురాత్రి"
+            "en": "₹10.24 crore in 18 cases",
+            "te": "18 కేసుల్లో ₹10.24 కోట్లు"
           }
         ]
       ],
       "refs": [
         {
-          "t": "Important Days in December 2026: Calendar, Events & Holidays - Vedantu",
-          "u": "https://www.vedantu.com/general-knowledge/days-and-dates-in-december"
+          "t": "AP sees 37% drop in ganja seizures, EAGLE launches Operation Spider — The Times of India, 31 Dec 2026",
+          "u": "https://timesofindia.indiatimes.com/city/vijayawada/ap-sees-37-drop-in-ganja-seizures-eagle-launches-operation-spider/articleshow/137180591.cms"
+        },
+        {
+          "t": "ఆపరేషన్ స్పైడర్‌పై ఈగల్ వివరాలు — ఆంధ్రజ్యోతి, 31 Dec 2026",
+          "u": "https://www.andhrajyothy.com/2026/andhra-pradesh/eagle-announces-operation-spider-to-eradicate-ganja-trade-in-andhra-pradesh-1590939.html"
         }
       ],
       "pics": [
         {
           "type": "flow",
           "h": {
-            "en": "December Calendar Chronology",
-            "te": "డిసెంబర్ కేలండర్ కాలక్రమం"
+            "en": "How Operation Spider widens enforcement",
+            "te": "ఆపరేషన్‌ స్పైడర్‌ చర్యల విస్తృతి"
           },
           "items": [
             {
-              "i": "📅",
+              "i": "🛒",
               "t": {
-                "en": "Starts Dec 1 (Tuesday)",
-                "te": "డిసెంబర్ 1 ప్రారంభం (మంగళవారం)"
+                "en": "Street-level sellers",
+                "te": "వీధి స్థాయి విక్రేతలు"
+              }
+            },
+            {
+              "i": "🔗",
+              "t": {
+                "en": "Suppliers & networks",
+                "te": "సరఫరాదారులు, నెట్‌వర్క్‌లు"
+              }
+            },
+            {
+              "i": "💳",
+              "t": {
+                "en": "Financial trail",
+                "te": "ఆర్థిక లావాదేవీల దర్యాప్తు"
               }
             },
             {
               "i": "⚖️",
               "t": {
-                "en": "Mid-month observances",
-                "te": "నెల మధ్య ఆచరణలు"
-              }
-            },
-            {
-              "i": "🎆",
-              "t": {
-                "en": "Ends Dec 31 (Thursday)",
-                "te": "డిసెంబర్ 31 ముగింపు (గురువారం)"
+                "en": "Lawful enforcement",
+                "te": "చట్టబద్ధమైన అమలు"
               }
             }
           ]
         }
       ],
       "trap": {
-        "en": "Confusing the observance date of New Year's Eve with statutory closing dates of financial years.",
-        "te": "నూతన సంవత్సర పురాత్రి తేదీని ఆర్థిక సంవత్సరాల చట్టపరమైన ముగింపు తేదీలతో గందరగోళానికి గురిచేయడం."
+        "en": "Do not equate a decline in seizures or registered cases with proof that the underlying problem has ended.",
+        "te": "స్వాధీనాలు లేదా నమోదైన కేసులు తగ్గడాన్ని సమస్య పూర్తిగా అంతరించిందనే ఆధారంగా భావించకండి."
       },
       "tip": {
-        "en": "Remember that December is the final month with 31 days, ending on Thursday in 2026.",
-        "te": "డిసెంబర్ 31 రోజులతో కూడిన చివరి నెల అని, 2026లో గురువారం ముగుస్తుందని గుర్తుంచుకోండి."
+        "en": "EAGLE is Andhra Pradesh’s anti-narcotics enforcement group; NDPS refers to the Narcotic Drugs and Psychotropic Substances Act, 1985.",
+        "te": "EAGLE ఆంధ్రప్రదేశ్‌ మాదకద్రవ్యాల నిరోధక అమలు బృందం; NDPS అనేది Narcotic Drugs and Psychotropic Substances Act, 1985."
       },
       "mains": {
-        "en": "Examine the significance of chronological tracking and administrative year-end reviews in governance and public policy planning.",
-        "te": "పరిపాలన మరియు ప్రజా విధాన ప్రణాళికలో కాలక్రమానుసారమైన ట్రాకింగ్ మరియు పరిపాలనా సంవత్సరపు ముగింపు సమీక్షల ప్రాముఖ్యతను పరిశీలించండి."
+        "en": "Examine how anti-narcotics enforcement can combine supply-chain disruption, financial investigation, prevention, rehabilitation and safeguards for due process.",
+        "te": "మాదకద్రవ్యాల సరఫరా గొలుసును విచ్ఛిన్నం చేయడం, ఆర్థిక దర్యాప్తు, నివారణ, పునరావాసం, న్యాయ ప్రక్రియ రక్షణలను మాదకద్రవ్యాల నిరోధక చర్యలు ఎలా సమన్వయం చేయగలవో పరిశీలించండి."
       },
       "src": {
-        "en": "Vedantu / Jagran Josh December 2026 Calendars",
-        "te": "వేదాంతు / జాగరణ్ జోష్ డిసెంబర్ 2026 కేలండర్లు"
-      }
-    },
-    {
-      "id": "item_2",
-      "kind": "day",
-      "color": "#2c3e50",
-      "icon": "calendar",
+        "en": "The Times of India; Andhra Jyothy (EAGLE figures and announcement)",
+        "te": "టైమ్స్‌ ఆఫ్‌ ఇండియా; ఆంధ్రజ్యోతి (ఈగల్‌ గణాంకాలు, ప్రకటన)"
+      },
       "mcq": {
         "q": {
-          "en": "Consider the following statements regarding the month of December 2026 and its institutional observances:\nI. December 2026 begins on a Tuesday and concludes on a Thursday across 31 days.\nII. National Consumer Day is observed on December 24 to mark the enactment of the Consumer Protection Act.\nIII. Good Governance Day is commemorated on December 25 on the birth anniversary of former Prime Minister Atal Bihari Vajpayee.\nWhich of the statements given above are correct?",
-          "te": "2026 డిసెంబర్ నెల మరియు దాని సంస్థాగత ఆచరణలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. 2026 డిసెంబర్ 31 రోజులలో మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది.\nII. వినియోగదారుల రక్షణ చట్టం అమలును గుర్తుచేయడానికి డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవాన్ని జరుపుకుంటారు.\nIII. మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినం సందర్భంగా డిసెంబర్ 25న సుపరిపాలన దినోత్సవాన్ని నిర్వహిస్తారు.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+          "en": "Consider the following statements about Andhra Pradesh’s Operation Spider:\nI. It was announced by the EAGLE anti-narcotics group from 31 December 2026.\nII. Its stated focus includes street-level drug sellers and the financial networks supporting trafficking.\nIII. The reported fall in ganja seizures proves that drug trafficking has been eliminated in the State.\nWhich of the statements given above are correct?",
+          "te": "ఆంధ్రప్రదేశ్‌ ‘ఆపరేషన్‌ స్పైడర్‌’కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఈగల్‌ మాదకద్రవ్యాల నిరోధక బృందం దీనిని 2026 డిసెంబర్‌ 31 నుంచి ప్రారంభిస్తున్నట్లు ప్రకటించింది.\nII. వీధి స్థాయి మాదకద్రవ్యాల విక్రేతలు, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లు దీని లక్ష్యాల్లో ఉన్నాయి.\nIII. గంజాయి స్వాధీనాలు తగ్గినట్లు వచ్చిన గణాంకాలు రాష్ట్రంలో అక్రమ రవాణా పూర్తిగా నిర్మూలించబడిందని నిరూపిస్తాయి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
         },
         "st": [
           {
-            "en": "I. December 2026 begins on a Tuesday and concludes on a Thursday across 31 days.",
-            "te": "I. 2026 డిసెంబర్ 31 రోజులలో మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది."
+            "en": "I. It was announced by the EAGLE anti-narcotics group from 31 December 2026.",
+            "te": "I. ఈగల్‌ మాదకద్రవ్యాల నిరోధక బృందం దీనిని 2026 డిసెంబర్‌ 31 నుంచి ప్రారంభిస్తున్నట్లు ప్రకటించింది."
           },
           {
-            "en": "II. National Consumer Day is observed on December 24 to mark the enactment of the Consumer Protection Act.",
-            "te": "II. వినియోగదారుల రక్షణ చట్టం అమలును గుర్తుచేయడానికి డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవాన్ని జరుపుకుంటారు."
+            "en": "II. Its stated focus includes street-level drug sellers and the financial networks supporting trafficking.",
+            "te": "II. వీధి స్థాయి విక్రేతలు, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లు దీని లక్ష్యాల్లో ఉన్నాయి."
           },
           {
-            "en": "III. Good Governance Day is commemorated on December 25 on the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
-            "te": "III. మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినం సందర్భంగా డిసెంబర్ 25న సుపరిపాలన దినోత్సవాన్ని నిర్వహిస్తారు."
+            "en": "III. The reported fall in ganja seizures proves that drug trafficking has been eliminated in the State.",
+            "te": "III. గంజాయి స్వాధీనాలు తగ్గినట్లు వచ్చిన గణాంకాలు రాష్ట్రంలో అక్రమ రవాణా పూర్తిగా నిర్మూలించబడిందని నిరూపిస్తాయి."
           }
         ],
         "o": [
@@ -265,133 +227,203 @@
             "te": "I, II మరియు III"
           }
         ],
-        "a": 3,
+        "a": 0,
         "why": {
-          "en": "All three statements are correct. December 2026 has 31 days starting Tuesday, Dec 24 marks National Consumer Day (Consumer Protection Act, 1986), and Dec 25 is Good Governance Day.",
-          "te": "మూడు ప్రకటనలు సరైనవే. 2026 డిసెంబర్ మంగళవారం ప్రారంభమై 31 రోజులు కలిగి ఉంది, డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవం (వినియోగదారుల రక్షణ చట్టం, 1986) మరియు డిసెంబర్ 25న సుపరిపాలన దినోత్సవం జరుపుకుంటారు."
+          "en": "Statements I and II are correct. Operation Spider was announced by EAGLE from 31 December and is aimed at street-level distribution and the networks behind it. Statement III is incorrect: a reduction in seizures is an enforcement statistic, not proof that trafficking has ended.",
+          "te": "I, II ప్రకటనలు సరైనవి. డిసెంబర్‌ 31 నుంచి ఆపరేషన్‌ స్పైడర్‌ను ఈగల్‌ ప్రకటించింది; వీధి స్థాయి విక్రయాలు, వాటి వెనుక ఉన్న నెట్‌వర్క్‌లపై దృష్టి పెడుతుంది. III తప్పు: స్వాధీనాలు తగ్గడం ఒక అమలు గణాంకం మాత్రమే; అక్రమ రవాణా పూర్తిగా ఆగిపోయిందని దాని ద్వారా నిరూపించలేం."
         }
-      },
+      }
+    },
+    {
+      "id": "item_2",
+      "kind": "article",
+      "color": "#244f73",
+      "icon": "traffic-cone",
       "tag": {
-        "en": "National Observances",
-        "te": "జాతీయ ఆచరణలు"
+        "en": "Andhra Pradesh · Public Safety",
+        "te": "ఆంధ్రప్రదేశ్‌ · ప్రజా భద్రత"
       },
       "title": {
-        "en": "December Institutional Milestones & Governance",
-        "te": "డిసెంబర్ సంస్థాగత మైలురాళ్లు & పాలన"
+        "en": "AP sets a 2027 target of fewer than 5,000 road deaths",
+        "te": "2027లో రోడ్డు ప్రమాద మరణాలు 5,000లోపు ఉండాలని ఏపీ లక్ష్యం"
       },
       "line": {
-        "en": "Reviewing key national days in December including Consumer Protection and Good Governance.",
-        "te": "వినియోగదారుల రక్షణ మరియు సుపరిపాలనతో సహా డిసెంబర్ లోని కీలక జాతీయ దినాలను సమీక్షించడం."
+        "en": "A multi-department road-safety plan under Operation Trishul calls for district targets, monthly reviews and a campaign from 1 January 2027.",
+        "te": "ఆపరేషన్‌ త్రిశూల్‌ పరిధిలో జిల్లా లక్ష్యాలు, నెలవారీ సమీక్షలు, 2027 జనవరి 1 నుంచి ప్రత్యేక ప్రచారంతో బహుశాఖ రోడ్డు భద్రతా కార్యాచరణను అమలు చేయాలని నిర్ణయించారు."
       },
       "easy": [
         {
-          "en": "The closing days of December feature critical national commemorations that reinforce administrative accountability and citizens' legal rights. National Consumer Day on December 24 commemorates the enactment of the landmark Consumer Protection Act, highlighting consumer rights and grievance redressal mechanisms in India.",
-          "te": "డిసెంబర్ చివరి రోజులు పరిపాలనా జవాబుదారీతనం మరియు పౌరుల చట్టపరమైన హక్కులను బలపరిచే కీలకమైన జాతీయ జ్ఞాపకాలను కలిగి ఉంటాయి. డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవం మైలురాయి అయిన వినియోగదారుల రక్షణ చట్టం అమలును గుర్తుచేస్తుంది, భారతదేశంలో వినియోగదారుల హక్కులు మరియు ఫిర్యాదుల పరిష్కార విధానాలను హైలైట్ చేస్తుంది."
+          "en": "Andhra Pradesh DGP Harish Kumar Gupta has called for a coordinated, multi-department effort to reduce road fatalities to fewer than 5,000 in 2027. The target was discussed at a state-level road-safety workshop in Mangalagiri as part of Operation Trishul. Departments have been asked to prepare district-level action plans, with an intensive campaign scheduled from 1 January 2027.",
+          "te": "2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించేందుకు అన్ని శాఖలు సమన్వయంతో పనిచేయాలని ఆంధ్రప్రదేశ్‌ DGP హరీశ్‌ కుమార్‌ గుప్తా పిలుపునిచ్చారు. ఆపరేషన్‌ త్రిశూల్‌లో భాగంగా మంగళగిరిలో జరిగిన రాష్ట్రస్థాయి రోడ్డు భద్రతా సమావేశంలో ఈ లక్ష్యాన్ని చర్చించారు. జిల్లా స్థాయి కార్యాచరణ ప్రణాళికలు సిద్ధం చేయాలని, 2027 జనవరి 1 నుంచి ప్రత్యేక ప్రచారం చేపట్టాలని సూచించారు."
         },
         {
-          "en": "Following this, Good Governance Day on December 25 marks the birth anniversary of former Prime Minister Atal Bihari Vajpayee. The observance emphasizes transparent, efficient public administration, digital governance integration, and responsive service delivery across governmental tiers.",
-          "te": "దీనిని అనుసరించి, డిసెంబర్ 25న సుపరిపాలన దినోత్సవం మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినాన్ని సూచిస్తుంది. ఈ ఆచరణ పారదర్శక, సమర్థవంతమైన ప్రజా పరిపాలన, డిజిటల్ పాలన ఏకీకరణ మరియు ప్రభుత్వ శ్రేణులలో స్పందనతో కూడిన సేవా డెలివరీని నొక్కి చెబుతుంది."
+          "en": "Integrated Road Accident Database (iRAD) figures cited at the workshop showed 14,931 crashes and 7,119 deaths in the State up to 12 December 2026. National and State highways together accounted for 71% of fatal crashes. Two-wheeler riders and pedestrians made up about three-fourths of the victims; the report also highlighted widespread non-use of helmets among riders killed.",
+          "te": "సమావేశంలో ప్రస్తావించిన Integrated Road Accident Database (iRAD) గణాంకాల ప్రకారం, 2026 డిసెంబర్‌ 12 వరకు రాష్ట్రంలో 14,931 ప్రమాదాలు, 7,119 మరణాలు నమోదయ్యాయి. ప్రాణాంతక ప్రమాదాల్లో 71 శాతం జాతీయ, రాష్ట్ర రహదారులపై జరిగాయి. బాధితుల్లో ద్విచక్ర వాహనదారులు, పాదచారులు కలిపి సుమారు మూడు వంతులు ఉన్నారు; మరణించిన ద్విచక్ర వాహనదారుల్లో హెల్మెట్‌ వినియోగం తక్కువగా ఉందని నివేదిక పేర్కొంది."
         },
         {
-          "en": "For APPSC aspirants, these observances link directly to Indian Polity syllabi concerning administrative reforms, consumer welfare statutes, and constitutional principles of good governance.",
-          "te": "APPSC అభ్యర్థులకు, ఈ ఆచరణలు పరిపాలనా సంస్కరణలు, వినియోగదారుల సంక్షేమ చట్టాలు మరియు సుపరిపాలన యొక్క రాజ్యాంగ సూత్రాలకు సంబంధించిన ఇండియన్ పాలిటీ సిలబస్‌తో నేరుగా అనుసంధానించబడి ఉంటాయి."
+          "en": "The plan calls for coordination among police, transport, roads and buildings, municipal administration, panchayat raj, health and highway authorities. Monthly district-wise reviews can help identify high-risk stretches and improve enforcement, engineering, emergency response and public awareness. The 5,000 figure is a policy target, not a guaranteed outcome.",
+          "te": "పోలీసులు, రవాణా, రోడ్లు-భవనాలు, మున్సిపల్‌ పరిపాలన, పంచాయతీరాజ్‌, ఆరోగ్య, జాతీయ రహదారుల శాఖలు సమన్వయంతో పనిచేయాలని కార్యాచరణ సూచిస్తోంది. జిల్లా వారీ నెలవారీ సమీక్షల ద్వారా ప్రమాదకర ప్రాంతాలను గుర్తించి, చట్ట అమలు, రహదారి ఇంజినీరింగ్‌, అత్యవసర వైద్య స్పందన, ప్రజా అవగాహనను మెరుగుపరచవచ్చు. 5,000 అనేది ప్రభుత్వ లక్ష్యం మాత్రమే; హామీ ఇచ్చిన ఫలితం కాదు."
         }
       ],
       "facts": [
         [
           {
-            "en": "Consumer Day Date",
-            "te": "వినియోగదారుల దినోత్సవ తేదీ"
+            "en": "2027 target",
+            "te": "2027 లక్ష్యం"
           },
           {
-            "en": "December 24",
-            "te": "డిసెంబర్ 24"
+            "en": "Fewer than 5,000 road deaths",
+            "te": "5,000లోపు రోడ్డు ప్రమాద మరణాలు"
           }
         ],
         [
           {
-            "en": "Consumer Protection Act",
-            "te": "వినియోగదారుల రక్షణ చట్టం"
+            "en": "2026 data cut-off",
+            "te": "2026 గణాంకాల తేదీ పరిమితి"
           },
           {
-            "en": "Enacted in 1986",
-            "te": "1986లో అమలు చేయబడింది"
+            "en": "Up to 12 December",
+            "te": "డిసెంబర్‌ 12 వరకు"
           }
         ],
         [
           {
-            "en": "Good Governance Day",
-            "te": "సుపరిపాలన దినోత్సవం"
+            "en": "Crashes / deaths",
+            "te": "ప్రమాదాలు / మరణాలు"
           },
           {
-            "en": "December 25",
-            "te": "డిసెంబర్ 25"
+            "en": "14,931 / 7,119",
+            "te": "14,931 / 7,119"
           }
         ],
         [
           {
-            "en": "Assoc. Personality",
-            "te": "సంబంధిత వ్యక్తి"
+            "en": "Highways",
+            "te": "రహదారులు"
           },
           {
-            "en": "Atal Bihari Vajpayee",
-            "te": "అటల్ బిహారీ వాజ్‌పేయి"
+            "en": "71% of fatal crashes on National & State Highways",
+            "te": "ప్రాణాంతక ప్రమాదాల్లో 71% జాతీయ, రాష్ట్ర రహదారులపై"
+          }
+        ],
+        [
+          {
+            "en": "Campaign",
+            "te": "ప్రచారం"
+          },
+          {
+            "en": "From 1 January 2027",
+            "te": "1 జనవరి 2027 నుంచి"
           }
         ]
       ],
       "refs": [
         {
-          "t": "Important Days in December 2026: National and International Days - Jagran Josh",
-          "u": "https://www.jagranjosh.com/general-knowledge/important-days-and-dates-in-december-1574940741-1"
+          "t": "Andhra Pradesh targets 5,000 road deaths by 2027 amid safety push — The Times of India, 31 Dec 2026",
+          "u": "https://timesofindia.indiatimes.com/city/vijayawada/andhra-pradesh-targets-5000-road-deaths-by-2027-amid-safety-push/articleshow/137180686.cms"
+        },
+        {
+          "t": "DGP calls for unified action plan to reduce road deaths — The Hans India, 31 Dec 2026",
+          "u": "https://www.thehansindia.com/news/cities/guntur/dgp-calls-for-unified-action-plan-to-reduce-road-deaths-1157841"
         }
       ],
       "pics": [
         {
           "type": "flow",
           "h": {
-            "en": "Governance & Rights Timeline",
-            "te": "పాలన & హక్కుల కాలక్రమం"
+            "en": "Road-safety action framework",
+            "te": "రోడ్డు భద్రతా కార్యాచరణ"
           },
           "items": [
             {
-              "i": "🛡️",
+              "i": "🚓",
               "t": {
-                "en": "Dec 24: Consumer Protection",
-                "te": "డిసెంబర్ 24: వినియోగదారుల రక్షణ"
+                "en": "Enforcement",
+                "te": "చట్ట అమలు"
               }
             },
             {
-              "i": "🏛️",
+              "i": "🛣️",
               "t": {
-                "en": "Dec 25: Good Governance",
-                "te": "డిసెంబర్ 25: సుపరిపాలన"
+                "en": "Safer roads",
+                "te": "సురక్షిత రహదారులు"
               }
             },
             {
-              "i": "📈",
+              "i": "🚑",
               "t": {
-                "en": "Administrative Reform",
-                "te": "పరిపాలనా సంస్కరణ"
+                "en": "Emergency response",
+                "te": "అత్యవసర స్పందన"
+              }
+            },
+            {
+              "i": "📊",
+              "t": {
+                "en": "District reviews",
+                "te": "జిల్లా సమీక్షలు"
               }
             }
           ]
         }
       ],
       "trap": {
-        "en": "Confusing National Consumer Day (Dec 24) with World Consumer Rights Day (March 15).",
-        "te": "జాతీయ వినియోగదారుల దినోత్సవాన్ని (డిసెంబర్ 24) ప్రపంచ వినియోగదారుల హక్కుల దినోత్సవంతో (మార్చి 15) గందరగోళానికి గురిచేయడం."
+        "en": "The 2027 figure is a target. The 7,119 deaths are reported through 12 December 2026, not a final full-year total.",
+        "te": "2027లో 5,000లోపు అనేది లక్ష్యం. 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి; పూర్తి ఏడాది తుది గణాంకం కాదు."
       },
       "tip": {
-        "en": "Remember: Consumer Day on Dec 24 precedes Good Governance Day on Dec 25.",
-        "te": "గుర్తుంచుకోండి: డిసెంబర్ 24న వినియోగదారుల దినోత్సవం, డిసెంబర్ 25న సుపరిపాలన దినోత్సవం వస్తాయి."
+        "en": "iRAD stands for Integrated Road Accident Database. Operation Trishul is the road-safety coordination effort referenced at the workshop.",
+        "te": "iRAD అంటే Integrated Road Accident Database. సమావేశంలో ప్రస్తావించిన రోడ్డు భద్రతా సమన్వయ కార్యక్రమం ఆపరేషన్‌ త్రిశూల్‌."
       },
       "mains": {
-        "en": "Discuss the role of consumer protection laws and transparent public administration in strengthening Indian democracy.",
-        "te": "భారతీయ ప్రజాస్వామ్యాన్ని బలోపేతం చేయడంలో వినియోగదారుల రక్షణ చట్టాలు మరియు పారదర్శక ప్రజా పరిపాలన పాత్రను చర్చించండి."
+        "en": "Discuss the role of inter-departmental coordination, road engineering, enforcement, emergency care and behavioural change in reducing road fatalities.",
+        "te": "రోడ్డు ప్రమాద మరణాలను తగ్గించడంలో శాఖల మధ్య సమన్వయం, రహదారి ఇంజినీరింగ్‌, చట్ట అమలు, అత్యవసర వైద్యం, ప్రవర్తనా మార్పు పాత్రను చర్చించండి."
       },
       "src": {
-        "en": "Jagran Josh / NDTV Profit December 2026 Reports",
-        "te": "జాగరణ్ జోష్ / ఎన్‌డిటివి ప్రాఫిట్ డిసెంబర్ 2026 నివేదికలు"
+        "en": "The Times of India; The Hans India (DGP workshop and iRAD figures)",
+        "te": "టైమ్స్‌ ఆఫ్‌ ఇండియా; ది హాన్స్‌ ఇండియా (DGP సమావేశం, iRAD గణాంకాలు)"
+      },
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements about Andhra Pradesh’s 2027 road-safety plan:\nI. The State has set a target of fewer than 5,000 road deaths in 2027.\nII. The 7,119 deaths cited at the workshop were recorded up to 12 December 2026.\nIII. The target is to be achieved by the Police alone, without coordination with other departments.\nWhich of the statements given above are correct?",
+          "te": "ఆంధ్రప్రదేశ్‌ 2027 రోడ్డు భద్రతా ప్రణాళికకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. 2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది.\nII. సమావేశంలో పేర్కొన్న 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి.\nIII. ఇతర శాఖలతో సమన్వయం లేకుండా పోలీసులు మాత్రమే ఈ లక్ష్యాన్ని సాధించాలి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+        },
+        "st": [
+          {
+            "en": "I. The State has set a target of fewer than 5,000 road deaths in 2027.",
+            "te": "I. 2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది."
+          },
+          {
+            "en": "II. The 7,119 deaths cited at the workshop were recorded up to 12 December 2026.",
+            "te": "II. సమావేశంలో పేర్కొన్న 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి."
+          },
+          {
+            "en": "III. The target is to be achieved by the Police alone, without coordination with other departments.",
+            "te": "III. ఇతర శాఖలతో సమన్వయం లేకుండా పోలీసులు మాత్రమే ఈ లక్ష్యాన్ని సాధించాలి."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. The State target is below 5,000 deaths in 2027, while 7,119 deaths were reported only up to 12 December 2026. Statement III is incorrect because the plan calls for coordination across multiple departments.",
+          "te": "I, II ప్రకటనలు సరైనవి. 2027 లక్ష్యం 5,000లోపు మరణాలు; 7,119 అనేది 2026 డిసెంబర్‌ 12 వరకు నమోదైన గణాంకం మాత్రమే. III తప్పు, ఎందుకంటే ఈ ప్రణాళిక అనేక శాఖల సమన్వయాన్ని కోరుతోంది."
+        }
       }
     },
     {
@@ -926,65 +958,21 @@
     {
       "topic": "item_1",
       "q": {
-        "en": "Consider the following statements regarding the calendar month of December 2026:\nI. December is the twelfth and final month of the Gregorian calendar.\nII. The month contains exactly 31 days, beginning on a Tuesday and ending on a Thursday.\nIII. New Year's Eve is observed on December 31, marking the final day of the calendar year.\nWhich of the statements given above are correct?",
-        "te": "2026 డిసెంబర్ కేలండర్ నెలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. డిసెంబర్ గ్రెగోరియన్ కేలండర్‌లోని పన్నెండవ మరియు చివరి నెల.\nII. ఈ నెల సరిగ్గా 31 రోజులను కలిగి ఉంటుంది, మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది.\nIII. నూతన సంవత్సర పురాత్రి డిసెంబర్ 31న పాటించబడుతుంది, ఇది కేలండర్ సంవత్సరపు చివరి రోజును సూచిస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+        "en": "Consider the following statements about Andhra Pradesh’s Operation Spider:\nI. It was announced by the EAGLE anti-narcotics group from 31 December 2026.\nII. Its stated focus includes street-level drug sellers and the financial networks supporting trafficking.\nIII. The reported fall in ganja seizures proves that drug trafficking has been eliminated in the State.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌ ‘ఆపరేషన్‌ స్పైడర్‌’కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఈగల్‌ మాదకద్రవ్యాల నిరోధక బృందం దీనిని 2026 డిసెంబర్‌ 31 నుంచి ప్రారంభిస్తున్నట్లు ప్రకటించింది.\nII. వీధి స్థాయి మాదకద్రవ్యాల విక్రేతలు, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లు దీని లక్ష్యాల్లో ఉన్నాయి.\nIII. గంజాయి స్వాధీనాలు తగ్గినట్లు వచ్చిన గణాంకాలు రాష్ట్రంలో అక్రమ రవాణా పూర్తిగా నిర్మూలించబడిందని నిరూపిస్తాయి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
       },
       "st": [
         {
-          "en": "I. December is the twelfth and final month of the Gregorian calendar.",
-          "te": "I. డిసెంబర్ గ్రెగోరియన్ కేలండర్‌లోని పన్నెండవ మరియు చివరి నెల."
+          "en": "I. It was announced by the EAGLE anti-narcotics group from 31 December 2026.",
+          "te": "I. ఈగల్‌ మాదకద్రవ్యాల నిరోధక బృందం దీనిని 2026 డిసెంబర్‌ 31 నుంచి ప్రారంభిస్తున్నట్లు ప్రకటించింది."
         },
         {
-          "en": "II. The month contains exactly 31 days, beginning on a Tuesday and ending on a Thursday.",
-          "te": "II. ఈ నెల సరిగ్గా 31 రోజులను కలిగి ఉంటుంది, మంగళవారం ప్రారంభమై గురువారం ముగుస్తుంది."
+          "en": "II. Its stated focus includes street-level drug sellers and the financial networks supporting trafficking.",
+          "te": "II. వీధి స్థాయి విక్రేతలు, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లు దీని లక్ష్యాల్లో ఉన్నాయి."
         },
         {
-          "en": "III. New Year's Eve is observed on December 31, marking the final day of the calendar year.",
-          "te": "III. నూతన సంవత్సర పురాత్రి డిసెంబర్ 31న పాటించబడుతుంది, ఇది కేలండర్ సంవత్సరపు చివరి రోజును సూచిస్తుంది."
-        }
-      ],
-      "o": [
-        {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        }
-      ],
-      "a": 3,
-      "why": {
-        "en": "All three statements are correct. December 2026 is the 12th month with 31 days, starting on Tuesday and ending on Thursday, and Dec 31 is New Year's Eve. Exam trap: confusing day alignments.",
-        "te": "మూడు ప్రకటనలు సరైనవే. 2026 డిసెంబర్ 31 రోజులతో కూడిన 12వ నెల, మంగళవారం మొదలై గురువారం ముగుస్తుంది మరియు డిసెంబర్ 31 నూతన సంవత్సర పురాత్రి."
-      }
-    },
-    {
-      "topic": "item_2",
-      "q": {
-        "en": "Consider the following statements regarding December national observances:\nI. National Consumer Day is observed on December 24 to commemorate the enactment of the Consumer Protection Act, 1986.\nII. Good Governance Day is celebrated on December 25 on the birth anniversary of former Prime Minister Atal Bihari Vajpayee.\nIII. Both observances fall in the month of January rather than December.\nWhich of the statements given above are correct?",
-        "te": "డిసెంబర్ జాతీయ ఆచరణలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. వినియోగదారుల రక్షణ చట్టం, 1986 అమలును గుర్తుచేయడానికి డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవాన్ని జరుపుకుంటారు.\nII. మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినం సందర్భంగా డిసెంబర్ 25న సుపరిపాలన దినోత్సవాన్ని నిర్వహిస్తారు.\nIII. ఈ రెండు ఆచరణలు డిసెంబర్ కాకుండా జనవరి నెలలో వస్తాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
-      },
-      "st": [
-        {
-          "en": "I. National Consumer Day is observed on December 24 to commemorate the enactment of the Consumer Protection Act, 1986.",
-          "te": "I. వినియోగదారుల రక్షణ చట్టం, 1986 అమలును గుర్తుచేయడానికి డిసెంబర్ 24న జాతీయ వినియోగదారుల దినోత్సవాన్ని జరుపుకుంటారు."
-        },
-        {
-          "en": "II. Good Governance Day is celebrated on December 25 on the birth anniversary of former Prime Minister Atal Bihari Vajpayee.",
-          "te": "II. మాజీ ప్రధాని అటల్ బిహారీ వాజ్‌పేయి జెన్మదినం సందర్భంగా డిసెంబర్ 25న సుపరిపాలన దినోత్సవాన్ని నిర్వహిస్తారు."
-        },
-        {
-          "en": "III. Both observances fall in the month of January rather than December.",
-          "te": "III. ఈ రెండు ఆచరణలు డిసెంబర్ కాకుండా జనవరి నెలలో వస్తాయి."
+          "en": "III. The reported fall in ganja seizures proves that drug trafficking has been eliminated in the State.",
+          "te": "III. గంజాయి స్వాధీనాలు తగ్గినట్లు వచ్చిన గణాంకాలు రాష్ట్రంలో అక్రమ రవాణా పూర్తిగా నిర్మూలించబడిందని నిరూపిస్తాయి."
         }
       ],
       "o": [
@@ -1007,8 +995,52 @@
       ],
       "a": 0,
       "why": {
-        "en": "Statements I and II are correct (Dec 24 Consumer Day, Dec 25 Good Governance Day). Statement III is incorrect as both occur in December. Exam trap: misattributing dates to January.",
-        "te": "ప్రకటనలు I మరియు II సరైనవి (డిసెంబర్ 24 వినియోగదారుల దినోత్సవం, డిసెంబర్ 25 సుపరిపాలన దినోత్సవం). ప్రకటన III తప్పు ఎందుకంటే రెండు డిసెంబర్లోనే వస్తాయి."
+        "en": "Statements I and II are correct. Operation Spider was announced by EAGLE from 31 December and is aimed at street-level distribution and the networks behind it. Statement III is incorrect: a reduction in seizures is an enforcement statistic, not proof that trafficking has ended.",
+        "te": "I, II ప్రకటనలు సరైనవి. డిసెంబర్‌ 31 నుంచి ఆపరేషన్‌ స్పైడర్‌ను ఈగల్‌ ప్రకటించింది; వీధి స్థాయి విక్రయాలు, వాటి వెనుక ఉన్న నెట్‌వర్క్‌లపై దృష్టి పెడుతుంది. III తప్పు: స్వాధీనాలు తగ్గడం ఒక అమలు గణాంకం మాత్రమే; అక్రమ రవాణా పూర్తిగా ఆగిపోయిందని దాని ద్వారా నిరూపించలేం."
+      }
+    },
+    {
+      "topic": "item_2",
+      "q": {
+        "en": "Consider the following statements about Andhra Pradesh’s 2027 road-safety plan:\nI. The State has set a target of fewer than 5,000 road deaths in 2027.\nII. The 7,119 deaths cited at the workshop were recorded up to 12 December 2026.\nIII. The target is to be achieved by the Police alone, without coordination with other departments.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌ 2027 రోడ్డు భద్రతా ప్రణాళికకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. 2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది.\nII. సమావేశంలో పేర్కొన్న 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి.\nIII. ఇతర శాఖలతో సమన్వయం లేకుండా పోలీసులు మాత్రమే ఈ లక్ష్యాన్ని సాధించాలి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. The State has set a target of fewer than 5,000 road deaths in 2027.",
+          "te": "I. 2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది."
+        },
+        {
+          "en": "II. The 7,119 deaths cited at the workshop were recorded up to 12 December 2026.",
+          "te": "II. సమావేశంలో పేర్కొన్న 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి."
+        },
+        {
+          "en": "III. The target is to be achieved by the Police alone, without coordination with other departments.",
+          "te": "III. ఇతర శాఖలతో సమన్వయం లేకుండా పోలీసులు మాత్రమే ఈ లక్ష్యాన్ని సాధించాలి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. The State target is below 5,000 deaths in 2027, while 7,119 deaths were reported only up to 12 December 2026. Statement III is incorrect because the plan calls for coordination across multiple departments.",
+        "te": "I, II ప్రకటనలు సరైనవి. 2027 లక్ష్యం 5,000లోపు మరణాలు; 7,119 అనేది 2026 డిసెంబర్‌ 12 వరకు నమోదైన గణాంకం మాత్రమే. III తప్పు, ఎందుకంటే ఈ ప్రణాళిక అనేక శాఖల సమన్వయాన్ని కోరుతోంది."
       }
     },
     {
