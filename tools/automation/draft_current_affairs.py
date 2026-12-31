@@ -393,6 +393,19 @@ BILINGUAL AND FACTUAL CONTROL:
                     for lang in ("en", "te")
                 ):
                     errors.append(f"question {qi} {field} must have nonempty English and Telugu")
+            statements = question.get("st")
+            if not isinstance(statements, list) or not 3 <= len(statements) <= 4:
+                errors.append(f"question {qi} must have 3-4 bilingual statements")
+            else:
+                for si, statement in enumerate(statements, 1):
+                    if not isinstance(statement, dict) or not all(
+                        isinstance(statement.get(lang), str) and statement[lang].strip()
+                        for lang in ("en", "te")
+                    ):
+                        errors.append(f"question {qi} statement {si} must have English and Telugu")
+                        continue
+                    if not re.match(r"^(?:[IVX]+[.)]|प्रकటన\\s*[IVX]+\\s*[:.)])", statement["en"].strip(), re.I):
+                        errors.append(f"question {qi} statement {si} must have a Roman-numeral label")
             if isinstance(options, list):
                 for oi, option in enumerate(options, 1):
                     if not isinstance(option, dict) or not all(
@@ -411,6 +424,7 @@ BILINGUAL AND FACTUAL CONTROL:
             "repair missing or malformed options/answer indices. Every question must have topic, "
             "q:{en,te}, st (an array of bilingual statements; use the appropriate format already present), "
             "o: exactly four bilingual {en,te} option objects, a: integer 0-3, and why:{en,te}. "
+            "st must contain 3-4 factual statements. Each English statement MUST begin with I., II., III. or IV. in sequence; each Telugu statement must have the matching ప్రకటన I:, ప్రకటన II:, ప్రకటన III: or ప్రకటన IV: label. Put answer combinations only in o, never in st. "
             "All English and Telugu strings must be nonempty and equivalent. Options must be distinct, "
             "the answer index must identify the correct option, and do not invent facts. "
             "Return valid JSON only.\nTASK=" + args.task + " DATE=" + args.date +
