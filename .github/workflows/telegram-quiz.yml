@@ -67,5 +67,14 @@ jobs:
         if: always()
         run: |
           if [ -n "$(git status --porcelain tools/telegram/)" ]; then
-            git config user.name "sulabham-bot"; git config user.email "actions@users.noreply.github.com"
-            git add tools/telegram/; git commit -m "Telegram: run log"; git pull --rebase -q; git push; fi
+            git config user.name "sulabham-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add tools/telegram/
+            git commit -m "Telegram: run log"
+            # Poster rendering may modify generated assets elsewhere in the checkout.
+            # Discard only runner-local generated changes before rebasing the log commit.
+            git reset --hard HEAD
+            git clean -fd
+            git pull --rebase -q origin main
+            git push origin HEAD:main
+          fi
