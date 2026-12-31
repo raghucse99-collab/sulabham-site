@@ -77,8 +77,8 @@
       ],
       "refs": [
         {
-          "t": "The Hindu",
-          "u": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-govt-offers-one-time-option-to-cps-employees-to-shift-to-old-pension-scheme/article71683379.ece"
+          "t": "The New Indian Express",
+          "u": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Nov/10/andhra-govt-issues-guidelines-for-one-time-ops-implementation"
         }
       ]
     },
@@ -86,8 +86,8 @@
       "id": "ap_ntr_bharosa_pension_2027",
       "cat": "ap",
       "title": {
-        "en": "AP to Introduce Revised Pension Payment System Under NTR Bharosa from January 2027",
-        "te": "జనవరి 2027 నుండి ఎన్టీఆర్ భరోసా కింద సవరించిన పెన్షన్ చెల్లింపు వ్యవస్థను ప్రారంభించనున్న ఏపీ"
+        "en": "AP to Route Centre's NTR Bharosa Pension Share to Bank Accounts from January 2027",
+        "te": "2027 జనవరి నుంచి ఎన్టీఆర్ భరోసా పింఛనులో కేంద్ర వాటాను బ్యాంకు ఖాతాల్లో జమ చేయనున్న ఏపీ"
       },
       "pts": [
         {
@@ -415,8 +415,8 @@
       "id": "environment_india_environmental_year_2026",
       "cat": "env",
       "title": {
-        "en": "Review of India's Environmental Milestones and Legal Battles in 2026",
-        "te": "2026లో భారతదేశ పర్యావరణ మైలురాళ్ళు మరియు చట్టపరమైన పోరాట్ల సమీక్ష"
+        "en": "India's Environmental Stress in 2026: Extreme Weather, Air Pollution and Ramsar Sites",
+        "te": "2026లో భారత పర్యావరణ సవాళ్లు: తీవ్రమైన వాతావరణం, వాయు కాలుష్యం, రామ్సార్ ప్రదేశాలు"
       },
       "pts": [
         {
@@ -730,8 +730,8 @@
     {
       "topic": "environment_india_environmental_year_2026",
       "q": {
-        "en": "Consider the following statements regarding India's environmental status and milestones in 2026:\nI. India's total Ramsar wetland tally crossed the 100-site milestone to reach 103 sites.\nII. Extreme weather events were recorded on more than 250 days across states and UTs during the year.\nIII. All monitored Indian cities successfully met WHO daily safe PM2.5 guidelines throughout the year.\nWhich of the statements given above is/are correct?",
-        "te": "2026లో భారతదేశ పర్యావరణ స్థితి మరియు మైలురాళ్లకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. భారతదేశం యొక్క మొత్తం రామ్సార్ చిత్తడి నేలల సంఖ్య 100 సైట్ల మైలురాయిని దాటి 103 సైట్లకు చేరుకుంది.\nII. ఈ సంవత్సరంలో రాష్ట్రాలు మరియు కేంద్రపాలিত ప్రాంతాలలో 250 రోజులకు పైగా విపరీతమైన వాతావరణ సంఘటనలు నమోదయ్యాయి.\nIII. పర్యవేక్షించబడిన అన్ని భారతీయ నగరాలు ఏడాది పొడవునా WHO రోజువారీ సురక్షిత PM2.5 మార్గదర్శకాలను విజయవంతంగా చేరుకున్నాయి.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
+        "en": "Consider the following statements regarding India's environmental status and milestones in 2026:\nI. India's total Ramsar wetland tally crossed the 100-site milestone to reach 103 sites.\nII. Extreme weather events were recorded somewhere in India on more than 250 days from January 1 to September 30, 2026.\nIII. In November 2026, all 290 monitored Indian cities met the WHO daily PM2.5 guideline.\nWhich of the statements given above is/are correct?",
+        "te": "2026లో భారతదేశ పర్యావరణ స్థితి మరియు మైలురాళ్లకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. భారతదేశ రామ్సార్ ప్రదేశాల సంఖ్య 100 దాటి 103కు చేరింది.\nII. 2026 జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 250 కంటే ఎక్కువ రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి.\nIII. 2026 నవంబర్‌లో పర్యవేక్షించిన మొత్తం 290 భారతీయ నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని పాటించాయి.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
       },
       "st": [
         {
@@ -739,12 +739,12 @@
           "te": "ప్రకటన I: భారతదేశం యొక్క మొత్తం రామ్సార్ చిత్తడి నేలల సంఖ్య 100 సైట్ల మైలురాయిని దాటి 103 సైట్లకు చేరుకుంది."
         },
         {
-          "en": "II. Extreme weather events were recorded on more than 250 days across states and UTs during the year.",
-          "te": "ప్రకటన II: ఈ సంవత్సరంలో రాష్ట్రాలు మరియు కేంద్రపాలిత ప్రాంతాలలో 250 రోజులకు పైగా విపరీతమైన వాతావరణ సంఘటనలు నమోదయ్యాయి."
+          "en": "II. Extreme weather events were recorded somewhere in India on more than 250 days from January 1 to September 30, 2026.",
+          "te": "II. 2026 జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 250 కంటే ఎక్కువ రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి."
         },
         {
-          "en": "III. All monitored Indian cities successfully met WHO daily safe PM2.5 guidelines throughout the year.",
-          "te": "ప్రకటన III: పర్యవేక్షించబడిన అన్ని భారతీయ నగరాలు ఏడాది పొడవునా WHO రోజువారీ సురక్షిత PM2.5 మార్గదర్శకాలను విజయవంతంగా చేరుకున్నాయి."
+          "en": "III. In November 2026, all 290 monitored Indian cities met the WHO daily PM2.5 guideline.",
+          "te": "III. 2026 నవంబర్‌లో పర్యవేక్షించిన మొత్తం 290 భారతీయ నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని పాటించాయి."
         }
       ],
       "o": [
@@ -767,8 +767,8 @@
       ],
       "a": 3,
       "why": {
-        "en": "Statements I and II are correct as India's Ramsar tally reached 103 and extreme weather occurred on 251 of the first 273 days. Statement III is incorrect because the vast majority of monitored cities breached WHO PM2.5 safe limits.",
-        "te": "ప్రకటనలు I మరియు II సరైనవి ఎందుకంటే భారతదేశ రామ్సార్ సంఖ్య 103కి చేరుకుంది మరియు మొదటి 273 రోజులలో 251 రోజులు విపరీతమైన వాతావరణం సంభవించింది. ప్రకటన III తప్పు ఎందుకంటే పర్యవేక్షించబడిన నగరాల్లో అత్యధిక శాతం WHO PM2.5 సురక్షిత పరిమితులను ఉల్లంఘించాయి."
+        "en": "Statements I and II are correct. India had 103 Ramsar sites by October 15, 2026, and the CSE assessment recorded extreme weather somewhere in the country on 251 of the first 273 days (January 1–September 30). Statement III is incorrect: CREA found that 286 of 290 monitored cities exceeded the WHO daily PM2.5 guideline in November 2026.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. 2026 అక్టోబర్ 15 నాటికి భారతదేశంలో 103 రామ్సార్ ప్రదేశాలు ఉన్నాయి. CSE అంచనా ప్రకారం జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 251 రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి. ప్రకటన III తప్పు: 2026 నవంబర్‌లో 290 నగరాల్లో 286 నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని మించాయని CREA తెలిపింది."
       }
     },
     {
