@@ -54,8 +54,14 @@ def msg(text, md=False):
         if md: p.pop('parse_mode'); return call('sendMessage', p)
         raise
 def photo(path, caption):
-    if not os.path.exists(path): return msg(caption)
-    return call('sendPhoto', {'chat_id': CHAT, 'caption': caption[:1024]}, {'photo': path})
+    if not os.path.exists(path):
+        if os.environ.get('REQUIRE_POSTER_IMAGES') == '1':
+            raise SystemExit(f'required poster image missing: {path}')
+        print(f'poster image missing; sending text fallback: {path}')
+        return msg(caption)
+    result = call('sendPhoto', {'chat_id': CHAT, 'caption': caption[:1024]}, {'photo': path})
+    print(f'poster photo sent: {os.path.basename(path)} message_id={result.get("result", {}).get("message_id")}')
+    return result
 def cut(s, n): return s if len(s) <= n else s[:n - 1] + '…'
 
 def find_chat():
@@ -139,6 +145,9 @@ def do_cad(D):
         lines = '\n'.join(f"{CATS.get(i['cat'], '•')} {i['title'][m]}" for i in D['items'])
         tail = {'te': f"📖 సులభ పాయింట్లు + పరీక్ష పాయింట్ 👉 {url}\n📝 10 ప్రశ్నల క్విజ్ కింద 👇", 'en': f"📖 Easy points + exam point 👉 {url}\n📝 10-question quiz below 👇"}[m]
         photo(os.path.join(ROOT, 'cards', 'cad', D['date'], f'summary-{m}.png'), f"{head}\n\n{lines}\n\n{tail}")
+    if os.environ.get('POSTER_ONLY') == '1':
+        print('poster-only mode: quiz polls intentionally skipped')
+        return
     for m in langs(): polls(D, m, f"{SITE}/current.html?d={D['date']}&q=1" + ('&m=te' if m == 'te' else ''))
 
 def do_caw(W):
