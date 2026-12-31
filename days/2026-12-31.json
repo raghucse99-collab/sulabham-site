@@ -1094,6 +1094,10 @@
       ],
       "o": [
         {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
         },
@@ -1104,13 +1108,9 @@
         {
           "en": "I and III only",
           "te": "I మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
         }
       ],
-      "a": 0,
+      "a": 1,
       "why": {
         "en": "Statements I and II are correct. Operation Spider was announced by EAGLE from 31 December and is aimed at street-level distribution and the networks behind it. Statement III is incorrect: a reduction in seizures is an enforcement statistic, not proof that trafficking has ended.",
         "te": "I, II ప్రకటనలు సరైనవి. డిసెంబర్‌ 31 నుంచి ఆపరేషన్‌ స్పైడర్‌ను ఈగల్‌ ప్రకటించింది; వీధి స్థాయి విక్రయాలు, వాటి వెనుక ఉన్న నెట్‌వర్క్‌లపై దృష్టి పెడుతుంది. III తప్పు: స్వాధీనాలు తగ్గడం ఒక అమలు గణాంకం మాత్రమే; అక్రమ రవాణా పూర్తిగా ఆగిపోయిందని దాని ద్వారా నిరూపించలేం."
@@ -1138,23 +1138,23 @@
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
           "en": "I and III only",
           "te": "I మరియు III మాత్రమే"
         },
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         }
       ],
-      "a": 0,
+      "a": 2,
       "why": {
         "en": "Statements I and II are correct. The State target is below 5,000 deaths in 2027, while 7,119 deaths were reported only up to 12 December 2026. Statement III is incorrect because the plan calls for coordination across multiple departments.",
         "te": "I, II ప్రకటనలు సరైనవి. 2027 లక్ష్యం 5,000లోపు మరణాలు; 7,119 అనేది 2026 డిసెంబర్‌ 12 వరకు నమోదైన గణాంకం మాత్రమే. III తప్పు, ఎందుకంటే ఈ ప్రణాళిక అనేక శాఖల సమన్వయాన్ని కోరుతోంది."
@@ -1226,6 +1226,10 @@
       ],
       "o": [
         {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
         },
@@ -1236,13 +1240,9 @@
         {
           "en": "I and III only",
           "te": "I మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
         }
       ],
-      "a": 0,
+      "a": 1,
       "why": {
         "en": "Statements I and II are correct (₹20,000 total support combining PM-KISAN). Statement III is incorrect because tenant farmers and small/marginal farmers are eligible. Exam trap: misidentifying beneficiary inclusion criteria.",
         "te": "ప్రకటనలు I మరియు II సరైనవి (PM-KISAN తో కలిపి మొత్తం ₹20,000 మద్దతు). ప్రకటన III తప్పు ఎందుకంటే కౌలు రైతులు మరియు చిన్న/సన్నకారు రైతులు అర్హులు."
@@ -1270,6 +1270,10 @@
       ],
       "o": [
         {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
         },
@@ -1280,13 +1284,9 @@
         {
           "en": "I and III only",
           "te": "I మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
         }
       ],
-      "a": 0,
+      "a": 1,
       "why": {
         "en": "Statements I and II are correct (₹15,000/year, school maintenance deduction/allocation). Statement III is incorrect as there is no cap on children per family. Exam trap: confusing family child limits.",
         "te": "ప్రకటనలు I మరియు II సరైనవి (సంవత్సరానికి ₹15,000, పాఠశాల నిర్వహణ కేటాయింపు). ప్రకటన III తప్పు ఎందుకంటే కుటుంబానికి పిల్లల పరిమితి లేదు."
@@ -1358,10 +1358,6 @@
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
         },
@@ -1372,9 +1368,13 @@
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         }
       ],
-      "a": 0,
+      "a": 3,
       "why": {
         "en": "Statements I and II are correct. The policy provides 45% of eligible FCI for specified special-category manufacturing units, but the cap differs by category and slab. Statement III is incorrect; for example, the official tables show different micro and small-unit ceilings.",
         "te": "I, II ప్రకటనలు సరైనవి. నిర్దిష్ట ప్రత్యేక కేటగిరీ తయారీ యూనిట్లకు అర్హ FCIలో 45 శాతం సబ్సిడీని పాలసీ పేర్కొంటుంది; అయితే గరిష్ట పరిమితి కేటగిరీ, స్లాబ్‌ను బట్టి మారుతుంది. III తప్పు; అధికారిక పట్టికల్లో సూక్ష్మ, చిన్న యూనిట్లకు వేర్వేరు పరిమితులు ఉన్నాయి."
@@ -1446,23 +1446,23 @@
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
           "en": "I and III only",
           "te": "I మరియు III మాత్రమే"
         },
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         }
       ],
-      "a": 0,
+      "a": 2,
       "why": {
         "en": "Statements I and II are correct (Thalliki Vandanam for Class 1-Intermediate, Deepam 2.0 with 3 refills). Statement III is incorrect as Stree Shakti excludes luxury and interstate services. Exam trap: misstating transport scheme vehicle eligibility.",
         "te": "ప్రకటనలు I మరియు II సరైనవి (తరగతి 1-ఇంటర్మీడియట్ కోసం తల్లికి వందనం, 3 రీఫిల్స్‌తో దీపం 2.0). ప్రకటన III తప్పు ఎందుకంటే స్త్రీ శక్తి లగ్జరీ మరియు ఇంటర్‌స్టేట్ సేవలను మినహాయಿಸುತ್ತದೆ."
@@ -1490,10 +1490,6 @@
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
         },
@@ -1504,9 +1500,13 @@
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         }
       ],
-      "a": 0,
+      "a": 3,
       "why": {
         "en": "Statements I and II are correct. The charter dated 31 December 1600 incorporated the London merchants trading to the East Indies and granted an exclusive trading privilege for 15 years. Statement III is incorrect: a trading charter was not the same as territorial sovereignty over India.",
         "te": "I, II ప్రకటనలు సరైనవి. 1600 డిసెంబర్‌ 31 చార్టర్‌ తూర్పు ఇండీస్‌తో వాణిజ్యం చేసే లండన్‌ వ్యాపారుల సంస్థను ఏర్పాటు చేసి, 15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఇచ్చింది. III తప్పు: వాణిజ్య చార్టర్‌ అనేది భారతదేశంపై భూభాగ సార్వభౌమాధికారానికి సమానం కాదు."
