@@ -1,999 +1,1239 @@
 {
- "date": "2026-12-31",
- "day": {
-  "en": "Thursday, December 31, 2026",
-  "te": "గురువారం, 31 12 2026"
- },
- "items": [
-  {
-   "id": "ap_ops_option_2026",
-   "cat": "ap",
-   "title": {
-    "en": "Andhra Pradesh Issues Operational Guidelines for One-Time Option to Shift from CPS to OPS",
-    "te": "సిపిఎస్ నుండి ఒపిఎస్‌కు మారడానికి ఒకేసారి అవకాశం కల్పిస్తూ ఆంధ్రప్రదేశ్ ప్రభుత్వం మార్గదర్శకాలు విడుదల"
-   },
-   "pts": [
-    {
-     "en": "The Andhra Pradesh government issued detailed operational guidelines under G.O.Ms.No.158 for employees covered under the Contributory Pension Scheme (CPS) to switch to the Old Pension Scheme (OPS).",
-     "te": "కాంట్రిబ్యూటరీ పెన్షన్ స్కీమ్ (సిపిఎస్) పరిధిలోని ఉద్యోగులు పాత పెన్షన్ విధానానికి (ఒపిఎస్) మారడానికి వీలుగా జి.ఓ.ఎం.ఎస్.నెం.158 కింద ఆంధ్రప్రదేశ్ ప్రభుత్వం సమగ్ర మార్గదర్శకాలను జారీ చేసింది."
-    },
-    {
-     "en": "Eligible serving employees, retired personnel, and family pension beneficiaries must submit their options by December 31, 2026.",
-     "te": "అర్హులైన సర్వీసులో ఉన్న ఉద్యోగులు, రిటైరైన సిబ్బంది మరియు కుటుంబ పెన్షన్ లబ్ధిదారులు డిసెంబర్ 31, 2026 లోపు తమ ఆప్షన్లను సమర్పించాలి."
-    },
-    {
-     "en": "This one-time option applies strictly to employees whose recruitment notification was issued before September 1, 2004, but who were appointed on or after that date, aligning with Central government policy.",
-     "te": "సెప్టెంబర్ 1, 2004 కంటే ముందు నియామక ప్రకటన జరిగి, ఆ తేదీ తర్వాత నియమితులైన ఉద్యోగులకు మాత్రమే కేంద్ర ప్రభుత్వ విధానానికి అనుగుణంగా ఈ ఒకేసారి అవకాశం వర్తిస్తుంది."
-    },
-    {
-     "en": "Appointing authorities and Heads of Departments have been directed to process proposals expeditiously and maintain transparent records to ensure timely settlement of pensionary benefits.",
-     "te": "పెన్షన్ ప్రయోజనాల సకాలంలో పరిష్కారానికి ప్రతిపాదనలను వేగంగా పరిశీలించి, పారదర్శక రికార్డులను నిర్వహించాలని నియామకాధికారులు మరియు శాఖాధిపతులను ఆదేశించారు."
-    }
-   ],
-   "facts": [
-    [
-     {
-      "en": "Government Order governing the OPS shift",
-      "te": "ఒపిఎస్‌ మార్పును నియంత్రించే ప్రభుత్వ ఉత్తర్వు"
-     },
-     {
-      "en": "G.O.Ms.No.158 issued by Finance Principal Secretary Peeyush Kumar",
-      "te": "ఫైనాన్స్ ప్రిన్సిపల్ సెక్రటరీ పియూష్ కుమార్ జారీ చేసిన జి.ఓ.ఎం.ఎస్.నెం.158"
-     }
-    ],
-    [
-     {
-      "en": "Deadline for submitting options",
-      "te": "ఆప్షన్లు సమర్పించడానికి చివరి తేదీ"
-     },
-     {
-      "en": "December 31, 2026",
-      "te": "డిసెంబర్ 31, 2026"
-     }
-    ],
-    [
-     {
-      "en": "Cut-off date for CPS implementation in AP",
-      "te": "ఆంధ్రప్రదేశ్‌లో సిపిఎస్ అమలుకు కటాఫ్ తేదీ"
-     },
-     {
-      "en": "September 1, 2004",
-      "te": "సెప్టెంబర్ 1, 2004"
-     }
-    ]
-   ],
-   "exam": {
-    "en": "Important for APPSC Group 2 and Group 1 governance, state service rules, and employee welfare policy questions.",
-    "te": "ఎపిపిఎస్‌సి గ్రూప్ 2 మరియు గ్రూప్ 1 పాలనా విభాగాలు, రాష్ట్ర సర్వీసు నిబంధనలు మరియు ఉద్యోగ సంక్షేమ విధాన ప్రశ్నలకు చాలా ముఖ్యం."
-   },
-   "pics": [
-    {
-     "type": "timeline",
-     "label": {
-      "en": "Chronology of Pension Reform Implementation in AP",
-      "te": "ఎపిలో పెన్షన్ సంస్కరణల అమలు కాలక్రమం"
-     }
-    }
-   ],
-   "refs": [
-    {
-     "t": "The New Indian Express",
-     "u": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Nov/10/andhra-govt-issues-guidelines-for-one-time-ops-implementation"
-    }
-   ]
+  "date": "2026-12-31",
+  "day": {
+    "en": "Thursday, December 31, 2026",
+    "te": "గురువారం, 31 12 2026"
   },
-  {
-   "id": "ap_ntr_bharosa_pension_2027",
-   "cat": "ap",
-   "title": {
-    "en": "AP to Route Centre's NTR Bharosa Pension Share to Bank Accounts from January 2027",
-    "te": "2027 జనవరి నుంచి ఎన్టీఆర్ భరోసా పింఛనులో కేంద్ర వాటాను బ్యాంకు ఖాతాల్లో జమ చేయనున్న ఏపీ"
-   },
-   "pts": [
+  "items": [
     {
-     "en": "The Andhra Pradesh government announced a revised pension payment system starting January 2027 for 9.34 lakh beneficiaries eligible for the Centre's share under the NTR Bharosa scheme.",
-     "te": "ఎన్టీఆర్ భరోసా పథకం కింద కేంద్ర వాటాకు అర్హులైన 9.34 లక్షల మంది లబ్ధిదారుల కోసం జనవరి 2027 నుండి సవరించిన పెన్షన్ చెల్లింపు వ్యవస్థను ఆంధ్రప్రదేశ్ ప్రభుత్వం ప్రకటించింది."
+      "id": "ap_ops_option_2026",
+      "cat": "ap",
+      "title": {
+        "en": "Andhra Pradesh Issues Operational Guidelines for One-Time Option to Shift from CPS to OPS",
+        "te": "సిపిఎస్ నుండి ఒపిఎస్‌కు మారడానికి ఒకేసారి అవకాశం కల్పిస్తూ ఆంధ్రప్రదేశ్ ప్రభుత్వం మార్గదర్శకాలు విడుదల"
+      },
+      "pts": [
+        {
+          "en": "The Andhra Pradesh government issued detailed operational guidelines under G.O.Ms.No.158 for employees covered under the Contributory Pension Scheme (CPS) to switch to the Old Pension Scheme (OPS).",
+          "te": "కాంట్రిబ్యూటరీ పెన్షన్ స్కీమ్ (సిపిఎస్) పరిధిలోని ఉద్యోగులు పాత పెన్షన్ విధానానికి (ఒపిఎస్) మారడానికి వీలుగా జి.ఓ.ఎం.ఎస్.నెం.158 కింద ఆంధ్రప్రదేశ్ ప్రభుత్వం సమగ్ర మార్గదర్శకాలను జారీ చేసింది."
+        },
+        {
+          "en": "Eligible serving employees, retired personnel, and family pension beneficiaries must submit their options by December 31, 2026.",
+          "te": "అర్హులైన సర్వీసులో ఉన్న ఉద్యోగులు, రిటైరైన సిబ్బంది మరియు కుటుంబ పెన్షన్ లబ్ధిదారులు డిసెంబర్ 31, 2026 లోపు తమ ఆప్షన్లను సమర్పించాలి."
+        },
+        {
+          "en": "This one-time option applies strictly to employees whose recruitment notification was issued before September 1, 2004, but who were appointed on or after that date, aligning with Central government policy.",
+          "te": "సెప్టెంబర్ 1, 2004 కంటే ముందు నియామక ప్రకటన జరిగి, ఆ తేదీ తర్వాత నియమితులైన ఉద్యోగులకు మాత్రమే కేంద్ర ప్రభుత్వ విధానానికి అనుగుణంగా ఈ ఒకేసారి అవకాశం వర్తిస్తుంది."
+        },
+        {
+          "en": "Appointing authorities and Heads of Departments have been directed to process proposals expeditiously and maintain transparent records to ensure timely settlement of pensionary benefits.",
+          "te": "పెన్షన్ ప్రయోజనాల సకాలంలో పరిష్కారానికి ప్రతిపాదనలను వేగంగా పరిశీలించి, పారదర్శక రికార్డులను నిర్వహించాలని నియామకాధికారులు మరియు శాఖాధిపతులను ఆదేశించారు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Government Order governing the OPS shift",
+            "te": "ఒపిఎస్‌ మార్పును నియంత్రించే ప్రభుత్వ ఉత్తర్వు"
+          },
+          {
+            "en": "G.O.Ms.No.158 issued by Finance Principal Secretary Peeyush Kumar",
+            "te": "ఫైనాన్స్ ప్రిన్సిపల్ సెక్రటరీ పియూష్ కుమార్ జారీ చేసిన జి.ఓ.ఎం.ఎస్.నెం.158"
+          }
+        ],
+        [
+          {
+            "en": "Deadline for submitting options",
+            "te": "ఆప్షన్లు సమర్పించడానికి చివరి తేదీ"
+          },
+          {
+            "en": "December 31, 2026",
+            "te": "డిసెంబర్ 31, 2026"
+          }
+        ],
+        [
+          {
+            "en": "Cut-off date for CPS implementation in AP",
+            "te": "ఆంధ్రప్రదేశ్‌లో సిపిఎస్ అమలుకు కటాఫ్ తేదీ"
+          },
+          {
+            "en": "September 1, 2004",
+            "te": "సెప్టెంబర్ 1, 2004"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Important for APPSC Group 2 and Group 1 governance, state service rules, and employee welfare policy questions.",
+        "te": "ఎపిపిఎస్‌సి గ్రూప్ 2 మరియు గ్రూప్ 1 పాలనా విభాగాలు, రాష్ట్ర సర్వీసు నిబంధనలు మరియు ఉద్యోగ సంక్షేమ విధాన ప్రశ్నలకు చాలా ముఖ్యం."
+      },
+      "pics": [
+        {
+          "type": "timeline",
+          "label": {
+            "en": "Chronology of Pension Reform Implementation in AP",
+            "te": "ఎపిలో పెన్షన్ సంస్కరణల అమలు కాలక్రమం"
+          },
+          "items": [
+            {
+              "y": "18 Nov 2025",
+              "t": {
+                "en": "State announces one-time CPS-to-OPS option",
+                "te": "సీపీఎస్ నుంచి ఓపీఎస్‌కు ఒకేసారి మారే అవకాశం ప్రకటన"
+              }
+            },
+            {
+              "y": "2026",
+              "t": {
+                "en": "Operational guidelines issued",
+                "te": "అమలు మార్గదర్శకాలు విడుదల"
+              }
+            },
+            {
+              "y": "1 Jan 2027",
+              "t": {
+                "en": "Option window / implementation begins as per guidelines",
+                "te": "మార్గదర్శకాల ప్రకారం ఎంపిక / అమలు ప్రారంభం"
+              },
+              "hl": true
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "t": "The New Indian Express",
+          "u": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Nov/10/andhra-govt-issues-guidelines-for-one-time-ops-implementation"
+        }
+      ]
     },
     {
-     "en": "Under the revised arrangement, the Centre's share will be credited directly to beneficiaries' Aadhaar-linked bank accounts, while the State's share will continue to be delivered in cash at their doorsteps. The change covers eligible old-age, widow and differently-abled pensioners.",
-     "te": "సవరించిన విధానంలో కేంద్ర ప్రభుత్వ వాటా లబ్ధిదారుల ఆధార్‌తో అనుసంధానమైన బ్యాంకు ఖాతాల్లో నేరుగా జమ అవుతుంది. రాష్ట్ర ప్రభుత్వ వాటా మాత్రం యథావిధిగా వారి ఇంటి వద్ద నగదు రూపంలో అందుతుంది. ఈ మార్పు అర్హులైన వృద్ధాప్య, వితంతు మరియు దివ్యాంగ పింఛనుదారులకు వర్తిస్తుంది."
+      "id": "ap_ntr_bharosa_pension_2027",
+      "cat": "ap",
+      "title": {
+        "en": "AP to Route Centre's NTR Bharosa Pension Share to Bank Accounts from January 2027",
+        "te": "2027 జనవరి నుంచి ఎన్టీఆర్ భరోసా పింఛనులో కేంద్ర వాటాను బ్యాంకు ఖాతాల్లో జమ చేయనున్న ఏపీ"
+      },
+      "pts": [
+        {
+          "en": "The Andhra Pradesh government announced a revised pension payment system starting January 2027 for 9.34 lakh beneficiaries eligible for the Centre's share under the NTR Bharosa scheme.",
+          "te": "ఎన్టీఆర్ భరోసా పథకం కింద కేంద్ర వాటాకు అర్హులైన 9.34 లక్షల మంది లబ్ధిదారుల కోసం జనవరి 2027 నుండి సవరించిన పెన్షన్ చెల్లింపు వ్యవస్థను ఆంధ్రప్రదేశ్ ప్రభుత్వం ప్రకటించింది."
+        },
+        {
+          "en": "Under the revised arrangement, the Centre's share will be credited directly to beneficiaries' Aadhaar-linked bank accounts, while the State's share will continue to be delivered in cash at their doorsteps. The change covers eligible old-age, widow and differently-abled pensioners.",
+          "te": "సవరించిన విధానంలో కేంద్ర ప్రభుత్వ వాటా లబ్ధిదారుల ఆధార్‌తో అనుసంధానమైన బ్యాంకు ఖాతాల్లో నేరుగా జమ అవుతుంది. రాష్ట్ర ప్రభుత్వ వాటా మాత్రం యథావిధిగా వారి ఇంటి వద్ద నగదు రూపంలో అందుతుంది. ఈ మార్పు అర్హులైన వృద్ధాప్య, వితంతు మరియు దివ్యాంగ పింఛనుదారులకు వర్తిస్తుంది."
+        },
+        {
+          "en": "A three-month pilot in Gajapathinagaram mandal of Vizianagaram district was reported as successful. SERP will create awareness, while district collectors, DRDA project directors, MPDOs, municipal commissioners and bank officials will coordinate implementation.",
+          "te": "విజయనగరం జిల్లాలోని గజపతినగరం మండలంలో మూడు నెలల పాటు నిర్వహించిన పైలట్‌ విజయవంతమైందని ప్రభుత్వం తెలిపింది. ఈ మార్పుపై SERP అవగాహన కల్పిస్తుంది. అమలులో జిల్లా కలెక్టర్లు, DRDA ప్రాజెక్టు డైరెక్టర్లు, MPDOలు, మున్సిపల్ కమిషనర్లు మరియు బ్యాంకు అధికారులు సమన్వయం చేసుకుంటారు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Number of beneficiaries under Centre's share in NTR Bharosa",
+            "te": "ఎన్టీఆర్ భరోసాలో కేంద్ర వాటా కింద ఉన్న లబ్ధిదారుల సంఖ్య"
+          },
+          {
+            "en": "9.34 lakh beneficiaries",
+            "te": "9.34 లక్షల మంది లబ్ధిదారులు"
+          }
+        ],
+        [
+          {
+            "en": "Implementation commencement date",
+            "te": "అమలు ప్రారంభ తేదీ"
+          },
+          {
+            "en": "January 2027",
+            "te": "జనవరి 2027"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Crucial for APPSC questions on state welfare schemes, financial governance, and DBT implementation.",
+        "te": "రాష్ట్ర సంక్షేమ పథకాలు, ఆర్థిక పాలన మరియు డిబిటి అమలుపై ఎపిపిఎస్‌సి ప్రశ్నలకు చాలా ముఖ్యం."
+      },
+      "pics": [
+        {
+          "type": "flow",
+          "label": {
+            "en": "NTR Bharosa Scheme Revised Payment Flow",
+            "te": "ఎన్టీఆర్ భరోసా పథకం సవరించిన చెల్లింపు ప్రవాహం"
+          },
+          "items": [
+            {
+              "i": "🏛️",
+              "t": {
+                "en": "Centre's pension share",
+                "te": "కేంద్ర ప్రభుత్వ పింఛను వాటా"
+              }
+            },
+            {
+              "i": "🏦",
+              "t": {
+                "en": "Credited to Aadhaar-linked bank account",
+                "te": "ఆధార్ అనుసంధానిత బ్యాంకు ఖాతాలో జమ"
+              }
+            },
+            {
+              "i": "🏠",
+              "t": {
+                "en": "State share continues through doorstep cash delivery",
+                "te": "రాష్ట్ర వాటా ఇంటి వద్ద నగదు పంపిణీ ద్వారా కొనసాగింపు"
+              }
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "t": "Deccan Chronicle",
+          "u": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-change-pension-payment-system-from-january-2027-2013103"
+        }
+      ]
     },
     {
-     "en": "A three-month pilot in Gajapathinagaram mandal of Vizianagaram district was reported as successful. SERP will create awareness, while district collectors, DRDA project directors, MPDOs, municipal commissioners and bank officials will coordinate implementation.",
-     "te": "విజయనగరం జిల్లాలోని గజపతినగరం మండలంలో మూడు నెలల పాటు నిర్వహించిన పైలట్‌ విజయవంతమైందని ప్రభుత్వం తెలిపింది. ఈ మార్పుపై SERP అవగాహన కల్పిస్తుంది. అమలులో జిల్లా కలెక్టర్లు, DRDA ప్రాజెక్టు డైరెక్టర్లు, MPDOలు, మున్సిపల్ కమిషనర్లు మరియు బ్యాంకు అధికారులు సమన్వయం చేసుకుంటారు."
+      "id": "polity_delimitation_commission_2026",
+      "cat": "polity",
+      "title": {
+        "en": "Ministry of Law and Justice Constitutes Delimitation Commission Under Delimitation Act 2026",
+        "te": "డిలిమిటేషన్ చట్టం 2026 కింద డిలిమిటేషన్ కమిషన్‌ను ఏర్పాటు చేసిన కేంద్ర న్యాయ మంత్రిత్వ శాఖ"
+      },
+      "pts": [
+        {
+          "en": "The Ministry of Law and Justice constituted the Delimitation Commission under the Delimitation Act, 2026, appointing former Supreme Court judge Justice Satish Chandra Sharma as chairperson.",
+          "te": "కేంద్ర ప్రభుత్వం డిలిమిటేషన్ చట్టం, 2026లోని సెక్షన్ 3 ప్రకారం డిలిమిటేషన్ కమిషన్‌ను ఏర్పాటు చేసింది. సుప్రీంకోర్టు మాజీ న్యాయమూర్తి జస్టిస్ సతీష్ చంద్ర శర్మ కమిషన్ ఛైర్‌పర్సన్‌గా బాధ్యతలు స్వీకరించారు."
+        },
+        {
+          "en": "The Chief Election Commissioner and the State Election Commissioners of the respective States and Union Territories are ex officio members. The Commission has a two-year term from the date of its constitution notification (December 30, 2026).",
+          "te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు సంబంధిత రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాల రాష్ట్ర ఎన్నికల కమిషనర్లు పదవీరీత్యా సభ్యులుగా ఉంటారు. కమిషన్ ఏర్పాటు నోటిఫికేషన్ తేదీ (30 డిసెంబర్ 2026) నుంచి రెండేళ్ల పదవీకాలం కలిగి ఉంటుంది."
+        },
+        {
+          "en": "It is tasked with redrawing Lok Sabha and Assembly constituencies to pave the way for implementing one-third reservation for women.",
+          "te": "మహిళలకు మూడింట ఒక వంతు రిజర్వేషన్ల అమలుకు మార్గం సుగమం చేయడానికి లోక్‌సభ మరియు అసెంబ్లీ నియోజకవర్గాలను పునర్వ్యవస్థీకరించే బాధ్యత దీనికి ఉంది."
+        },
+        {
+          "en": "For each State, the Commission will be assisted by ten associate members: five Lok Sabha members representing that State and five members of its Legislative Assembly. They assist the Commission in its work.",
+          "te": "ప్రతి రాష్ట్రానికి సంబంధించి కమిషన్‌కు పది మంది అనుబంధ సభ్యులు సహకరిస్తారు. వారిలో ఆ రాష్ట్రానికి చెందిన ఐదుగురు లోక్‌సభ సభ్యులు, ఐదుగురు శాసనసభ సభ్యులు ఉంటారు. వీరు కమిషన్ పనితీరుకు సహకరిస్తారు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Chairperson of the Delimitation Commission",
+            "te": "డిలిమిటేషన్ కమిషన్ ఛైర్మన్"
+          },
+          {
+            "en": "Justice Satish Chandra Sharma (Former Supreme Court judge)",
+            "te": "జస్టిస్ సతీష్ చంద్ర శర్మ (సుప్రీంకోర్టు మాజీ న్యాయమూర్తి)"
+          }
+        ],
+        [
+          {
+            "en": "Tenure of the Commission",
+            "te": "కమిషన్ పదవీకాలం"
+          },
+          {
+            "en": "Two years",
+            "te": "రెండేళ్లు"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Essential for Indian Polity, federal structure, and electoral reforms questions in APPSC exams.",
+        "te": "ఎపిపిఎస్‌సి పరీక్షలలో భారతీయ రాజకీయ వ్యవస్థ, సమాఖ్య నిర్మాణం మరియు ఎన్నికల సంస్కరణల ప్రశ్నలకు చాలా ముఖ్యం."
+      },
+      "pics": [
+        {
+          "type": "flow",
+          "label": {
+            "en": "Delimitation Commission Composition and Functions",
+            "te": "డిలిమిటేషన్ కమిషన్ కూర్పు మరియు విధులు"
+          },
+          "items": [
+            {
+              "i": "⚖️",
+              "t": {
+                "en": "Delimitation Commission constituted under 2026 Act",
+                "te": "2026 చట్టం కింద డిలిమిటేషన్ కమిషన్ ఏర్పాటు"
+              }
+            },
+            {
+              "i": "👨‍⚖️",
+              "t": {
+                "en": "Justice Satish Chandra Sharma — Chairperson",
+                "te": "జస్టిస్ సతీష్ చంద్ర శర్మ — ఛైర్‌పర్సన్"
+              }
+            },
+            {
+              "i": "🗳️",
+              "t": {
+                "en": "Redraw Lok Sabha and Assembly constituencies",
+                "te": "లోక్‌సభ, అసెంబ్లీ నియోజకవర్గాల పునర్విభజన"
+              }
+            },
+            {
+              "i": "👥",
+              "t": {
+                "en": "10 associate members for each State",
+                "te": "ప్రతి రాష్ట్రానికి 10 మంది అనుబంధ సభ్యులు"
+              }
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "t": "Press Information Bureau (official)",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357681&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "economy_rbi_fsr_december_2026",
+      "cat": "economy",
+      "title": {
+        "en": "Reserve Bank of India Releases Financial Stability Report for December 2026",
+        "te": "డిసెంబర్ 2026 కోసం ఆర్థిక స్థిరత్వ నివేదికను విడుదల చేసిన భారతీయ రిజర్వ్ బ్యాంకు"
+      },
+      "pts": [
+        {
+          "en": "The RBI released the December 2026 Financial Stability Report on December 30. The report presents the collective assessment of the Financial Stability and Development Council (FSDC) Sub-Committee on the resilience of India's financial system and risks to financial stability.",
+          "te": "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా 2026 డిసెంబర్ 30న డిసెంబర్ 2026 ఆర్థిక స్థిరత్వ నివేదికను విడుదల చేసింది. భారత ఆర్థిక వ్యవస్థ స్థితిస్థాపకత మరియు ఆర్థిక స్థిరత్వానికి సంబంధించిన ప్రమాదాలపై ఆర్థిక స్థిరత్వం మరియు అభివృద్ధి మండలి (FSDC) ఉపసంఘం సమిష్టి అంచనాను ఈ నివేదిక అందిస్తుంది."
+        },
+        {
+          "en": "The RBI highlighted strong macroeconomic fundamentals, well-capitalised banks, improved asset quality and adequate capital and liquidity buffers. It also flagged geopolitical shocks and emerging cyber and AI-related risks.",
+          "te": "బలమైన స్థూల ఆర్థిక ప్రాథమికాంశాలు, తగిన మూలధనం కలిగిన బ్యాంకులు, మెరుగైన ఆస్తుల నాణ్యత, సరిపడ మూలధన మరియు ద్రవ్యత నిల్వలను RBI ప్రస్తావించింది. భౌగోళిక రాజకీయ పరిణామాలు, సైబర్ భద్రత మరియు కృత్రిమ మేధస్సుకు సంబంధించిన కొత్త ప్రమాదాలపైనా అప్రమత్తత అవసరమని తెలిపింది."
+        },
+        {
+          "en": "Macro stress tests reaffirmed the resilience of the banking system, with aggregate capital ratios remaining above regulatory minima even under adverse hypothetical scenarios. NBFCs and insurance firms were also assessed as financially sound and resilient.",
+          "te": "ప్రతికూల ఊహాత్మక పరిస్థితుల్లో కూడా బ్యాంకుల మొత్తం మూలధన నిష్పత్తులు నియంత్రణ కనిష్ఠ స్థాయిల కంటే ఎక్కువగా ఉన్నాయని స్థూల ఆర్థిక ఒత్తిడి పరీక్షలు సూచించాయి. NBFCలు మరియు బీమా సంస్థలు కూడా ఆర్థికంగా పటిష్ఠంగా, స్థితిస్థాపకంగా ఉన్నాయని నివేదిక అంచనా వేసింది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Publishing institution",
+            "te": "ప్రచురించే సంస్థ"
+          },
+          {
+            "en": "Reserve Bank of India (RBI)",
+            "te": "భారతీయ రిజర్వ్ బ్యాంకు (RBI)"
+          }
+        ],
+        [
+          {
+            "en": "Report release month",
+            "te": "నివేదిక విడుదల నెల"
+          },
+          {
+            "en": "December 2026",
+            "te": "డిసెంబర్ 2026"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Important for economy sections covering banking stability, monetary policy, and RBI reports.",
+        "te": "బ్యాంకింగ్ స్థిరత్వం, ద్రవ్య విధానం మరియు ఆర్‌బిఐ నివేదికలను కవర్ చేసే ఆర్థిక వ్యవస్థ విభాగాలకు ముఖ్యం."
+      },
+      "pics": [
+        {
+          "type": "mindmap",
+          "label": {
+            "en": "Key Pillars of RBI's Financial Stability Assessment",
+            "te": "ఆర్‌బిఐ ఆర్థిక స్థిరత్వ అంచనా యొక్క ప్రధాన అంశాలు"
+          },
+          "c": {
+            "en": "Financial stability assessment",
+            "te": "ఆర్థిక స్థిరత్వ అంచనా"
+          },
+          "br": [
+            {
+              "t": {
+                "en": "Financial institutions",
+                "te": "ఆర్థిక సంస్థలు"
+              },
+              "l": [
+                {
+                  "en": "Banks and NBFCs",
+                  "te": "బ్యాంకులు, ఎన్‌బీఎఫ్‌సీలు"
+                }
+              ]
+            },
+            {
+              "t": {
+                "en": "Financial markets",
+                "te": "ఆర్థిక మార్కెట్లు"
+              },
+              "l": [
+                {
+                  "en": "Market risks and resilience",
+                  "te": "మార్కెట్ ప్రమాదాలు, తట్టుకునే సామర్థ్యం"
+                }
+              ]
+            },
+            {
+              "t": {
+                "en": "Households and firms",
+                "te": "కుటుంబాలు, సంస్థలు"
+              },
+              "l": [
+                {
+                  "en": "Debt and financial conditions",
+                  "te": "రుణాలు, ఆర్థిక పరిస్థితులు"
+                }
+              ]
+            },
+            {
+              "t": {
+                "en": "System-wide risks",
+                "te": "వ్యవస్థాగత ప్రమాదాలు"
+              },
+              "l": [
+                {
+                  "en": "Interconnected vulnerabilities",
+                  "te": "పరస్పర అనుసంధాన బలహీనతలు"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "t": "Reserve Bank of India (official FSR release)",
+          "u": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=6&prid=64288"
+        }
+      ]
+    },
+    {
+      "id": "economy_moci_semicon_sez_karnataka",
+      "cat": "economy",
+      "title": {
+        "en": "India Notifies 29.69-Hectare Silfex Semiconductor Components SEZ in Karnataka",
+        "te": "కర్ణాటకలో 29.69 హెక్టార్ల సిల్ఫెక్స్ సెమీకండక్టర్ SEZను నోటిఫై చేసిన కేంద్ర ప్రభుత్వం"
+      },
+      "pts": [
+        {
+          "en": "The Ministry of Commerce and Industry notified a 29.69-hectare sector-specific SEZ for semiconductor-component manufacturing by Silfex India Mfg Private Limited at Doddaballapura taluk, Bengaluru Rural district, Karnataka, on December 24, 2026.",
+          "te": "కర్ణాటకలోని బెంగళూరు గ్రామీణ జిల్లా దొడ్డబళ్లాపురం తాలూకాలో సిల్ఫెక్స్ ఇండియా Mfg ప్రైవేట్ లిమిటెడ్ ఏర్పాటు చేస్తున్న సెమీకండక్టర్ భాగాల తయారీకి సంబంధించిన 29.69 హెక్టార్ల ప్రత్యేక ఆర్థిక మండలాన్ని కేంద్ర వాణిజ్య, పరిశ్రమల మంత్రిత్వ శాఖ 2026 డిసెంబర్ 24న నోటిఫై చేసింది."
+        },
+        {
+          "en": "The Gazette notification records that a Letter of Approval had been granted on December 7, 2026; the December 24 notification formally notified the specified land under the SEZ Act, 2005.",
+          "te": "2026 డిసెంబర్ 7న లెటర్ ఆఫ్ అప్రూవల్ మంజూరైనట్లు గెజిట్ నోటిఫికేషన్ పేర్కొంది. డిసెంబర్ 24 నోటిఫికేషన్ ద్వారా SEZ చట్టం, 2005 కింద నిర్దిష్ట భూమిని అధికారికంగా నోటిఫై చేశారు."
+        },
+        {
+          "en": "The earlier 144th Board of Approval minutes recorded proposed investment of Rs 5,848.31 crore, proposed exports of Rs 8,161.19 crore and estimated five-year employment potential of about 110 direct and 1,000 indirect jobs. These are proposal estimates, not achieved outcomes.",
+          "te": "144వ బోర్డ్ ఆఫ్ అప్రూవల్ సమావేశపు మినిట్స్‌లో రూ.5,848.31 కోట్ల ప్రతిపాదిత పెట్టుబడి, రూ.8,161.19 కోట్ల ప్రతిపాదిత ఎగుమతులు, ఐదేళ్లలో సుమారు 110 ప్రత్యక్ష మరియు 1,000 పరోక్ష ఉద్యోగాల అంచనాలు నమోదయ్యాయి. ఇవి ప్రతిపాదనలోని అంచనాలే; సాధించిన ఫలితాలు కావు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Notified SEZ area",
+            "te": "నోటిఫై చేసిన SEZ విస్తీర్ణం"
+          },
+          {
+            "en": "29.69 hectares",
+            "te": "29.69 హెక్టార్లు"
+          }
+        ],
+        [
+          {
+            "en": "Date of Gazette notification",
+            "te": "గెజిట్ నోటిఫికేషన్ తేదీ"
+          },
+          {
+            "en": "December 24, 2026 (S.O. 6953(E))",
+            "te": "24 డిసెంబర్ 2026 (S.O. 6953(E))"
+          }
+        ],
+        [
+          {
+            "en": "Letter of Approval date",
+            "te": "లెటర్ ఆఫ్ అప్రూవల్ తేదీ"
+          },
+          {
+            "en": "December 7, 2026",
+            "te": "7 డిసెంబర్ 2026"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Useful for questions on industrial development, Make in India, and semiconductor manufacturing policies.",
+        "te": "పారిశ్రామిక అభివృద్ధి, మేక్ ఇన్ ఇండియా మరియు సెమీకండక్టర్ తయారీ విధానాలపై ప్రశ్నలకు ఉపయోగపడుతుంది."
+      },
+      "pics": [
+        {
+          "type": "bars",
+          "label": {
+            "en": "Investment and Export Projections for Silfex SEZ",
+            "te": "సిల్ఫెక్స్ ఎస్‌ఇజెడ్ కోసం పెట్టుబడి మరియు ఎగుమతి అంచనాలు"
+          },
+          "items": [
+            {
+              "t": {
+                "en": "Proposed investment",
+                "te": "ప్రతిపాదిత పెట్టుబడి"
+              },
+              "v": 5848.31,
+              "vl": "₹5,848.31 cr"
+            },
+            {
+              "t": {
+                "en": "Projected exports",
+                "te": "అంచనా ఎగుమతులు"
+              },
+              "v": 8161.19,
+              "vl": "₹8,161.19 cr"
+            },
+            {
+              "t": {
+                "en": "Direct jobs",
+                "te": "ప్రత్యక్ష ఉద్యోగాలు"
+              },
+              "v": 110,
+              "vl": "110"
+            },
+            {
+              "t": {
+                "en": "Indirect jobs",
+                "te": "పరోక్ష ఉద్యోగాలు"
+              },
+              "v": 1000,
+              "vl": "1,000"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "t": "The Gazette of India — S.O. 6953(E), 24 December 2026",
+          "u": "https://gazettetracker.com/g/CG-DL-E-26122026-279093"
+        },
+        {
+          "t": "Department of Commerce — 144th Board of Approval minutes",
+          "u": "https://sezindia.gov.in/sites/default/files/notice_board/Minutes%20of%20144th%20BOA%20approved.pdf"
+        }
+      ]
+    },
+    {
+      "id": "polity_law_commission_sentencing_report",
+      "cat": "polity",
+      "title": {
+        "en": "23rd Law Commission Submits Report No. 290 on Sentencing Policy in India",
+        "te": "భారతదేశంలో శిక్షా విధానంపై నివేదిక నెం. 290 సమర్పించిన 23వ లా కమిషన్"
+      },
+      "pts": [
+        {
+          "en": "The 23rd Law Commission of India submitted its Report No. 290 titled 'Sentencing Policy in India: Principles, Guidelines and Institutional Reforms' to the government.",
+          "te": "భారతదేశ 23వ లా కమిషన్ 2026 డిసెంబర్ 30న 'భారతదేశంలో శిక్షా విధానం: సూత్రాలు, మార్గదర్శకాలు మరియు సంస్థాగత సంస్కరణలు' అనే శీర్షికతో నివేదిక నెం. 290ను ప్రభుత్వానికి సమర్పించింది."
+        },
+        {
+          "en": "The report recommends a structured sentencing framework based on statutory provisions and judicial precedents, along with a statutory National Sentencing Council.",
+          "te": "ఈ నివేదిక చట్టపరమైన నిబంధనలు మరియు న్యాయపరమైన ఉదాహరణల ఆధారంగా నిర్మాణాత్మక శిక్షా ఫ్రేమ్‌వర్క్‌ను, అలాగే చట్టబద్ధమైన నేషనల్ సెంటెన్సింగ్ కౌన్సిల్‌ను సిఫార్సు చేస్తుంది."
+        },
+        {
+          "en": "It proposes 35 guidelines, an illustrative list of aggravating and mitigating circumstances, and a ten-stage method for determining appropriate sentences without affecting judicial independence.",
+          "te": "ఇది 35 మార్గదర్శకాలు, తీవ్రత మరియు ఉపశమన పరిస్థితుల జాబితా మరియు న్యాయ స్వాతంత్ర్యానికి భంగం కలగకుండా సరైన శిక్షలను నిర్ణయించడానికి పది దశల పద్ధతిని ప్రతిపాదిస్తుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Law Commission report number",
+            "te": "లా కమిషన్ నివేదిక సంఖ్య"
+          },
+          {
+            "en": "Report No. 290",
+            "te": "నివేదిక నెం. 290"
+          }
+        ],
+        [
+          {
+            "en": "Proposed institutional body",
+            "te": "ప్రతిపాదిత సంస్థాగత సంస్థ"
+          },
+          {
+            "en": "National Sentencing Council",
+            "te": "నేషనల్ సెంటెన్సింగ్ కౌన్సిల్"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Relevant for Indian judiciary, criminal law reforms, and legal administration questions.",
+        "te": "భారతీయ న్యాయవ్యవస్థ, క్రిమినల్ చట్టాల సంస్కరణలు మరియు చట్టపరమైన పరిపాలన ప్రశ్నలకు సంబంధం ఉంది."
+      },
+      "pics": [
+        {
+          "type": "flow",
+          "label": {
+            "en": "Proposed National Sentencing Framework Structure",
+            "te": "ప్రతిపాదిత జాతీయ శిక్షా ఫ్రేమ్‌వర్క్ నిర్మాణం"
+          },
+          "items": [
+            {
+              "i": "📄",
+              "t": {
+                "en": "Law Commission Report No. 290",
+                "te": "లా కమిషన్ నివేదిక నెం. 290"
+              }
+            },
+            {
+              "i": "⚖️",
+              "t": {
+                "en": "Reviews sentencing policy in India",
+                "te": "భారతదేశ శిక్షా విధానాన్ని సమీక్షిస్తుంది"
+              }
+            },
+            {
+              "i": "🧭",
+              "t": {
+                "en": "Recommends a structured national framework",
+                "te": "క్రమబద్ధమైన జాతీయ ఫ్రేమ్‌వర్క్‌ను సిఫార్సు చేస్తుంది"
+              }
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "t": "Press Information Bureau — Ministry of Law and Justice (official)",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357275&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "environment_india_environmental_year_2026",
+      "cat": "env",
+      "title": {
+        "en": "India's Environmental Stress in 2026: Extreme Weather, Air Pollution and Ramsar Sites",
+        "te": "2026లో భారత పర్యావరణ సవాళ్లు: తీవ్రమైన వాతావరణం, వాయు కాలుష్యం, రామ్సార్ ప్రదేశాలు"
+      },
+      "pts": [
+        {
+          "en": "The Centre for Science and Environment's Climate India 2026 assessment recorded extreme weather events somewhere in India on 251 of the 273 days from January 1 to September 30, 2026 (about 92% of the period).",
+          "te": "సెంటర్ ఫర్ సైన్స్ అండ్ ఎన్విరాన్‌మెంట్ (CSE) విడుదల చేసిన Climate India 2026 అంచనా ప్రకారం, 2026 జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 251 రోజులు (సుమారు 92%) దేశంలోని కనీసం ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి."
+        },
+        {
+          "en": "CREA's November 2026 city snapshot found that 286 of 290 Indian cities with sufficient monitoring data exceeded the WHO daily PM2.5 guideline of 15 µg/m³. This is a November snapshot, not a year-round finding.",
+          "te": "CREA 2026 నవంబర్ నగరాల నివేదిక ప్రకారం, తగిన పర్యవేక్షణ సమాచారం అందుబాటులో ఉన్న 290 భారతీయ నగరాల్లో 286 నగరాల్లో PM2.5 స్థాయులు WHO రోజువారీ మార్గదర్శక పరిమితి 15 µg/m³ను మించాయి. ఇది నవంబర్ నెలకు సంబంధించిన సమాచారం మాత్రమే; ఏడాది మొత్తం పరిస్థితి కాదు."
+        },
+        {
+          "en": "India's Ramsar tally reached 103 sites on October 15, 2026, after Sukhna Wetland (Chandigarh) and Sauj Jheel (Uttar Pradesh) were added to the list.",
+          "te": "2026 అక్టోబర్ 15న చండీగఢ్‌లోని సుఖ్నా వెట్‌ల్యాండ్ మరియు ఉత్తరప్రదేశ్‌లోని సౌజ్ ఝీల్ చేరికతో భారతదేశ రామ్సార్ ప్రదేశాల సంఖ్య 103కు చేరింది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Total Ramsar wetland sites in India by late 2026",
+            "te": "2026 నాటికి భారతదేశంలో మొత్తం రామ్సార్ చిత్తడి నేలల సైట్లు"
+          },
+          {
+            "en": "103 sites",
+            "te": "103 సైట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Proportion of monitored cities breaching WHO PM2.5 norms in Nov 2026",
+            "te": "నవంబర్ 2026లో WHO PM2.5 నిబంధనలను ఉల్లంఘించిన పర్యవేక్షక నగరాల నిష్పత్తి"
+          },
+          {
+            "en": "286 out of 290 cities",
+            "te": "290 నగరాల్లో 286 నగరాలు"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Important for environmental geography, climate change, and ecology questions in APPSC and UPSC exams.",
+        "te": "ఎపిపిఎస్‌సి మరియు యుపిఎస్‌సి పరీక్షలలో పర్యావరణ భూగోళశాస్త్రం, వాతావరణ మార్పు మరియు పర్యావరణ శాస్త్ర ప్రశ్నలకు ముఖ్యం."
+      },
+      "pics": [
+        {
+          "type": "bars",
+          "label": {
+            "en": "Key Environmental Indicators in India (2026)",
+            "te": "భారతదేశంలో ప్రధాన పర్యావరణ సూచికలు (2026)"
+          },
+          "items": [
+            {
+              "t": {
+                "en": "Extreme-weather days (Jan–Sep)",
+                "te": "తీవ్ర వాతావరణ ఘటనల రోజులు (జన–సెప్)"
+              },
+              "v": 251,
+              "vl": "251 / 273 days"
+            },
+            {
+              "t": {
+                "en": "Cities above WHO daily PM2.5 guideline (Nov)",
+                "te": "WHO PM2.5 రోజువారీ మార్గదర్శకాన్ని మించిన నగరాలు (నవం)"
+              },
+              "v": 286,
+              "vl": "286 / 290 cities"
+            },
+            {
+              "t": {
+                "en": "India's Ramsar sites (15 Oct)",
+                "te": "భారత రామ్సార్ ప్రదేశాలు (అక్టో 15)"
+              },
+              "v": 103,
+              "vl": "103 sites"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "t": "Centre for Science and Environment — Climate India 2026 (official report)",
+          "u": "https://www.cseindia.org/climate-india-2026-an-assessment-of-extreme-weather-events-13324"
+        },
+        {
+          "t": "Centre for Research on Energy and Clean Air — November 2026 snapshot",
+          "u": "https://energyandcleanair.org/india-monthly-ambient-air-quality-snapshot-november-2026/"
+        },
+        {
+          "t": "Press Information Bureau — Ramsar tally reaches 103 (official)",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324120&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "economy_epf_administrative_charges_2026",
+      "cat": "economy",
+      "title": {
+        "en": "Ministry of Labour Retains EPF Administrative Charges at 0.50% of Wages",
+        "te": "ఇపిఎఫ్ పరిపాలనా ఛార్జీలను వేతనాలలో 0.50% వద్ద కొనసాగించిన కార్మిక మంత్రిత్వ శాఖ"
+      },
+      "pts": [
+        {
+          "en": "The Ministry of Labour and Employment issued notification S.O. 6992(E), fixing the administrative charges payable by employers under the EPF Scheme at 0.50% of applicable wages.",
+          "te": "కార్మిక మరియు ఉపాధి మంత్రిత్వ శాఖ S.O. 6992(E) నోటిఫికేషన్‌ను జారీ చేసింది, దీని ప్రకారం ఇపిఎఫ్ పథకం కింద యజమానులు చెల్లించవలసిన పరిపాలనా ఛార్జీలను వర్తించే వేతనాలలో 0.50%గా నిశ్చయించింది."
+        },
+        {
+          "en": "The notification is retrospectively effective from June 29, 2026, maintaining stability for employers contributing to the provident fund.",
+          "te": "ఈ నోటిఫికేషన్ 2026 జూన్ 29 నుంచి పూర్వప్రభావంతో అమల్లోకి వస్తుంది. ఇది యజమానులు చెల్లించాల్సిన పరిపాలనా ఛార్జీలకు సంబంధించినది; ఉద్యోగి PF వాటా లేదా ఉద్యోగి జీతం నుంచి కోతకు సంబంధించినది కాదు."
+        },
+        {
+          "en": "Monthly minimum charges are set at Rs 500 for operational units and Rs 75 for non-functional establishments without contributing members.",
+          "te": "నెలవారీ కనిష్ఠ పరిపాలనా ఛార్జీ క్రియాశీల సంస్థలకు రూ.500; చందాదారులు లేని నిర్వీర్య సంస్థలకు రూ.75గా నిర్ణయించారు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "EPF administrative charge rate",
+            "te": "ఇపిఎఫ్ పరిపాలనా ఛార్జీల రేటు"
+          },
+          {
+            "en": "0.50% of applicable wages",
+            "te": "వర్తించే వేతనాలలో 0.50%"
+          }
+        ],
+        [
+          {
+            "en": "Minimum monthly charge for operational units",
+            "te": "కార్యకలాపాలు సాగించే సంస్థలకు కనిష్ఠ నెలవారీ ఛార్జీ"
+          },
+          {
+            "en": "Rs 500",
+            "te": "రూ. 500"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Useful for economy and labour welfare regulations questions.",
+        "te": "ఆర్థిక వ్యవస్థ మరియు కార్మిక సంక్షేమ నిబంధనల ప్రశ్నలకు ఉపయోగపడుతుంది."
+      },
+      "pics": [
+        {
+          "type": "bars",
+          "label": {
+            "en": "EPF Administrative Charges and Minimum Limits",
+            "te": "ఇపిఎఫ్ పరిపాలనా ఛార్జీలు మరియు కనిష్ట పరిమితులు"
+          },
+          "items": [
+            {
+              "t": {
+                "en": "Administrative charge rate",
+                "te": "పరిపాలనా ఛార్జీ రేటు"
+              },
+              "v": 0.5,
+              "vl": "0.50% of wages"
+            },
+            {
+              "t": {
+                "en": "Minimum — functional establishment",
+                "te": "కనిష్టం — పనిచేస్తున్న సంస్థ"
+              },
+              "v": 500,
+              "vl": "₹500"
+            },
+            {
+              "t": {
+                "en": "Minimum — non-functional, no contributory members",
+                "te": "కనిష్టం — పనిచేయని, చందా సభ్యులు లేని సంస్థ"
+              },
+              "v": 75,
+              "vl": "₹75"
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "t": "Business Standard — notification summary",
+          "u": "https://www.business-standard.com/finance/personal-finance/govt-fixes-epf-admin-charges-at-0-50-new-rules-and-rs-500-fee-explained-126123000523_1.html"
+        },
+        {
+          "t": "Gazette notification S.O. 6992(E) — full text",
+          "u": "https://gazettetracker.com/g/CG-DL-E-29122026-279129"
+        }
+      ]
     }
-   ],
-   "facts": [
-    [
-     {
-      "en": "Number of beneficiaries under Centre's share in NTR Bharosa",
-      "te": "ఎన్టీఆర్ భరోసాలో కేంద్ర వాటా కింద ఉన్న లబ్ధిదారుల సంఖ్య"
-     },
-     {
-      "en": "9.34 lakh beneficiaries",
-      "te": "9.34 లక్షల మంది లబ్ధిదారులు"
-     }
-    ],
-    [
-     {
-      "en": "Implementation commencement date",
-      "te": "అమలు ప్రారంభ తేదీ"
-     },
-     {
-      "en": "January 2027",
-      "te": "జనవరి 2027"
-     }
-    ]
-   ],
-   "exam": {
-    "en": "Crucial for APPSC questions on state welfare schemes, financial governance, and DBT implementation.",
-    "te": "రాష్ట్ర సంక్షేమ పథకాలు, ఆర్థిక పాలన మరియు డిబిటి అమలుపై ఎపిపిఎస్‌సి ప్రశ్నలకు చాలా ముఖ్యం."
-   },
-   "pics": [
+  ],
+  "quiz": [
     {
-     "type": "flow",
-     "label": {
-      "en": "NTR Bharosa Scheme Revised Payment Flow",
-      "te": "ఎన్టీఆర్ భరోసా పథకం సవరించిన చెల్లింపు ప్రవాహం"
-     }
+      "topic": "ap_ops_option_2026",
+      "q": {
+        "en": "Consider the following statements regarding the Andhra Pradesh government's one-time option for CPS employees to shift to the Old Pension Scheme (OPS):\nI. It is governed by G.O.Ms.No.158 issued by the Finance Principal Secretary.\nII. The deadline for eligible employees to submit their options is December 31, 2026.\nIII. It applies to all employees appointed after January 1, 2015, irrespective of recruitment notification dates.\nWhich of the statements given above is/are correct?",
+        "te": "కాంట్రిబ్యూటరీ పెన్షన్ స్కీమ్ (CPS) ఉద్యోగులు పాత పెన్షన్ విధానానికి (OPS) మారడానికి ఆంధ్రప్రదేశ్ ప్రభుత్వం కల్పించిన ఒకేసారి అవకాశానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇది ఫైనాన్స్ ప్రిన్సిపల్ సెక్రటరీ జారీ చేసిన G.O.Ms.No.158 ద్వారా నియంత్రించబడుతుంది.\nII. అర్హులైన ఉద్యోగులు తమ ఆప్షన్లను సమర్పించడానికి చివరి తేదీ డిసెంబర్ 31, 2026.\nIII. నియామక ప్రకటన తేదీలతో సంబంధం లేకుండా జనవరి 1, 2015 తర్వాత నియమితులైన అందరు ఉద్యోగులకు ఇది వర్తిస్తుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. It is governed by G.O.Ms.No.158 issued by the Finance Principal Secretary.",
+          "te": "ప్రకటన I: ఇది ఫైనాన్స్ ప్రిన్సిపల్ సెక్రటరీ జారీ చేసిన G.O.Ms.No.158 ద్వారా నియంత్రించబడుతుంది."
+        },
+        {
+          "en": "II. The deadline for eligible employees to submit their options is December 31, 2026.",
+          "te": "ప్రకటన II: అర్హులైన ఉద్యోగులు తమ ఆప్షన్లను సమర్పించడానికి చివరి తేదీ డిసెంబర్ 31, 2026."
+        },
+        {
+          "en": "III. It applies to all employees appointed after January 1, 2015, irrespective of recruitment notification dates.",
+          "te": "ప్రకటన III: నియామక ప్రకటన తేదీలతో సంబంధం లేకుండా జనవరి 1, 2015 తర్వాత నియమితులైన అందరు ఉద్యోగులకు ఇది వర్తిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statements I and II are correct. The order was issued under G.O.Ms.No.158 with the deadline set as December 31, 2026. Statement III is incorrect because the scheme specifically applies to employees whose recruitment notification was issued before September 1, 2004, but who were appointed on or after that date, not those appointed after 2015.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ఈ ఉత్తర్వు G.O.Ms.No.158 కింద జారీ చేయబడింది మరియు చివరి తేదీ డిసెంబర్ 31, 2026గా నిర్ణయించబడింది. ప్రకటన III తప్పు ఎందుకంటే ఈ పథకం సెప్టెంబర్ 1, 2004 కంటే ముందు నియామక ప్రకటన జరిగి, ఆ తేదీ తర్వాత నియమితులైన ఉద్యోగులకు మాత్రమే వర్తిస్తుంది, 2015 తర్వాత నియమితులైన వారికి కాదు."
+      }
+    },
+    {
+      "topic": "polity_delimitation_commission_2026",
+      "q": {
+        "en": "With reference to the Delimitation Commission constituted under the Delimitation Act, 2026, consider the following statements:\nI. Former Supreme Court judge Justice Satish Chandra Sharma was appointed as its chairperson.\nII. The Commission has a tenure of two years.\nIII. Associate members from each State possess voting rights during the Commission's final deliberations.\nWhich of the statements given above is/are correct?",
+        "te": "డిలిమిటేషన్ చట్టం, 2026 ప్రకారం ఏర్పాటు చేయబడిన డిలిమిటేషన్ కమిషన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. సుప్రీంకోర్టు మాజీ న్యాయమూర్తి జస్టిస్ సతీష్ చంద్ర శర్మ దీని ఛైర్మన్‌గా నియమితులయ్యారు.\nII. ఈ కమిషన్ పదవీకాలం రెండేళ్లు.\nIII. కమిషన్ తుది చర్చల సమయంలో ప్రతి రాష్ట్రం నుండి వచ్చే అనుబంధ సభ్యులకు ఓటింగ్ హక్కు ఉంటుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. Former Supreme Court judge Justice Satish Chandra Sharma was appointed as its chairperson.",
+          "te": "ప్రకటన I: సుప్రీంకోర్టు మాజీ న్యాయమూర్తి జస్టిస్ సతీష్ చంద్ర శర్మ దీని ఛైర్మన్‌గా నియమితులయ్యారు."
+        },
+        {
+          "en": "II. The Commission has a tenure of two years.",
+          "te": "ప్రకటన II: ఈ కమిషన్ పదవీకాలం రెండేళ్లు."
+        },
+        {
+          "en": "III. Associate members from each State possess voting rights during the Commission's final deliberations.",
+          "te": "ప్రకటన III: కమిషన్ తుది చర్చల సమయంలో ప్రతి రాష్ట్రం నుండి వచ్చే అనుబంధ సభ్యులకు ఓటింగ్ హక్కు ఉంటుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct as Justice Satish Chandra Sharma chairs the Commission with a two-year tenure. Statement III is incorrect because associate members assist the Commission without voting rights.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి ఎందుకంటే జస్టిస్ సతీష్ చంద్ర శర్మ రెండేళ్ల పదవీకాలంతో కమిషన్‌కు అధ్యక్షత వహిస్తున్నారు. ప్రకటన III తప్పు ఎందుకంటే అనుబంధ సభ్యులకు ఓటింగ్ హక్కు ఉండదు."
+      }
+    },
+    {
+      "topic": "economy_moci_semicon_sez_karnataka",
+      "q": {
+        "en": "Consider the following statements regarding the Silfex semiconductor-components SEZ notified in Karnataka:\nI. It was notified for a total area of 29.69 hectares.\nII. The Letter of Approval was granted on December 7, 2026.\nIII. The SEZ is located in Doddaballapura taluk of Bengaluru Rural district.\nWhich of the statements given above are correct?",
+        "te": "కర్ణాటకలో నోటిఫై చేసిన సిల్ఫెక్స్ సెమీకండక్టర్ భాగాల SEZకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇది మొత్తం 29.69 హెక్టార్ల విస్తీర్ణంలో నోటిఫై చేయబడింది.\nII. 2026 డిసెంబర్ 7న లెటర్ ఆఫ్ అప్రూవల్ మంజూరైంది.\nIII. ఈ SEZ బెంగళూరు గ్రామీణ జిల్లా దొడ్డబళ్లాపురం తాలూకాలో ఉంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. It was notified for a total area of 29.69 hectares.",
+          "te": "I. ఇది మొత్తం 29.69 హెక్టార్ల విస్తీర్ణంలో నోటిఫై చేయబడింది."
+        },
+        {
+          "en": "II. The Letter of Approval was granted on December 7, 2026.",
+          "te": "II. 2026 డిసెంబర్ 7న లెటర్ ఆఫ్ అప్రూవల్ మంజూరైంది."
+        },
+        {
+          "en": "III. The SEZ is located in Doddaballapura taluk of Bengaluru Rural district.",
+          "te": "III. ఈ SEZ బెంగళూరు గ్రామీణ జిల్లా దొడ్డబళ్లాపురం తాలూకాలో ఉంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "All three statements are correct. The Gazette notification records 29.69 hectares, a Letter of Approval dated December 7, 2026, and the Doddaballapura taluk location in Bengaluru Rural district.",
+        "te": "మూడు ప్రకటనలూ సరైనవే. గెజిట్ నోటిఫికేషన్‌లో 29.69 హెక్టార్ల విస్తీర్ణం, 2026 డిసెంబర్ 7న మంజూరైన లెటర్ ఆఫ్ అప్రూవల్, బెంగళూరు గ్రామీణ జిల్లాలోని దొడ్డబళ్లాపురం తాలూకా చిరునామా పేర్కొనబడ్డాయి."
+      }
+    },
+    {
+      "topic": "polity_law_commission_sentencing_report",
+      "q": {
+        "en": "With reference to Report No. 290 submitted by the 23rd Law Commission of India, consider the following statements:\nI. It is titled 'Sentencing Policy in India: Principles, Guidelines and Institutional Reforms'.\nII. It recommends establishing a statutory National Sentencing Council.\nIII. It proposes making binding sentencing orders that completely override judicial discretion in all criminal cases.\nWhich of the statements given above is/are correct?",
+        "te": "భారతదేశ 23వ లా కమిషన్ సమర్పించిన నివేదిక నెం. 290కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. దీనిని 'భారతదేశంలో శిక్షా విధానం: సూత్రాలు, మార్గదర్శకాలు మరియు సంస్థాగత సంస్కరణలు' అనే శీర్షికతో రూపొందించారు.\nII. ఇది చట్టబద్ధమైన నేషనల్ సెంటెన్సింగ్ కౌన్సిల్‌ను ఏర్పాటు చేయాలని సిఫార్సు చేస్తుంది.\nIII. ఇది అన్ని క్రిమినల్ కేసులలో న్యాయపరమైన విచక్షణను పూర్తిగా అధిగమించే బంధన శిక్షా ఉత్తర్వులను ప్రతిపాదిస్తుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. It is titled 'Sentencing Policy in India: Principles, Guidelines and Institutional Reforms'.",
+          "te": "ప్రకటన I: దీనిని 'భారతదేశంలో శిక్షా విధానం: సూత్రాలు, మార్గదర్శకాలు మరియు సంస్థాగత సంస్కరణలు' అనే శీర్షికతో రూపొందించారు."
+        },
+        {
+          "en": "II. It recommends establishing a statutory National Sentencing Council.",
+          "te": "ప్రకటన II: ఇది చట్టబద్ధమైన నేషనల్ సెంటెన్సింగ్ కౌన్సిల్‌ను ఏర్పాటు చేయాలని సిఫార్సు చేస్తుంది."
+        },
+        {
+          "en": "III. It proposes making binding sentencing orders that completely override judicial discretion in all criminal cases.",
+          "te": "ప్రకటన III: ఇది అన్ని క్రిమినల్ కేసులలో న్యాయపరమైన విచక్షణను పూర్తిగా అధిగమించే బంధన శిక్షా ఉత్తర్వులను ప్రతిపాదిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "Statements I and II are correct. The report focuses on structured sentencing policy and proposes a National Sentencing Council without affecting judicial independence. Statement III is incorrect because the framework supports guidelines without extinguishing judicial discretion.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ఈ నివేదిక నిర్మాణాత్మక శిక్షా విధానంపై దృష్టి పెడుతుంది మరియు న్యాయ స్వాతంత్ర్యానికి భంగం కలగకుండా నేషనల్ సెంటెన్సింగ్ కౌన్సిల్‌ను ప్రతిపాదిస్తుంది. ప్రకటన III తప్పు ఎందుకంటే ఈ ఫ్రేమ్‌వర్క్ న్యాయపరమైన విచక్షణను పూర్తిగా రద్దు చేయకుండా మార్గదర్శకాలను అందిస్తుంది."
+      }
+    },
+    {
+      "topic": "environment_india_environmental_year_2026",
+      "q": {
+        "en": "Consider the following statements regarding India's environmental status and milestones in 2026:\nI. India's total Ramsar wetland tally crossed the 100-site milestone to reach 103 sites.\nII. Extreme weather events were recorded somewhere in India on more than 250 days from January 1 to September 30, 2026.\nIII. In November 2026, all 290 monitored Indian cities met the WHO daily PM2.5 guideline.\nWhich of the statements given above is/are correct?",
+        "te": "2026లో భారతదేశ పర్యావరణ స్థితి మరియు మైలురాళ్లకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. భారతదేశ రామ్సార్ ప్రదేశాల సంఖ్య 100 దాటి 103కు చేరింది.\nII. 2026 జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 250 కంటే ఎక్కువ రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి.\nIII. 2026 నవంబర్‌లో పర్యవేక్షించిన మొత్తం 290 భారతీయ నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని పాటించాయి.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. India's total Ramsar wetland tally crossed the 100-site milestone to reach 103 sites.",
+          "te": "ప్రకటన I: భారతదేశం యొక్క మొత్తం రామ్సార్ చిత్తడి నేలల సంఖ్య 100 సైట్ల మైలురాయిని దాటి 103 సైట్లకు చేరుకుంది."
+        },
+        {
+          "en": "II. Extreme weather events were recorded somewhere in India on more than 250 days from January 1 to September 30, 2026.",
+          "te": "II. 2026 జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 250 కంటే ఎక్కువ రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి."
+        },
+        {
+          "en": "III. In November 2026, all 290 monitored Indian cities met the WHO daily PM2.5 guideline.",
+          "te": "III. 2026 నవంబర్‌లో పర్యవేక్షించిన మొత్తం 290 భారతీయ నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని పాటించాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "Statements I and II are correct. India had 103 Ramsar sites by October 15, 2026, and the CSE assessment recorded extreme weather somewhere in the country on 251 of the first 273 days (January 1–September 30). Statement III is incorrect: CREA found that 286 of 290 monitored cities exceeded the WHO daily PM2.5 guideline in November 2026.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. 2026 అక్టోబర్ 15 నాటికి భారతదేశంలో 103 రామ్సార్ ప్రదేశాలు ఉన్నాయి. CSE అంచనా ప్రకారం జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 251 రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి. ప్రకటన III తప్పు: 2026 నవంబర్‌లో 290 నగరాల్లో 286 నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని మించాయని CREA తెలిపింది."
+      }
+    },
+    {
+      "topic": "economy_epf_administrative_charges_2026",
+      "q": {
+        "en": "With reference to the EPF administrative charges notification issued by the Ministry of Labour and Employment, consider the following statements:\nI. Administrative charges payable by employers under the EPF Scheme are fixed at 0.50% of applicable wages.\nII. The notification has retrospective effect from June 29, 2026.\nIII. The minimum monthly administrative charge for operational units is set at Rs 5,000.\nWhich of the statements given above is/are correct?",
+        "te": "కార్మిక మరియు ఉపాధి మంత్రిత్వ శాఖ జారీ చేసిన ఇపిఎఫ్ పరిపాలనా ఛార్జీల నోటిఫికేషన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇపిఎఫ్ పథకం కింద యజమానులు చెల్లించవలసిన పరిపాలనా ఛార్జీలు వర్తించే వేతనాలలో 0.50%గా నిశ్చయించబడ్డాయి.\nII. ఈ నోటిఫికేషన్ జూన్ 29, 2026 నుండి పూర్వకాలం నుండి వర్తిస్తుంది.\nIII. కార్యకలాపాలు సాగించే యూనిట్లకు కనిష్ట నెలవారీ పరిపాలనా ఛార్జీ రూ. 5,000గా నిర్ణయించబడింది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. Administrative charges payable by employers under the EPF Scheme are fixed at 0.50% of applicable wages.",
+          "te": "ప్రకటన I: ఇపిఎఫ్ పథకం కింద యజమానులు చెల్లించవలసిన పరిపాలనా ఛార్జీలు వర్తించే వేతనాలలో 0.50%గా నిశ్చయించబడ్డాయి."
+        },
+        {
+          "en": "II. The notification has retrospective effect from June 29, 2026.",
+          "te": "ప్రకటన II: ఈ నోటిఫికేషన్ జూన్ 29, 2026 నుండి పూర్వకాలం నుండి వర్తిస్తుంది."
+        },
+        {
+          "en": "III. The minimum monthly administrative charge for operational units is set at Rs 5,000.",
+          "te": "ప్రకటన III: కార్యకలాపాలు సాగించే యూనిట్లకు కనిష్ట నెలవారీ పరిపాలనా ఛార్జీ రూ. 5,000గా నిర్ణయించబడింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statements I and II are correct as the charge is 0.50% effective retrospectively from June 29, 2026. Statement III is incorrect because the minimum monthly charge for operational units is Rs 500, not Rs 5,000.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి ఎందుకంటే ఛార్జ్ జూన్ 29, 2026 నుండి పూర్వకాలం నుండి 0.50%గా ఉంది. ప్రకటన III తప్పు ఎందుకంటే కార్యకలాపాలు సాగించే సంస్థలకు కనిష్ఠ నెలవారీ ఛార్జీ రూ. 5,000 కాదు, రూ. 500."
+      }
+    },
+    {
+      "topic": "ap_ntr_bharosa_pension_2027",
+      "q": {
+        "en": "Consider the following statements regarding the revised pension payment system announced by Andhra Pradesh under the NTR Bharosa scheme:\nI. It is scheduled to be introduced from January 2027.\nII. It specifically targets beneficiaries eligible for the Centre's share under the scheme.\nIII. The total number of beneficiaries covered under this revised system is exactly 50 lakh.\nWhich of the statements given above is/are correct?",
+        "te": "ఎన్టీఆర్ భరోసా పథకం కింద ఆంధ్రప్రదేశ్ ప్రకటించిన సవరించిన పెన్షన్ చెల్లింపు వ్యవస్థకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇది జనవరి 2027 నుండి ప్రవేశపెట్టడానికి షెడ్యూల్ చేయబడింది.\nII. ఇది పథకం కింద కేంద్ర వాటాకు అర్హులైన లబ్ధిదారులను ప్రత్యేకంగా లక్ష్యంగా చేసుకుంది.\nIII. ఈ సవరించిన వ్యవస్థ పరిధిలోకి వచ్చే మొత్తం లబ్ధిదారుల సంఖ్య సరిగ్గా 50 లక్షలు.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. It is scheduled to be introduced from January 2027.",
+          "te": "ప్రకటన I: ఇది జనవరి 2027 నుండి ప్రవేశపెట్టడానికి షెడ్యూల్ చేయబడింది."
+        },
+        {
+          "en": "II. It specifically targets beneficiaries eligible for the Centre's share under the scheme.",
+          "te": "ప్రకటన II: ఇది పథకం కింద కేంద్ర వాటాకు అర్హులైన లబ్ధిదారులను ప్రత్యేకంగా లక్ష్యంగా చేసుకుంది."
+        },
+        {
+          "en": "III. The total number of beneficiaries covered under this revised system is exactly 50 lakh.",
+          "te": "ప్రకటన III: ఈ సవరించిన వ్యవస్థ పరిధిలోకి వచ్చే మొత్తం లబ్ధిదారుల సంఖ్య సరిగ్గా 50 లక్షలు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. The revised system starts in January 2027 for 9.34 lakh beneficiaries eligible for the Centre's share. Statement III is incorrect because the beneficiary count for this specific category is 9.34 lakh, not 50 lakh.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. సవరించిన వ్యవస్థ కేంద్ర వాటాకు అర్హులైన 9.34 లక్షల లబ్ధిదారుల కోసం జనవరి 2027లో ప్రారంభమవుతుంది. ప్రకటన III తప్పు ఎందుకంటే ఈ నిర్దిష్ట వర్గానికి లబ్ధిదారుల సంఖ్య 50 లక్షలు కాదు, 9.34 లక్షలు."
+      }
+    },
+    {
+      "topic": "economy_rbi_fsr_december_2026",
+      "q": {
+        "en": "With reference to the Financial Stability Report (FSR) released by the Reserve Bank of India (RBI), consider the following statements:\nI. The FSR provides a comprehensive assessment of the health and resilience of India's financial system.\nII. It evaluates risks across commercial banks, NBFCs, and financial markets.\nIII. It is released on a weekly basis by the central bank.\nWhich of the statements given above is/are correct?",
+        "te": "భారతీయ రిజర్వ్ బ్యాంకు (RBI) విడుదల చేసిన ఆర్థిక స్థిరత్వ నివేదికకు (FSR) సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. FSR భారతదేశ ఆర్థిక వ్యవస్థ ఆరోగ్యం మరియు స్థితిస్థాపకతపై సమగ్ర అంచనాను అందిస్తుంది.\nII. ఇది వాణిజ్య బ్యాంకులు, NBFCలు మరియు ఆర్థిక మార్కెట్లలోని నష్టాలను అంచనా వేస్తుంది.\nIII. దీనిని కేంద్ర బ్యాంకు వారానికోసారి విడుదల చేస్తుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The FSR provides a comprehensive assessment of the health and resilience of India's financial system.",
+          "te": "ప్రకటన I: FSR భారతదేశ ఆర్థిక వ్యవస్థ ఆరోగ్యం మరియు స్థితిస్థాపకతపై సమగ్ర అంచనాను అందిస్తుంది."
+        },
+        {
+          "en": "II. It evaluates risks across commercial banks, NBFCs, and financial markets.",
+          "te": "ప్రకటన II: ఇది వాణిజ్య బ్యాంకులు, NBFCలు మరియు ఆర్థిక మార్కెట్లలోని నష్టాలను అంచనా వేస్తుంది."
+        },
+        {
+          "en": "III. It is released on a weekly basis by the central bank.",
+          "te": "ప్రకటన III: దీనిని కేంద్ర బ్యాంకు వారానికోసారి విడుదల చేస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "Statements I and II are correct as the FSR assesses financial stability across banking and financial markets. Statement III is incorrect because the FSR is published periodically, not weekly.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి ఎందుకంటే FSR బ్యాంకింగ్ మరియు ఆర్థిక మార్కెట్లలో ఆర్థిక స్థిరత్వాన్ని అంచనా వేస్తుంది. ప్రకటన III తప్పు ఎందుకంటే FSR వారానికోసారి కాకుండా క్రమమైన వ్యవధిలో ప్రచురించబడుతుంది."
+      }
+    },
+    {
+      "topic": "polity_delimitation_commission_2026",
+      "q": {
+        "en": "Consider the following statements regarding the composition and role of the Delimitation Commission:\nI. The Commission is constituted under the Delimitation Act, 2026.\nII. The Chief Election Commissioner serves as an ex officio member of the Commission.\nIII. The primary objective of the Commission's redrawing exercise includes facilitating one-third reservation for women in legislatures.\nWhich of the statements given above are correct?",
+        "te": "డిలిమిటేషన్ కమిషన్ కూర్పు మరియు పాత్రకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఈ కమిషన్ డిలిమిటేషన్ చట్టం, 2026 కింద ఏర్పాటు చేయబడింది.\nII. ప్రధాన ఎన్నికల కమిషనర్ ఈ కమిషన్‌లో పదవీరీత్యా సభ్యుడిగా వ్యవహరిస్తారు.\nIII. చట్టసభలలో మహిళలకు మూడింట ఒక వంతు రిజర్వేషన్ కల్పించడం కమిషన్ పునర్వ్యవస్థీకరణ ప్రక్రియ యొక్క ప్రాథమిక లక్ష్యాలలో ఒకటి.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The Commission is constituted under the Delimitation Act, 2026.",
+          "te": "ప్రకటన I: ఈ కమిషన్ డిలిమిటేషన్ చట్టం, 2026 కింద ఏర్పాటు చేయబడింది."
+        },
+        {
+          "en": "II. The Chief Election Commissioner serves as an ex officio member of the Commission.",
+          "te": "ప్రకటన II: ప్రధాన ఎన్నికల కమిషనర్ ఈ కమిషన్‌లో పదవీరీత్యా సభ్యుడిగా వ్యవహరిస్తారు."
+        },
+        {
+          "en": "III. The primary objective of the Commission's redrawing exercise includes facilitating one-third reservation for women in legislatures.",
+          "te": "ప్రకటన III: చట్టసభలలో మహిళలకు మూడింట ఒక వంతు రిజర్వేషన్ కల్పించడం కమిషన్ పునర్వ్యవస్థీకరణ ప్రక్రియ యొక్క ప్రాథమిక లక్ష్యాలలో ఒకటి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements are correct. The Commission is constituted under the Delimitation Act, 2026, includes the CEC as an ex officio member, and paves the way for implementing women's reservation in Lok Sabha and Assemblies.",
+        "te": "మూడు ప్రకటనలు సరైనవే. ఈ కమిషన్ డిలిమిటేషన్ చట్టం, 2026 కింద ఏర్పాటు చేయబడింది, సిఇసిని పదవీరీత్యా సభ్యుడిగా కలిగి ఉంది మరియు లోక్‌సభ మరియు అసెంబ్లీలలో మహిళల రిజర్వేషన్ల అమలుకు మార్గం సుగమం చేస్తుంది."
+      }
+    },
+    {
+      "topic": "ap_ops_option_2026",
+      "q": {
+        "en": "With reference to the Andhra Pradesh government's order allowing CPS employees to shift to OPS, consider the following statements:\nI. The order applies to employees serving, retired, or family pension beneficiaries.\nII. The appointing authorities are tasked with processing proposals expeditiously.\nIII. The cut-off date for recruitment notification of eligible employees is September 1, 2004.\nWhich of the statements given above are correct?",
+        "te": "సిపిఎస్ ఉద్యోగులు ఒపిఎస్‌కు మారడానికి అనుమతించే ఆంధ్రప్రదేశ్ ప్రభుత్వ ఉత్తర్వుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఈ ఉత్తర్వు సర్వీసులో ఉన్న, రిటైరైన ఉద్యోగులకు లేదా కుటుంబ పెన్షన్ లబ్ధిదారులకు వర్తిస్తుంది.\nII. ప్రతిపాదనలను వేగంగా పరిశీలించే బాధ్యత నియామకాధికారులపై ఉంది.\nIII. అర్హులైన ఉద్యోగుల నియామక ప్రకటన కటాఫ్ తేదీ సెప్టెంబర్ 1, 2004.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The order applies to employees serving, retired, or family pension beneficiaries.",
+          "te": "ప్రకటన I: ఈ ఉత్తర్వు సర్వీసులో ఉన్న, రిటైరైన ఉద్యోగులకు లేదా కుటుంబ పెన్షన్ లబ్ధిదారులకు వర్తిస్తుంది."
+        },
+        {
+          "en": "II. The appointing authorities are tasked with processing proposals expeditiously.",
+          "te": "ప్రకటన II: ప్రతిపాదనలను వేగంగా పరిశీలించే బాధ్యత నియామకాధికారులపై ఉంది."
+        },
+        {
+          "en": "III. The cut-off date for recruitment notification of eligible employees is September 1, 2004.",
+          "te": "ప్రకటన III: అర్హులైన ఉద్యోగుల నియామక ప్రకటన కటాఫ్ తేదీ సెప్టెంబర్ 1, 2004."
+        }
+      ],
+      "o": [
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "All three statements are correct. Serving, retired, and family pension beneficiaries are eligible; appointing authorities must process proposals expeditiously; and the recruitment notification must have been issued before September 1, 2004.",
+        "te": "మూడు ప్రకటనలు సరైనవే. సర్వీసులో ఉన్న, రిటైరైన మరియు కుటుంబ పెన్షన్ లబ్ధిదారులు అర్హులు; నియామకాధికారులు ప్రతిపాదనలను వేగంగా పరిశీలించాలి; మరియు నియామక ప్రకటన సెప్టెంబర్ 1, 2004 కంటే ముందు జరిగి ఉండాలి."
+      }
     }
-   ],
-   "refs": [
-    {
-     "t": "Deccan Chronicle",
-     "u": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-change-pension-payment-system-from-january-2027-2013103"
-    }
-   ]
-  },
-  {
-   "id": "polity_delimitation_commission_2026",
-   "cat": "polity",
-   "title": {
-    "en": "Ministry of Law and Justice Constitutes Delimitation Commission Under Delimitation Act 2026",
-    "te": "డిలిమిటేషన్ చట్టం 2026 కింద డిలిమిటేషన్ కమిషన్‌ను ఏర్పాటు చేసిన కేంద్ర న్యాయ మంత్రిత్వ శాఖ"
-   },
-   "pts": [
-    {
-     "en": "The Ministry of Law and Justice constituted the Delimitation Commission under the Delimitation Act, 2026, appointing former Supreme Court judge Justice Satish Chandra Sharma as chairperson.",
-     "te": "కేంద్ర ప్రభుత్వం డిలిమిటేషన్ చట్టం, 2026లోని సెక్షన్ 3 ప్రకారం డిలిమిటేషన్ కమిషన్‌ను ఏర్పాటు చేసింది. సుప్రీంకోర్టు మాజీ న్యాయమూర్తి జస్టిస్ సతీష్ చంద్ర శర్మ కమిషన్ ఛైర్‌పర్సన్‌గా బాధ్యతలు స్వీకరించారు."
-    },
-    {
-     "en": "The Chief Election Commissioner and the State Election Commissioners of the respective States and Union Territories are ex officio members. The Commission has a two-year term from the date of its constitution notification (December 30, 2026).",
-     "te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు సంబంధిత రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాల రాష్ట్ర ఎన్నికల కమిషనర్లు పదవీరీత్యా సభ్యులుగా ఉంటారు. కమిషన్ ఏర్పాటు నోటిఫికేషన్ తేదీ (30 డిసెంబర్ 2026) నుంచి రెండేళ్ల పదవీకాలం కలిగి ఉంటుంది."
-    },
-    {
-     "en": "It is tasked with redrawing Lok Sabha and Assembly constituencies to pave the way for implementing one-third reservation for women.",
-     "te": "మహిళలకు మూడింట ఒక వంతు రిజర్వేషన్ల అమలుకు మార్గం సుగమం చేయడానికి లోక్‌సభ మరియు అసెంబ్లీ నియోజకవర్గాలను పునర్వ్యవస్థీకరించే బాధ్యత దీనికి ఉంది."
-    },
-    {
-     "en": "For each State, the Commission will be assisted by ten associate members: five Lok Sabha members representing that State and five members of its Legislative Assembly. They assist the Commission in its work.",
-     "te": "ప్రతి రాష్ట్రానికి సంబంధించి కమిషన్‌కు పది మంది అనుబంధ సభ్యులు సహకరిస్తారు. వారిలో ఆ రాష్ట్రానికి చెందిన ఐదుగురు లోక్‌సభ సభ్యులు, ఐదుగురు శాసనసభ సభ్యులు ఉంటారు. వీరు కమిషన్ పనితీరుకు సహకరిస్తారు."
-    }
-   ],
-   "facts": [
-    [
-     {
-      "en": "Chairperson of the Delimitation Commission",
-      "te": "డిలిమిటేషన్ కమిషన్ ఛైర్మన్"
-     },
-     {
-      "en": "Justice Satish Chandra Sharma (Former Supreme Court judge)",
-      "te": "జస్టిస్ సతీష్ చంద్ర శర్మ (సుప్రీంకోర్టు మాజీ న్యాయమూర్తి)"
-     }
-    ],
-    [
-     {
-      "en": "Tenure of the Commission",
-      "te": "కమిషన్ పదవీకాలం"
-     },
-     {
-      "en": "Two years",
-      "te": "రెండేళ్లు"
-     }
-    ]
-   ],
-   "exam": {
-    "en": "Essential for Indian Polity, federal structure, and electoral reforms questions in APPSC exams.",
-    "te": "ఎపిపిఎస్‌సి పరీక్షలలో భారతీయ రాజకీయ వ్యవస్థ, సమాఖ్య నిర్మాణం మరియు ఎన్నికల సంస్కరణల ప్రశ్నలకు చాలా ముఖ్యం."
-   },
-   "pics": [
-    {
-     "type": "flow",
-     "label": {
-      "en": "Delimitation Commission Composition and Functions",
-      "te": "డిలిమిటేషన్ కమిషన్ కూర్పు మరియు విధులు"
-     }
-    }
-   ],
-   "refs": [
-    {
-     "t": "Press Information Bureau (official)",
-     "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357681&lang=2&reg=48"
-    }
-   ]
-  },
-  {
-   "id": "economy_rbi_fsr_december_2026",
-   "cat": "economy",
-   "title": {
-    "en": "Reserve Bank of India Releases Financial Stability Report for December 2026",
-    "te": "డిసెంబర్ 2026 కోసం ఆర్థిక స్థిరత్వ నివేదికను విడుదల చేసిన భారతీయ రిజర్వ్ బ్యాంకు"
-   },
-   "pts": [
-    {
-     "en": "The RBI released the December 2026 Financial Stability Report on December 30. The report presents the collective assessment of the Financial Stability and Development Council (FSDC) Sub-Committee on the resilience of India's financial system and risks to financial stability.",
-     "te": "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా 2026 డిసెంబర్ 30న డిసెంబర్ 2026 ఆర్థిక స్థిరత్వ నివేదికను విడుదల చేసింది. భారత ఆర్థిక వ్యవస్థ స్థితిస్థాపకత మరియు ఆర్థిక స్థిరత్వానికి సంబంధించిన ప్రమాదాలపై ఆర్థిక స్థిరత్వం మరియు అభివృద్ధి మండలి (FSDC) ఉపసంఘం సమిష్టి అంచనాను ఈ నివేదిక అందిస్తుంది."
-    },
-    {
-     "en": "The RBI highlighted strong macroeconomic fundamentals, well-capitalised banks, improved asset quality and adequate capital and liquidity buffers. It also flagged geopolitical shocks and emerging cyber and AI-related risks.",
-     "te": "బలమైన స్థూల ఆర్థిక ప్రాథమికాంశాలు, తగిన మూలధనం కలిగిన బ్యాంకులు, మెరుగైన ఆస్తుల నాణ్యత, సరిపడ మూలధన మరియు ద్రవ్యత నిల్వలను RBI ప్రస్తావించింది. భౌగోళిక రాజకీయ పరిణామాలు, సైబర్ భద్రత మరియు కృత్రిమ మేధస్సుకు సంబంధించిన కొత్త ప్రమాదాలపైనా అప్రమత్తత అవసరమని తెలిపింది."
-    },
-    {
-     "en": "Macro stress tests reaffirmed the resilience of the banking system, with aggregate capital ratios remaining above regulatory minima even under adverse hypothetical scenarios. NBFCs and insurance firms were also assessed as financially sound and resilient.",
-     "te": "ప్రతికూల ఊహాత్మక పరిస్థితుల్లో కూడా బ్యాంకుల మొత్తం మూలధన నిష్పత్తులు నియంత్రణ కనిష్ఠ స్థాయిల కంటే ఎక్కువగా ఉన్నాయని స్థూల ఆర్థిక ఒత్తిడి పరీక్షలు సూచించాయి. NBFCలు మరియు బీమా సంస్థలు కూడా ఆర్థికంగా పటిష్ఠంగా, స్థితిస్థాపకంగా ఉన్నాయని నివేదిక అంచనా వేసింది."
-    }
-   ],
-   "facts": [
-    [
-     {
-      "en": "Publishing institution",
-      "te": "ప్రచురించే సంస్థ"
-     },
-     {
-      "en": "Reserve Bank of India (RBI)",
-      "te": "భారతీయ రిజర్వ్ బ్యాంకు (RBI)"
-     }
-    ],
-    [
-     {
-      "en": "Report release month",
-      "te": "నివేదిక విడుదల నెల"
-     },
-     {
-      "en": "December 2026",
-      "te": "డిసెంబర్ 2026"
-     }
-    ]
-   ],
-   "exam": {
-    "en": "Important for economy sections covering banking stability, monetary policy, and RBI reports.",
-    "te": "బ్యాంకింగ్ స్థిరత్వం, ద్రవ్య విధానం మరియు ఆర్‌బిఐ నివేదికలను కవర్ చేసే ఆర్థిక వ్యవస్థ విభాగాలకు ముఖ్యం."
-   },
-   "pics": [
-    {
-     "type": "mindmap",
-     "label": {
-      "en": "Key Pillars of RBI's Financial Stability Assessment",
-      "te": "ఆర్‌బిఐ ఆర్థిక స్థిరత్వ అంచనా యొక్క ప్రధాన అంశాలు"
-     }
-    }
-   ],
-   "refs": [
-    {
-     "t": "Reserve Bank of India (official FSR release)",
-     "u": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=6&prid=64288"
-    }
-   ]
-  },
-  {
-   "id": "economy_moci_semicon_sez_karnataka",
-   "cat": "economy",
-   "title": {
-    "en": "India Notifies 29.69-Hectare Silfex Semiconductor Components SEZ in Karnataka",
-    "te": "కర్ణాటకలో 29.69 హెక్టార్ల సిల్ఫెక్స్ సెమీకండక్టర్ SEZను నోటిఫై చేసిన కేంద్ర ప్రభుత్వం"
-   },
-   "pts": [
-    {
-     "en": "The Ministry of Commerce and Industry notified a 29.69-hectare sector-specific SEZ for semiconductor-component manufacturing by Silfex India Mfg Private Limited at Doddaballapura taluk, Bengaluru Rural district, Karnataka, on December 24, 2026.",
-     "te": "కర్ణాటకలోని బెంగళూరు గ్రామీణ జిల్లా దొడ్డబళ్లాపురం తాలూకాలో సిల్ఫెక్స్ ఇండియా Mfg ప్రైవేట్ లిమిటెడ్ ఏర్పాటు చేస్తున్న సెమీకండక్టర్ భాగాల తయారీకి సంబంధించిన 29.69 హెక్టార్ల ప్రత్యేక ఆర్థిక మండలాన్ని కేంద్ర వాణిజ్య, పరిశ్రమల మంత్రిత్వ శాఖ 2026 డిసెంబర్ 24న నోటిఫై చేసింది."
-    },
-    {
-     "en": "The Gazette notification records that a Letter of Approval had been granted on December 7, 2026; the December 24 notification formally notified the specified land under the SEZ Act, 2005.",
-     "te": "2026 డిసెంబర్ 7న లెటర్ ఆఫ్ అప్రూవల్ మంజూరైనట్లు గెజిట్ నోటిఫికేషన్ పేర్కొంది. డిసెంబర్ 24 నోటిఫికేషన్ ద్వారా SEZ చట్టం, 2005 కింద నిర్దిష్ట భూమిని అధికారికంగా నోటిఫై చేశారు."
-    },
-    {
-     "en": "The earlier 144th Board of Approval minutes recorded proposed investment of Rs 5,848.31 crore, proposed exports of Rs 8,161.19 crore and estimated five-year employment potential of about 110 direct and 1,000 indirect jobs. These are proposal estimates, not achieved outcomes.",
-     "te": "144వ బోర్డ్ ఆఫ్ అప్రూవల్ సమావేశపు మినిట్స్‌లో రూ.5,848.31 కోట్ల ప్రతిపాదిత పెట్టుబడి, రూ.8,161.19 కోట్ల ప్రతిపాదిత ఎగుమతులు, ఐదేళ్లలో సుమారు 110 ప్రత్యక్ష మరియు 1,000 పరోక్ష ఉద్యోగాల అంచనాలు నమోదయ్యాయి. ఇవి ప్రతిపాదనలోని అంచనాలే; సాధించిన ఫలితాలు కావు."
-    }
-   ],
-   "facts": [
-    [
-     {
-      "en": "Notified SEZ area",
-      "te": "నోటిఫై చేసిన SEZ విస్తీర్ణం"
-     },
-     {
-      "en": "29.69 hectares",
-      "te": "29.69 హెక్టార్లు"
-     }
-    ],
-    [
-     {
-      "en": "Date of Gazette notification",
-      "te": "గెజిట్ నోటిఫికేషన్ తేదీ"
-     },
-     {
-      "en": "December 24, 2026 (S.O. 6953(E))",
-      "te": "24 డిసెంబర్ 2026 (S.O. 6953(E))"
-     }
-    ],
-    [
-     {
-      "en": "Letter of Approval date",
-      "te": "లెటర్ ఆఫ్ అప్రూవల్ తేదీ"
-     },
-     {
-      "en": "December 7, 2026",
-      "te": "7 డిసెంబర్ 2026"
-     }
-    ]
-   ],
-   "exam": {
-    "en": "Useful for questions on industrial development, Make in India, and semiconductor manufacturing policies.",
-    "te": "పారిశ్రామిక అభివృద్ధి, మేక్ ఇన్ ఇండియా మరియు సెమీకండక్టర్ తయారీ విధానాలపై ప్రశ్నలకు ఉపయోగపడుతుంది."
-   },
-   "pics": [
-    {
-     "type": "bars",
-     "label": {
-      "en": "Investment and Export Projections for Silfex SEZ",
-      "te": "సిల్ఫెక్స్ ఎస్‌ఇజెడ్ కోసం పెట్టుబడి మరియు ఎగుమతి అంచనాలు"
-     }
-    }
-   ],
-   "refs": [
-    {
-     "t": "The Gazette of India — S.O. 6953(E), 24 December 2026",
-     "u": "https://gazettetracker.com/g/CG-DL-E-26122026-279093"
-    },
-    {
-     "t": "Department of Commerce — 144th Board of Approval minutes",
-     "u": "https://sezindia.gov.in/sites/default/files/notice_board/Minutes%20of%20144th%20BOA%20approved.pdf"
-    }
-   ]
-  },
-  {
-   "id": "polity_law_commission_sentencing_report",
-   "cat": "polity",
-   "title": {
-    "en": "23rd Law Commission Submits Report No. 290 on Sentencing Policy in India",
-    "te": "భారతదేశంలో శిక్షా విధానంపై నివేదిక నెం. 290 సమర్పించిన 23వ లా కమిషన్"
-   },
-   "pts": [
-    {
-     "en": "The 23rd Law Commission of India submitted its Report No. 290 titled 'Sentencing Policy in India: Principles, Guidelines and Institutional Reforms' to the government.",
-     "te": "భారతదేశ 23వ లా కమిషన్ 2026 డిసెంబర్ 30న 'భారతదేశంలో శిక్షా విధానం: సూత్రాలు, మార్గదర్శకాలు మరియు సంస్థాగత సంస్కరణలు' అనే శీర్షికతో నివేదిక నెం. 290ను ప్రభుత్వానికి సమర్పించింది."
-    },
-    {
-     "en": "The report recommends a structured sentencing framework based on statutory provisions and judicial precedents, along with a statutory National Sentencing Council.",
-     "te": "ఈ నివేదిక చట్టపరమైన నిబంధనలు మరియు న్యాయపరమైన ఉదాహరణల ఆధారంగా నిర్మాణాత్మక శిక్షా ఫ్రేమ్‌వర్క్‌ను, అలాగే చట్టబద్ధమైన నేషనల్ సెంటెన్సింగ్ కౌన్సిల్‌ను సిఫార్సు చేస్తుంది."
-    },
-    {
-     "en": "It proposes 35 guidelines, an illustrative list of aggravating and mitigating circumstances, and a ten-stage method for determining appropriate sentences without affecting judicial independence.",
-     "te": "ఇది 35 మార్గదర్శకాలు, తీవ్రత మరియు ఉపశమన పరిస్థితుల జాబితా మరియు న్యాయ స్వాతంత్ర్యానికి భంగం కలగకుండా సరైన శిక్షలను నిర్ణయించడానికి పది దశల పద్ధతిని ప్రతిపాదిస్తుంది."
-    }
-   ],
-   "facts": [
-    [
-     {
-      "en": "Law Commission report number",
-      "te": "లా కమిషన్ నివేదిక సంఖ్య"
-     },
-     {
-      "en": "Report No. 290",
-      "te": "నివేదిక నెం. 290"
-     }
-    ],
-    [
-     {
-      "en": "Proposed institutional body",
-      "te": "ప్రతిపాదిత సంస్థాగత సంస్థ"
-     },
-     {
-      "en": "National Sentencing Council",
-      "te": "నేషనల్ సెంటెన్సింగ్ కౌన్సిల్"
-     }
-    ]
-   ],
-   "exam": {
-    "en": "Relevant for Indian judiciary, criminal law reforms, and legal administration questions.",
-    "te": "భారతీయ న్యాయవ్యవస్థ, క్రిమినల్ చట్టాల సంస్కరణలు మరియు చట్టపరమైన పరిపాలన ప్రశ్నలకు సంబంధం ఉంది."
-   },
-   "pics": [
-    {
-     "type": "flow",
-     "label": {
-      "en": "Proposed National Sentencing Framework Structure",
-      "te": "ప్రతిపాదిత జాతీయ శిక్షా ఫ్రేమ్‌వర్క్ నిర్మాణం"
-     }
-    }
-   ],
-   "refs": [
-    {
-     "t": "Press Information Bureau — Ministry of Law and Justice (official)",
-     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357275&lang=2&reg=48"
-    }
-   ]
-  },
-  {
-   "id": "environment_india_environmental_year_2026",
-   "cat": "env",
-   "title": {
-    "en": "India's Environmental Stress in 2026: Extreme Weather, Air Pollution and Ramsar Sites",
-    "te": "2026లో భారత పర్యావరణ సవాళ్లు: తీవ్రమైన వాతావరణం, వాయు కాలుష్యం, రామ్సార్ ప్రదేశాలు"
-   },
-   "pts": [
-    {
-     "en": "The Centre for Science and Environment's Climate India 2026 assessment recorded extreme weather events somewhere in India on 251 of the 273 days from January 1 to September 30, 2026 (about 92% of the period).",
-     "te": "సెంటర్ ఫర్ సైన్స్ అండ్ ఎన్విరాన్‌మెంట్ (CSE) విడుదల చేసిన Climate India 2026 అంచనా ప్రకారం, 2026 జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 251 రోజులు (సుమారు 92%) దేశంలోని కనీసం ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి."
-    },
-    {
-     "en": "CREA's November 2026 city snapshot found that 286 of 290 Indian cities with sufficient monitoring data exceeded the WHO daily PM2.5 guideline of 15 µg/m³. This is a November snapshot, not a year-round finding.",
-     "te": "CREA 2026 నవంబర్ నగరాల నివేదిక ప్రకారం, తగిన పర్యవేక్షణ సమాచారం అందుబాటులో ఉన్న 290 భారతీయ నగరాల్లో 286 నగరాల్లో PM2.5 స్థాయులు WHO రోజువారీ మార్గదర్శక పరిమితి 15 µg/m³ను మించాయి. ఇది నవంబర్ నెలకు సంబంధించిన సమాచారం మాత్రమే; ఏడాది మొత్తం పరిస్థితి కాదు."
-    },
-    {
-     "en": "India's Ramsar tally reached 103 sites on October 15, 2026, after Sukhna Wetland (Chandigarh) and Sauj Jheel (Uttar Pradesh) were added to the list.",
-     "te": "2026 అక్టోబర్ 15న చండీగఢ్‌లోని సుఖ్నా వెట్‌ల్యాండ్ మరియు ఉత్తరప్రదేశ్‌లోని సౌజ్ ఝీల్ చేరికతో భారతదేశ రామ్సార్ ప్రదేశాల సంఖ్య 103కు చేరింది."
-    }
-   ],
-   "facts": [
-    [
-     {
-      "en": "Total Ramsar wetland sites in India by late 2026",
-      "te": "2026 నాటికి భారతదేశంలో మొత్తం రామ్సార్ చిత్తడి నేలల సైట్లు"
-     },
-     {
-      "en": "103 sites",
-      "te": "103 సైట్లు"
-     }
-    ],
-    [
-     {
-      "en": "Proportion of monitored cities breaching WHO PM2.5 norms in Nov 2026",
-      "te": "నవంబర్ 2026లో WHO PM2.5 నిబంధనలను ఉల్లంఘించిన పర్యవేక్షక నగరాల నిష్పత్తి"
-     },
-     {
-      "en": "286 out of 290 cities",
-      "te": "290 నగరాల్లో 286 నగరాలు"
-     }
-    ]
-   ],
-   "exam": {
-    "en": "Important for environmental geography, climate change, and ecology questions in APPSC and UPSC exams.",
-    "te": "ఎపిపిఎస్‌సి మరియు యుపిఎస్‌సి పరీక్షలలో పర్యావరణ భూగోళశాస్త్రం, వాతావరణ మార్పు మరియు పర్యావరణ శాస్త్ర ప్రశ్నలకు ముఖ్యం."
-   },
-   "pics": [
-    {
-     "type": "bars",
-     "label": {
-      "en": "Key Environmental Indicators in India (2026)",
-      "te": "భారతదేశంలో ప్రధాన పర్యావరణ సూచికలు (2026)"
-     }
-    }
-   ],
-   "refs": [
-    {
-     "t": "Centre for Science and Environment — Climate India 2026 (official report)",
-     "u": "https://www.cseindia.org/climate-india-2026-an-assessment-of-extreme-weather-events-13324"
-    },
-    {
-     "t": "Centre for Research on Energy and Clean Air — November 2026 snapshot",
-     "u": "https://energyandcleanair.org/india-monthly-ambient-air-quality-snapshot-november-2026/"
-    },
-    {
-     "t": "Press Information Bureau — Ramsar tally reaches 103 (official)",
-     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324120&lang=1&reg=3"
-    }
-   ]
-  },
-  {
-   "id": "economy_epf_administrative_charges_2026",
-   "cat": "economy",
-   "title": {
-    "en": "Ministry of Labour Retains EPF Administrative Charges at 0.50% of Wages",
-    "te": "ఇపిఎఫ్ పరిపాలనా ఛార్జీలను వేతనాలలో 0.50% వద్ద కొనసాగించిన కార్మిక మంత్రిత్వ శాఖ"
-   },
-   "pts": [
-    {
-     "en": "The Ministry of Labour and Employment issued notification S.O. 6992(E), fixing the administrative charges payable by employers under the EPF Scheme at 0.50% of applicable wages.",
-     "te": "కార్మిక మరియు ఉపాధి మంత్రిత్వ శాఖ S.O. 6992(E) నోటిఫికేషన్‌ను జారీ చేసింది, దీని ప్రకారం ఇపిఎఫ్ పథకం కింద యజమానులు చెల్లించవలసిన పరిపాలనా ఛార్జీలను వర్తించే వేతనాలలో 0.50%గా నిశ్చయించింది."
-    },
-    {
-     "en": "The notification is retrospectively effective from June 29, 2026, maintaining stability for employers contributing to the provident fund.",
-     "te": "ఈ నోటిఫికేషన్ 2026 జూన్ 29 నుంచి పూర్వప్రభావంతో అమల్లోకి వస్తుంది. ఇది యజమానులు చెల్లించాల్సిన పరిపాలనా ఛార్జీలకు సంబంధించినది; ఉద్యోగి PF వాటా లేదా ఉద్యోగి జీతం నుంచి కోతకు సంబంధించినది కాదు."
-    },
-    {
-     "en": "Monthly minimum charges are set at Rs 500 for operational units and Rs 75 for non-functional establishments without contributing members.",
-     "te": "నెలవారీ కనిష్ఠ పరిపాలనా ఛార్జీ క్రియాశీల సంస్థలకు రూ.500; చందాదారులు లేని నిర్వీర్య సంస్థలకు రూ.75గా నిర్ణయించారు."
-    }
-   ],
-   "facts": [
-    [
-     {
-      "en": "EPF administrative charge rate",
-      "te": "ఇపిఎఫ్ పరిపాలనా ఛార్జీల రేటు"
-     },
-     {
-      "en": "0.50% of applicable wages",
-      "te": "వర్తించే వేతనాలలో 0.50%"
-     }
-    ],
-    [
-     {
-      "en": "Minimum monthly charge for operational units",
-      "te": "కార్యకలాపాలు సాగించే సంస్థలకు కనిష్ఠ నెలవారీ ఛార్జీ"
-     },
-     {
-      "en": "Rs 500",
-      "te": "రూ. 500"
-     }
-    ]
-   ],
-   "exam": {
-    "en": "Useful for economy and labour welfare regulations questions.",
-    "te": "ఆర్థిక వ్యవస్థ మరియు కార్మిక సంక్షేమ నిబంధనల ప్రశ్నలకు ఉపయోగపడుతుంది."
-   },
-   "pics": [
-    {
-     "type": "bars",
-     "label": {
-      "en": "EPF Administrative Charges and Minimum Limits",
-      "te": "ఇపిఎఫ్ పరిపాలనా ఛార్జీలు మరియు కనిష్ట పరిమితులు"
-     }
-    }
-   ],
-   "refs": [
-    {
-     "t": "Business Standard — notification summary",
-     "u": "https://www.business-standard.com/finance/personal-finance/govt-fixes-epf-admin-charges-at-0-50-new-rules-and-rs-500-fee-explained-126123000523_1.html"
-    },
-    {
-     "t": "Gazette notification S.O. 6992(E) — full text",
-     "u": "https://gazettetracker.com/g/CG-DL-E-29122026-279129"
-    }
-   ]
-  }
- ],
- "quiz": [
-  {
-   "topic": "ap_ops_option_2026",
-   "q": {
-    "en": "Consider the following statements regarding the Andhra Pradesh government's one-time option for CPS employees to shift to the Old Pension Scheme (OPS):\nI. It is governed by G.O.Ms.No.158 issued by the Finance Principal Secretary.\nII. The deadline for eligible employees to submit their options is December 31, 2026.\nIII. It applies to all employees appointed after January 1, 2015, irrespective of recruitment notification dates.\nWhich of the statements given above is/are correct?",
-    "te": "కాంట్రిబ్యూటరీ పెన్షన్ స్కీమ్ (CPS) ఉద్యోగులు పాత పెన్షన్ విధానానికి (OPS) మారడానికి ఆంధ్రప్రదేశ్ ప్రభుత్వం కల్పించిన ఒకేసారి అవకాశానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇది ఫైనాన్స్ ప్రిన్సిపల్ సెక్రటరీ జారీ చేసిన G.O.Ms.No.158 ద్వారా నియంత్రించబడుతుంది.\nII. అర్హులైన ఉద్యోగులు తమ ఆప్షన్లను సమర్పించడానికి చివరి తేదీ డిసెంబర్ 31, 2026.\nIII. నియామక ప్రకటన తేదీలతో సంబంధం లేకుండా జనవరి 1, 2015 తర్వాత నియమితులైన అందరు ఉద్యోగులకు ఇది వర్తిస్తుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. It is governed by G.O.Ms.No.158 issued by the Finance Principal Secretary.",
-     "te": "ప్రకటన I: ఇది ఫైనాన్స్ ప్రిన్సిపల్ సెక్రటరీ జారీ చేసిన G.O.Ms.No.158 ద్వారా నియంత్రించబడుతుంది."
-    },
-    {
-     "en": "II. The deadline for eligible employees to submit their options is December 31, 2026.",
-     "te": "ప్రకటన II: అర్హులైన ఉద్యోగులు తమ ఆప్షన్లను సమర్పించడానికి చివరి తేదీ డిసెంబర్ 31, 2026."
-    },
-    {
-     "en": "III. It applies to all employees appointed after January 1, 2015, irrespective of recruitment notification dates.",
-     "te": "ప్రకటన III: నియామక ప్రకటన తేదీలతో సంబంధం లేకుండా జనవరి 1, 2015 తర్వాత నియమితులైన అందరు ఉద్యోగులకు ఇది వర్తిస్తుంది."
-    }
-   ],
-   "o": [
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    },
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    },
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    }
-   ],
-   "a": 1,
-   "why": {
-    "en": "Statements I and II are correct. The order was issued under G.O.Ms.No.158 with the deadline set as December 31, 2026. Statement III is incorrect because the scheme specifically applies to employees whose recruitment notification was issued before September 1, 2004, but who were appointed on or after that date, not those appointed after 2015.",
-    "te": "ప్రకటనలు I మరియు II సరైనవి. ఈ ఉత్తర్వు G.O.Ms.No.158 కింద జారీ చేయబడింది మరియు చివరి తేదీ డిసెంబర్ 31, 2026గా నిర్ణయించబడింది. ప్రకటన III తప్పు ఎందుకంటే ఈ పథకం సెప్టెంబర్ 1, 2004 కంటే ముందు నియామక ప్రకటన జరిగి, ఆ తేదీ తర్వాత నియమితులైన ఉద్యోగులకు మాత్రమే వర్తిస్తుంది, 2015 తర్వాత నియమితులైన వారికి కాదు."
-   }
-  },
-  {
-   "topic": "polity_delimitation_commission_2026",
-   "q": {
-    "en": "With reference to the Delimitation Commission constituted under the Delimitation Act, 2026, consider the following statements:\nI. Former Supreme Court judge Justice Satish Chandra Sharma was appointed as its chairperson.\nII. The Commission has a tenure of two years.\nIII. Associate members from each State possess voting rights during the Commission's final deliberations.\nWhich of the statements given above is/are correct?",
-    "te": "డిలిమిటేషన్ చట్టం, 2026 ప్రకారం ఏర్పాటు చేయబడిన డిలిమిటేషన్ కమిషన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. సుప్రీంకోర్టు మాజీ న్యాయమూర్తి జస్టిస్ సతీష్ చంద్ర శర్మ దీని ఛైర్మన్‌గా నియమితులయ్యారు.\nII. ఈ కమిషన్ పదవీకాలం రెండేళ్లు.\nIII. కమిషన్ తుది చర్చల సమయంలో ప్రతి రాష్ట్రం నుండి వచ్చే అనుబంధ సభ్యులకు ఓటింగ్ హక్కు ఉంటుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. Former Supreme Court judge Justice Satish Chandra Sharma was appointed as its chairperson.",
-     "te": "ప్రకటన I: సుప్రీంకోర్టు మాజీ న్యాయమూర్తి జస్టిస్ సతీష్ చంద్ర శర్మ దీని ఛైర్మన్‌గా నియమితులయ్యారు."
-    },
-    {
-     "en": "II. The Commission has a tenure of two years.",
-     "te": "ప్రకటన II: ఈ కమిషన్ పదవీకాలం రెండేళ్లు."
-    },
-    {
-     "en": "III. Associate members from each State possess voting rights during the Commission's final deliberations.",
-     "te": "ప్రకటన III: కమిషన్ తుది చర్చల సమయంలో ప్రతి రాష్ట్రం నుండి వచ్చే అనుబంధ సభ్యులకు ఓటింగ్ హక్కు ఉంటుంది."
-    }
-   ],
-   "o": [
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    },
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    },
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    }
-   ],
-   "a": 0,
-   "why": {
-    "en": "Statements I and II are correct as Justice Satish Chandra Sharma chairs the Commission with a two-year tenure. Statement III is incorrect because associate members assist the Commission without voting rights.",
-    "te": "ప్రకటనలు I మరియు II సరైనవి ఎందుకంటే జస్టిస్ సతీష్ చంద్ర శర్మ రెండేళ్ల పదవీకాలంతో కమిషన్‌కు అధ్యక్షత వహిస్తున్నారు. ప్రకటన III తప్పు ఎందుకంటే అనుబంధ సభ్యులకు ఓటింగ్ హక్కు ఉండదు."
-   }
-  },
-  {
-   "topic": "economy_moci_semicon_sez_karnataka",
-   "q": {
-    "en": "Consider the following statements regarding the Silfex semiconductor-components SEZ notified in Karnataka:\nI. It was notified for a total area of 29.69 hectares.\nII. The Letter of Approval was granted on December 7, 2026.\nIII. The SEZ is located in Doddaballapura taluk of Bengaluru Rural district.\nWhich of the statements given above are correct?",
-    "te": "కర్ణాటకలో నోటిఫై చేసిన సిల్ఫెక్స్ సెమీకండక్టర్ భాగాల SEZకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇది మొత్తం 29.69 హెక్టార్ల విస్తీర్ణంలో నోటిఫై చేయబడింది.\nII. 2026 డిసెంబర్ 7న లెటర్ ఆఫ్ అప్రూవల్ మంజూరైంది.\nIII. ఈ SEZ బెంగళూరు గ్రామీణ జిల్లా దొడ్డబళ్లాపురం తాలూకాలో ఉంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. It was notified for a total area of 29.69 hectares.",
-     "te": "I. ఇది మొత్తం 29.69 హెక్టార్ల విస్తీర్ణంలో నోటిఫై చేయబడింది."
-    },
-    {
-     "en": "II. The Letter of Approval was granted on December 7, 2026.",
-     "te": "II. 2026 డిసెంబర్ 7న లెటర్ ఆఫ్ అప్రూవల్ మంజూరైంది."
-    },
-    {
-     "en": "III. The SEZ is located in Doddaballapura taluk of Bengaluru Rural district.",
-     "te": "III. ఈ SEZ బెంగళూరు గ్రామీణ జిల్లా దొడ్డబళ్లాపురం తాలూకాలో ఉంది."
-    }
-   ],
-   "o": [
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    },
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    }
-   ],
-   "a": 1,
-   "why": {
-    "en": "All three statements are correct. The Gazette notification records 29.69 hectares, a Letter of Approval dated December 7, 2026, and the Doddaballapura taluk location in Bengaluru Rural district.",
-    "te": "మూడు ప్రకటనలూ సరైనవే. గెజిట్ నోటిఫికేషన్‌లో 29.69 హెక్టార్ల విస్తీర్ణం, 2026 డిసెంబర్ 7న మంజూరైన లెటర్ ఆఫ్ అప్రూవల్, బెంగళూరు గ్రామీణ జిల్లాలోని దొడ్డబళ్లాపురం తాలూకా చిరునామా పేర్కొనబడ్డాయి."
-   }
-  },
-  {
-   "topic": "polity_law_commission_sentencing_report",
-   "q": {
-    "en": "With reference to Report No. 290 submitted by the 23rd Law Commission of India, consider the following statements:\nI. It is titled 'Sentencing Policy in India: Principles, Guidelines and Institutional Reforms'.\nII. It recommends establishing a statutory National Sentencing Council.\nIII. It proposes making binding sentencing orders that completely override judicial discretion in all criminal cases.\nWhich of the statements given above is/are correct?",
-    "te": "భారతదేశ 23వ లా కమిషన్ సమర్పించిన నివేదిక నెం. 290కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. దీనిని 'భారతదేశంలో శిక్షా విధానం: సూత్రాలు, మార్గదర్శకాలు మరియు సంస్థాగత సంస్కరణలు' అనే శీర్షికతో రూపొందించారు.\nII. ఇది చట్టబద్ధమైన నేషనల్ సెంటెన్సింగ్ కౌన్సిల్‌ను ఏర్పాటు చేయాలని సిఫార్సు చేస్తుంది.\nIII. ఇది అన్ని క్రిమినల్ కేసులలో న్యాయపరమైన విచక్షణను పూర్తిగా అధిగమించే బంధన శిక్షా ఉత్తర్వులను ప్రతిపాదిస్తుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. It is titled 'Sentencing Policy in India: Principles, Guidelines and Institutional Reforms'.",
-     "te": "ప్రకటన I: దీనిని 'భారతదేశంలో శిక్షా విధానం: సూత్రాలు, మార్గదర్శకాలు మరియు సంస్థాగత సంస్కరణలు' అనే శీర్షికతో రూపొందించారు."
-    },
-    {
-     "en": "II. It recommends establishing a statutory National Sentencing Council.",
-     "te": "ప్రకటన II: ఇది చట్టబద్ధమైన నేషనల్ సెంటెన్సింగ్ కౌన్సిల్‌ను ఏర్పాటు చేయాలని సిఫార్సు చేస్తుంది."
-    },
-    {
-     "en": "III. It proposes making binding sentencing orders that completely override judicial discretion in all criminal cases.",
-     "te": "ప్రకటన III: ఇది అన్ని క్రిమినల్ కేసులలో న్యాయపరమైన విచక్షణను పూర్తిగా అధిగమించే బంధన శిక్షా ఉత్తర్వులను ప్రతిపాదిస్తుంది."
-    }
-   ],
-   "o": [
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    },
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    },
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    }
-   ],
-   "a": 2,
-   "why": {
-    "en": "Statements I and II are correct. The report focuses on structured sentencing policy and proposes a National Sentencing Council without affecting judicial independence. Statement III is incorrect because the framework supports guidelines without extinguishing judicial discretion.",
-    "te": "ప్రకటనలు I మరియు II సరైనవి. ఈ నివేదిక నిర్మాణాత్మక శిక్షా విధానంపై దృష్టి పెడుతుంది మరియు న్యాయ స్వాతంత్ర్యానికి భంగం కలగకుండా నేషనల్ సెంటెన్సింగ్ కౌన్సిల్‌ను ప్రతిపాదిస్తుంది. ప్రకటన III తప్పు ఎందుకంటే ఈ ఫ్రేమ్‌వర్క్ న్యాయపరమైన విచక్షణను పూర్తిగా రద్దు చేయకుండా మార్గదర్శకాలను అందిస్తుంది."
-   }
-  },
-  {
-   "topic": "environment_india_environmental_year_2026",
-   "q": {
-    "en": "Consider the following statements regarding India's environmental status and milestones in 2026:\nI. India's total Ramsar wetland tally crossed the 100-site milestone to reach 103 sites.\nII. Extreme weather events were recorded somewhere in India on more than 250 days from January 1 to September 30, 2026.\nIII. In November 2026, all 290 monitored Indian cities met the WHO daily PM2.5 guideline.\nWhich of the statements given above is/are correct?",
-    "te": "2026లో భారతదేశ పర్యావరణ స్థితి మరియు మైలురాళ్లకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. భారతదేశ రామ్సార్ ప్రదేశాల సంఖ్య 100 దాటి 103కు చేరింది.\nII. 2026 జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 250 కంటే ఎక్కువ రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి.\nIII. 2026 నవంబర్‌లో పర్యవేక్షించిన మొత్తం 290 భారతీయ నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని పాటించాయి.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. India's total Ramsar wetland tally crossed the 100-site milestone to reach 103 sites.",
-     "te": "ప్రకటన I: భారతదేశం యొక్క మొత్తం రామ్సార్ చిత్తడి నేలల సంఖ్య 100 సైట్ల మైలురాయిని దాటి 103 సైట్లకు చేరుకుంది."
-    },
-    {
-     "en": "II. Extreme weather events were recorded somewhere in India on more than 250 days from January 1 to September 30, 2026.",
-     "te": "II. 2026 జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 250 కంటే ఎక్కువ రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి."
-    },
-    {
-     "en": "III. In November 2026, all 290 monitored Indian cities met the WHO daily PM2.5 guideline.",
-     "te": "III. 2026 నవంబర్‌లో పర్యవేక్షించిన మొత్తం 290 భారతీయ నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని పాటించాయి."
-    }
-   ],
-   "o": [
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    },
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    },
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    },
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    }
-   ],
-   "a": 3,
-   "why": {
-    "en": "Statements I and II are correct. India had 103 Ramsar sites by October 15, 2026, and the CSE assessment recorded extreme weather somewhere in the country on 251 of the first 273 days (January 1–September 30). Statement III is incorrect: CREA found that 286 of 290 monitored cities exceeded the WHO daily PM2.5 guideline in November 2026.",
-    "te": "ప్రకటనలు I మరియు II సరైనవి. 2026 అక్టోబర్ 15 నాటికి భారతదేశంలో 103 రామ్సార్ ప్రదేశాలు ఉన్నాయి. CSE అంచనా ప్రకారం జనవరి 1 నుంచి సెప్టెంబర్ 30 వరకు 273 రోజుల్లో 251 రోజులు దేశంలోని ఏదో ఒక ప్రాంతంలో తీవ్రమైన వాతావరణ సంఘటనలు నమోదయ్యాయి. ప్రకటన III తప్పు: 2026 నవంబర్‌లో 290 నగరాల్లో 286 నగరాలు WHO రోజువారీ PM2.5 మార్గదర్శక పరిమితిని మించాయని CREA తెలిపింది."
-   }
-  },
-  {
-   "topic": "economy_epf_administrative_charges_2026",
-   "q": {
-    "en": "With reference to the EPF administrative charges notification issued by the Ministry of Labour and Employment, consider the following statements:\nI. Administrative charges payable by employers under the EPF Scheme are fixed at 0.50% of applicable wages.\nII. The notification has retrospective effect from June 29, 2026.\nIII. The minimum monthly administrative charge for operational units is set at Rs 5,000.\nWhich of the statements given above is/are correct?",
-    "te": "కార్మిక మరియు ఉపాధి మంత్రిత్వ శాఖ జారీ చేసిన ఇపిఎఫ్ పరిపాలనా ఛార్జీల నోటిఫికేషన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇపిఎఫ్ పథకం కింద యజమానులు చెల్లించవలసిన పరిపాలనా ఛార్జీలు వర్తించే వేతనాలలో 0.50%గా నిశ్చయించబడ్డాయి.\nII. ఈ నోటిఫికేషన్ జూన్ 29, 2026 నుండి పూర్వకాలం నుండి వర్తిస్తుంది.\nIII. కార్యకలాపాలు సాగించే యూనిట్లకు కనిష్ట నెలవారీ పరిపాలనా ఛార్జీ రూ. 5,000గా నిర్ణయించబడింది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. Administrative charges payable by employers under the EPF Scheme are fixed at 0.50% of applicable wages.",
-     "te": "ప్రకటన I: ఇపిఎఫ్ పథకం కింద యజమానులు చెల్లించవలసిన పరిపాలనా ఛార్జీలు వర్తించే వేతనాలలో 0.50%గా నిశ్చయించబడ్డాయి."
-    },
-    {
-     "en": "II. The notification has retrospective effect from June 29, 2026.",
-     "te": "ప్రకటన II: ఈ నోటిఫికేషన్ జూన్ 29, 2026 నుండి పూర్వకాలం నుండి వర్తిస్తుంది."
-    },
-    {
-     "en": "III. The minimum monthly administrative charge for operational units is set at Rs 5,000.",
-     "te": "ప్రకటన III: కార్యకలాపాలు సాగించే యూనిట్లకు కనిష్ట నెలవారీ పరిపాలనా ఛార్జీ రూ. 5,000గా నిర్ణయించబడింది."
-    }
-   ],
-   "o": [
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    },
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    },
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    }
-   ],
-   "a": 1,
-   "why": {
-    "en": "Statements I and II are correct as the charge is 0.50% effective retrospectively from June 29, 2026. Statement III is incorrect because the minimum monthly charge for operational units is Rs 500, not Rs 5,000.",
-    "te": "ప్రకటనలు I మరియు II సరైనవి ఎందుకంటే ఛార్జ్ జూన్ 29, 2026 నుండి పూర్వకాలం నుండి 0.50%గా ఉంది. ప్రకటన III తప్పు ఎందుకంటే కార్యకలాపాలు సాగించే సంస్థలకు కనిష్ఠ నెలవారీ ఛార్జీ రూ. 5,000 కాదు, రూ. 500."
-   }
-  },
-  {
-   "topic": "ap_ntr_bharosa_pension_2027",
-   "q": {
-    "en": "Consider the following statements regarding the revised pension payment system announced by Andhra Pradesh under the NTR Bharosa scheme:\nI. It is scheduled to be introduced from January 2027.\nII. It specifically targets beneficiaries eligible for the Centre's share under the scheme.\nIII. The total number of beneficiaries covered under this revised system is exactly 50 lakh.\nWhich of the statements given above is/are correct?",
-    "te": "ఎన్టీఆర్ భరోసా పథకం కింద ఆంధ్రప్రదేశ్ ప్రకటించిన సవరించిన పెన్షన్ చెల్లింపు వ్యవస్థకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇది జనవరి 2027 నుండి ప్రవేశపెట్టడానికి షెడ్యూల్ చేయబడింది.\nII. ఇది పథకం కింద కేంద్ర వాటాకు అర్హులైన లబ్ధిదారులను ప్రత్యేకంగా లక్ష్యంగా చేసుకుంది.\nIII. ఈ సవరించిన వ్యవస్థ పరిధిలోకి వచ్చే మొత్తం లబ్ధిదారుల సంఖ్య సరిగ్గా 50 లక్షలు.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. It is scheduled to be introduced from January 2027.",
-     "te": "ప్రకటన I: ఇది జనవరి 2027 నుండి ప్రవేశపెట్టడానికి షెడ్యూల్ చేయబడింది."
-    },
-    {
-     "en": "II. It specifically targets beneficiaries eligible for the Centre's share under the scheme.",
-     "te": "ప్రకటన II: ఇది పథకం కింద కేంద్ర వాటాకు అర్హులైన లబ్ధిదారులను ప్రత్యేకంగా లక్ష్యంగా చేసుకుంది."
-    },
-    {
-     "en": "III. The total number of beneficiaries covered under this revised system is exactly 50 lakh.",
-     "te": "ప్రకటన III: ఈ సవరించిన వ్యవస్థ పరిధిలోకి వచ్చే మొత్తం లబ్ధిదారుల సంఖ్య సరిగ్గా 50 లక్షలు."
-    }
-   ],
-   "o": [
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    },
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    },
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    }
-   ],
-   "a": 0,
-   "why": {
-    "en": "Statements I and II are correct. The revised system starts in January 2027 for 9.34 lakh beneficiaries eligible for the Centre's share. Statement III is incorrect because the beneficiary count for this specific category is 9.34 lakh, not 50 lakh.",
-    "te": "ప్రకటనలు I మరియు II సరైనవి. సవరించిన వ్యవస్థ కేంద్ర వాటాకు అర్హులైన 9.34 లక్షల లబ్ధిదారుల కోసం జనవరి 2027లో ప్రారంభమవుతుంది. ప్రకటన III తప్పు ఎందుకంటే ఈ నిర్దిష్ట వర్గానికి లబ్ధిదారుల సంఖ్య 50 లక్షలు కాదు, 9.34 లక్షలు."
-   }
-  },
-  {
-   "topic": "economy_rbi_fsr_december_2026",
-   "q": {
-    "en": "With reference to the Financial Stability Report (FSR) released by the Reserve Bank of India (RBI), consider the following statements:\nI. The FSR provides a comprehensive assessment of the health and resilience of India's financial system.\nII. It evaluates risks across commercial banks, NBFCs, and financial markets.\nIII. It is released on a weekly basis by the central bank.\nWhich of the statements given above is/are correct?",
-    "te": "భారతీయ రిజర్వ్ బ్యాంకు (RBI) విడుదల చేసిన ఆర్థిక స్థిరత్వ నివేదికకు (FSR) సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. FSR భారతదేశ ఆర్థిక వ్యవస్థ ఆరోగ్యం మరియు స్థితిస్థాపకతపై సమగ్ర అంచనాను అందిస్తుంది.\nII. ఇది వాణిజ్య బ్యాంకులు, NBFCలు మరియు ఆర్థిక మార్కెట్లలోని నష్టాలను అంచనా వేస్తుంది.\nIII. దీనిని కేంద్ర బ్యాంకు వారానికోసారి విడుదల చేస్తుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది/ఏవి సరైనది/సైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. The FSR provides a comprehensive assessment of the health and resilience of India's financial system.",
-     "te": "ప్రకటన I: FSR భారతదేశ ఆర్థిక వ్యవస్థ ఆరోగ్యం మరియు స్థితిస్థాపకతపై సమగ్ర అంచనాను అందిస్తుంది."
-    },
-    {
-     "en": "II. It evaluates risks across commercial banks, NBFCs, and financial markets.",
-     "te": "ప్రకటన II: ఇది వాణిజ్య బ్యాంకులు, NBFCలు మరియు ఆర్థిక మార్కెట్లలోని నష్టాలను అంచనా వేస్తుంది."
-    },
-    {
-     "en": "III. It is released on a weekly basis by the central bank.",
-     "te": "ప్రకటన III: దీనిని కేంద్ర బ్యాంకు వారానికోసారి విడుదల చేస్తుంది."
-    }
-   ],
-   "o": [
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    },
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    },
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    }
-   ],
-   "a": 2,
-   "why": {
-    "en": "Statements I and II are correct as the FSR assesses financial stability across banking and financial markets. Statement III is incorrect because the FSR is published periodically, not weekly.",
-    "te": "ప్రకటనలు I మరియు II సరైనవి ఎందుకంటే FSR బ్యాంకింగ్ మరియు ఆర్థిక మార్కెట్లలో ఆర్థిక స్థిరత్వాన్ని అంచనా వేస్తుంది. ప్రకటన III తప్పు ఎందుకంటే FSR వారానికోసారి కాకుండా క్రమమైన వ్యవధిలో ప్రచురించబడుతుంది."
-   }
-  },
-  {
-   "topic": "polity_delimitation_commission_2026",
-   "q": {
-    "en": "Consider the following statements regarding the composition and role of the Delimitation Commission:\nI. The Commission is constituted under the Delimitation Act, 2026.\nII. The Chief Election Commissioner serves as an ex officio member of the Commission.\nIII. The primary objective of the Commission's redrawing exercise includes facilitating one-third reservation for women in legislatures.\nWhich of the statements given above are correct?",
-    "te": "డిలిమిటేషన్ కమిషన్ కూర్పు మరియు పాత్రకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఈ కమిషన్ డిలిమిటేషన్ చట్టం, 2026 కింద ఏర్పాటు చేయబడింది.\nII. ప్రధాన ఎన్నికల కమిషనర్ ఈ కమిషన్‌లో పదవీరీత్యా సభ్యుడిగా వ్యవహరిస్తారు.\nIII. చట్టసభలలో మహిళలకు మూడింట ఒక వంతు రిజర్వేషన్ కల్పించడం కమిషన్ పునర్వ్యవస్థీకరణ ప్రక్రియ యొక్క ప్రాథమిక లక్ష్యాలలో ఒకటి.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. The Commission is constituted under the Delimitation Act, 2026.",
-     "te": "ప్రకటన I: ఈ కమిషన్ డిలిమిటేషన్ చట్టం, 2026 కింద ఏర్పాటు చేయబడింది."
-    },
-    {
-     "en": "II. The Chief Election Commissioner serves as an ex officio member of the Commission.",
-     "te": "ప్రకటన II: ప్రధాన ఎన్నికల కమిషనర్ ఈ కమిషన్‌లో పదవీరీత్యా సభ్యుడిగా వ్యవహరిస్తారు."
-    },
-    {
-     "en": "III. The primary objective of the Commission's redrawing exercise includes facilitating one-third reservation for women in legislatures.",
-     "te": "ప్రకటన III: చట్టసభలలో మహిళలకు మూడింట ఒక వంతు రిజర్వేషన్ కల్పించడం కమిషన్ పునర్వ్యవస్థీకరణ ప్రక్రియ యొక్క ప్రాథమిక లక్ష్యాలలో ఒకటి."
-    }
-   ],
-   "o": [
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    },
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    },
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    }
-   ],
-   "a": 3,
-   "why": {
-    "en": "All three statements are correct. The Commission is constituted under the Delimitation Act, 2026, includes the CEC as an ex officio member, and paves the way for implementing women's reservation in Lok Sabha and Assemblies.",
-    "te": "మూడు ప్రకటనలు సరైనవే. ఈ కమిషన్ డిలిమిటేషన్ చట్టం, 2026 కింద ఏర్పాటు చేయబడింది, సిఇసిని పదవీరీత్యా సభ్యుడిగా కలిగి ఉంది మరియు లోక్‌సభ మరియు అసెంబ్లీలలో మహిళల రిజర్వేషన్ల అమలుకు మార్గం సుగమం చేస్తుంది."
-   }
-  },
-  {
-   "topic": "ap_ops_option_2026",
-   "q": {
-    "en": "With reference to the Andhra Pradesh government's order allowing CPS employees to shift to OPS, consider the following statements:\nI. The order applies to employees serving, retired, or family pension beneficiaries.\nII. The appointing authorities are tasked with processing proposals expeditiously.\nIII. The cut-off date for recruitment notification of eligible employees is September 1, 2004.\nWhich of the statements given above are correct?",
-    "te": "సిపిఎస్ ఉద్యోగులు ఒపిఎస్‌కు మారడానికి అనుమతించే ఆంధ్రప్రదేశ్ ప్రభుత్వ ఉత్తర్వుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఈ ఉత్తర్వు సర్వీసులో ఉన్న, రిటైరైన ఉద్యోగులకు లేదా కుటుంబ పెన్షన్ లబ్ధిదారులకు వర్తిస్తుంది.\nII. ప్రతిపాదనలను వేగంగా పరిశీలించే బాధ్యత నియామకాధికారులపై ఉంది.\nIII. అర్హులైన ఉద్యోగుల నియామక ప్రకటన కటాఫ్ తేదీ సెప్టెంబర్ 1, 2004.\nపైన ఇచ్చిన ప్రకటనలలో ఏవి సరైనవి?"
-   },
-   "st": [
-    {
-     "en": "I. The order applies to employees serving, retired, or family pension beneficiaries.",
-     "te": "ప్రకటన I: ఈ ఉత్తర్వు సర్వీసులో ఉన్న, రిటైరైన ఉద్యోగులకు లేదా కుటుంబ పెన్షన్ లబ్ధిదారులకు వర్తిస్తుంది."
-    },
-    {
-     "en": "II. The appointing authorities are tasked with processing proposals expeditiously.",
-     "te": "ప్రకటన II: ప్రతిపాదనలను వేగంగా పరిశీలించే బాధ్యత నియామకాధికారులపై ఉంది."
-    },
-    {
-     "en": "III. The cut-off date for recruitment notification of eligible employees is September 1, 2004.",
-     "te": "ప్రకటన III: అర్హులైన ఉద్యోగుల నియామక ప్రకటన కటాఫ్ తేదీ సెప్టెంబర్ 1, 2004."
-    }
-   ],
-   "o": [
-    {
-     "en": "I, II and III",
-     "te": "I, II మరియు III"
-    },
-    {
-     "en": "I and II only",
-     "te": "I మరియు II మాత్రమే"
-    },
-    {
-     "en": "II and III only",
-     "te": "II మరియు III మాత్రమే"
-    },
-    {
-     "en": "I and III only",
-     "te": "I మరియు III మాత్రమే"
-    }
-   ],
-   "a": 0,
-   "why": {
-    "en": "All three statements are correct. Serving, retired, and family pension beneficiaries are eligible; appointing authorities must process proposals expeditiously; and the recruitment notification must have been issued before September 1, 2004.",
-    "te": "మూడు ప్రకటనలు సరైనవే. సర్వీసులో ఉన్న, రిటైరైన మరియు కుటుంబ పెన్షన్ లబ్ధిదారులు అర్హులు; నియామకాధికారులు ప్రతిపాదనలను వేగంగా పరిశీలించాలి; మరియు నియామక ప్రకటన సెప్టెంబర్ 1, 2004 కంటే ముందు జరిగి ఉండాలి."
-   }
-  }
- ]
+  ]
 }
