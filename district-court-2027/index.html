@@ -134,9 +134,9 @@
 </section>
 
 <section id="eligibility-guide"><h2 class="heading">Which post may suit your qualification?</h2><span class="te-line">మీ విద్యార్హతకు సరిపోయే పోస్టును గుర్తించండి</span><p class="sub">A quick screening guide based on the notifications. This is not an eligibility decision: age, local status, category, district language, certificates and all other conditions must be checked in the official PDF.</p><div class="planner"><label for="qualFilter">Your highest qualification / మీ విద్యార్హత</label><select id="qualFilter"><option value="any">Choose qualification</option><option value="ssc">SSC / 10th</option><option value="7th">7th Class</option><option value="inter">Intermediate</option><option value="degree">Bachelor’s Degree</option></select><label for="skillFilter">Technical skill / సాంకేతిక నైపుణ్యం</label><select id="skillFilter"><option value="any">Show all requirements</option><option value="typing">English Typewriting Higher Grade</option><option value="shorthand">English Shorthand Higher Grade</option><option value="driving">LMV licence and 3 years' experience</option><option value="computer">Computer operation knowledge</option></select><div style="overflow-x:auto;margin-top:12px"><table style="width:100%;min-width:610px;border-collapse:collapse"><thead><tr><th style="text-align:left;padding:9px;border-bottom:2px solid var(--line)">Post</th><th style="text-align:left;padding:9px;border-bottom:2px solid var(--line)">Minimum education</th><th style="text-align:left;padding:9px;border-bottom:2px solid var(--line)">Additional condition</th><th style="text-align:left;padding:9px;border-bottom:2px solid var(--line)">Notification</th></tr></thead><tbody id="eligibilityRows">
-<tr data-qual="degree" data-skill="shorthand"><td>Stenographer Grade-III</td><td>Bachelor’s Degree</td><td>English Typewriting & Shorthand Higher Grade; computer knowledge</td><td>1/2026</td></tr>
+<tr data-qual="degree" data-skill="typing shorthand computer"><td>Stenographer Grade-III</td><td>Bachelor’s Degree</td><td>English Typewriting & Shorthand Higher Grade; computer knowledge</td><td>1/2026</td></tr>
 <tr data-qual="degree" data-skill="computer"><td>Junior Assistant</td><td>Bachelor’s Degree</td><td>Computer operation knowledge/qualification</td><td>2/2026</td></tr>
-<tr data-qual="degree" data-skill="typing"><td>Typist</td><td>Bachelor’s Degree</td><td>English Typewriting Higher Grade; computer knowledge</td><td>3/2026</td></tr>
+<tr data-qual="degree" data-skill="typing computer"><td>Typist</td><td>Bachelor’s Degree</td><td>English Typewriting Higher Grade; computer knowledge</td><td>3/2026</td></tr>
 <tr data-qual="degree" data-skill="any"><td>Field Assistant</td><td>Bachelor’s Degree</td><td>Check district-language and other conditions</td><td>4/2026</td></tr>
 <tr data-qual="inter" data-skill="any"><td>Examiner</td><td>Intermediate</td><td>District-language requirement</td><td>5/2026</td></tr>
 <tr data-qual="inter" data-skill="typing"><td>Copyist</td><td>Intermediate</td><td>English Typewriting Higher Grade or equivalent</td><td>6/2026</td></tr>
@@ -301,7 +301,7 @@
  toggle.addEventListener('click',()=>{const on=toggle.getAttribute('aria-pressed')!=='true';toggle.setAttribute('aria-pressed',String(on));toggle.textContent=on?'తెలుగు సహాయం చూపబడింది':'తెలుగు సహాయం';document.querySelectorAll('.te-line').forEach(el=>el.style.display=on?'block':'none');document.documentElement.lang=on?'te':'en';});
  document.querySelectorAll('.te-line').forEach(el=>el.style.display='none');
  const qualFilter=document.getElementById('qualFilter'),skillFilter=document.getElementById('skillFilter'),eligibilitySummary=document.getElementById('eligibilitySummary');
- function filterEligibility(){const q=qualFilter.value,s=skillFilter.value;let shown=0;document.querySelectorAll('#eligibilityRows tr').forEach(row=>{const qok=q==='any'||row.dataset.qual===q;const sk=row.dataset.skill;const sok=s==='any'||sk===s||sk==='any';row.style.display=qok&&sok?'':'none';if(qok&&sok)shown++;});eligibilitySummary.textContent=shown+' post(s) shown. This is a screening aid only; read each official notification before applying.';}
+ function filterEligibility(){const q=qualFilter.value,s=skillFilter.value;let shown=0;document.querySelectorAll('#eligibilityRows tr').forEach(row=>{const qok=q==='any'||row.dataset.qual===q;const skills=(row.dataset.skill||'any').split(/\\s+/);const sok=s==='any'||skills.includes(s)||skills.includes('any');row.style.display=qok&&sok?'':'none';if(qok&&sok)shown++;});eligibilitySummary.textContent=shown+' post(s) shown. This is a screening aid only; read each official notification before applying.';}
  qualFilter.addEventListener('change',filterEligibility);skillFilter.addEventListener('change',filterEligibility);
  const districtFilter=document.getElementById('districtFilter');
  const districtSummary=document.getElementById('districtSummary');
@@ -331,6 +331,7 @@
   'Field Assistant':['Degree certificate/provisional certificate and marks memos.','Check the notified district-language and any other post-specific eligibility evidence.'],
   'Driver (Light Vehicle)':['7th Class pass certificate or accepted equivalent.','Valid Light Motor Vehicle driving licence and required endorsements.','Driving experience certificate proving at least three years’ practical experience, in the format required by the notification.','Check the notification’s additional endorsement and vehicle-class conditions before applying.']
  };
+ function updateChecklistProgress(){const boxes=checklistItems.querySelectorAll('input[type=checkbox]');const done=[...boxes].filter(x=>x.checked).length;checklistNote.textContent=done+' of '+boxes.length+' checklist items completed for '+checkPost.value+'. '+(checkPost.value==='Driver (Light Vehicle)'?'Confirm licence class, endorsements and experience wording in Notification 7/2026.':checkPost.value==='Record Assistant'?'Confirm Ananthapuramu district language conditions and supporting evidence in Notification 8/2026.':'Check every post-specific condition in the official notification.');}
  function drawChecklist(){
   const p=checkPost.value;
   let saved={};try{saved=JSON.parse(localStorage.getItem(checklistKey)||'{}')}catch(e){}
@@ -344,10 +345,11 @@
     let all={};try{all=JSON.parse(localStorage.getItem(checklistKey)||'{}')}catch(e){}
     all[p]=all[p]||{};all[p][i]=cb.checked;
     try{localStorage.setItem(checklistKey,JSON.stringify(all))}catch(e){}
+    updateChecklistProgress();
    });
    label.append(cb,span);checklistItems.append(label);
   });
-  checklistNote.textContent=p==='Driver (Light Vehicle)'?'Driver-specific reminder: do not apply based on licence possession alone; confirm the exact licence class, endorsements and experience wording in Notification 7/2026.':p==='Record Assistant'?'Record Assistant reminder: confirm Ananthapuramu district language conditions and keep the supporting study/language evidence ready as directed in Notification 8/2026.':'Post-specific reminder: technical certificates and language/local-status evidence must match the selected notification and district.';
+  updateChecklistProgress();
  }
  checkPost.addEventListener('change',drawChecklist);drawChecklist();
 
