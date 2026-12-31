@@ -113,9 +113,18 @@ async def main(src):
         b = await p.chromium.launch()
         pg = await b.new_page(viewport={'width': 1080, 'height': 1350})
         for m in ('en', 'te'):
-            await pg.set_content(summary_page(D, m)); await pg.wait_for_timeout(300)
+            await pg.set_content(summary_page(D, m), wait_until='load')
+            # The poster uses embedded local WOFF2 fonts. Wait for actual font loading
+            # before measuring text or capturing; a fixed short sleep can capture
+            # Telugu fallback glyphs (square boxes) on a cold Chromium runner.
+            await pg.evaluate("document.fonts.ready")
+            if m == 'te' and not await pg.evaluate("document.fonts.check('600 27px NT', 'తెలుగు')"):
+                raise RuntimeError('Telugu poster font did not load; refusing to publish fallback-glyph image')
             await pg.screenshot(path=os.path.join(cdir, f'summary-{m}.png'))
-            await pg.set_content(M.quiz_page(Q, m)); await pg.wait_for_timeout(300)
+            await pg.set_content(M.quiz_page(Q, m), wait_until='load')
+            await pg.evaluate("document.fonts.ready")
+            if m == 'te' and not await pg.evaluate("document.fonts.check('600 27px NT', 'తెలుగు')"):
+                raise RuntimeError('Telugu quiz font did not load; refusing to publish fallback-glyph image')
             await pg.screenshot(path=os.path.join(cdir, f'quiz-{m}.png'))
         await b.close()
     import subprocess; subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'compress_cards.py'), cdir], check=False)
