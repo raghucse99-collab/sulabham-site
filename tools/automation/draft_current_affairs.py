@@ -124,7 +124,27 @@ verified points. Do not omit required fields, invent content, or use placeholder
 """
                 return gemini_json(compact_prompt, compact_sources, key, compact_retry=True)
             raise RuntimeError("Gemini output exceeded the token limit on both the standard and compact attempts.") from exc
-        # Gemini occasionally returns almost-valid JSON despite JSON response mode.
+        # A malformed response can be truncated or contain invalid quoting even when
+        # Gemini reports STOP. Retry once with a smaller source bundle before repair.
+        if not compact_retry:
+            print(
+                f"Gemini returned malformed JSON (line={exc.lineno}, column={exc.colno}); "
+                "retrying once with compact source extracts."
+            )
+            compact_sources = [
+                {**source, "content": (source.get("content") or "")[:1800]}
+                for source in sources[:8]
+            ]
+            compact_prompt = prompt + """
+
+JSON RECOVERY RETRY:
+Return exactly one complete, syntactically valid JSON object matching the entire requested schema.
+Do not add markdown fences, comments, trailing commas, or explanatory text outside JSON.
+Keep all required counts and bilingual English/Telugu fields. Shorten wording only; do not omit
+required fields or invent facts. Use only the supplied source extracts.
+"""
+            return gemini_json(compact_prompt, compact_sources, key, compact_retry=True)
+
         # Repair syntax only; downstream schema/content validators remain mandatory.
         try:
             from json_repair import loads as repair_json
@@ -134,7 +154,7 @@ verified points. Do not omit required fields, invent content, or use placeholder
                 return repaired
         except Exception as repair_exc:
             print(f"JSON repair could not recover the response: {type(repair_exc).__name__}.")
-        raise RuntimeError(f"Gemini returned malformed JSON and repair failed (finishReason={reason}, line={exc.lineno}, column={exc.colno}).") from exc
+        raise RuntimeError(f"Gemini returned malformed JSON after compact retry and repair (finishReason={reason}, line={exc.lineno}, column={exc.colno}).") from exc
 
 
 
