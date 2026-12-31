@@ -410,7 +410,7 @@ BILINGUAL AND FACTUAL CONTROL:
                     te_text = statement["te"].strip()
                     if not re.match(r"^[IVX]+[.)]", en_text, re.I):
                         statement["en"] = f"{roman[si - 1]}. {en_text}"
-                    if not re.match(r"^प्रकటన\\s*[IVX]+\\s*[:.)]", te_text, re.I):
+                    if not re.match(r"^प्रकటన\s*[IVX]+\s*[:.)]", te_text, re.I):
                         statement["te"] = f"ప్రకటన {roman[si - 1]}: {te_text}"
             if isinstance(options, list):
                 for oi, option in enumerate(options, 1):
