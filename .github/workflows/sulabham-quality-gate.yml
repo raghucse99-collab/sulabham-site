@@ -8,6 +8,7 @@ on:
       - "cad/**"
       - "days/**"
       - "tools/ci/**"
+      - "tools/telegram/**"
       - ".github/workflows/pages.yml"
       - ".github/workflows/sulabham-quality-gate.yml"
 
@@ -41,6 +42,9 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright
           python -m playwright install --with-deps chromium
+
+      - name: Compile-check Telegram publisher
+        run: python -m py_compile tools/telegram/post_quiz.py
 
       - name: Validate data and JavaScript
         run: python tools/ci/quality_gate.py
