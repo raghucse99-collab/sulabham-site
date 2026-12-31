@@ -6,7 +6,7 @@ usage: python3 tools/telegram/post_quiz.py <file>
   caw/<id>.json      weekly -> poster photo + link to the 25-question weekly test
   ca/<YYYY-MM>.json  monthly -> announcement with link (₹29 month, free preview)
 """
-import json, os, sys, time, uuid, urllib.request, urllib.parse, urllib.error
+import json, os, re, sys, time, uuid, urllib.request, urllib.parse, urllib.error
 
 SITE = 'https://sulabham.in'
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -69,6 +69,31 @@ def find_chat():
     open(CHAT_FILE, 'w').write(str(found['id'])); print('found chat', found['id'], found.get('title'))
     return str(found['id'])
 
+def quiz_question_text(q, m):
+    """Keep the introductory prompt and final instruction; statements are posted once below."""
+    text = str(q.get('q', {}).get(m, '')).strip()
+    statements = [str(x.get(m, '')).strip() for x in q.get('st', []) if x.get(m)]
+    if not statements:
+        return text
+    pos = text.find(statements[0])
+    if pos < 0:
+        match = re.search(r'(?<![A-Za-z])I[.)]\s+', text)
+        pos = match.start() if match else -1
+    if pos < 0:
+        return text
+    markers = (
+        'Which of the statements', 'Which statements', 'Which of the following',
+        'పైన పేర్కొన్న ప్రకటనలలో', 'పైన ఇచ్చిన ప్రకటనలలో',
+        'పై ప్రకటనల్లో', 'పై వాక్యాల్లో', 'క్రింది ప్రకటనలలో ఏవి',
+    )
+    found = [text.find(mark, pos) for mark in markers]
+    tail = min((at for at in found if at >= 0), default=-1)
+    prefix = text[:pos].rstrip(' :\n')
+    if tail >= 0:
+        return (prefix + ' ' + text[tail:].lstrip()).strip()
+    return prefix.strip()
+
+
 def polls(D, m, url):
     L = lambda o: o[m]; Lb = LAB[m]
     start = int(os.environ.get('QUIZ_START_INDEX_' + m.upper(), os.environ.get('QUIZ_START_INDEX', '0')) or 0)
@@ -77,9 +102,10 @@ def polls(D, m, url):
     msg(f"{Lb['h']} | {int(d)}-{int(mo)}-{y}\n{Lb['n']}", md=True)
     for i, q in enumerate(D['quiz'][start:], start):
         st = [L(x) for x in q.get('st', [])]
-        full = f"{i+1}. {L(q['q'])}" + ('\n' + '\n'.join(st) if st else '')
+        prompt = quiz_question_text(q, m)
+        full = f"{i+1}. {prompt}" + ('\n' + '\n'.join(st) if st else '')
         if len(full) <= 300: ques = full
-        else: msg(full); ques = cut(f"{i+1}. {L(q['q'])} {Lb['see']}", 300)
+        else: msg(full); ques = cut(f"{i+1}. {prompt} {Lb['see']}", 300)
         api('sendPoll', chat_id=CHAT, question=ques, type='quiz', is_anonymous='true',
             options=[cut(f"({'abcd'[j]}) {L(o)}", 100) for j, o in enumerate(q['o'])],
             correct_option_id=q['a'], explanation=cut(' '.join(L(q['why']).split()), 200))
