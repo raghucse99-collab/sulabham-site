@@ -145,6 +145,22 @@
 <tr data-qual="ssc" data-skill="any"><td>Process Server</td><td>SSC / 10th</td><td>District language requirement</td><td>9/2026</td></tr>
 <tr data-qual="7th" data-skill="any"><td>Office Subordinate</td><td>7th Class</td><td>Higher than Intermediate qualification not eligible under this notice</td><td>10/2026</td></tr>
 </tbody></table></div><p id="eligibilitySummary" class="small" aria-live="polite">Choose your qualification to filter posts. This is an initial screen only, not confirmation of eligibility.</p></div></section>
+
+<section id="application-checklist">
+<h2 class="heading">Post-wise application document checklist</h2>
+<span class="te-line">పోస్టును బట్టి దరఖాస్తు పత్రాల తనిఖీ జాబితా</span>
+<p class="sub">Select your target post. Tick items as you prepare them. This is a preparation aid, not a statement that every item is mandatory for every applicant. Follow the exact notification, portal instructions and any later corrigendum.</p>
+<div class="planner">
+<label for="checkPost">Target post / లక్ష్య పోస్టు</label>
+<select id="checkPost">
+<option>Junior Assistant</option><option>Typist</option><option>Stenographer Grade-III</option><option>Copyist</option><option>Office Subordinate</option><option>Process Server</option><option>Record Assistant</option><option>Examiner</option><option>Field Assistant</option><option>Driver (Light Vehicle)</option>
+</select>
+<div id="checklistItems" class="ticklist" aria-live="polite"></div>
+<p id="checklistNote" class="small"></p>
+<p class="small">Checklist ticks are stored only in this browser on this device. They are not submitted to the High Court or Sulabham.</p>
+</div>
+</section>
+
 <section id="district-compare"><h2 class="heading">District-wise vacancy comparison</h2><span class="te-line">జిల్లాల వారీగా ఖాళీల పోలిక</span><p class="sub">Compare the available Kurnool and Ananthapuramu vacancy figures. A dash means the figure has not yet been entered in this comparison; always confirm the complete category-wise table in the official notification.</p><div class="planner"><label for="districtFilter">Select district / జిల్లా ఎంచుకోండి</label><select id="districtFilter"><option value="all">Both districts / రెండు జిల్లాలు</option><option value="Kurnool">Kurnool</option><option value="Ananthapuramu">Ananthapuramu</option></select><div style="overflow-x:auto;margin-top:12px"><table id="vacancyTable" style="width:100%;border-collapse:collapse;min-width:520px"><thead><tr><th style="text-align:left;padding:9px;border-bottom:2px solid var(--line)">Post</th><th style="padding:9px;border-bottom:2px solid var(--line)">Kurnool</th><th style="padding:9px;border-bottom:2px solid var(--line)">Ananthapuramu</th><th style="padding:9px;border-bottom:2px solid var(--line)">State total</th></tr></thead><tbody>
 <tr data-kurnool="21" data-anantapuramu="9"><td style="padding:8px;border-bottom:1px solid var(--line)">Stenographer Grade-III</td><td style="text-align:center">21</td><td style="text-align:center">9</td><td style="text-align:center">—</td></tr>
 <tr data-kurnool="52" data-anantapuramu="40"><td style="padding:8px;border-bottom:1px solid var(--line)">Junior Assistant</td><td style="text-align:center">52</td><td style="text-align:center">40</td><td style="text-align:center">292</td></tr>
@@ -290,6 +306,51 @@
  const districtFilter=document.getElementById('districtFilter');
  const districtSummary=document.getElementById('districtSummary');
  districtFilter.addEventListener('change',()=>{const d=districtFilter.value;document.querySelectorAll('#vacancyTable tbody tr').forEach(row=>{row.querySelectorAll('td').forEach((cell,i)=>{cell.style.display=(d==='all'||i===0||(d==='Kurnool'&&i===1)||(d==='Ananthapuramu'&&i===2))?'':'none';});});districtSummary.textContent=d==='all'?'Showing both districts. “Check PDF” means the figure is not yet included in this comparison.':'Showing '+d+' vacancies only. Confirm category-wise reservation and final availability in the official notification.';});
+
+ const checkPost=document.getElementById('checkPost'),checklistItems=document.getElementById('checklistItems'),checklistNote=document.getElementById('checklistNote');
+ const checklistKey='sulabham-court-doc-check-v1';
+ const commonDocs=[
+  'Read the complete official notification and confirm the application window, fee and post code.',
+  'Keep a clear recent photograph and signature in the file format and size required by the application portal.',
+  'Check date-of-birth proof and the name/date details across certificates for consistency.',
+  'Prepare educational qualification certificates and marks memos relevant to this post.',
+  'Check local-candidate/study/residence evidence and the exact period/format required by the notification.',
+  'If claiming reservation or relaxation, check the prescribed valid community/EWS/PwBD/Ex-Servicemen or other applicable certificate and its date/format.',
+  'Check district-language eligibility and any language certificate or study evidence required for the selected district.',
+  'Review the final application preview, upload quality, fee receipt and submitted application copy.'
+ ];
+ const postDocs={
+  'Junior Assistant':['Degree certificate/provisional certificate and marks memos.','Computer knowledge/qualification evidence, if required by the notification.'],
+  'Typist':['Degree certificate/provisional certificate and marks memos.','English Typewriting Higher Grade certificate or accepted equivalent.','Computer operation qualification/evidence as prescribed.'],
+  'Stenographer Grade-III':['Degree certificate/provisional certificate and marks memos.','English Typewriting Higher Grade certificate/equivalent.','English Shorthand Higher Grade certificate/equivalent.','Computer knowledge/qualification evidence as prescribed.'],
+  'Copyist':['Intermediate certificate and marks memos.','English Typewriting Higher Grade certificate or accepted equivalent; check the notification’s provision if Higher Grade candidates are unavailable.'],
+  'Office Subordinate':['7th Class pass certificate or accepted equivalent, if available.','Check the special qualification restriction in Notification 10/2026, including the rule relating to candidates with qualifications above Intermediate.'],
+  'Process Server':['SSC/10th pass certificate and marks memo.','Check the notified district-language and any other post-specific eligibility evidence.'],
+  'Record Assistant':['Intermediate pass certificate and marks memos.','For Ananthapuramu, check the notified Telugu and Kannada language requirement and supporting evidence.'],
+  'Examiner':['Intermediate pass certificate and marks memos.','Check the notified district-language requirement and supporting evidence.'],
+  'Field Assistant':['Degree certificate/provisional certificate and marks memos.','Check the notified district-language and any other post-specific eligibility evidence.'],
+  'Driver (Light Vehicle)':['7th Class pass certificate or accepted equivalent.','Valid Light Motor Vehicle driving licence and required endorsements.','Driving experience certificate proving at least three years’ practical experience, in the format required by the notification.','Check the notification’s additional endorsement and vehicle-class conditions before applying.']
+ };
+ function drawChecklist(){
+  const p=checkPost.value;
+  let saved={};try{saved=JSON.parse(localStorage.getItem(checklistKey)||'{}')}catch(e){}
+  const items=commonDocs.concat(postDocs[p]||[]);
+  checklistItems.innerHTML='';
+  items.forEach((item,i)=>{
+   const label=document.createElement('label');label.className='tick';
+   const cb=document.createElement('input');cb.type='checkbox';cb.dataset.index=String(i);cb.checked=!!(saved[p]&&saved[p][i]);
+   const span=document.createElement('span');span.textContent=item;
+   cb.addEventListener('change',()=>{
+    let all={};try{all=JSON.parse(localStorage.getItem(checklistKey)||'{}')}catch(e){}
+    all[p]=all[p]||{};all[p][i]=cb.checked;
+    try{localStorage.setItem(checklistKey,JSON.stringify(all))}catch(e){}
+   });
+   label.append(cb,span);checklistItems.append(label);
+  });
+  checklistNote.textContent=p==='Driver (Light Vehicle)'?'Driver-specific reminder: do not apply based on licence possession alone; confirm the exact licence class, endorsements and experience wording in Notification 7/2026.':p==='Record Assistant'?'Record Assistant reminder: confirm Ananthapuramu district language conditions and keep the supporting study/language evidence ready as directed in Notification 8/2026.':'Post-specific reminder: technical certificates and language/local-status evidence must match the selected notification and district.';
+ }
+ checkPost.addEventListener('change',drawChecklist);drawChecklist();
+
  post.addEventListener('change',draw);hours.addEventListener('change',draw);draw();
 })();
 </script>
