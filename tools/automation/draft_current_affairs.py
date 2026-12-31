@@ -137,6 +137,59 @@ verified points. Do not omit required fields, invent content, or use placeholder
         raise RuntimeError(f"Gemini returned malformed JSON and repair failed (finishReason={reason}, line={exc.lineno}, column={exc.colno}).") from exc
 
 
+
+def balance_quiz_answer_positions(draft, task, edition_date):
+    """Move each verified correct option to a balanced, date-seeded position.
+
+    The option texts are rotated as complete bilingual objects, so the correct
+    answer remains the same proposition. The saved answer index is updated with
+    the rotation. Existing published editions are never touched by this helper.
+    """
+    import hashlib
+    import random
+
+    quiz = draft.get("quiz")
+    if not isinstance(quiz, list) or len(quiz) != 10:
+        raise SystemExit("Quiz answer-position check failed: expected exactly 10 questions.")
+
+    positions = [0, 1, 2, 3, 0, 1, 2, 3, 0, 1]
+    seed_text = f"sulabham-answer-positions:{task}:{edition_date}"
+    seed = int(hashlib.sha256(seed_text.encode("utf-8")).hexdigest()[:16], 16)
+    random.Random(seed).shuffle(positions)
+
+    for index, question in enumerate(quiz):
+        if not isinstance(question, dict):
+            raise SystemExit(f"Quiz answer-position check failed: question {index + 1} is not an object.")
+        options = question.get("o")
+        answer = question.get("a")
+        if (not isinstance(options, list) or len(options) != 4 or
+                not isinstance(answer, int) or isinstance(answer, bool) or not 0 <= answer < 4):
+            raise SystemExit(f"Quiz answer-position check failed: question {index + 1} has invalid options/answer.")
+        for option_index, option in enumerate(options):
+            if (not isinstance(option, dict) or
+                    not isinstance(option.get("en"), str) or not option["en"].strip() or
+                    not isinstance(option.get("te"), str) or not option["te"].strip()):
+                raise SystemExit(
+                    f"Quiz answer-position check failed: question {index + 1}, "
+                    f"option {option_index + 1} is not complete bilingual text."
+                )
+
+        target = positions[index]
+        # A left rotation by (old answer - target) moves the same correct
+        # bilingual option to target without changing any option's wording.
+        shift = (answer - target) % 4
+        if shift:
+            question["o"] = options[shift:] + options[:shift]
+        question["a"] = target
+
+    counts = [sum(1 for q in quiz if q["a"] == position) for position in range(4)]
+    if max(counts) - min(counts) > 1 or max(counts) > 3:
+        raise SystemExit(f"Quiz answer-position check failed: unbalanced distribution {counts}.")
+    print("Quiz correct-answer positions balanced across a-d: " +
+          ", ".join(f"{chr(65 + i)}={count}" for i, count in enumerate(counts)))
+
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--task", choices=("morning", "evening"), required=True)
@@ -331,6 +384,7 @@ BILINGUAL AND FACTUAL CONTROL:
         "en": f"{expected_day_en}, {day.strftime('%B')} {day.day}, {day.year}",
         "te": f"{expected_day_te}, {day.day} {day.strftime('%m')} {day.year}"
     }
+    balance_quiz_answer_positions(draft, args.task, args.date)
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(draft, f, ensure_ascii=False, indent=2)
