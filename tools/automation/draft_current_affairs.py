@@ -314,6 +314,11 @@ BILINGUAL AND FACTUAL CONTROL:
                 item["facts"] = valid_facts
             else:
                 item.pop("facts", None)
+    # Fill a missing display tag with a neutral bilingual label so one omitted label cannot block the morning edition.
+    if args.task == "morning":
+        for item in draft.get("items", []):
+            if not isinstance(item.get("tag"), dict) or not item["tag"].get("en") or not item["tag"].get("te"):
+                item["tag"] = {"en": "TODAY'S FOCUS", "te": "నేటి ముఖ్యాంశం"}
     # Set weekday labels from Python's calendar, never from generated model text.
     # Gemini may return an incorrect weekday even when the requested ISO date is correct.
     expected_day_en = day.strftime("%A")
