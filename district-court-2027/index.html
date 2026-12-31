@@ -13,7 +13,7 @@
 <header><div class="wrap">
 <div class="top"><a class="brand" href="/">Sulabham సులభం</a><div style="display:flex;gap:8px;align-items:center"><button class="lang-toggle" id="langToggle" type="button" aria-pressed="false">తెలుగు సహాయం</button><a class="back" href="/">← Home</a></div></div>
 <div class="hero"><div class="eyebrow">AP DISTRICT JUDICIARY · RECRUITMENT 2026–27</div>
-<h1>District Court Preparation Centre</h1>
+<h1>District Court Preparation Centre</h1><span class="te-line" style="color:#ffdb80">జిల్లా కోర్టు ఉద్యోగాల పరీక్షా సిద్ధత కేంద్రం</span>
 <p>Understand the notification, choose your post and follow a practical preparation routine. తెలుగు + English.</p>
 <div class="stats"><div class="stat"><b>10</b><small>Post notifications</small></div><div class="stat"><b>30 Dec 2026</b><small>Notification date</small></div><div class="stat"><b>18 Jan – 8 Feb</b><small>Online application window</small></div></div>
 <div class="actions"><a class="btn" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/actd/calendars.php?page=1&search=&year=2026" target="_blank" rel="noopener">Official notifications ↗</a><a class="btn alt" href="#planner">Build my study plan ↓</a></div>
@@ -233,14 +233,6 @@
   tasks.querySelectorAll('input').forEach(cb=>{cb.checked=!!state[cb.dataset.task];cb.addEventListener('change',save)});
  }
  function save(){let all={};try{all=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){};let v={};tasks.querySelectorAll('input').forEach(cb=>v[cb.dataset.task]=cb.checked);all[post.value]=v;try{localStorage.setItem(key,JSON.stringify(all))}catch(e){}}
- const teluguHeadings={
-  'District Court Preparation Centre':'జిల్లా కోర్టు ఉద్యోగాల పరీక్షా సిద్ధత కేంద్రం',
-  'Important dates':'ముఖ్యమైన తేదీలు',
-  'Choose your post':'మీ పోస్టును ఎంచుకోండి',
-  'Your personal preparation plan':'మీ వ్యక్తిగత చదువు ప్రణాళిక',
-  'Starter foundation – 7-day cycle':'ప్రాథమిక చదువు – 7 రోజుల ప్రణాళిక'
- };
- document.querySelectorAll('.heading,.hero h1').forEach(el=>{const te=teluguHeadings[el.textContent.trim()];if(te){const span=document.createElement('span');span.className='te-line';span.textContent=te;el.insertAdjacentElement('afterend',span);}});
  const toggle=document.getElementById('langToggle');
  toggle.addEventListener('click',()=>{const on=toggle.getAttribute('aria-pressed')!=='true';toggle.setAttribute('aria-pressed',String(on));toggle.textContent=on?'తెలుగు సహాయం చూపబడింది':'తెలుగు సహాయం';document.querySelectorAll('.te-line').forEach(el=>el.style.display=on?'block':'none');document.documentElement.lang=on?'te':'en';});
  document.querySelectorAll('.te-line').forEach(el=>el.style.display='none');
