@@ -34,6 +34,13 @@
 <div class="card"><span class="tag">Notification 9/2026</span><h3>Process Server</h3><p>Review qualification, language and physical/field-duty conditions if specified.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798638119_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 <div class="card"><span class="tag">Notification 10/2026</span><h3>Office Subordinate</h3><p>Check qualification, district-language requirements, age rules and the separate existing-staff window.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 </div></section>
+<section id="stenographer-verified"><h2 class="heading">Verified details · Stenographer Grade-III</h2><p class="sub">Based on Notification No.1/2026-RC only.</p><div class="grid">
+<div class="card"><span class="tag">Educational qualification</span><h3>Degree + technical qualifications</h3><p>Bachelor’s Degree; English Typewriting-Higher Grade and English Shorthand-Higher Grade (or equivalent). Lower Grade may be considered if Higher Grade candidates are unavailable. Computer-operation knowledge/qualification is also required.</p></div>
+<div class="card"><span class="tag">Written test</span><h3>80 questions · 90 minutes</h3><p>40 General Knowledge + 40 General English, objective type, 80 marks. GK paper in English and Telugu; English version prevails in case of ambiguity.</p></div>
+<div class="card"><span class="tag">Skill test</span><h3>Stenography · 50 marks</h3><p>Shorthand-to-longhand transcription in MS Word using computers. The notification says the mode and further particulars will be uploaded later.</p></div>
+<div class="card"><span class="tag">Final merit</span><h3>Skill-test marks</h3><p>Written-test marks are for shortlisting and are not added to skill-test marks for final merit. Category-wise minimum qualifying marks apply in both stages.</p></div>
+<div class="card"><span class="tag">District vacancies</span><h3>Kurnool: 21 · Ananthapuramu: 9</h3><p>Notification 1/2026 district totals. Other district totals are in the official PDF.</p></div>
+</div><p class="small">Written syllabus includes GK (history, geography, polity, economy, science, current affairs and other listed topics) and English (comprehension, error spotting, cloze, sentence/para jumbles, fill-in-the-blanks, synonyms/antonyms, idioms and one-word substitution).</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798637524_0.pdf" target="_blank" rel="noopener">Read Notification 1/2026 – complete official PDF ↗</a></section>
 <section id="office-subordinate-verified"><h2 class="heading">Verified details · Office Subordinate</h2><p class="sub">These facts are transcribed from Notification No.10/2026-RC only. They must not be applied to the other nine posts.</p><div class="grid">
 <div class="card"><span class="tag">Eligibility</span><h3>7th Class qualification</h3><p>Must have passed 7th Class or equivalent. Candidates who failed Intermediate may be eligible; candidates with qualifications higher than Intermediate are not eligible under this notification.</p></div>
 <div class="card"><span class="tag">Age as on 01-07-2026</span><h3>18 to below 44 years</h3><p>Upper-age relaxation: 5 years for SC/ST/BC/EWS; 10 years for PwBD. Other specified service relaxations apply as stated in the notification.</p></div>
@@ -82,7 +89,15 @@
  function draw(){
   const h=Number(hours.value),p=post.value;
   const extra=special[p]||[];
-  const subjects=p==='Office Subordinate' ? [
+  const subjects=p==='Stenographer Grade-III' ? [
+   ['General Knowledge','Prepare the complete GK topics specified in Notification 1/2026.'],
+   ['General English','Reading comprehension, error spotting, cloze tests, jumbles, fill-in-the-blanks, synonyms/antonyms, idioms and one-word substitution.'],
+   ['Shorthand practice','Daily shorthand dictation and transcription into longhand using a computer.'],
+   ['Typing & computer','Maintain English typing skill and computer-operation readiness for the prescribed tests.'],
+   ['GK revision','Revise Indian history, geography, polity, economy, science and current affairs.'],
+   ['English timed practice','Solve timed English objective questions and review errors.'],
+   ['Skill-test review','Practise transcription and review accuracy; follow later High Court instructions for exact test mode.']
+  ] : p==='Office Subordinate' ? [
    ['GK: Indian art, culture, dance & music','Study the topics named in Notification 10/2026.'],
    ['GK: History & national movement','Cover Indian history and the Indian National Movement.'],
    ['GK: Geography, agriculture & environment','Revise Indian geography, agriculture and environment.'],
@@ -91,7 +106,7 @@
    ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
    ['General English','Practise one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.']
   ] : base.slice();
-  if(p!=='Office Subordinate'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
+  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
   out.innerHTML='<b>'+p+' · '+h+' hours/day</b><p class="small">Suggested daily split: '+Math.round(h*.35*60)+' min core subject · '+Math.round(h*.25*60)+' min practice · '+Math.round(h*.2*60)+' min language/current affairs · '+Math.round(h*.2*60)+' min revision.</p>'+(extra.length?'<p><b>Post-specific practice:</b> '+extra[0]+'</p>':'')+'<p class="small">Repeat this 7-day cycle, increasing timed practice after the official scheme is confirmed.</p>';
   tasks.innerHTML='';
   const items=subjects.map(x=>x[0]+': '+x[1]).concat(extra);
