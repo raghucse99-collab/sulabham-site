@@ -397,6 +397,7 @@ BILINGUAL AND FACTUAL CONTROL:
             if not isinstance(statements, list) or not 3 <= len(statements) <= 4:
                 errors.append(f"question {qi} must have 3-4 bilingual statements")
             else:
+                roman = ("I", "II", "III", "IV")
                 for si, statement in enumerate(statements, 1):
                     if not isinstance(statement, dict) or not all(
                         isinstance(statement.get(lang), str) and statement[lang].strip()
@@ -404,8 +405,13 @@ BILINGUAL AND FACTUAL CONTROL:
                     ):
                         errors.append(f"question {qi} statement {si} must have English and Telugu")
                         continue
-                    if not re.match(r"^(?:[IVX]+[.)]|प्रकటన\\s*[IVX]+\\s*[:.)])", statement["en"].strip(), re.I):
-                        errors.append(f"question {qi} statement {si} must have a Roman-numeral label")
+                    # Add only missing statement labels; preserve all generated wording.
+                    en_text = statement["en"].strip()
+                    te_text = statement["te"].strip()
+                    if not re.match(r"^[IVX]+[.)]", en_text, re.I):
+                        statement["en"] = f"{roman[si - 1]}. {en_text}"
+                    if not re.match(r"^प्रकటన\\s*[IVX]+\\s*[:.)]", te_text, re.I):
+                        statement["te"] = f"ప్రకటన {roman[si - 1]}: {te_text}"
             if isinstance(options, list):
                 for oi, option in enumerate(options, 1):
                     if not isinstance(option, dict) or not all(
