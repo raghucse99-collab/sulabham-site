@@ -17,7 +17,23 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
       - name: Prepare poster images
+        env:
+          BEFORE: ${{ github.event.before }}
+          DAY: ${{ github.event.inputs.date }}
         run: |
+          CAD_FILE=""
+          if [ -n "$DAY" ] && [[ "$DAY" == cad/*.json ]]; then
+            CAD_FILE="$DAY"
+          elif [ -n "$BEFORE" ] && git diff --name-only "$BEFORE" HEAD -- tools/telegram/post-now.txt | grep -q .; then
+            REQUESTED="$(awk 'NR==1{print $1}' tools/telegram/post-now.txt | tr -d '\\r')"
+            if [[ "$REQUESTED" == cad/*.json ]]; then CAD_FILE="$REQUESTED"; fi
+          fi
+          if [ -n "$CAD_FILE" ]; then
+            test -s "$CAD_FILE"
+            python3 -m pip install --quiet playwright Pillow
+            python3 -m playwright install --with-deps chromium
+            python3 tools/cad/make_cad.py "$CAD_FILE"
+          fi
           python3 -m pip install --quiet cairosvg
           find cards/cad -type f -name 'summary-*.svg' -print0 | while IFS= read -r -d '' svg; do
             png="${svg%.svg}.png"
