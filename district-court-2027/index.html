@@ -34,6 +34,20 @@
 <div class="card"><span class="tag">Notification 9/2026</span><h3>Process Server</h3><p>Review qualification, language and physical/field-duty conditions if specified.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798638119_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 <div class="card"><span class="tag">Notification 10/2026</span><h3>Office Subordinate</h3><p>Check qualification, district-language requirements, age rules and the separate existing-staff window.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 </div></section>
+<section id="driver-verified"><h2 class="heading">Verified details · Driver (Light Vehicle)</h2><p class="sub">Notification No.7/2026-RC · checked against the official High Court PDF, pages 3–8.</p><div class="grid">
+<div class="card"><span class="tag">Qualification</span><h3>7th Class or equivalent</h3><p>Those who failed Intermediate may be considered; candidates with qualifications higher than Intermediate are not considered under this notification.</p></div>
+<div class="card"><span class="tag">Driving eligibility</span><h3>Valid LMV licence + 3 years' experience</h3><p>Practical driving experience for at least three years, with endorsement to drive a Motor Cycle and Auto Rickshaw. Driving experience certificate is required.</p></div>
+<div class="card"><span class="tag">Age</span><h3>18–44 years</h3><p>As on 01-07-2026; category and other relaxations as specified in the notification.</p></div>
+<div class="card"><span class="tag">CBT</span><h3>80 questions · 80 marks · 90 minutes</h3><p>50 General Knowledge + 30 General English; 7th-class standard.</p></div>
+<div class="card"><span class="tag">Driving skill test</span><h3>20 marks</h3><p>Meritorious candidates in 1:3 ratio are called for the driving skill test. Final merit is based on combined CBT and driving skill-test marks.</p></div>
+<div class="card"><span class="tag">District availability</span><h3>District-wise posts</h3><p>See the official notification's vacancy tables before choosing the district; do not assume availability in every district.</p></div>
+</div><p class="small">GK covers Indian art/culture, history, geography, agriculture/environment, economy, polity, scientific research, awards, personalities, sports and India/AP current affairs. English covers one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases. The PDF states the driving skill-test mode/details will be uploaded later.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638075_0.pdf" target="_blank" rel="noopener">Read Notification 7/2026 – official PDF ↗</a></section>
+<section id="record-assistant-verified"><h2 class="heading">Verified details · Record Assistant</h2><p class="sub">Notification No.8/2026-RC · the official PDF is linked below. The notification is for Ananthapuramu district.</p><div class="grid">
+<div class="card"><span class="tag">Qualification</span><h3>Intermediate pass</h3><p>Pass in Intermediate Examination conducted by the State Board of Intermediate Education or equivalent, plus adequate knowledge of the district language(s).</p></div>
+<div class="card"><span class="tag">Age</span><h3>18–44 years</h3><p>As on 01-07-2026; category relaxations apply as stated in the notification.</p></div>
+<div class="card"><span class="tag">District vacancy</span><h3>Ananthapuramu: 10 posts</h3><p>Vacancy listing identifies this notification's posts in Ananthapuramu district.</p></div>
+<div class="card"><span class="tag">Preparation focus</span><h3>Read official test scheme</h3><p>Use the official notification for the exact CBT structure and syllabus; do not assume the Junior Assistant paper pattern.</p></div>
+</div><p class="small">Ananthapuramu district language requirement includes Telugu and Kannada. Verify the full reservation, fee, local-status and document conditions in the official PDF.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638099_0.pdf" target="_blank" rel="noopener">Read Notification 8/2026 – official PDF ↗</a></section>
 <section id="typist-verified"><h2 class="heading">Verified details · Typist</h2><p class="sub">Notification No.3/2026-RC · 136 posts · checked against the official High Court PDF.</p><div class="grid">
 <div class="card"><span class="tag">Pay scale</span><h3>₹25,220–₹80,910</h3><p>Contributory Pension Scheme.</p></div>
 <div class="card"><span class="tag">Qualification</span><h3>Degree + English Typewriting Higher Grade</h3><p>Bachelor’s Degree, A.P. Government Technical Examination in English Typewriting-Higher Grade (or equivalent), and computer operation knowledge/qualification.</p></div>
@@ -121,7 +135,23 @@
  function draw(){
   const h=Number(hours.value),p=post.value;
   const extra=special[p]||[];
-  const subjects=p==='Typist' ? [
+  const subjects=p==='Driver (Light Vehicle)' ? [
+   ['Driving eligibility checklist','Check 7th Class/equivalent, current LMV licence, required endorsements and at least 3 years practical driving experience.'],
+   ['General Knowledge','Study Indian art/culture, history, geography, agriculture/environment, economy, polity, scientific research, awards, personalities, sports and India/AP current affairs.'],
+   ['General English','One-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.'],
+   ['Driving skill-test practice','Practise safe vehicle handling and driving skills; check later High Court instructions for test mode.'],
+   ['Timed CBT practice','Practise 80 questions in 90 minutes: 50 GK and 30 English.'],
+   ['Documents & review','Check licence, experience certificate and district eligibility; revise weak areas.'],
+   ['Weekly test','Take a timed practice set and review mistakes.']
+  ] : p==='Record Assistant' ? [
+   ['General foundation','Revise General Knowledge and language basics while confirming the exact exam scheme in Notification 8/2026.'],
+   ['Intermediate-level revision','Study to the standard of the prescribed Intermediate qualification.'],
+   ['District language','Check the required language(s) for Ananthapuramu district.'],
+   ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
+   ['Timed practice','Use practice tests only after confirming the official paper structure.'],
+   ['Documents','Prepare Intermediate, date-of-birth, local-status and applicable category certificates.'],
+   ['Weekly review','Review official notification and weak areas.']
+  ] : p==='Typist' ? [
    ['General Knowledge','Study Indian art, culture, dance and music; history; geography; agriculture and environment; economy; polity; science; awards; personalities; sports and current affairs.'],
    ['General English','Comprehension, error spotting, cloze, jumbles, fill in the blanks, synonyms/antonyms, idioms and one-word substitution.'],
    ['Typing skill','Daily English typewriting practice; final skill-test mode/details are to be announced by the High Court.'],
@@ -162,7 +192,7 @@
    ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
    ['General English','Practise one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.']
   ] : base.slice();
-  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant' && p!=='Typist' && p!=='Process Server'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
+  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant' && p!=='Typist' && p!=='Process Server' && p!=='Driver (Light Vehicle)' && p!=='Record Assistant'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
   out.innerHTML='<b>'+p+' · '+h+' hours/day</b><p class="small">Suggested daily split: '+Math.round(h*.35*60)+' min core subject · '+Math.round(h*.25*60)+' min practice · '+Math.round(h*.2*60)+' min language/current affairs · '+Math.round(h*.2*60)+' min revision.</p>'+(extra.length?'<p><b>Post-specific practice:</b> '+extra[0]+'</p>':'')+'<p class="small">Repeat this 7-day cycle, increasing timed practice after the official scheme is confirmed.</p>';
   tasks.innerHTML='';
   const items=subjects.map(x=>x[0]+': '+x[1]).concat(extra);
