@@ -34,10 +34,10 @@ def call(method, data=None, files=None):
             if files:
                 bd = uuid.uuid4().hex; body = b''
                 for k, v in (data or {}).items():
-                    body += f'--{bd}\\r\\nContent-Disposition: form-data; name="{k}"\\r\\n\\r\\n{v}\\r\\n'.encode()
+                    body += f'--{bd}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
                 for k, path in files.items():
-                    body += f'--{bd}\\r\\nContent-Disposition: form-data; name="{k}"; filename="{os.path.basename(path)}"\\r\\nContent-Type: image/png\\r\\n\\r\\n'.encode() + open(path, 'rb').read() + b'\\r\\n'
-                body += f'--{bd}--\\r\\n'.encode()
+                    body += f'--{bd}\r\nContent-Disposition: form-data; name="{k}"; filename="{os.path.basename(path)}"\r\nContent-Type: image/png\r\n\r\n'.encode() + open(path, 'rb').read() + b'\r\n'
+                body += f'--{bd}--\r\n'.encode()
                 req = urllib.request.Request(url, body, {'Content-Type': f'multipart/form-data; boundary={bd}'})
             else:
                 req = urllib.request.Request(url, urllib.parse.urlencode({k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (list, dict)) else v) for k, v in (data or {}).items()}).encode())
