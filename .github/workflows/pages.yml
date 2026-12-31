@@ -21,6 +21,28 @@ jobs:
       - name: Check out the complete site
         uses: actions/checkout@v4
 
+      - name: Set up Node.js for JavaScript syntax checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Set up Python for pre-deployment checks
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Chromium smoke-test dependency
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Validate current-affairs data and all inline JavaScript
+        run: python tools/ci/quality_gate.py
+
+      - name: Smoke-test English and Telugu in Chromium
+        run: python tools/ci/quality_gate.py --runtime
+
       - name: Prepare an exact staging copy
         run: |
           mkdir -p _site

@@ -1,0 +1,49 @@
+name: Sulabham quality gate
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "current.html"
+      - "cad/**"
+      - "days/**"
+      - "tools/ci/**"
+      - ".github/workflows/pages.yml"
+      - ".github/workflows/sulabham-quality-gate.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sulabham-quality-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out proposed changes
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js for JavaScript syntax checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install browser test dependency
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Validate data and JavaScript
+        run: python tools/ci/quality_gate.py
+
+      - name: Test the actual English and Telugu page in Chromium
+        run: python tools/ci/quality_gate.py --runtime
