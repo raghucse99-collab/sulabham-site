@@ -1,0 +1,1516 @@
+{
+  "date": "2026-12-31",
+  "day": {
+    "en": "Thursday, December 31, 2026",
+    "te": "గురువారం, 31 డిసెంబర్ 2026"
+  },
+  "words": [
+    {
+      "w": "Financial trail",
+      "en": "The record of money moving through accounts or transactions, used to identify how an illegal activity is funded.",
+      "te": "ఒక అక్రమ కార్యకలాపానికి నిధులు ఎక్కడి నుంచి వస్తున్నాయో గుర్తించేందుకు ఆర్థిక లావాదేవీలను అనుసరించే దర్యాప్తు మార్గం.",
+      "ex": "Investigators followed the financial trail behind the trafficking network.",
+      "topic": "item_1"
+    },
+    {
+      "w": "Due process",
+      "en": "Fair legal procedures that authorities must follow before restricting a person's rights.",
+      "te": "వ్యక్తి హక్కులను పరిమితం చేసే ముందు అధికారులు తప్పనిసరిగా అనుసరించాల్సిన న్యాయపరమైన సముచిత ప్రక్రియ.",
+      "ex": "Enforcement action must follow due process.",
+      "topic": "item_1"
+    },
+    {
+      "w": "Fatality",
+      "en": "A death resulting from an accident, disaster or other event.",
+      "te": "ప్రమాదం లేదా ఇతర ఘటన వల్ల సంభవించిన మరణం.",
+      "ex": "The State aims to reduce road fatalities in 2027.",
+      "topic": "item_2"
+    },
+    {
+      "w": "Inter-departmental coordination",
+      "en": "Cooperation among different government departments to achieve a shared objective.",
+      "te": "ఒకే లక్ష్యాన్ని సాధించేందుకు వివిధ ప్రభుత్వ శాఖలు పరస్పరం సమన్వయంతో పనిచేయడం.",
+      "ex": "Road safety requires inter-departmental coordination.",
+      "topic": "item_2"
+    },
+    {
+      "w": "Capital subsidy",
+      "en": "Government financial support linked to eligible investment in fixed assets.",
+      "te": "అర్హత కలిగిన స్థిర ఆస్తుల పెట్టుబడికి ప్రభుత్వం అందించే ఆర్థిక ప్రోత్సాహకం.",
+      "ex": "The industrial policy offers capital subsidies to eligible units.",
+      "topic": "item_5"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_6",
+      "kind": "day",
+      "title": {
+        "en": "On this day: Royal charter creates the East India Company",
+        "te": "ఈ రోజున: ఈస్ట్ ఇండియా కంపెనీకి రాజ చార్టర్"
+      },
+      "line": {
+        "en": "On 31 December 1600, Elizabeth I granted a royal charter to the Governor and Company of Merchants of London trading to the East Indies. The charter gave the company a 15-year exclusive trading privilege; it did not itself establish British rule in India.",
+        "te": "1600 డిసెంబర్ 31న ఎలిజబెత్‌–I, తూర్పు ఇండీస్‌తో వాణిజ్యం చేయడానికి లండన్‌ వ్యాపారుల సంస్థకు రాజ చార్టర్‌ మంజూరు చేసింది. ఈ చార్టర్‌ 15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఇచ్చింది; ఇది ఒక్కటే భారతదేశంలో బ్రిటిష్‌ పాలనను స్థాపించలేదు."
+      },
+      "facts": [
+        [
+          {
+            "en": "Date",
+            "te": "తేదీ"
+          },
+          {
+            "en": "31 December 1600",
+            "te": "31 డిసెంబర్ 1600"
+          }
+        ],
+        [
+          {
+            "en": "Monarch",
+            "te": "రాజు / రాణి"
+          },
+          {
+            "en": "Elizabeth I of England",
+            "te": "ఇంగ్లాండ్‌ రాణి ఎలిజబెత్‌–I"
+          }
+        ],
+        [
+          {
+            "en": "Corporate name",
+            "te": "సంస్థ పేరు"
+          },
+          {
+            "en": "London merchants’ East Indies trading company",
+            "te": "తూర్పు ఇండీస్‌తో వాణిజ్యం చేసే లండన్‌ వ్యాపారుల గవర్నర్‌ అండ్‌ కంపెనీ"
+          }
+        ],
+        [
+          {
+            "en": "Initial privilege",
+            "te": "ప్రారంభ హక్కు"
+          },
+          {
+            "en": "15-year exclusive trading privilege",
+            "te": "15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కు"
+          }
+        ]
+      ],
+      "trap": {
+        "en": "The 1600 charter created a trading corporation; it did not immediately give the company territorial sovereignty or establish British rule over India.",
+        "te": "1600 చార్టర్‌ ఒక వాణిజ్య సంస్థను ఏర్పాటు చేసింది; వెంటనే భారత భూభాగంపై సార్వభౌమాధికారం లేదా బ్రిటిష్‌ పాలనను స్థాపించలేదు."
+      },
+      "color": "#8b5e34",
+      "tag": {
+        "en": "World History · Colonial Expansion",
+        "te": "ప్రపంచ చరిత్ర · వలస విస్తరణ"
+      },
+      "easy": [
+        {
+          "en": "On 31 December 1600, Queen Elizabeth I granted a royal charter to a group of London merchants trading to the East Indies. The company was incorporated as the Governor and Company of Merchants of London trading into the East Indies. The charter gave it an exclusive trading privilege for fifteen years in the specified regions.",
+          "te": "1600 డిసెంబర్‌ 31న, ఎలిజబెత్‌–I రాణి తూర్పు ఇండీస్‌తో వాణిజ్యం చేసే లండన్‌ వ్యాపారుల బృందానికి రాజ చార్టర్‌ మంజూరు చేసింది. ఈ సంస్థ ‘గవర్నర్‌ అండ్‌ కంపెనీ ఆఫ్‌ మర్చంట్స్‌ ఆఫ్‌ లండన్‌ ట్రేడింగ్‌ ఇంటు ది ఈస్ట్‌ ఇండీస్‌’ పేరుతో ఏర్పడింది. నిర్దిష్ట ప్రాంతాల్లో పదిహేను సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఈ చార్టర్‌ కల్పించింది."
+        },
+        {
+          "en": "This was a commercial corporation, not the immediate beginning of British territorial rule in India. The company’s later political and territorial power developed over a much longer period through trade, diplomacy, military conflict and changing imperial policies.",
+          "te": "ఇది ఒక వాణిజ్య సంస్థ మాత్రమే; భారతదేశంలో బ్రిటిష్‌ భూభాగ పాలన వెంటనే ప్రారంభమైందని దీని అర్థం కాదు. వాణిజ్యం, దౌత్యం, సైనిక ఘర్షణలు, మారుతున్న సామ్రాజ్య విధానాల ద్వారా చాలా కాలక్రమంలో కంపెనీ రాజకీయ, భూభాగాధికారం పెరిగింది."
+        }
+      ],
+      "tip": {
+        "en": "Remember the distinction: 1600 – royal charter and trading corporation; later centuries – expansion of political and territorial power.",
+        "te": "ఈ తేడాను గుర్తుంచుకోండి: 1600 – రాజ చార్టర్‌, వాణిజ్య సంస్థ; తరువాతి శతాబ్దాలు – రాజకీయ, భూభాగాధికారం విస్తరణ."
+      },
+      "mains": {
+        "en": "Explain how a chartered trading corporation could evolve into a political power in India. Distinguish its commercial origins from the later stages of territorial expansion.",
+        "te": "చార్టర్‌ పొందిన వాణిజ్య సంస్థ భారతదేశంలో రాజకీయ శక్తిగా ఎలా పరిణమించిందో వివరించండి. దాని వాణిజ్య ఆరంభాన్ని తరువాతి భూభాగ విస్తరణ దశల నుంచి వేరు చేసి విశ్లేషించండి."
+      },
+      "src": {
+        "en": "IGNCA historical text; Government of India publication",
+        "te": "ఇందిరా గాంధీ జాతీయ కళా కేంద్రం చారిత్రక పాఠ్యం; ఈస్ట్‌ ఇండియా కంపెనీపై భారత ప్రభుత్వ ప్రచురణ"
+      },
+      "refs": [
+        {
+          "t": "The Rise of the East India Company — Indira Gandhi National Centre for the Arts",
+          "u": "https://ignca.gov.in/Asi_data/42249.pdf#page=12"
+        },
+        {
+          "t": "The East India Company — Government of India publication",
+          "u": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2024/09/English.pdf#page=77"
+        }
+      ]
+    },
+    {
+      "id": "item_1",
+      "kind": "article",
+      "color": "#7b2d26",
+      "icon": "shield",
+      "tag": {
+        "en": "Andhra Pradesh · Drug Control",
+        "te": "ఆంధ్రప్రదేశ్ · మాదకద్రవ్యాల నియంత్రణ"
+      },
+      "title": {
+        "en": "EAGLE launches Operation Spider against drug networks",
+        "te": "డ్రగ్స్‌ నెట్‌వర్క్‌లపై ఈగల్‌ ‘ఆపరేషన్‌ స్పైడర్‌’ ప్రారంభం"
+      },
+      "line": {
+        "en": "A new statewide drive targets street-level drug distribution and the financial networks supporting trafficking.",
+        "te": "వీధి స్థాయిలో మాదకద్రవ్యాల విక్రయం, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లను లక్ష్యంగా రాష్ట్రవ్యాప్త ప్రత్యేక చర్య."
+      },
+      "easy": [
+        {
+          "en": "Andhra Pradesh’s Elite Anti-Narcotics Group for Law Enforcement (EAGLE) announced Operation Spider from 31 December 2026. The drive is intended to move beyond individual seizures and arrests by targeting street-level sellers, suppliers, financiers and the wider networks that sustain illegal drug distribution.",
+          "te": "ఆంధ్రప్రదేశ్‌ ఎలైట్‌ యాంటీ నార్కోటిక్స్‌ గ్రూప్‌ ఫర్‌ లా ఎన్‌ఫోర్స్‌మెంట్‌ (EAGLE) 2026 డిసెంబర్‌ 31 నుంచి ‘ఆపరేషన్‌ స్పైడర్‌’ను ప్రారంభించింది. వ్యక్తిగత స్వాధీనాలు, అరెస్టులకే పరిమితం కాకుండా వీధి స్థాయి విక్రేతలు, సరఫరాదారులు, ఆర్థిక సహకారులు, అక్రమ మాదకద్రవ్యాల పంపిణీకి మద్దతిచ్చే విస్తృత నెట్‌వర్క్‌లను లక్ష్యంగా చేసుకోవడం దీని ఉద్దేశం."
+        },
+        {
+          "en": "Figures released by EAGLE and reported by the media show that ganja seizures fell from 43,843 kg in 2025 to 27,713 kg in 2026, a reported decline of 37%. Registered NDPS cases fell from 1,721 to 1,268 (26%). These are enforcement statistics; a fall in seizures alone should not be interpreted as proof that drug use or trafficking has disappeared.",
+          "te": "ఈగల్‌ విడుదల చేసిన గణాంకాలను ఉటంకిస్తూ వచ్చిన వార్తల ప్రకారం, గంజాయి స్వాధీనాలు 2025లో 43,843 కిలోల నుంచి 2026లో 27,713 కిలోలకు తగ్గాయి. ఇది 37 శాతం తగ్గుదల. NDPS కేసులు 1,721 నుంచి 1,268కు (26 శాతం) తగ్గినట్లు నివేదించారు. ఇవి అమలు చర్యలకు సంబంధించిన గణాంకాలు మాత్రమే; స్వాధీనాలు తగ్గాయని చెప్పడం వల్ల మాదకద్రవ్యాల వినియోగం లేదా అక్రమ రవాణా పూర్తిగా అంతరించిందని అర్థం కాదు."
+        },
+        {
+          "en": "The agency has also reported that assets worth ₹10.24 crore were frozen or seized in 18 cases and that preventive detention provisions under the PIT NDPS Act were invoked in 276 cases. The policy question for governance is how enforcement, financial investigation, due process, prevention and rehabilitation can work together.",
+          "te": "18 కేసుల్లో ₹10.24 కోట్ల విలువైన ఆస్తులను స్తంభింపజేయడం లేదా స్వాధీనం చేసుకోవడం జరిగిందని, PIT NDPS చట్టం కింద 276 సందర్భాల్లో ముందస్తు నిర్బంధ నిబంధనలను వినియోగించామని సంస్థ తెలిపినట్లు వార్తలు పేర్కొన్నాయి. పాలనాపరంగా ముఖ్యమైన ప్రశ్న ఏమిటంటే—చట్ట అమలు, ఆర్థిక దర్యాప్తు, న్యాయ ప్రక్రియ, నివారణ, పునరావాసం సమన్వయంతో ఎలా సాగాలి అన్నది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Operation",
+            "te": "ఆపరేషన్‌"
+          },
+          {
+            "en": "Operation Spider",
+            "te": "ఆపరేషన్‌ స్పైడర్‌"
+          }
+        ],
+        [
+          {
+            "en": "Launch date",
+            "te": "ప్రారంభ తేదీ"
+          },
+          {
+            "en": "31 December 2026",
+            "te": "31 డిసెంబర్‌ 2026"
+          }
+        ],
+        [
+          {
+            "en": "Ganja seizures (2025 → 2026)",
+            "te": "గంజాయి స్వాధీనాలు (2025 → 2026)"
+          },
+          {
+            "en": "43,843 kg → 27,713 kg (−37%)",
+            "te": "43,843 కిలోలు → 27,713 కిలోలు (−37%)"
+          }
+        ],
+        [
+          {
+            "en": "NDPS cases (2025 → 2026)",
+            "te": "NDPS కేసులు (2025 → 2026)"
+          },
+          {
+            "en": "1,721 → 1,268 (−26%)",
+            "te": "1,721 → 1,268 (−26%)"
+          }
+        ],
+        [
+          {
+            "en": "Assets frozen/seized",
+            "te": "స్తంభింపజేసిన / స్వాధీనం చేసిన ఆస్తులు"
+          },
+          {
+            "en": "₹10.24 crore in 18 cases",
+            "te": "18 కేసుల్లో ₹10.24 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "AP sees 37% drop in ganja seizures, EAGLE launches Operation Spider — The Times of India, 31 Dec 2026",
+          "u": "https://timesofindia.indiatimes.com/city/vijayawada/ap-sees-37-drop-in-ganja-seizures-eagle-launches-operation-spider/articleshow/137180591.cms"
+        },
+        {
+          "t": "ఆపరేషన్ స్పైడర్‌పై ఈగల్ వివరాలు — ఆంధ్రజ్యోతి, 31 Dec 2026",
+          "u": "https://www.andhrajyothy.com/2026/andhra-pradesh/eagle-announces-operation-spider-to-eradicate-ganja-trade-in-andhra-pradesh-1590939.html"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "How Operation Spider widens enforcement",
+            "te": "ఆపరేషన్‌ స్పైడర్‌ చర్యల విస్తృతి"
+          },
+          "items": [
+            {
+              "i": "🛒",
+              "t": {
+                "en": "Street-level sellers",
+                "te": "వీధి స్థాయి విక్రేతలు"
+              }
+            },
+            {
+              "i": "🔗",
+              "t": {
+                "en": "Suppliers & networks",
+                "te": "సరఫరాదారులు, నెట్‌వర్క్‌లు"
+              }
+            },
+            {
+              "i": "💳",
+              "t": {
+                "en": "Financial trail",
+                "te": "ఆర్థిక లావాదేవీల దర్యాప్తు"
+              }
+            },
+            {
+              "i": "⚖️",
+              "t": {
+                "en": "Lawful enforcement",
+                "te": "చట్టబద్ధమైన అమలు"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Do not equate a decline in seizures or registered cases with proof that the underlying problem has ended.",
+        "te": "స్వాధీనాలు లేదా నమోదైన కేసులు తగ్గడాన్ని సమస్య పూర్తిగా అంతరించిందనే ఆధారంగా భావించకండి."
+      },
+      "tip": {
+        "en": "EAGLE is Andhra Pradesh’s anti-narcotics enforcement group; NDPS refers to the Narcotic Drugs and Psychotropic Substances Act, 1985.",
+        "te": "EAGLE ఆంధ్రప్రదేశ్‌ మాదకద్రవ్యాల నిరోధక అమలు బృందం; NDPS అనేది Narcotic Drugs and Psychotropic Substances Act, 1985."
+      },
+      "mains": {
+        "en": "Examine how anti-narcotics enforcement can combine supply-chain disruption, financial investigation, prevention, rehabilitation and safeguards for due process.",
+        "te": "మాదకద్రవ్యాల సరఫరా గొలుసును విచ్ఛిన్నం చేయడం, ఆర్థిక దర్యాప్తు, నివారణ, పునరావాసం, న్యాయ ప్రక్రియ రక్షణలను మాదకద్రవ్యాల నిరోధక చర్యలు ఎలా సమన్వయం చేయగలవో పరిశీలించండి."
+      },
+      "src": {
+        "en": "The Times of India; Andhra Jyothy (EAGLE figures and announcement)",
+        "te": "టైమ్స్‌ ఆఫ్‌ ఇండియా; ఆంధ్రజ్యోతి (ఈగల్‌ గణాంకాలు, ప్రకటన)"
+      },
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements about Andhra Pradesh’s Operation Spider:\nI. It was announced by the EAGLE anti-narcotics group from 31 December 2026.\nII. Its stated focus includes street-level drug sellers and the financial networks supporting trafficking.\nIII. The reported fall in ganja seizures proves that drug trafficking has been eliminated in the State.\nWhich of the statements given above are correct?",
+          "te": "ఆంధ్రప్రదేశ్‌ ‘ఆపరేషన్‌ స్పైడర్‌’కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఈగల్‌ మాదకద్రవ్యాల నిరోధక బృందం దీనిని 2026 డిసెంబర్‌ 31 నుంచి ప్రారంభిస్తున్నట్లు ప్రకటించింది.\nII. వీధి స్థాయి మాదకద్రవ్యాల విక్రేతలు, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లు దీని లక్ష్యాల్లో ఉన్నాయి.\nIII. గంజాయి స్వాధీనాలు తగ్గినట్లు వచ్చిన గణాంకాలు రాష్ట్రంలో అక్రమ రవాణా పూర్తిగా నిర్మూలించబడిందని నిరూపిస్తాయి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+        },
+        "st": [
+          {
+            "en": "I. It was announced by the EAGLE anti-narcotics group from 31 December 2026.",
+            "te": "I. ఈగల్‌ మాదకద్రవ్యాల నిరోధక బృందం దీనిని 2026 డిసెంబర్‌ 31 నుంచి ప్రారంభిస్తున్నట్లు ప్రకటించింది."
+          },
+          {
+            "en": "II. Its stated focus includes street-level drug sellers and the financial networks supporting trafficking.",
+            "te": "II. వీధి స్థాయి విక్రేతలు, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లు దీని లక్ష్యాల్లో ఉన్నాయి."
+          },
+          {
+            "en": "III. The reported fall in ganja seizures proves that drug trafficking has been eliminated in the State.",
+            "te": "III. గంజాయి స్వాధీనాలు తగ్గినట్లు వచ్చిన గణాంకాలు రాష్ట్రంలో అక్రమ రవాణా పూర్తిగా నిర్మూలించబడిందని నిరూపిస్తాయి."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. Operation Spider was announced by EAGLE from 31 December and is aimed at street-level distribution and the networks behind it. Statement III is incorrect: a reduction in seizures is an enforcement statistic, not proof that trafficking has ended.",
+          "te": "I, II ప్రకటనలు సరైనవి. డిసెంబర్‌ 31 నుంచి ఆపరేషన్‌ స్పైడర్‌ను ఈగల్‌ ప్రకటించింది; వీధి స్థాయి విక్రయాలు, వాటి వెనుక ఉన్న నెట్‌వర్క్‌లపై దృష్టి పెడుతుంది. III తప్పు: స్వాధీనాలు తగ్గడం ఒక అమలు గణాంకం మాత్రమే; అక్రమ రవాణా పూర్తిగా ఆగిపోయిందని దాని ద్వారా నిరూపించలేం."
+        }
+      }
+    },
+    {
+      "id": "item_2",
+      "kind": "article",
+      "color": "#244f73",
+      "icon": "traffic-cone",
+      "tag": {
+        "en": "Andhra Pradesh · Public Safety",
+        "te": "ఆంధ్రప్రదేశ్‌ · ప్రజా భద్రత"
+      },
+      "title": {
+        "en": "AP sets a 2027 target of fewer than 5,000 road deaths",
+        "te": "2027లో రోడ్డు ప్రమాద మరణాలు 5,000లోపు ఉండాలని ఏపీ లక్ష్యం"
+      },
+      "line": {
+        "en": "A multi-department road-safety plan under Operation Trishul calls for district targets, monthly reviews and a campaign from 1 January 2027.",
+        "te": "ఆపరేషన్‌ త్రిశూల్‌ పరిధిలో జిల్లా లక్ష్యాలు, నెలవారీ సమీక్షలు, 2027 జనవరి 1 నుంచి ప్రత్యేక ప్రచారంతో బహుశాఖ రోడ్డు భద్రతా కార్యాచరణను అమలు చేయాలని నిర్ణయించారు."
+      },
+      "easy": [
+        {
+          "en": "Andhra Pradesh DGP Harish Kumar Gupta has called for a coordinated, multi-department effort to reduce road fatalities to fewer than 5,000 in 2027. The target was discussed at a state-level road-safety workshop in Mangalagiri as part of Operation Trishul. Departments have been asked to prepare district-level action plans, with an intensive campaign scheduled from 1 January 2027.",
+          "te": "2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించేందుకు అన్ని శాఖలు సమన్వయంతో పనిచేయాలని ఆంధ్రప్రదేశ్‌ DGP హరీశ్‌ కుమార్‌ గుప్తా పిలుపునిచ్చారు. ఆపరేషన్‌ త్రిశూల్‌లో భాగంగా మంగళగిరిలో జరిగిన రాష్ట్రస్థాయి రోడ్డు భద్రతా సమావేశంలో ఈ లక్ష్యాన్ని చర్చించారు. జిల్లా స్థాయి కార్యాచరణ ప్రణాళికలు సిద్ధం చేయాలని, 2027 జనవరి 1 నుంచి ప్రత్యేక ప్రచారం చేపట్టాలని సూచించారు."
+        },
+        {
+          "en": "Integrated Road Accident Database (iRAD) figures cited at the workshop showed 14,931 crashes and 7,119 deaths in the State up to 12 December 2026. National and State highways together accounted for 71% of fatal crashes. Two-wheeler riders and pedestrians made up about three-fourths of the victims; the report also highlighted widespread non-use of helmets among riders killed.",
+          "te": "సమావేశంలో ప్రస్తావించిన Integrated Road Accident Database (iRAD) గణాంకాల ప్రకారం, 2026 డిసెంబర్‌ 12 వరకు రాష్ట్రంలో 14,931 ప్రమాదాలు, 7,119 మరణాలు నమోదయ్యాయి. ప్రాణాంతక ప్రమాదాల్లో 71 శాతం జాతీయ, రాష్ట్ర రహదారులపై జరిగాయి. బాధితుల్లో ద్విచక్ర వాహనదారులు, పాదచారులు కలిపి సుమారు మూడు వంతులు ఉన్నారు; మరణించిన ద్విచక్ర వాహనదారుల్లో హెల్మెట్‌ వినియోగం తక్కువగా ఉందని నివేదిక పేర్కొంది."
+        },
+        {
+          "en": "The plan calls for coordination among police, transport, roads and buildings, municipal administration, panchayat raj, health and highway authorities. Monthly district-wise reviews can help identify high-risk stretches and improve enforcement, engineering, emergency response and public awareness. The 5,000 figure is a policy target, not a guaranteed outcome.",
+          "te": "పోలీసులు, రవాణా, రోడ్లు-భవనాలు, మున్సిపల్‌ పరిపాలన, పంచాయతీరాజ్‌, ఆరోగ్య, జాతీయ రహదారుల శాఖలు సమన్వయంతో పనిచేయాలని కార్యాచరణ సూచిస్తోంది. జిల్లా వారీ నెలవారీ సమీక్షల ద్వారా ప్రమాదకర ప్రాంతాలను గుర్తించి, చట్ట అమలు, రహదారి ఇంజినీరింగ్‌, అత్యవసర వైద్య స్పందన, ప్రజా అవగాహనను మెరుగుపరచవచ్చు. 5,000 అనేది ప్రభుత్వ లక్ష్యం మాత్రమే; హామీ ఇచ్చిన ఫలితం కాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "2027 target",
+            "te": "2027 లక్ష్యం"
+          },
+          {
+            "en": "Fewer than 5,000 road deaths",
+            "te": "5,000లోపు రోడ్డు ప్రమాద మరణాలు"
+          }
+        ],
+        [
+          {
+            "en": "2026 data cut-off",
+            "te": "2026 గణాంకాల తేదీ పరిమితి"
+          },
+          {
+            "en": "Up to 12 December",
+            "te": "డిసెంబర్‌ 12 వరకు"
+          }
+        ],
+        [
+          {
+            "en": "Crashes / deaths",
+            "te": "ప్రమాదాలు / మరణాలు"
+          },
+          {
+            "en": "14,931 / 7,119",
+            "te": "14,931 / 7,119"
+          }
+        ],
+        [
+          {
+            "en": "Highways",
+            "te": "రహదారులు"
+          },
+          {
+            "en": "71% of fatal crashes on National & State Highways",
+            "te": "ప్రాణాంతక ప్రమాదాల్లో 71% జాతీయ, రాష్ట్ర రహదారులపై"
+          }
+        ],
+        [
+          {
+            "en": "Campaign",
+            "te": "ప్రచారం"
+          },
+          {
+            "en": "From 1 January 2027",
+            "te": "1 జనవరి 2027 నుంచి"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Andhra Pradesh targets 5,000 road deaths by 2027 amid safety push — The Times of India, 31 Dec 2026",
+          "u": "https://timesofindia.indiatimes.com/city/vijayawada/andhra-pradesh-targets-5000-road-deaths-by-2027-amid-safety-push/articleshow/137180686.cms"
+        },
+        {
+          "t": "DGP calls for unified action plan to reduce road deaths — The Hans India, 31 Dec 2026",
+          "u": "https://www.thehansindia.com/news/cities/guntur/dgp-calls-for-unified-action-plan-to-reduce-road-deaths-1157841"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Road-safety action framework",
+            "te": "రోడ్డు భద్రతా కార్యాచరణ"
+          },
+          "items": [
+            {
+              "i": "🚓",
+              "t": {
+                "en": "Enforcement",
+                "te": "చట్ట అమలు"
+              }
+            },
+            {
+              "i": "🛣️",
+              "t": {
+                "en": "Safer roads",
+                "te": "సురక్షిత రహదారులు"
+              }
+            },
+            {
+              "i": "🚑",
+              "t": {
+                "en": "Emergency response",
+                "te": "అత్యవసర స్పందన"
+              }
+            },
+            {
+              "i": "📊",
+              "t": {
+                "en": "District reviews",
+                "te": "జిల్లా సమీక్షలు"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "The 2027 figure is a target. The 7,119 deaths are reported through 12 December 2026, not a final full-year total.",
+        "te": "2027లో 5,000లోపు అనేది లక్ష్యం. 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి; పూర్తి ఏడాది తుది గణాంకం కాదు."
+      },
+      "tip": {
+        "en": "iRAD stands for Integrated Road Accident Database. Operation Trishul is the road-safety coordination effort referenced at the workshop.",
+        "te": "iRAD అంటే Integrated Road Accident Database. సమావేశంలో ప్రస్తావించిన రోడ్డు భద్రతా సమన్వయ కార్యక్రమం ఆపరేషన్‌ త్రిశూల్‌."
+      },
+      "mains": {
+        "en": "Discuss the role of inter-departmental coordination, road engineering, enforcement, emergency care and behavioural change in reducing road fatalities.",
+        "te": "రోడ్డు ప్రమాద మరణాలను తగ్గించడంలో శాఖల మధ్య సమన్వయం, రహదారి ఇంజినీరింగ్‌, చట్ట అమలు, అత్యవసర వైద్యం, ప్రవర్తనా మార్పు పాత్రను చర్చించండి."
+      },
+      "src": {
+        "en": "The Times of India; The Hans India (DGP workshop and iRAD figures)",
+        "te": "టైమ్స్‌ ఆఫ్‌ ఇండియా; ది హాన్స్‌ ఇండియా (DGP సమావేశం, iRAD గణాంకాలు)"
+      },
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements about Andhra Pradesh’s 2027 road-safety plan:\nI. The State has set a target of fewer than 5,000 road deaths in 2027.\nII. The 7,119 deaths cited at the workshop were recorded up to 12 December 2026.\nIII. The target is to be achieved by the Police alone, without coordination with other departments.\nWhich of the statements given above are correct?",
+          "te": "ఆంధ్రప్రదేశ్‌ 2027 రోడ్డు భద్రతా ప్రణాళికకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. 2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది.\nII. సమావేశంలో పేర్కొన్న 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి.\nIII. ఇతర శాఖలతో సమన్వయం లేకుండా పోలీసులు మాత్రమే ఈ లక్ష్యాన్ని సాధించాలి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+        },
+        "st": [
+          {
+            "en": "I. The State has set a target of fewer than 5,000 road deaths in 2027.",
+            "te": "I. 2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది."
+          },
+          {
+            "en": "II. The 7,119 deaths cited at the workshop were recorded up to 12 December 2026.",
+            "te": "II. సమావేశంలో పేర్కొన్న 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి."
+          },
+          {
+            "en": "III. The target is to be achieved by the Police alone, without coordination with other departments.",
+            "te": "III. ఇతర శాఖలతో సమన్వయం లేకుండా పోలీసులు మాత్రమే ఈ లక్ష్యాన్ని సాధించాలి."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. The State target is below 5,000 deaths in 2027, while 7,119 deaths were reported only up to 12 December 2026. Statement III is incorrect because the plan calls for coordination across multiple departments.",
+          "te": "I, II ప్రకటనలు సరైనవి. 2027 లక్ష్యం 5,000లోపు మరణాలు; 7,119 అనేది 2026 డిసెంబర్‌ 12 వరకు నమోదైన గణాంకం మాత్రమే. III తప్పు, ఎందుకంటే ఈ ప్రణాళిక అనేక శాఖల సమన్వయాన్ని కోరుతోంది."
+        }
+      }
+    },
+    {
+      "id": "item_3",
+      "kind": "article",
+      "color": "#8b0000",
+      "icon": "rupee",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding the major welfare and pension schemes in Andhra Pradesh for 2026:\nI. The NTR Bharosa pension scheme provides ₹4,000 per month for old age and widow pensions, and higher amounts for specific categories such as disability.\nII. Annadata Sukhibhava provides financial investment support to eligible farmers, combining state support with the central PM-KISAN scheme to reach a total of ₹20,000 annually.\nIII. All welfare disbursements under NTR Bharosa are exclusively distributed in cash at home without any bank account linkage.\nWhich of the statements given above are correct?",
+          "te": "2026 కోసం ఆంధ్రప్రదేశ్ లోని ప్రధాన సంక్షేమ మరియు పింఛన్ పథకాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. NTR భరోసా పింఛన్ పథకం వృద్ధాప్య మరియు విధవ పింఛన్ల కోసం నెలకు ₹4,000 మరియు వైకల్యం వంటి నిర్దిష్ట వర్గాలకు ఎక్కువ మొత్తాలను అందిస్తుంది.\nII. అన్నదాత సుఖీభవ అర్హులైన రైతులకు రాష్ట్ర మద్దతును కేంద్ర PM-KISAN పథకంతో అనుసంధానించి ఏటా మొత్తం ₹20,000 ఆర్థిక పెట్టుబడి సహాయాన్ని అందిస్తుంది.\nIII. NTR భరోసా కింద అన్ని సంక్షేమ పంపిణీలు ఏ బ్యాంక్ ఖాతా అనుసంధానం లేకుండా కేవలం ఇంట్లోనే నగదు రూపంలో మాత్రమే పంపిణీ చేయబడతాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I. The NTR Bharosa pension scheme provides ₹4,000 per month for old age and widow pensions, and higher amounts for specific categories such as disability.",
+            "te": "I. NTR భరోసా పింఛన్ పథకం వృద్ధాప్య మరియు విధవ పింఛన్ల కోసం నెలకు ₹4,000 మరియు వైకల్యం వంటి నిర్దిష్ట వర్గాలకు ఎక్కువ మొత్తాలను అందిస్తుంది."
+          },
+          {
+            "en": "II. Annadata Sukhibhava provides financial investment support to eligible farmers, combining state support with the central PM-KISAN scheme to reach a total of ₹20,000 annually.",
+            "te": "II. అన్నదాత సుఖీభవ అర్హులైన రైతులకు రాష్ట్ర మద్దతును కేంద్ర PM-KISAN పథకంతో అనుసంధానించి ఏటా మొత్తం ₹20,000 ఆర్థిక పెట్టుబడి సహాయాన్ని అందిస్తుంది."
+          },
+          {
+            "en": "III. All welfare disbursements under NTR Bharosa are exclusively distributed in cash at home without any bank account linkage.",
+            "te": "III. NTR భరోసా కింద అన్ని సంక్షేమ పంపిణీలు ఏ బ్యాంక్ ఖాతా అనుసంధానం లేకుండా కేవలం ఇంట్లోనే నగదు రూపంలో మాత్రమే పంపిణీ చేయబడతాయి."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct as NTR Bharosa provides ₹4,000/month and Annadata Sukhibhava provides ₹20,000/year. Statement III is incorrect because central assistance portions are routed through Aadhaar-linked bank accounts while state shares are disbursed at home.",
+          "te": "ప్రకటనలు I మరియు II సరైనవి, ఎందుకంటే NTR భరోసా నెలకు ₹4,000 మరియు అన్నదాత సుఖీభవ సంవత్సరానికి ₹20,000 అందిస్తుంది. ప్రకటన III తప్పు, ఎందుకంటే కేంద్ర సహాయ భాగాలు ఆధార్-లింక్డ్ బ్యాంక్ ఖాతాల ద్వారా మరియు రాష్ట్ర వాటా ఇంట్లోనే పంపిణీ చేయబడతాయి."
+        }
+      },
+      "tag": {
+        "en": "Andhra Pradesh Welfare Schemes",
+        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ పథకాలు"
+      },
+      "title": {
+        "en": "Andhra Pradesh Welfare Architecture 2026: NTR Bharosa & Annadata Sukhibhava",
+        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ నిర్మాణం 2026: NTR భరోసా & అన్నదాత సుఖీభవ"
+      },
+      "line": {
+        "en": "Comprehensive analysis of social security pensions and farmer investment support schemes in AP.",
+        "te": "AP లో సామాజిక భద్రతా పింఛన్లు మరియు రైతు పెట్టుబడి సహాయ పథకాల సమగ్ర విశ్లేషణ."
+      },
+      "easy": [
+        {
+          "en": "The Andhra Pradesh government's fiscal framework for 2026-27 prioritizes direct social security and agricultural support through flagship initiatives such as the NTR Bharosa Pension Scheme and Annadata Sukhibhava. These programmes form core components of the state's welfare commitments, targeting vulnerable demographic segments and agrarian livelihoods.",
+          "te": "2026-27 కోసం ఆంధ్రప్రదేశ్ ప్రభుత్వ ఆర్థిక విధానం NTR భరోసా పింఛన్ పథకం మరియు అన్నదాత సుఖీభవ వంటి ప్రధాన కార్యక్రమాల ద్వారా ప్రత్యక్ష సామాజిక భద్రత మరియు వ్యవసాయ మద్దతుకు ప్రాధాన్యత ఇస్తుంది. ఈ కార్యక్రమాలు రాష్ట్ర సంక్షేమ నిబద్ధతలలో కోర్ భాగాలుగా ఏర్పడి, బలహీన వర్గాల జనాభా మరియు వ్యవసాయ జీవనోపాధులను లక్ష్యంగా చేసుకుంటాయి."
+        },
+        {
+          "en": "Under NTR Bharosa, monthly disbursements stand at ₹4,000 for old-age and widow beneficiaries, and ₹6,000 for individuals with disabilities. Administrative mechanisms combine home-based cash delivery with Aadhaar-linked bank account transfers for central allocations. Simultaneously, Annadata Sukhibhava integrates ₹6,000 from the central PM-KISAN initiative with state funding to disburse ₹20,000 annually to eligible farmer families.",
+          "te": "NTR భరోసా కింద, వృద్ధాప్య మరియు విధవ లబ్ధిదారులకు నెలకు ₹4,000 మరియు వైకల్యం ఉన్న వ్యక్తులకు ₹6,000 నెలవారీ పంపిణీ చేయబడుతుంది. పరిపాలనా విధానాలు కేంద్ర కేటాయింపుల కోసం ఆధార్-లింక్డ్ బ్యాంక్ ఖాతా బదిలీలతో ఇళ్ల వద్దే నగదు డెలివరీని మిళితం చేస్తాయి. అదే సమయంలో, అన్నదాత సుఖీభవ కేంద్ర PM-KISAN చొరవ నుండి ₹6,000 రాష్ట్ర నిధులతో అనుసంధానించి అర్హులైన రైతు కుటుంబాలకు ఏటా ₹20,000 అందజేస్తుంది."
+        },
+        {
+          "en": "For APPSC aspirants, analyzing these welfare mechanisms provides critical insight into fiscal deficit management, cooperative federalism in centrally sponsored schemes, and state-level distributive justice frameworks tied to the GSDP.",
+          "te": "APPSC అభ్యర్థులకు, ఈ సంక్షేమ విధానాలను విశ్లేషించడం వల్ల ఆర్థిక లోటు నిర్వహణ, కేంద్ర ప్రాయోజిత పథకాలలో సహకార సమాఖ్య విధానం మరియు GSDPకి ముడిపడి ఉన్న రాష్ట్ర స్థాయి పంపిణీ న్యాయ వ్యవస్థలపై కీలకమైన అంతర్దృష్టి లభిస్తుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "NTR Bharosa Pension (Old Age)",
+            "te": "NTR భరోసా పింఛన్ (వృద్ధాప్యం)"
+          },
+          {
+            "en": "₹4,000 per month",
+            "te": "నెలకు ₹4,000"
+          }
+        ],
+        [
+          {
+            "en": "NTR Bharosa Pension (Disability)",
+            "te": "NTR భరోసా పింఛన్ (వైకల్యం)"
+          },
+          {
+            "en": "₹6,000 per month",
+            "te": "నెలకు ₹6,000"
+          }
+        ],
+        [
+          {
+            "en": "Annadata Sukhibhava Total",
+            "te": "అన్నదాత సుఖీభవ మొత్తం"
+          },
+          {
+            "en": "₹20,000 per year",
+            "te": "సంవత్సరానికి ₹20,000"
+          }
+        ],
+        [
+          {
+            "en": "PM-KISAN Central Share",
+            "te": "PM-KISAN కేంద్ర వాటా"
+          },
+          {
+            "en": "₹6,000 per year",
+            "te": "సంవత్సరానికి ₹6,000"
+          }
+        ],
+        [
+          {
+            "en": "Pensions Budget Allocation",
+            "te": "పింఛన్ల బడ్జెట్ కేటాయింపు"
+          },
+          {
+            "en": "₹27,719 crore",
+            "te": "₹27,719 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Andhra Pradesh Budget Analysis 2026-27 — PRS Legislative Research",
+          "u": "https://prsindia.org/budgets/states/andhra-pradesh-budget-analysis-2026-27"
+        },
+        {
+          "t": "Agriculture Department — Tirupati District, Government of Andhra Pradesh",
+          "u": "https://tirupati.ap.gov.in/agriculture/"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Annadata Sukhibhava Funding Flow",
+            "te": "అన్నదాత సుఖీభవ నిధుల ప్రవాహం"
+          },
+          "items": [
+            {
+              "i": "🏛️",
+              "t": {
+                "en": "Central PM-KISAN (₹6k)",
+                "te": "కేంద్ర PM-KISAN (₹6వేలు)"
+              }
+            },
+            {
+              "i": "🌾",
+              "t": {
+                "en": "State Addition",
+                "te": "రాష్ట్ర అదనపు మొత్తం"
+              }
+            },
+            {
+              "i": "💰",
+              "t": {
+                "en": "Total Support (₹20k/yr)",
+                "te": "మొత్తం మద్దతు (సంవత్సరానికి ₹20వేలు)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Assuming Annadata Sukhibhava is entirely centrally funded without state augmentation.",
+        "te": "అన్నదాత సుఖీభవ పూర్తిగా కేంద్ర నిధులతోనే నడుస్తుందని, రాష్ట్ర అదనపు నిధులు ఉండవని భావించడం."
+      },
+      "tip": {
+        "en": "Remember: NTR Bharosa base pension is ₹4,000, while Annadata Sukhibhava total is ₹20,000.",
+        "te": "గుర్తుంచుకోండి: NTR భరోసా ప్రాథమిక పింఛన్ ₹4,000, అయితే అన్నదాత సుఖీభవ మొత్తం ₹20,000."
+      },
+      "mains": {
+        "en": "Analyze the socioeconomic impact of direct benefit transfer and social security pension schemes on poverty alleviation in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో దారిద్య్ర నిర్మూలనపై ప్రత్యక్ష ప్రయోజన బదిలీ మరియు సామాజిక భద్రతా పింఛన్ పథకాల సామాజిక ఆర్థిక ప్రభావాన్ని విశ్లేషించండి."
+      },
+      "src": {
+        "en": "NIIR / Govt Schemes India AP Reports 2026",
+        "te": "NIIR / ప్రభుత్వ పథకాలు ఇండియా AP నివేదికలు 2026"
+      }
+    },
+    {
+      "id": "item_4",
+      "kind": "article",
+      "color": "#003366",
+      "icon": "leaf",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding educational and household welfare schemes in Andhra Pradesh:\nI. Thalliki Vandanam provides ₹15,000 annually per eligible student to support schooling expenses, with a portion allocated for school upkeep.\nII. Deepam 2.0 provides qualifying households with three free LPG cylinder refills annually.\nIII. Stree Shakti provides free travel for women and girls exclusively on luxury interstate AC buses operated by APSRTC.\nWhich of the statements given above are correct?",
+          "te": "ఆంధ్రప్రదేశ్‌లోని విద్యా మరియు కుటుంబ సంక్షేమ పథకాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. తల్లికి వందనం పాఠశాల ఖర్చులకు మద్దతుగా అర్హులైన ప్రతి విద్యార్థికి ఏటా ₹15,000 అందిస్తుంది, ఇందులో కొంత భాగం పాఠశాల నిర్వహణకు కేటాయించబడుతుంది.\nII. దీపం 2.0 అర్హత గల కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది.\nIII.స్త్రీ శక్తి APSRTC ద్వారా నడిచే లగ్జరీ ఇంటర్‌స్టేట్ AC బస్సులలో మాత్రమే మహిళలు మరియు బాలికలకు ఉచిత ప్రయాణాన్ని అందిస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+        },
+        "st": [
+          {
+            "en": "I. Thalliki Vandanam provides ₹15,000 annually per eligible student to support schooling expenses, with a portion allocated for school upkeep.",
+            "te": "I. తల్లికి వందనం పాఠశాల ఖర్చులకు మద్దతుగా అర్హులైన ప్రతి విద్యార్థికి ఏటా ₹15,000 అందిస్తుంది, ఇందులో కొంత భాగం పాఠశాల నిర్వహణకు కేటాయించబడుతుంది."
+          },
+          {
+            "en": "II. Deepam 2.0 provides qualifying households with three free LPG cylinder refills annually.",
+            "te": "II. దీపం 2.0 అర్హత గల కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది."
+          },
+          {
+            "en": "III. Stree Shakti provides free travel for women and girls exclusively on luxury interstate AC buses operated by APSRTC.",
+            "te": "III. స్త్రీ శక్తి APSRTC ద్వారా నడిచే లగ్జరీ ఇంటర్‌స్టేట్ AC బస్సులలో మాత్రమే మహిళలు మరియు బాలికలకు ఉచిత ప్రయాణాన్ని అందిస్తుంది."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. Statement III is incorrect because Stree Shakti provides free travel on non-luxury APSRTC buses inside the state, excluding luxury and interstate services.",
+          "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు, ఎందుకంటే స్త్రీ శక్తి లగ్జరీ మరియు ఇంటర్‌స్టేట్ సేవలను మినహాయించి రాష్ట్రంలోని నాన్-లగ్జరీ APSRTC బస్సులలో ఉచిత ప్రయాణాన్ని అందిస్తుంది."
+        }
+      },
+      "tag": {
+        "en": "Education & Household Welfare",
+        "te": "విద్య & కుటుంబ సంక్షేమం"
+      },
+      "title": {
+        "en": "Thalliki Vandanam & Deepam 2.0: Human Capital & Energy Security in AP",
+        "te": "తల్లికి వందనం & దీపం 2.0: AP లో మానవ మూలధనం & ఇంధన భద్రత"
+      },
+      "line": {
+        "en": "Examining educational grants, free LPG refills, and public transport welfare schemes in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో విద్యా గ్రాంట్లు, ఉచిత LPG రీఫిల్స్ మరియు ప్రజా రవాణా సంక్షేమ పథకాలను పరిశీలించడం."
+      },
+      "easy": [
+        {
+          "en": "Andhra Pradesh's welfare architecture emphasizes human capital formation and household energy security through schemes like Thalliki Vandanam and Deepam 2.0. Thalliki Vandanam allocates ₹15,000 annually per student from Class 1 to Intermediate, easing household financial barriers and encouraging school retention.",
+          "te": "ఆంధ్రప్రదేశ్ సంక్షేమ నిర్మాణం తల్లికి వందనం మరియు దీపం 2.0 వంటి పథకాల ద్వారా మానవ మూలధన నిర్మాణం మరియు గృహ ఇంధన భద్రతకు ప్రాధాన్యత ఇస్తుంది. తల్లికి వందనం 1వ తరగతి నుండి ఇంటర్మీడియట్ వరకు ప్రతి విద్యార్థికి సంవత్సరానికి ₹15,000 కేటాయిస్తుంది, ఇది గృహ ఆర్థిక అడ్డంకులను తొలగించి పాఠశాలలో విద్యార్థులు కొనసాగేలా ప్రోత్సహిస్తుంది."
+        },
+        {
+          "en": "Concurrently, Deepam 2.0 provides three free LPG cylinder refills annually to eligible rice-card holding families, directly addressing clean cooking fuel access and reducing household expenditure on domestic energy. The Stree Shakti scheme complements this by enabling free travel for women, girls, and transgender persons on non-luxury APSRTC buses within the state.",
+          "te": "అదే సమయంలో, దీపం 2.0 అర్హత గల రైస్-కార్డ్ కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది, ఇది స్వచ్ఛమైన వంట ఇంధన ప్రాప్యతను నేరుగా పరిష్కరిస్తుంది మరియు గృహ ఇంధన ఖర్చులను తగ్గిస్తుంది. స్త్రీ శక్తి పథకం రాష్ట్రంలోని నాన్-లగ్జరీ APSRTC బస్సులలో మహిళలు, బాలికలు మరియు ట్రాన్స్‌జెండర్ వ్యక్తులకు ఉచిత ప్రయాణాన్ని కల్పించడం ద్వారా దీనిని పూర్తి చేస్తుంది."
+        },
+        {
+          "en": "For APPSC aspirants, these initiatives connect directly with socio-economic development planning, women's empowerment indicators, and the evaluation of targeted subsidy delivery models in state governance.",
+          "te": "APPSC అభ్యర్థులకు, ఈ కార్యక్రమాలు సామాజిక-ఆర్థిక అభివృద్ధి ప్రణాళిక, మహిళా సాధికారత సూచికలు మరియు రాష్ట్ర పాలనలో లక్షిత సబ్సిడీ డెలివరీ నమూనాల మూల్యాంకనంతో నేరుగా అనుసంధానించబడి ఉంటాయి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Thalliki Vandanam Grant",
+            "te": "తల్లికి వందనం గ్రాంటు"
+          },
+          {
+            "en": "₹15,000 per student/year",
+            "te": "విద్యార్థికి సంవత్సరానికి ₹15,000"
+          }
+        ],
+        [
+          {
+            "en": "Deepam 2.0 Benefit",
+            "te": "దీపం 2.0 ప్రయోజనం"
+          },
+          {
+            "en": "3 free LPG refills/year",
+            "te": "సంవత్సరానికి 3 ఉచిత LPG రీఫిల్స్"
+          }
+        ],
+        [
+          {
+            "en": "Stree Shakti Scope",
+            "te": "స్త్రీ శక్తి పరిధి"
+          },
+          {
+            "en": "Free travel on non-luxury buses",
+            "te": "నాన్-లగ్జరీ బస్సులలో ఉచిత ప్రయాణం"
+          }
+        ],
+        [
+          {
+            "en": "Talliki Vandanam Budget",
+            "te": "తల్లికి వందనం బడ్జెట్"
+          },
+          {
+            "en": "₹8,456 crore",
+            "te": "₹8,456 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Stree Shakti Scheme — APSRTC official coverage page",
+          "u": "https://apsrtc.ap.gov.in/coverage.php"
+        },
+        {
+          "t": "Civil Supplies — West Godavari District, Government of Andhra Pradesh (Deepam-2)",
+          "u": "https://westgodavari.ap.gov.in/civil-supplies/"
+        },
+        {
+          "t": "Thalliki Vandanam — UMANG Government of India",
+          "u": "https://web.umang.gov.in/landing/scheme/detail/tv.html"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Household Welfare Schemes Breakdown",
+            "te": "గృహ సంక్షేమ పథకాల విభజన"
+          },
+          "items": [
+            {
+              "i": "📚",
+              "t": {
+                "en": "Thalliki Vandanam (Education)",
+                "te": "తల్లికి వందనం (విద్య)"
+              }
+            },
+            {
+              "i": "🔥",
+              "t": {
+                "en": "Deepam 2.0 (LPG Refills)",
+                "te": "దీపం 2.0 (LPG రీఫిల్స్)"
+              }
+            },
+            {
+              "i": "🚌",
+              "t": {
+                "en": "Stree Shakti (Bus Transit)",
+                "te": "స్త్రీ శక్తి (బస్సు ప్రయాణం)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Assuming Stree Shakti applies to all luxury and interstate bus services operated by APSRTC.",
+        "te": "స్త్రీ శక్తి APSRTC ద్వారా నడిచే అన్ని లగ్జరీ మరియు ఇంటర్‌స్టేట్ బస్సులకు వర్తిస్తుందని భావించడం."
+      },
+      "tip": {
+        "en": "Remember: Deepam 2.0 covers exactly 3 free LPG refills per year for rice-card holders.",
+        "te": "గుర్తుంచుకోండి: దీపం 2.0 రైస్-కార్డ్దారులకు సంవత్సరానికి సరిగ్గా 3 ఉచిత LPG రీఫిల్స్‌ను అందిస్తుంది."
+      },
+      "mains": {
+        "en": "Evaluate the role of educational scholarships and clean energy subsidies in improving Human Development Index (HDI) parameters in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో మానవ అభివృద్ధి సూచిక (HDI) ప్రమాణాలను మెరుగుపరచడంలో విద్యాకార శీలకాలు మరియు స్వచ్ఛమైన ఇంధన సబ్సిడీల పాత్రను అంచనా వేయండి."
+      },
+      "src": {
+        "en": "Infusion Notes / NIIR AP Welfare Reports 2026",
+        "te": "ఇన్ఫ్యూషన్ నోట్స్ / NIIR AP సంక్షేమ నివేదికలు 2026"
+      }
+    },
+    {
+      "id": "item_5",
+      "kind": "article",
+      "color": "#4a148c",
+      "icon": "shield",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements about AP MSME Policy 4.0:\nI. Special-category manufacturing units may receive a subsidy of 45% of eligible fixed capital investment, subject to conditions.\nII. The maximum subsidy caps differ by enterprise size and slab.\nIII. Every special-category micro and small unit has the same universal cap of ₹45 lakh.\nWhich of the statements given above are correct?",
+          "te": "ఆంధ్రప్రదేశ్‌ MSME పాలసీ 4.0కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. షరతులకు లోబడి ప్రత్యేక కేటగిరీ తయారీ యూనిట్లకు అర్హ స్థిర మూలధన పెట్టుబడిలో 45 శాతం సబ్సిడీ లభించవచ్చు.\nII. గరిష్ట సబ్సిడీ పరిమితులు సంస్థ పరిమాణం, స్లాబ్‌ను బట్టి మారుతాయి.\nIII. ప్రతి ప్రత్యేక కేటగిరీ సూక్ష్మ, చిన్న యూనిట్‌కు ₹45 లక్షలే ఒకే సాధారణ గరిష్ట పరిమితి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+        },
+        "st": [
+          {
+            "en": "I. Special-category manufacturing units may receive a subsidy of 45% of eligible fixed capital investment, subject to conditions.",
+            "te": "I. షరతులకు లోబడి ప్రత్యేక కేటగిరీ తయారీ యూనిట్లకు అర్హ స్థిర మూలధన పెట్టుబడిలో 45 శాతం సబ్సిడీ లభించవచ్చు."
+          },
+          {
+            "en": "II. The maximum subsidy caps differ by enterprise size and slab.",
+            "te": "II. గరిష్ట సబ్సిడీ పరిమితులు సంస్థ పరిమాణం, స్లాబ్‌ను బట్టి మారుతాయి."
+          },
+          {
+            "en": "III. Every special-category micro and small unit has the same universal cap of ₹45 lakh.",
+            "te": "III. ప్రతి ప్రత్యేక కేటగిరీ సూక్ష్మ, చిన్న యూనిట్‌కు ₹45 లక్షలే ఒకే సాధారణ గరిష్ట పరిమితి."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. The policy provides 45% of eligible FCI for specified special-category manufacturing units, but the cap differs by category and slab. Statement III is incorrect; for example, the official tables show different micro and small-unit ceilings.",
+          "te": "I, II ప్రకటనలు సరైనవి. నిర్దిష్ట ప్రత్యేక కేటగిరీ తయారీ యూనిట్లకు అర్హ FCIలో 45 శాతం సబ్సిడీని పాలసీ పేర్కొంటుంది; అయితే గరిష్ట పరిమితి కేటగిరీ, స్లాబ్‌ను బట్టి మారుతుంది. III తప్పు; అధికారిక పట్టికల్లో సూక్ష్మ, చిన్న యూనిట్లకు వేర్వేరు పరిమితులు ఉన్నాయి."
+        }
+      },
+      "tag": {
+        "en": "Industrial Policy & MSMEs",
+        "te": "పారిశ్రామిక విధానం & MSMEలు"
+      },
+      "title": {
+        "en": "Andhra Pradesh MSME & Entrepreneur Development Policy 4.0",
+        "te": "ఆంధ్రప్రదేశ్ MSME & ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0"
+      },
+      "line": {
+        "en": "Analyzing capital investment subsidies and special category incentives under AP industrial policy.",
+        "te": "AP పారిశ్రామిక విధానం క్రింద మూలధన పెట్టుబడి సబ్సిడీలు మరియు ప్రత్యేక కేటగిరీ ప్రోత్సాహకాలను విశ్లేషించడం."
+      },
+      "easy": [
+        {
+          "en": "Industrial growth in Andhra Pradesh is guided by the MSME and Entrepreneur Development Policy 4.0 (2024-29), which establishes a structured framework for capital investment subsidies. The policy aims to stimulate local manufacturing, foster grassroots entrepreneurship, and generate employment across districts.",
+          "te": "ఆంధ్రప్రదేశ్‌లో పారిశ్రామిక వృద్ధి MSME మరియు ఎంటర్‌ప్రెన్యూర్ డెవలప్‌మెంట్ పాలసీ 4.0 (2024-29) ద్వారా మార్గనిర్దేశం చేయబడుతుంది, ఇది మూలధన పెట్టుబడి సబ్సిడీల కోసం ఒక నిర్మాణాత్మక ఫ్రేమ్‌వర్క్‌ను ఏర్పరుస్తుంది. ఈ విధానం స్థానిక తయారీని ప్రోత్సహించడానికి, అట్టడుగు స్థాయి వ్యవస్థాపకతను పెంపొందించడానికి మరియు జిల్లాల్లో ఉపాధిని సృష్టించడానికి లక్ష్యంగా పెట్టుకుంది."
+        },
+        {
+          "en": "Under the AP MSME and Entrepreneur Development Policy 4.0, eligible special-category manufacturing enterprises receive differentiated incentives. The official policy tables specify 45% of eligible fixed capital investment, with caps that vary by enterprise size and slab: for example, micro units have caps of ₹45 lakh or ₹1 crore, while small units have caps of ₹4.5 crore or ₹6 crore. These are not one uniform ₹45-lakh ceiling for every micro and small enterprise.",
+          "te": "ఆంధ్రప్రదేశ్‌ MSME మరియు ఎంటర్‌ప్రెన్యూర్‌ డెవలప్‌మెంట్‌ పాలసీ 4.0 ప్రకారం అర్హత కలిగిన ప్రత్యేక కేటగిరీ తయారీ సంస్థలకు వేర్వేరు ప్రోత్సాహకాలు ఉంటాయి. అధికారిక పాలసీ పట్టికల ప్రకారం అర్హ స్థిర మూలధన పెట్టుబడిలో 45 శాతం సబ్సిడీగా ఇవ్వవచ్చు; అయితే గరిష్ట పరిమితి సంస్థ పరిమాణం, స్లాబ్‌ను బట్టి మారుతుంది. ఉదాహరణకు సూక్ష్మ యూనిట్లకు ₹45 లక్షలు లేదా ₹1 కోటి, చిన్న యూనిట్లకు ₹4.5 కోట్లు లేదా ₹6 కోట్ల పరిమితులు ఉన్నాయి. అన్ని సూక్ష్మ, చిన్న సంస్థలకు ఒకే ₹45 లక్షల పరిమితి వర్తించదు."
+        },
+        {
+          "en": "For APPSC aspirants, this policy links directly to Indian Economy syllabi covering industrial policy resolution, MSME sector promotion, and decentralized economic development in Andhra Pradesh.",
+          "te": "APPSC అభ్యర్థులకు, ఈ విధానం పారిశ్రామిక విధాన తీర్మానం, MSME రంగ ప్రోత్సాహం మరియు ఆంధ్రప్రదేశ్‌లో వికేంద్రీకృత ఆర్థిక అభివృద్ధిని కవర్ చేసే ఇండియన్ ఎకానమీ సిలబస్‌తో నేరుగా అనుసంధానించబడి ఉంటుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Policy",
+            "te": "పాలసీ"
+          },
+          {
+            "en": "AP MSME & Entrepreneur Development Policy 4.0",
+            "te": "AP MSME & ఎంటర్‌ప్రెన్యూర్‌ డెవలప్‌మెంట్‌ పాలసీ 4.0"
+          }
+        ],
+        [
+          {
+            "en": "Special-category manufacturing subsidy",
+            "te": "ప్రత్యేక కేటగిరీ తయారీ సబ్సిడీ"
+          },
+          {
+            "en": "45% of eligible FCI",
+            "te": "అర్హ స్థిర మూలధన పెట్టుబడిలో 45%"
+          }
+        ],
+        [
+          {
+            "en": "Micro-unit caps (by slab)",
+            "te": "సూక్ష్మ యూనిట్ల పరిమితులు (స్లాబ్‌ ప్రకారం)"
+          },
+          {
+            "en": "₹45 lakh / ₹1 crore",
+            "te": "₹45 లక్షలు / ₹1 కోటి"
+          }
+        ],
+        [
+          {
+            "en": "Small-unit caps (by slab)",
+            "te": "చిన్న యూనిట్ల పరిమితులు (స్లాబ్‌ ప్రకారం)"
+          },
+          {
+            "en": "₹4.5 crore / ₹6 crore",
+            "te": "₹4.5 కోట్లు / ₹6 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Important condition",
+            "te": "ముఖ్యమైన షరతు"
+          },
+          {
+            "en": "Eligibility and slab conditions apply",
+            "te": "అర్హత, స్లాబ్‌ షరతులు వర్తిస్తాయి"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "AP MSME & Entrepreneur Development Policy 4.0 — official policy document",
+          "u": "https://apmsmeone.ap.gov.in/Data/ExistingPolicy/2025INDS_35747_MS28_E.pdf"
+        },
+        {
+          "t": "Handbook of MSME Support — AP MSME ONE",
+          "u": "https://apmsmeone.ap.gov.in/Downloads/RAMP/MSME%20Handbook.pdf"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "MSME Subsidy Structure",
+            "te": "MSME సబ్సిడీ నిర్మాణం"
+          },
+          "items": [
+            {
+              "i": "🏭",
+              "t": {
+                "en": "New Industrial Unit Setup",
+                "te": "కొత్త పారిశ్రామిక యూనిట్ ఏర్పాటు"
+              }
+            },
+            {
+              "i": "📋",
+              "t": {
+                "en": "Category Verification",
+                "te": "వర్గ ధృవీకరణ"
+              }
+            },
+            {
+              "i": "💵",
+              "t": {
+                "en": "Subsidy Payout (Up to ₹45L)",
+                "te": "సబ్సిడీ చెల్లింపు (₹45 లక్షల వరకు)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Do not treat ₹45 lakh as the universal special-category ceiling: the policy has different caps by enterprise size and slab.",
+        "te": "₹45 లక్షలను అన్ని ప్రత్యేక కేటగిరీ సంస్థలకు వర్తించే ఒకే గరిష్ట పరిమితిగా భావించకండి; సంస్థ పరిమాణం, స్లాబ్‌ ఆధారంగా పరిమితులు మారుతాయి."
+      },
+      "tip": {
+        "en": "FCI means Fixed Capital Investment. Read the relevant enterprise category, activity and slab before applying a subsidy figure.",
+        "te": "FCI అంటే Fixed Capital Investment (స్థిర మూలధన పెట్టుబడి). సబ్సిడీ మొత్తాన్ని చెప్పే ముందు సంబంధిత సంస్థ కేటగిరీ, కార్యకలాపం, స్లాబ్‌ను పరిశీలించాలి."
+      },
+      "mains": {
+        "en": "Examine the role of targeted capital subsidies and MSME policies in fostering inclusive industrialization and women entrepreneurship in Andhra Pradesh.",
+        "te": "ఆంధ్రప్రదేశ్‌లో సమ్మిళిత పారిశ్రామికీకరణ మరియు మహిళా వ్యవస్థాపకతను పెంపొందించడంలో లక్షిత మూలధన సబ్సిడీలు మరియు MSME విధానాల పాత్రను పరిశీలించండి."
+      },
+      "src": {
+        "en": "NIIR / AP MSME Policy 4.0 Orders 2026",
+        "te": "NIIR / AP MSME పాలసీ 4.0 ఉత్తర్వులు 2026"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "item_1",
+      "q": {
+        "en": "Consider the following statements about Andhra Pradesh’s Operation Spider:\nI. It was announced by the EAGLE anti-narcotics group from 31 December 2026.\nII. Its stated focus includes street-level drug sellers and the financial networks supporting trafficking.\nIII. The reported fall in ganja seizures proves that drug trafficking has been eliminated in the State.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌ ‘ఆపరేషన్‌ స్పైడర్‌’కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఈగల్‌ మాదకద్రవ్యాల నిరోధక బృందం దీనిని 2026 డిసెంబర్‌ 31 నుంచి ప్రారంభిస్తున్నట్లు ప్రకటించింది.\nII. వీధి స్థాయి మాదకద్రవ్యాల విక్రేతలు, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లు దీని లక్ష్యాల్లో ఉన్నాయి.\nIII. గంజాయి స్వాధీనాలు తగ్గినట్లు వచ్చిన గణాంకాలు రాష్ట్రంలో అక్రమ రవాణా పూర్తిగా నిర్మూలించబడిందని నిరూపిస్తాయి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. It was announced by the EAGLE anti-narcotics group from 31 December 2026.",
+          "te": "I. ఈగల్‌ మాదకద్రవ్యాల నిరోధక బృందం దీనిని 2026 డిసెంబర్‌ 31 నుంచి ప్రారంభిస్తున్నట్లు ప్రకటించింది."
+        },
+        {
+          "en": "II. Its stated focus includes street-level drug sellers and the financial networks supporting trafficking.",
+          "te": "II. వీధి స్థాయి విక్రేతలు, అక్రమ రవాణాకు ఆర్థిక సహకారం అందించే నెట్‌వర్క్‌లు దీని లక్ష్యాల్లో ఉన్నాయి."
+        },
+        {
+          "en": "III. The reported fall in ganja seizures proves that drug trafficking has been eliminated in the State.",
+          "te": "III. గంజాయి స్వాధీనాలు తగ్గినట్లు వచ్చిన గణాంకాలు రాష్ట్రంలో అక్రమ రవాణా పూర్తిగా నిర్మూలించబడిందని నిరూపిస్తాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Operation Spider was announced by EAGLE from 31 December and is aimed at street-level distribution and the networks behind it. Statement III is incorrect: a reduction in seizures is an enforcement statistic, not proof that trafficking has ended.",
+        "te": "I, II ప్రకటనలు సరైనవి. డిసెంబర్‌ 31 నుంచి ఆపరేషన్‌ స్పైడర్‌ను ఈగల్‌ ప్రకటించింది; వీధి స్థాయి విక్రయాలు, వాటి వెనుక ఉన్న నెట్‌వర్క్‌లపై దృష్టి పెడుతుంది. III తప్పు: స్వాధీనాలు తగ్గడం ఒక అమలు గణాంకం మాత్రమే; అక్రమ రవాణా పూర్తిగా ఆగిపోయిందని దాని ద్వారా నిరూపించలేం."
+      }
+    },
+    {
+      "topic": "item_2",
+      "q": {
+        "en": "Consider the following statements about Andhra Pradesh’s 2027 road-safety plan:\nI. The State has set a target of fewer than 5,000 road deaths in 2027.\nII. The 7,119 deaths cited at the workshop were recorded up to 12 December 2026.\nIII. The target is to be achieved by the Police alone, without coordination with other departments.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌ 2027 రోడ్డు భద్రతా ప్రణాళికకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. 2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది.\nII. సమావేశంలో పేర్కొన్న 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి.\nIII. ఇతర శాఖలతో సమన్వయం లేకుండా పోలీసులు మాత్రమే ఈ లక్ష్యాన్ని సాధించాలి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. The State has set a target of fewer than 5,000 road deaths in 2027.",
+          "te": "I. 2027లో రోడ్డు ప్రమాద మరణాలను 5,000లోపుకు తగ్గించాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది."
+        },
+        {
+          "en": "II. The 7,119 deaths cited at the workshop were recorded up to 12 December 2026.",
+          "te": "II. సమావేశంలో పేర్కొన్న 7,119 మరణాలు 2026 డిసెంబర్‌ 12 వరకు నమోదైనవి."
+        },
+        {
+          "en": "III. The target is to be achieved by the Police alone, without coordination with other departments.",
+          "te": "III. ఇతర శాఖలతో సమన్వయం లేకుండా పోలీసులు మాత్రమే ఈ లక్ష్యాన్ని సాధించాలి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. The State target is below 5,000 deaths in 2027, while 7,119 deaths were reported only up to 12 December 2026. Statement III is incorrect because the plan calls for coordination across multiple departments.",
+        "te": "I, II ప్రకటనలు సరైనవి. 2027 లక్ష్యం 5,000లోపు మరణాలు; 7,119 అనేది 2026 డిసెంబర్‌ 12 వరకు నమోదైన గణాంకం మాత్రమే. III తప్పు, ఎందుకంటే ఈ ప్రణాళిక అనేక శాఖల సమన్వయాన్ని కోరుతోంది."
+      }
+    },
+    {
+      "topic": "item_3",
+      "q": {
+        "en": "Consider the following statements regarding the NTR Bharosa pension scheme in Andhra Pradesh:\nI. The scheme provides a monthly pension of ₹4,000 for old age and widow beneficiaries.\nII. Beneficiaries with eligible disabilities receive higher monthly pensions of ₹6,000.\nIII. All pension disbursements are handled exclusively by central government ministries without state involvement.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లోని NTR భరోసా పింఛన్ పథకానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఈ పథకం వృద్ధాప్య మరియు విధవ లబ్ధిదారులకు నెలకు ₹4,000 పింఛన్ అందిస్తుంది.\nII. అర్హత గల వైకల్యాలున్న లబ్ధిదారులు నెలకు ₹6,000 ఎక్కువ పింఛన్ పొందుతారు.\nIII. అన్ని పింఛన్ పంపిణీలను రాష్ట్ర ప్రమేయం లేకుండా కేవలం కేంద్ర ప్రభుత్వ మంత్రిత్వ శాఖలే నిర్వహిస్తాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The scheme provides a monthly pension of ₹4,000 for old age and widow beneficiaries.",
+          "te": "I. ఈ పథకం వృద్ధాప్య మరియు విధవ లబ్ధిదారులకు నెలకు ₹4,000 పింఛన్ అందిస్తుంది."
+        },
+        {
+          "en": "II. Beneficiaries with eligible disabilities receive higher monthly pensions of ₹6,000.",
+          "te": "II. అర్హత గల వైకల్యాలున్న లబ్ధిదారులు నెలకు ₹6,000 ఎక్కువ పింఛన్ పొందుతారు."
+        },
+        {
+          "en": "III. All pension disbursements are handled exclusively by central government ministries without state involvement.",
+          "te": "III. అన్ని పింఛన్ పంపిణీలను రాష్ట్ర ప్రమేయం లేకుండా కేవలం కేంద్ర ప్రభుత్వ మంత్రిత్వ శాఖలే నిర్వహిస్తాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (₹4,000 old age/widow, ₹6,000 disability). Statement III is incorrect because NTR Bharosa is a major state government social security scheme. Exam trap: confusing state and central welfare roles.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (₹4,000 వృద్ధాప్యం/విధవ, ₹6,000 వైకల్యం). ప్రకటన III తప్పు ఎందుకంటే NTR భరోసా అనేది ఒక ప్రధాన రాష్ట్ర ప్రభుత్వ సామాజిక భద్రతా పథకం."
+      }
+    },
+    {
+      "topic": "item_3",
+      "q": {
+        "en": "Consider the following statements regarding the Annadata Sukhibhava scheme:\nI. It provides a total financial investment support of ₹20,000 annually to eligible farmer families.\nII. The scheme integrates central assistance from the PM-KISAN initiative with state-level funding.\nIII. Tenant farmers and small and marginal farmers are completely excluded from receiving any benefits under this scheme.\nWhich of the statements given above are correct?",
+        "te": "అన్నదాత సుఖీభవ పథకానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఇది అర్హులైన రైతు కుటుంబాలకు ఏటా మొత్తం ₹20,000 ఆర్థిక పెట్టుబడి సహాయాన్ని అందిస్తుంది.\nII. ఈ పథకం PM-KISAN చొరవ నుండి కేంద్ర సహాయాన్ని రాష్ట్ర స్థాయి నిధులతో అనుసంధానిస్తుంది.\nIII. కౌలు రైతులు మరియు చిన్న, సన్నకారు రైతులు ఈ పథకం కింద ఎలాంటి ప్రయోజనాలను పొందకుండా పూర్తిగా మినాయించబడ్డారు.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. It provides a total financial investment support of ₹20,000 annually to eligible farmer families.",
+          "te": "I. ఇది అర్హులైన రైతు కుటుంబాలకు ఏటా మొత్తం ₹20,000 ఆర్థిక పెట్టుబడి సహాయాన్ని అందిస్తుంది."
+        },
+        {
+          "en": "II. The scheme integrates central assistance from the PM-KISAN initiative with state-level funding.",
+          "te": "II. ఈ పథకం PM-KISAN చొరవ నుండి కేంద్ర సహాయాన్ని రాష్ట్ర స్థాయి నిధులతో అనుసంధానిస్తుంది."
+        },
+        {
+          "en": "III. Tenant farmers and small and marginal farmers are completely excluded from receiving any benefits under this scheme.",
+          "te": "III. కౌలు రైతులు మరియు చిన్న, సన్నకారు రైతులు ఈ పథకం కింద ఎలాంటి ప్రయోజనాలను పొందకుండా పూర్తిగా మినాయించబడ్డారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (₹20,000 total support combining PM-KISAN). Statement III is incorrect because tenant farmers and small/marginal farmers are eligible. Exam trap: misidentifying beneficiary inclusion criteria.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (PM-KISAN తో కలిపి మొత్తం ₹20,000 మద్దతు). ప్రకటన III తప్పు ఎందుకంటే కౌలు రైతులు మరియు చిన్న/సన్నకారు రైతులు అర్హులు."
+      }
+    },
+    {
+      "topic": "item_4",
+      "q": {
+        "en": "Consider the following statements regarding the Thalliki Vandanam scheme in Andhra Pradesh:\nI. The scheme provides financial assistance of ₹15,000 annually per eligible student to support schooling expenses.\nII. A portion of the allocated amount is structured for school maintenance and upkeep funds.\nIII. The scheme restricts assistance strictly to families with more than five children.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లోని తల్లికి వందనం పథకానికి సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. పాఠశాల ఖర్చులకు మద్దతుగా అర్హులైన ప్రతి విద్యార్థికి ఈ పథకం ఏటా ₹15,000 ఆర్థిక సహాయం అందిస్తుంది.\nII. కేటాయించిన మొత్తంలో కొంత భాగం పాఠశాల నిర్వహణ మరియు అప్కీప్ నిధుల కోసం రూపొందించబడింది.\nIII. ఈ పథకం ఐదు కంటే ఎక్కువ పిల్లలు ఉన్న కుటుంబాలకు మాత్రమే సహాయాన్ని కఠినంగా పరిమితం చేస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The scheme provides financial assistance of ₹15,000 annually per eligible student to support schooling expenses.",
+          "te": "I. పాఠశాల ఖర్చులకు మద్దతుగా అర్హులైన ప్రతి విద్యార్థికి ఈ పథకం ఏటా ₹15,000 ఆర్థిక సహాయం అందిస్తుంది."
+        },
+        {
+          "en": "II. A portion of the allocated amount is structured for school maintenance and upkeep funds.",
+          "te": "II. కేటాయించిన మొత్తంలో కొంత భాగం పాఠశాల నిర్వహణ మరియు అప్కీప్ నిధుల కోసం రూపొందించబడింది."
+        },
+        {
+          "en": "III. The scheme restricts assistance strictly to families with more than five children.",
+          "te": "III. ఈ పథకం ఐదు కంటే ఎక్కువ పిల్లలు ఉన్న కుటుంబాలకు మాత్రమే సహాయాన్ని కఠినంగా పరిమితం చేస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (₹15,000/year, school maintenance deduction/allocation). Statement III is incorrect as there is no cap on children per family. Exam trap: confusing family child limits.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (సంవత్సరానికి ₹15,000, పాఠశాల నిర్వహణ కేటాయింపు). ప్రకటన III తప్పు ఎందుకంటే కుటుంబానికి పిల్లల పరిమితి లేదు."
+      }
+    },
+    {
+      "topic": "item_4",
+      "q": {
+        "en": "Consider the following statements regarding Deepam 2.0 and Stree Shakti schemes:\nI. Deepam 2.0 provides qualifying rice-card households with three free LPG cylinder refills annually.\nII. Stree Shakti offers free travel for women, girls, and transgender persons on non-luxury APSRTC buses within the state.\nIII. Both schemes are restricted exclusively to commercial transport and industrial manufacturing units.\nWhich of the statements given above are correct?",
+        "te": "దీపం 2.0 మరియు స్త్రీ శక్తి పథకాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. దీపం 2.0 అర్హత గల రైస్-కార్డ్ కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది.\nII. స్త్రీ శక్తి రాష్ట్రంలోని నాన్-లగ్జరీ APSRTC బస్సులలో మహిళలు, బాలికలు మరియు ట్రాన్స్‌జెండర్ వ్యక్తులకు ఉచిత ప్రయాణాన్ని అందిస్తుంది.\nIII. ఈ రెండు పథకాలు వాణిజ్య రవాణా మరియు పారిశ్రామిక తయారీ యూనిట్లకు మాత్రమే పరిమితం చేయబడ్డాయి.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. Deepam 2.0 provides qualifying rice-card households with three free LPG cylinder refills annually.",
+          "te": "I. దీపం 2.0 అర్హత గల రైస్-కార్డ్ కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను అందిస్తుంది."
+        },
+        {
+          "en": "II. Stree Shakti offers free travel for women, girls, and transgender persons on non-luxury APSRTC buses within the state.",
+          "te": "II. స్త్రీ శక్తి రాష్ట్రంలోని నాన్-లగ్జరీ APSRTC బస్సులలో మహిళలు, బాలికలు మరియు ట్రాన్స్‌జెండర్ వ్యక్తులకు ఉచిత ప్రయాణాన్ని అందిస్తుంది."
+        },
+        {
+          "en": "III. Both schemes are restricted exclusively to commercial transport and industrial manufacturing units.",
+          "te": "III. ఈ రెండు పథకాలు వాణిజ్య రవాణా మరియు పారిశ్రామిక తయారీ యూనిట్లకు మాత్రమే పరిమితం చేయబడ్డాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (3 free LPG refills, non-luxury APSRTC free bus travel). Statement III is incorrect as these are household and citizen welfare schemes, not industrial units. Exam trap: misclassifying welfare beneficiaries.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (3 ఉచిత LPG రీఫిల్స్, నాన్-లగ్జరీ APSRTC ఉచిత బస్సు ప్రయాణం). ప్రకటన III తప్పు ఎందుకంటే ఇవి గృహ మరియు పౌర సంక్షేమ పథకాలు."
+      }
+    },
+    {
+      "topic": "item_5",
+      "q": {
+        "en": "Consider the following statements about AP MSME Policy 4.0:\nI. Special-category manufacturing units may receive a subsidy of 45% of eligible fixed capital investment, subject to conditions.\nII. The maximum subsidy caps differ by enterprise size and slab.\nIII. Every special-category micro and small unit has the same universal cap of ₹45 lakh.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌ MSME పాలసీ 4.0కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. షరతులకు లోబడి ప్రత్యేక కేటగిరీ తయారీ యూనిట్లకు అర్హ స్థిర మూలధన పెట్టుబడిలో 45 శాతం సబ్సిడీ లభించవచ్చు.\nII. గరిష్ట సబ్సిడీ పరిమితులు సంస్థ పరిమాణం, స్లాబ్‌ను బట్టి మారుతాయి.\nIII. ప్రతి ప్రత్యేక కేటగిరీ సూక్ష్మ, చిన్న యూనిట్‌కు ₹45 లక్షలే ఒకే సాధారణ గరిష్ట పరిమితి.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Special-category manufacturing units may receive a subsidy of 45% of eligible fixed capital investment, subject to conditions.",
+          "te": "I. షరతులకు లోబడి ప్రత్యేక కేటగిరీ తయారీ యూనిట్లకు అర్హ స్థిర మూలధన పెట్టుబడిలో 45 శాతం సబ్సిడీ లభించవచ్చు."
+        },
+        {
+          "en": "II. The maximum subsidy caps differ by enterprise size and slab.",
+          "te": "II. గరిష్ట సబ్సిడీ పరిమితులు సంస్థ పరిమాణం, స్లాబ్‌ను బట్టి మారుతాయి."
+        },
+        {
+          "en": "III. Every special-category micro and small unit has the same universal cap of ₹45 lakh.",
+          "te": "III. ప్రతి ప్రత్యేక కేటగిరీ సూక్ష్మ, చిన్న యూనిట్‌కు ₹45 లక్షలే ఒకే సాధారణ గరిష్ట పరిమితి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. The policy provides 45% of eligible FCI for specified special-category manufacturing units, but the cap differs by category and slab. Statement III is incorrect; for example, the official tables show different micro and small-unit ceilings.",
+        "te": "I, II ప్రకటనలు సరైనవి. నిర్దిష్ట ప్రత్యేక కేటగిరీ తయారీ యూనిట్లకు అర్హ FCIలో 45 శాతం సబ్సిడీని పాలసీ పేర్కొంటుంది; అయితే గరిష్ట పరిమితి కేటగిరీ, స్లాబ్‌ను బట్టి మారుతుంది. III తప్పు; అధికారిక పట్టికల్లో సూక్ష్మ, చిన్న యూనిట్లకు వేర్వేరు పరిమితులు ఉన్నాయి."
+      }
+    },
+    {
+      "topic": "item_3",
+      "q": {
+        "en": "Consider the following statements regarding social security and agricultural support in Andhra Pradesh:\nI. The state budget for 2026-27 allocates substantial funds for NTR Bharosa pensions and Annadata Sukhibhava.\nII. Pension disbursements under NTR Bharosa feature a monthly base of ₹4,000 for senior citizens.\nIII. The state government implements welfare commitments entirely independent of central schemes without any co-funding.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లో సామాజిక భద్రత మరియు వ్యవసాయ మద్దతుకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. 2026-27 రాష్ట్ర బడ్జెట్ NTR భరోసా పింఛన్లు మరియు అన్నదాత సుఖీభవ కోసం గణనీయమైన నిధులను కేటాయించింది.\nII. NTR భరోసా కింద పింఛన్ పంపిణీ సీనియర్ సిటిజన్లకు నెలవారీ ప్రాతిపదికన ₹4,000 కలిగి ఉంది.\nIII. రాష్ట్ర ప్రభుత్వం కేంద్ర పథకాలతో ఎలాంటి సహ-ఫండింగ్ లేకుండా పూర్తిగా స్వతంత్రంగా సంక్షేమ నిబద్ధతలను అమలు చేస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. The state budget for 2026-27 allocates substantial funds for NTR Bharosa pensions and Annadata Sukhibhava.",
+          "te": "I. 2026-27 రాష్ట్ర బడ్జెట్ NTR భరోసా పింఛన్లు మరియు అన్నదాత సుఖీభవ కోసం గణనీయమైన నిధులను గణనీయంగా కేటాయించింది."
+        },
+        {
+          "en": "II. Pension disbursements under NTR Bharosa feature a monthly base of ₹4,000 for senior citizens.",
+          "te": "II. NTR భరోసా కింద పింఛన్ పంపిణీ సీనియర్ సిటిజన్లకు నెలవారీ ప్రాతిపదికన ₹4,000 కలిగి ఉంది."
+        },
+        {
+          "en": "III. The state government implements welfare commitments entirely independent of schemes like PM-KISAN.",
+          "te": "III. రాష్ట్ర ప్రభుత్వం PM-KISAN వంటి పథకాలతో సంబంధం లేకుండా పూర్తిగా స్వతంత్రంగా సంక్షేమ నిబద్ధతలను అమలు చేస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (budget allocations and ₹4,000 old age pension). Statement III is incorrect because Annadata Sukhibhava directly integrates central PM-KISAN funding. Exam trap: ignoring federal co-funding in agriculture schemes.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (బడ్జెట్ కేటాయింపులు మరియు ₹4,000 వృద్ధాప్య పింఛన్). ప్రకటన III తప్పు ఎందుకంటే అన్నదాత సుఖీభవ కేంద్ర PM-KISAN నిధులను నేరుగా అనుసంధానిస్తుంది."
+      }
+    },
+    {
+      "topic": "item_4",
+      "q": {
+        "en": "Consider the following statements regarding women and child welfare initiatives in Andhra Pradesh:\nI. Thalliki Vandanam provides financial assistance to mothers to support children's education from Class 1 to Intermediate.\nII. Deepam 2.0 ensures three free LPG cylinder refills annually for eligible households.\nIII. Stree Shakti provides free bus transit exclusively on air-conditioned interstate luxury coaches.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లో మహిళా మరియు శిశు సంక్షేమ కార్యక్రమాలకు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. తల్లికి వందనం 1వ తరగతి నుండి ఇంటర్మీడియట్ వరకు పిల్లల చదువుకు మద్దతుగా తల్లులకు ఆర్థిక సహాయం అందిస్తుంది.\nII. దీపం 2.0 అర్హత గల కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను నిర్ధారిస్తుంది.\nIII. స్త్రీ శక్తి ఎయిర్ కండిషన్డ్ ఇంటర్‌స్టేట్ లగ్జరీ కోచ్‌లలో మాత్రమే ఉచిత బస్సు ప్రయాణాన్ని అందిస్తుంది.\nపైన ఇవ్వబడిన ప్రకటనలలో ఏవి సరైనవి?"
+      },
+      "st": [
+        {
+          "en": "I. Thalliki Vandanam provides financial assistance to mothers to support children's education from Class 1 to Intermediate.",
+          "te": "I. తల్లికి వందనం 1వ తరగతి నుండి ఇంటర్మీడియట్ వరకు పిల్లల చదువుకు మద్దతుగా తల్లులకు ఆర్థిక సహాయం అందిస్తుంది."
+        },
+        {
+          "en": "II. Deepam 2.0 ensures three free LPG cylinder refills annually for eligible households.",
+          "te": "II. దీపం 2.0 అర్హత గల కుటుంబాలకు సంవత్సరానికి మూడు ఉచిత LPG సిలిండర్ రీఫిల్స్‌ను నిర్ధారిస్తుంది."
+        },
+        {
+          "en": "III. Stree Shakti provides free bus transit exclusively on air-conditioned interstate luxury coaches.",
+          "te": "III. స్త్రీ శక్తి ఎయిర్ కండిషన్డ్ ఇంటర్‌స్టేట్ లగ్జరీ కోచ్‌లలో మాత్రమే ఉచిత బస్సు ప్రయాణాన్ని అందిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct (Thalliki Vandanam for Class 1-Intermediate, Deepam 2.0 with 3 refills). Statement III is incorrect as Stree Shakti excludes luxury and interstate services. Exam trap: misstating transport scheme vehicle eligibility.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి (తరగతి 1-ఇంటర్మీడియట్ కోసం తల్లికి వందనం, 3 రీఫిల్స్‌తో దీపం 2.0). ప్రకటన III తప్పు ఎందుకంటే స్త్రీ శక్తి లగ్జరీ మరియు ఇంటర్‌స్టేట్ సేవలను మినహాయಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "topic": "item_6",
+      "q": {
+        "en": "Consider the following statements about the East India Company charter of 1600:\nI. Elizabeth I granted the royal charter on 31 December 1600.\nII. The charter gave the company an exclusive trading privilege for 15 years.\nIII. The charter immediately established British territorial rule over India.\nWhich of the statements given above are correct?",
+        "te": "1600లో ఈస్ట్ ఇండియా కంపెనీకి ఇచ్చిన చార్టర్‌కు సంబంధించి కింది ప్రకటనలను పరిశీలించండి:\nI. ఎలిజబెత్‌–I 1600 డిసెంబర్‌ 31న రాజ చార్టర్‌ మంజూరు చేసింది.\nII. ఈ చార్టర్‌ కంపెనీకి 15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఇచ్చింది.\nIII. ఈ చార్టర్‌ వెంటనే భారతదేశంపై బ్రిటిష్‌ భూభాగ పాలనను స్థాపించింది.\nపై ప్రకటనల్లో సరైనవి ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Elizabeth I granted the royal charter on 31 December 1600.",
+          "te": "I. ఎలిజబెత్‌–I 1600 డిసెంబర్‌ 31న రాజ చార్టర్‌ మంజూరు చేసింది."
+        },
+        {
+          "en": "II. The charter gave the company an exclusive trading privilege for 15 years.",
+          "te": "II. ఈ చార్టర్‌ కంపెనీకి 15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఇచ్చింది."
+        },
+        {
+          "en": "III. The charter immediately established British territorial rule over India.",
+          "te": "III. ఈ చార్టర్‌ వెంటనే భారతదేశంపై బ్రిటిష్‌ భూభాగ పాలనను స్థాపించింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. The charter dated 31 December 1600 incorporated the London merchants trading to the East Indies and granted an exclusive trading privilege for 15 years. Statement III is incorrect: a trading charter was not the same as territorial sovereignty over India.",
+        "te": "I, II ప్రకటనలు సరైనవి. 1600 డిసెంబర్‌ 31 చార్టర్‌ తూర్పు ఇండీస్‌తో వాణిజ్యం చేసే లండన్‌ వ్యాపారుల సంస్థను ఏర్పాటు చేసి, 15 సంవత్సరాల ప్రత్యేక వాణిజ్య హక్కును ఇచ్చింది. III తప్పు: వాణిజ్య చార్టర్‌ అనేది భారతదేశంపై భూభాగ సార్వభౌమాధికారానికి సమానం కాదు."
+      }
+    }
+  ]
+}
