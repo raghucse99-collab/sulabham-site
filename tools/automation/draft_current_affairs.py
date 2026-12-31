@@ -369,6 +369,61 @@ BILINGUAL AND FACTUAL CONTROL:
         raise SystemExit("Draft stopped safely: " + draft.get("reason", draft["error"]))
     if draft.get("date") != args.date:
         raise SystemExit("Generated date does not match requested date.")
+
+    # Validate the quiz structure before balancing answer positions. If Gemini
+    # returns a malformed question, request one focused quiz-only correction.
+    def quiz_shape_errors(quiz):
+        errors = []
+        if not isinstance(quiz, list) or len(quiz) != 10:
+            return ["quiz must contain exactly 10 questions"]
+        for qi, question in enumerate(quiz, 1):
+            if not isinstance(question, dict):
+                errors.append(f"question {qi} must be an object")
+                continue
+            options = question.get("o")
+            answer = question.get("a")
+            if not isinstance(options, list) or len(options) != 4:
+                errors.append(f"question {qi} must have exactly four options")
+            if not isinstance(answer, int) or isinstance(answer, bool) or not 0 <= answer < 4:
+                errors.append(f"question {qi} answer must be an integer from 0 to 3")
+            for field in ("q", "why"):
+                value = question.get(field)
+                if not isinstance(value, dict) or not all(
+                    isinstance(value.get(lang), str) and value[lang].strip()
+                    for lang in ("en", "te")
+                ):
+                    errors.append(f"question {qi} {field} must have nonempty English and Telugu")
+            if isinstance(options, list):
+                for oi, option in enumerate(options, 1):
+                    if not isinstance(option, dict) or not all(
+                        isinstance(option.get(lang), str) and option[lang].strip()
+                        for lang in ("en", "te")
+                    ):
+                        errors.append(f"question {qi} option {oi} must have nonempty English and Telugu")
+        return errors
+
+    quiz_errors = quiz_shape_errors(draft.get("quiz"))
+    if quiz_errors:
+        print("Quiz schema check failed; requesting one focused correction: " + "; ".join(quiz_errors[:8]))
+        quiz_repair_prompt = (
+            "Return ONLY a JSON object with one key, quiz, containing exactly 10 corrected questions. "
+            "Use the supplied ITEMS and ORIGINAL QUIZ. Preserve the factual meaning and correct answers; "
+            "repair missing or malformed options/answer indices. Every question must have topic, "
+            "q:{en,te}, st (an array of bilingual statements; use the appropriate format already present), "
+            "o: exactly four bilingual {en,te} option objects, a: integer 0-3, and why:{en,te}. "
+            "All English and Telugu strings must be nonempty and equivalent. Options must be distinct, "
+            "the answer index must identify the correct option, and do not invent facts. "
+            "Return valid JSON only.\nTASK=" + args.task + " DATE=" + args.date +
+            "\nITEMS AND ORIGINAL QUIZ:\n" +
+            json.dumps({"items": draft.get("items", []), "quiz": draft.get("quiz", [])}, ensure_ascii=False)
+        )
+        quiz_repair = gemini_json(quiz_repair_prompt, source_bundle, gemini)
+        repaired_quiz = quiz_repair.get("quiz") if isinstance(quiz_repair, dict) else None
+        remaining_errors = quiz_shape_errors(repaired_quiz)
+        if remaining_errors:
+            raise SystemExit("Quiz schema correction failed: " + "; ".join(remaining_errors[:8]))
+        draft["quiz"] = repaired_quiz
+        print("Focused quiz schema correction passed all 10 questions.")
     # Optional facts must never break a scheduled edition because of a partial translation.
     # Keep only complete, source-grounded bilingual key/value pairs; omit malformed optional facts.
     if args.task == "evening":
