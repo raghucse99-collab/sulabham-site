@@ -34,6 +34,14 @@
 <div class="card"><span class="tag">Notification 9/2026</span><h3>Process Server</h3><p>Review qualification, language and physical/field-duty conditions if specified.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798638119_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 <div class="card"><span class="tag">Notification 10/2026</span><h3>Office Subordinate</h3><p>Check qualification, district-language requirements, age rules and the separate existing-staff window.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 </div></section>
+<section id="examiner-verified"><h2 class="heading">Verified details · Examiner</h2><p class="sub">Notification No.5/2026-RC · 75 posts · checked against the official High Court notification.</p><div class="grid">
+<div class="card"><span class="tag">Pay scale</span><h3>₹23,780–₹76,730</h3><p>Contributory Pension Scheme.</p></div>
+<div class="card"><span class="tag">Qualification</span><h3>Intermediate pass</h3><p>Intermediate Examination conducted by the State Board of Intermediate Education or equivalent, plus adequate knowledge of the district language(s).</p></div>
+<div class="card"><span class="tag">Age</span><h3>18–44 years</h3><p>As on 01-07-2026; SC/ST/BC/EWS +5 years, PwBD +10 years and Ex-Servicemen as per rules.</p></div>
+<div class="card"><span class="tag">CBT</span><h3>80 questions · 80 marks · 90 minutes</h3><p>40 General Knowledge + 40 General English; Intermediate standard. GK paper in English and Telugu.</p></div>
+<div class="card"><span class="tag">Qualifying marks</span><h3>OC/EWS 40% · BC 35%</h3><p>SC/ST/PwBD 30%; Ex-Servicemen and Sports as per category. Merit based on CBT marks; multi-shift scores normalised.</p></div>
+<div class="card"><span class="tag">District vacancies</span><h3>Ananthapuramu: 7 · Kurnool: 6</h3><p>State total: 75 posts. Visakhapatnam has 16 posts.</p></div>
+</div><p class="small">GK syllabus: Indian art, culture, dance & music; history and national movement; geography; agriculture & environment; economy; polity & Constitution; scientific research; awards; personalities & institutions; sports; India and Andhra Pradesh current affairs. English: comprehension, one-word substitution, synonyms/antonyms, spelling and error spotting, grammar (noun, pronoun, adjective, verb, preposition, conjunction, A/An/The), idioms and phrases.</p><p class="small">The notification provides one mark for every six months of qualifying service (maximum 20 marks) for specified existing Judiciary contractual/outsourcing/daily-wage/Masalchi workers who were working on the notification date. A ₹10,000 security deposit is required at appointment.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638017_0.pdf" target="_blank" rel="noopener">Read Notification 5/2026 – official PDF ↗</a></section>
 <section id="copyist-verified"><h2 class="heading">Verified details · Copyist</h2><p class="sub">Notification No.6/2026-RC · checked against the official High Court PDF, including the vacancy tables and method of recruitment.</p><div class="grid">
 <div class="card"><span class="tag">Qualification</span><h3>Intermediate + English Typewriting Higher Grade</h3><p>Intermediate or equivalent, A.P. Government Technical Examination in English Typewriting-Higher Grade or equivalent; Lower Grade may be considered if Higher Grade candidates are unavailable.</p></div>
 <div class="card"><span class="tag">Age</span><h3>18–44 years</h3><p>As on 01-07-2026; relaxations as per notification.</p></div>
@@ -142,7 +150,15 @@
  function draw(){
   const h=Number(hours.value),p=post.value;
   const extra=special[p]||[];
-  const subjects=p==='Driver (Light Vehicle)' ? [
+  const subjects=p==='Examiner' ? [
+   ['General Knowledge','Indian art, culture, dance and music; history and national movement; geography; agriculture and environment; economy; polity and Constitution; scientific research; awards; personalities and institutions; sports; India and AP current affairs.'],
+   ['General English: comprehension & vocabulary','Comprehension, one-word substitution, synonyms and antonyms, spelling errors and spotting errors.'],
+   ['General English: grammar','Noun, pronoun, adjective, verb, preposition, conjunction, use of A, An and The; idioms and phrases.'],
+   ['Timed CBT practice','Practise 80 questions in 90 minutes: 40 GK and 40 English at Intermediate standard.'],
+   ['District language','Check the language requirement for your selected Judicial District.'],
+   ['Current affairs revision','Revise India and Andhra Pradesh current affairs regularly.'],
+   ['Weekly mock & review','Take a timed objective test and analyse errors.']
+  ] : p==='Driver (Light Vehicle)' ? [
    ['Driving eligibility checklist','Check 7th Class/equivalent, current LMV licence, required endorsements and at least 3 years practical driving experience.'],
    ['General Knowledge','Study Indian art/culture, history, geography, agriculture/environment, economy, polity, scientific research, awards, personalities, sports and India/AP current affairs.'],
    ['General English','One-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.'],
@@ -207,7 +223,7 @@
    ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
    ['General English','Practise one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.']
   ] : base.slice();
-  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant' && p!=='Typist' && p!=='Process Server' && p!=='Driver (Light Vehicle)' && p!=='Record Assistant' && p!=='Copyist'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
+  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant' && p!=='Typist' && p!=='Process Server' && p!=='Driver (Light Vehicle)' && p!=='Record Assistant' && p!=='Copyist' && p!=='Examiner'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
   out.innerHTML='<b>'+p+' · '+h+' hours/day</b><p class="small">Suggested daily split: '+Math.round(h*.35*60)+' min core subject · '+Math.round(h*.25*60)+' min practice · '+Math.round(h*.2*60)+' min language/current affairs · '+Math.round(h*.2*60)+' min revision.</p>'+(extra.length?'<p><b>Post-specific practice:</b> '+extra[0]+'</p>':'')+'<p class="small">Repeat this 7-day cycle, increasing timed practice after the official scheme is confirmed.</p>';
   tasks.innerHTML='';
   const items=subjects.map(x=>x[0]+': '+x[1]).concat(extra);
