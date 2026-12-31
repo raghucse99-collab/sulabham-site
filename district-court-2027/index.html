@@ -34,6 +34,13 @@
 <div class="card"><span class="tag">Notification 9/2026</span><h3>Process Server</h3><p>Review qualification, language and physical/field-duty conditions if specified.</p><a class="pdf" href="https://aphc.gov.in/recruitments.php/actd/actd/docs/docs/notification_1798638119_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 <div class="card"><span class="tag">Notification 10/2026</span><h3>Office Subordinate</h3><p>Check qualification, district-language requirements, age rules and the separate existing-staff window.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638137_0.pdf" target="_blank" rel="noopener">Official notification ↗</a></div>
 </div></section>
+<section id="copyist-verified"><h2 class="heading">Verified details · Copyist</h2><p class="sub">Notification No.6/2026-RC · checked against the official High Court PDF, including the vacancy tables and method of recruitment.</p><div class="grid">
+<div class="card"><span class="tag">Qualification</span><h3>Intermediate + English Typewriting Higher Grade</h3><p>Intermediate or equivalent, A.P. Government Technical Examination in English Typewriting-Higher Grade or equivalent; Lower Grade may be considered if Higher Grade candidates are unavailable.</p></div>
+<div class="card"><span class="tag">Age</span><h3>18–44 years</h3><p>As on 01-07-2026; relaxations as per notification.</p></div>
+<div class="card"><span class="tag">CBT</span><h3>80 questions · 80 marks · 90 minutes</h3><p>40 General Knowledge + 40 General English; Intermediate standard.</p></div>
+<div class="card"><span class="tag">Copyist skill test</span><h3>50 marks</h3><p>CBT is for shortlisting; CBT marks are not added to skill-test marks for final merit. Skill-test mode/details will be uploaded later.</p></div>
+<div class="card"><span class="tag">District vacancies</span><h3>Kurnool: 2 · Ananthapuramu: 6</h3><p>Figures from the official district vacancy tables.</p></div>
+</div><p class="small">GK includes Indian art/culture, history, geography, agriculture/environment, economy, polity, scientific research, awards, personalities, sports and India/AP current affairs. English includes comprehension, one-word substitution, synonyms/antonyms, spelling and error spotting, grammar (parts of speech and articles), idioms and phrases. Qualifying marks for CBT and skill test: OC/EWS 40%, BC 35%, SC/ST/PwBD 30%.</p><a class="pdf" href="https://aphc.gov.in/docs/notification_1798638036_0.pdf" target="_blank" rel="noopener">Read Notification 6/2026 – official PDF ↗</a></section>
 <section id="driver-verified"><h2 class="heading">Verified details · Driver (Light Vehicle)</h2><p class="sub">Notification No.7/2026-RC · checked against the official High Court PDF, pages 3–8.</p><div class="grid">
 <div class="card"><span class="tag">Qualification</span><h3>7th Class or equivalent</h3><p>Those who failed Intermediate may be considered; candidates with qualifications higher than Intermediate are not considered under this notification.</p></div>
 <div class="card"><span class="tag">Driving eligibility</span><h3>Valid LMV licence + 3 years' experience</h3><p>Practical driving experience for at least three years, with endorsement to drive a Motor Cycle and Auto Rickshaw. Driving experience certificate is required.</p></div>
@@ -144,13 +151,21 @@
    ['Documents & review','Check licence, experience certificate and district eligibility; revise weak areas.'],
    ['Weekly test','Take a timed practice set and review mistakes.']
   ] : p==='Record Assistant' ? [
-   ['General foundation','Revise General Knowledge and language basics while confirming the exact exam scheme in Notification 8/2026.'],
-   ['Intermediate-level revision','Study to the standard of the prescribed Intermediate qualification.'],
-   ['District language','Check the required language(s) for Ananthapuramu district.'],
-   ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
-   ['Timed practice','Use practice tests only after confirming the official paper structure.'],
+   ['General Knowledge','Indian art, culture, dance and music; history and national movement; geography; agriculture and environment; economy; polity; scientific research; awards; personalities; sports and current affairs.'],
+   ['General English','Comprehension, one-word substitution, synonyms/antonyms, spelling and error spotting, grammar, articles, idioms and phrases.'],
+   ['Intermediate-standard revision','Study the prescribed subjects at Intermediate standard.'],
+   ['Timed CBT practice','Practise 80 questions in 90 minutes: 40 GK and 40 English.'],
+   ['District language','Check the language requirement for Ananthapuramu (Telugu and Kannada).'],
    ['Documents','Prepare Intermediate, date-of-birth, local-status and applicable category certificates.'],
-   ['Weekly review','Review official notification and weak areas.']
+   ['Weekly review','Review errors and revise weak areas.']
+  ] : p==='Copyist' ? [
+   ['General Knowledge','Indian art/culture, history, geography, agriculture/environment, economy, polity, scientific research, awards, personalities, sports and India/AP current affairs.'],
+   ['General English','Comprehension, one-word substitution, synonyms/antonyms, spelling/error spotting, grammar, articles, idioms and phrases.'],
+   ['English typewriting','Daily typewriting practice; required technical qualification is English Typewriting Higher Grade or equivalent.'],
+   ['Timed CBT practice','Practise 80 questions in 90 minutes: 40 GK and 40 English.'],
+   ['Copyist skill test','Prepare for the separate 50-mark skill test; exact mode/details to be announced by the High Court.'],
+   ['Documents','Keep Intermediate and technical certificates ready.'],
+   ['Weekly review','Review typing accuracy and written-test errors.']
   ] : p==='Typist' ? [
    ['General Knowledge','Study Indian art, culture, dance and music; history; geography; agriculture and environment; economy; polity; science; awards; personalities; sports and current affairs.'],
    ['General English','Comprehension, error spotting, cloze, jumbles, fill in the blanks, synonyms/antonyms, idioms and one-word substitution.'],
@@ -192,7 +207,7 @@
    ['Current affairs','Revise India and Andhra Pradesh current affairs.'],
    ['General English','Practise one-word substitution, synonyms/antonyms, spelling errors, idioms and phrases.']
   ] : base.slice();
-  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant' && p!=='Typist' && p!=='Process Server' && p!=='Driver (Light Vehicle)' && p!=='Record Assistant'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
+  if(p!=='Office Subordinate' && p!=='Stenographer Grade-III' && p!=='Junior Assistant' && p!=='Field Assistant' && p!=='Typist' && p!=='Process Server' && p!=='Driver (Light Vehicle)' && p!=='Record Assistant' && p!=='Copyist'){const gk=subjects[0];gk[1]='Focus on the basics relevant to the selected post; confirm the official syllabus before prioritising.';}
   out.innerHTML='<b>'+p+' · '+h+' hours/day</b><p class="small">Suggested daily split: '+Math.round(h*.35*60)+' min core subject · '+Math.round(h*.25*60)+' min practice · '+Math.round(h*.2*60)+' min language/current affairs · '+Math.round(h*.2*60)+' min revision.</p>'+(extra.length?'<p><b>Post-specific practice:</b> '+extra[0]+'</p>':'')+'<p class="small">Repeat this 7-day cycle, increasing timed practice after the official scheme is confirmed.</p>';
   tasks.innerHTML='';
   const items=subjects.map(x=>x[0]+': '+x[1]).concat(extra);
