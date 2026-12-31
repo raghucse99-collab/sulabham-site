@@ -76,7 +76,20 @@ jobs:
           if [[ "$COUNT" -gt 0 ]]; then
             echo "A review PR already exists for $EDITION_DATE; skipping duplicate scheduled or manual run."
             echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [[ "${{ steps.vars.outputs.task }}" == "morning" ]]; then
+            EDITION_PATH="days/$EDITION_DATE.json"
           else
+            EDITION_PATH="cad/$EDITION_DATE.json"
+          fi
+
+          if [[ -f "$EDITION_PATH" ]]; then
+            echo "Edition already exists at $EDITION_PATH; refusing to overwrite it and skipping safely."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No existing edition or review PR found; generation can proceed."
             echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
 
