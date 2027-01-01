@@ -403,7 +403,20 @@ BILINGUAL AND FACTUAL CONTROL:
                         isinstance(statement.get(lang), str) and statement[lang].strip()
                         for lang in ("en", "te")
                     ):
-                        errors.append(f"question {qi} statement {si} must have English and Telugu")
+                        if isinstance(statement, dict):
+                            shape = ",".join(
+                                f"{key}:{type(value).__name__}"
+                                for key, value in sorted(statement.items())
+                            )
+                            errors.append(
+                                f"question {qi} statement {si} must have English and Telugu "
+                                f"(received object fields/types: {shape or 'empty'})"
+                            )
+                        else:
+                            errors.append(
+                                f"question {qi} statement {si} must be a bilingual object "
+                                f"(received {type(statement).__name__})"
+                            )
                         continue
                     # Add only missing statement labels; preserve all generated wording.
                     en_text = statement["en"].strip()
