@@ -494,6 +494,9 @@ BILINGUAL AND FACTUAL CONTROL:
         )
         quiz_repair = gemini_json(quiz_repair_prompt, source_bundle, gemini)
         repaired_quiz = quiz_repair.get("quiz") if isinstance(quiz_repair, dict) else None
+        # Apply the same bilingual schema normalizer to Gemini's repair response
+        # before validating it; previously only the first response was normalized.
+        normalize_bilingual_quiz_fields(repaired_quiz)
         remaining_errors = quiz_shape_errors(repaired_quiz)
         if remaining_errors:
             raise SystemExit("Quiz schema correction failed: " + "; ".join(remaining_errors[:8]))
