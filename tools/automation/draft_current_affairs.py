@@ -571,7 +571,7 @@ BILINGUAL AND FACTUAL CONTROL:
             for key, child in value.items():
                 child_path = f"{path}.{key}" if path else str(key)
                 # Only inspect Telugu-language fields, not URLs, IDs, or English prose.
-                if key == "te" and isinstance(child, str) and re.search(r"[\\u4e00-\\u9fff]", child):
+                if key == "te" and isinstance(child, str) and re.search(r"[\u4e00-\u9fff]", child):
                     found.append(child_path)
                 elif isinstance(child, (dict, list)):
                     found.extend(collect_cjk(child, child_path))
@@ -620,7 +620,7 @@ BILINGUAL AND FACTUAL CONTROL:
             raise SystemExit("Telugu language correction failed: incomplete CJK text repair; stopping without publishing.")
         fixed_paths = set()
         for fix in fixes:
-            if not isinstance(fix, dict) or fix.get("path") not in cjk_paths or not isinstance(fix.get("te"), str) or not fix["te"].strip() or re.search(r"[\\u4e00-\\u9fff]", fix["te"]):
+            if not isinstance(fix, dict) or fix.get("path") not in cjk_paths or not isinstance(fix.get("te"), str) or not fix["te"].strip() or re.search(r"[\u4e00-\u9fff]", fix["te"]):
                 raise SystemExit("Telugu language correction failed: invalid or still-contaminated replacement; stopping without publishing.")
             set_path(draft, fix["path"], fix["te"].strip())
             fixed_paths.add(fix["path"])
