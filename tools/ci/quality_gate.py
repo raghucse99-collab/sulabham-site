@@ -36,6 +36,55 @@ def check_source() -> tuple[str, dict]:
         if not (ROOT / name).is_file():
             fail(f"Required site file is missing: {name}")
 
+    # Validate the two free advanced District Judiciary Polity lessons and their bilingual MCQ banks.
+    lesson_files = [
+        ("district-court-course/junior-assistant/lesson-01-constitution.html", 20),
+        ("district-court-course/junior-assistant/lesson-02-fundamental-rights.html", 20),
+    ]
+    course_home = (ROOT / "district-court-course/index.html").read_text(encoding="utf-8")
+    for lesson_name, minimum_questions in lesson_files:
+        lesson_path = ROOT / lesson_name
+        if not lesson_path.is_file():
+            fail(f"District Court lesson is missing: {lesson_name}")
+        lesson_html = lesson_path.read_text(encoding="utf-8")
+        if lesson_name.split("/")[-1] not in course_home:
+            fail(f"District Court course home does not link to {lesson_name}")
+        match = re.search(
+            r"<script>const qs=(.*?);let i=0,score=0,done=false,answers=\[\];",
+            lesson_html,
+            re.S,
+        )
+        if not match:
+            fail(f"Could not locate bilingual question bank in {lesson_name}")
+        try:
+            questions = json.loads(match.group(1))
+        except json.JSONDecodeError as exc:
+            fail(f"Invalid question-bank JSON in {lesson_name}: {exc}")
+        if not isinstance(questions, list) or len(questions) < minimum_questions:
+            fail(f"{lesson_name} must contain at least {minimum_questions} questions")
+        for number, question in enumerate(questions, 1):
+            if not all(question.get(key) for key in ("q", "te", "e", "teE", "x")):
+                fail(f"{lesson_name} question {number} is missing bilingual explanations")
+            if not isinstance(question.get("o"), list) or len(question["o"]) != 4:
+                fail(f"{lesson_name} question {number} must have four English options")
+            if not isinstance(question.get("ot"), list) or len(question["ot"]) != 4:
+                fail(f"{lesson_name} question {number} must have four Telugu options")
+            if not isinstance(question.get("a"), int) or question["a"] not in range(4):
+                fail(f"{lesson_name} question {number} has an invalid answer index")
+        scripts = re.findall(r"<script>([\s\S]*?)</script>", lesson_html, re.I)
+        if not scripts:
+            fail(f"No interactive quiz script found in {lesson_name}")
+        for i, body in enumerate(scripts, 1):
+            temp = ROOT / f".district-lesson-check-{i}.js"
+            try:
+                temp.write_text(body, encoding="utf-8")
+                result = subprocess.run(["node", "--check", str(temp)], capture_output=True, text=True)
+                if result.returncode:
+                    fail(f"JavaScript syntax error in {lesson_name} block {i}:\\n{result.stderr}")
+            finally:
+                temp.unlink(missing_ok=True)
+        print(f"Lesson checks passed: {lesson_name}, {len(questions)} bilingual advanced questions.")
+
     index = load_json(ROOT / "cad/index.json")
     if not isinstance(index, list) or not index:
         fail("cad/index.json must be a non-empty array")
@@ -143,7 +192,37 @@ def check_browser(latest: str, edition: dict) -> None:
                 fail("Loading placeholder returned after switching to Telugu")
             if errors:
                 fail("Browser JavaScript errors: " + " | ".join(errors))
-            print("Browser smoke test passed: English and Telugu render; topics and all 10 quiz questions are visible; no page errors.")
+
+            # Open both District Court lessons at phone width and exercise the interactive MCQ UI.
+            for lesson_name, expected_questions in (
+                ("lesson-01-constitution.html", 21),
+                ("lesson-02-fundamental-rights.html", 31),
+            ):
+                lesson_page = context.new_page()
+                lesson_page.set_viewport_size({"width": 390, "height": 844})
+                lesson_page.on("pageerror", lambda error: errors.append(str(error)))
+                lesson_url = f"http://127.0.0.1:{server.server_port}/district-court-course/junior-assistant/{lesson_name}"
+                lesson_response = lesson_page.goto(lesson_url, wait_until="domcontentloaded", timeout=30000)
+                if lesson_response is None or lesson_response.status != 200:
+                    fail(f"District Court lesson returned HTTP {lesson_response.status if lesson_response else 'no response'}: {lesson_name}")
+                lesson_page.locator("#qcount").wait_for(state="visible", timeout=10000)
+                if lesson_page.locator("#qcount").inner_text() != f"Question 1 of {expected_questions}":
+                    fail(f"Question bank count did not render correctly in {lesson_name}")
+                if lesson_page.locator("#opts .opt").count() != 4:
+                    fail(f"Four answer options did not render in {lesson_name}")
+                if not lesson_page.locator("#qtelugu").inner_text().strip():
+                    fail(f"Telugu question text is missing in {lesson_name}")
+                lesson_page.locator("#opts .opt").first.click()
+                lesson_page.locator("#explain.show").wait_for(state="visible", timeout=5000)
+                if "తెలుగు వివరణ" not in lesson_page.locator("#explain").inner_text():
+                    fail(f"Bilingual answer explanation is missing in {lesson_name}")
+                lesson_page.locator("#next").click()
+                if lesson_page.locator("#qcount").inner_text() != "Question 2 of " + str(expected_questions):
+                    fail(f"Next-question navigation failed in {lesson_name}")
+                lesson_page.close()
+            if errors:
+                fail("Browser JavaScript errors: " + " | ".join(errors))
+            print("Browser smoke test passed: Current Affairs English/Telugu and both District Court lesson quizzes render and respond at phone width; no page errors.")
             context.close()
             browser.close()
     finally:
