@@ -50,7 +50,7 @@ def check_source() -> tuple[str, dict]:
         if lesson_name.split("/")[-1] not in course_home:
             fail(f"District Court course home does not link to {lesson_name}")
         match = re.search(
-            r"<script>const qs=(.*?);let i=0,score=0,done=false,answers=\\[\\];",
+            r"<script>const qs=(.*?);let i=0,score=0,done=false,answers=\[\];",
             lesson_html,
             re.S,
         )
@@ -71,7 +71,7 @@ def check_source() -> tuple[str, dict]:
                 fail(f"{lesson_name} question {number} must have four Telugu options")
             if not isinstance(question.get("a"), int) or question["a"] not in range(4):
                 fail(f"{lesson_name} question {number} has an invalid answer index")
-        scripts = re.findall(r"<script>([\\s\\S]*?)</script>", lesson_html, re.I)
+        scripts = re.findall(r"<script>([\s\S]*?)</script>", lesson_html, re.I)
         if not scripts:
             fail(f"No interactive quiz script found in {lesson_name}")
         for i, body in enumerate(scripts, 1):
