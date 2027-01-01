@@ -31,5 +31,16 @@ const subjects=[
 ["One-word Substitution","One-word","People, professions and personality","Government, law, science and society","Literature, places, systems and administration"]
 ];
 const host=document.getElementById("catalog");
-subjects.forEach((s,idx)=>{const free=s.slice(2,4),locked=s.slice(4);const card=document.createElement("section");card.className="access";card.innerHTML='<h2>'+String(idx+1).padStart(2,"0")+'. '+s[0]+'</h2><p>Subject sample: two topics are free to everyone. Remaining syllabus topics are paid-course content.</p><div class="items"></div>';const items=card.querySelector(".items");free.forEach((t,i)=>{const el=document.createElement("div");el.className="item free";el.innerHTML='<span class="status open">FREE TOPIC '+(i+1)+'</span><b>'+t+'</b><small>Free preview · ఉచిత నమూనా</small>';items.appendChild(el)});locked.forEach(t=>{const el=document.createElement("div");el.className="item lock";el.innerHTML='<span class="lockline"><i>🔒</i> LOCKED · PAID COURSE</span><b>'+t+'</b><small>Opens after verified full-course payment</small>';items.appendChild(el)});host.appendChild(card)});
+subjects.forEach((s,idx)=>{const free=s.slice(2,4),locked=s.slice(4);const card=document.createElement("section");card.className="access";card.innerHTML='<h2>'+String(idx+1).padStart(2,"0")+'. '+s[0]+'</h2><p>Subject sample: two topics are free to everyone. Remaining syllabus topics are paid-course content.</p><div class="items"></div>';const items=card.querySelector(".items");const topicRoutes={
+"Indian History & National Movement":{
+"Historical sources and dating":"./lesson-03-ancient-india.html#prehistory",
+"Indus / Harappan civilisation":"./lesson-04-harappan-civilisation.html"
+},
+"Indian Polity & Constitution":{
+"Constitutional making, Preamble and features":"./lesson-01-constitution.html#lesson",
+"Fundamental Rights and constitutional remedies":"./lesson-02-fundamental-rights.html#lesson"
+}
+};
+function makeTopic(t,kind,label){const el=document.createElement("a");el.className="item "+kind;el.style.display="block";el.style.color="inherit";el.style.textDecoration="none";const route=topicRoutes[s[0]]&&topicRoutes[s[0]][t];if(route){el.href=route;el.setAttribute("aria-label","Open lesson: "+t);el.innerHTML=label+'<b>'+t+'</b><small>'+ (kind==="free"?"Free preview · ఉచిత నమూనా":"Open topic lesson") +' · చదవడానికి తెరవండి ↗</small>';}else{el.setAttribute("aria-disabled","true");el.style.cursor="default";el.innerHTML=label+'<b>'+t+'</b><small>'+ (kind==="lock"?"Opens after verified full-course payment":"Lesson page is being prepared · పాఠం సిద్ధమవుతోంది") +'</small>';}return el;}
+free.forEach((t,i)=>{items.appendChild(makeTopic(t,"free",'<span class="status open">FREE TOPIC '+(i+1)+'</span>'))});locked.forEach(t=>{items.appendChild(makeTopic(t,"lock",'<span class="lockline"><i>🔒</i> LOCKED · PAID COURSE</span>'))});host.appendChild(card)});
 </script></body></html>
