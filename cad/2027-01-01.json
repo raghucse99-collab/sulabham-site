@@ -1,0 +1,914 @@
+{
+  "date": "2027-01-01",
+  "day": {
+    "en": "Friday, 1 January 2027",
+    "te": "శుక్రవారం, 1 జనవరి 2027"
+  },
+  "items": [
+    {
+      "id": "ap-data-centres",
+      "cat": "ap",
+      "title": {
+        "en": "AP approves two 1,800 MW hyperscale data-centre campuses in Anakapalli",
+        "te": "అనకాపల్లి జిల్లాలో 1,800 మెగావాట్ల హైపర్‌స్కేల్ డేటా సెంటర్ ప్రాజెక్టులకు ఏపీ ఆమోదం"
+      },
+      "pts": [
+        {
+          "en": "On 31 December 2026, Andhra Pradesh issued G.O.Ms.No.97 approving two hyperscale data-centre campuses at Rambilli and Tootipala in Anakapalli district.",
+          "te": "2026 డిసెంబర్ 31న ఆంధ్రప్రదేశ్ ప్రభుత్వం G.O.Ms.No.97 ద్వారా అనకాపల్లి జిల్లాలోని రాంబిల్లి, తూటిపాల వద్ద రెండు భారీ డేటా సెంటర్ క్యాంపస్‌లకు ఆమోదం తెలిపింది."
+        },
+        {
+          "en": "The combined proposed capacity is 1,800 MW and the stated investment is ₹1,03,018.10 crore. The approval provides for 550 acres through APIIC.",
+          "te": "ఈ రెండు ప్రాజెక్టుల మొత్తం ప్రతిపాదిత సామర్థ్యం 1,800 మెగావాట్లు; పెట్టుబడి ₹1,03,018.10 కోట్లు. APIIC ద్వారా 550 ఎకరాల భూమి కేటాయింపుకు ఆమోదం ఇచ్చారు."
+        },
+        {
+          "en": "The projects are proposed by Aerogrid special-purpose companies associated with AirTrunk India and JCK Infra Projects. The reported direct employment commitment is 3,120 jobs.",
+          "te": "AirTrunk India, JCK Infra Projects భాగస్వామ్యంతో Aerogrid ప్రత్యేక సంస్థలు వీటిని చేపట్టనున్నాయి. ప్రత్యక్ష ఉపాధి లక్ష్యం 3,120 ఉద్యోగాలుగా నివేదించబడింది."
+        },
+        {
+          "en": "Policy link: Andhra Pradesh Data Centre Policy 4.0 (2024–29). Data centres need reliable power, cooling, connectivity and skilled technical staff; water and electricity impacts require careful monitoring.",
+          "te": "విధాన సంబంధం: ఆంధ్రప్రదేశ్ డేటా సెంటర్ పాలసీ 4.0 (2024–29). డేటా సెంటర్లకు నిరంతర విద్యుత్, శీతలీకరణ, కనెక్టివిటీ, నైపుణ్యం కలిగిన సిబ్బంది అవసరం. నీరు, విద్యుత్ వినియోగ ప్రభావాలను పర్యవేక్షించాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Government order",
+            "te": "ప్రభుత్వ ఉత్తర్వు"
+          },
+          {
+            "en": "G.O.Ms.No.97, 31 Dec 2026",
+            "te": "G.O.Ms.No.97, 31 డిసెంబర్ 2026"
+          }
+        ],
+        [
+          {
+            "en": "Locations",
+            "te": "ప్రాంతాలు"
+          },
+          {
+            "en": "Rambilli and Tootipala, Anakapalli",
+            "te": "రాంబిల్లి, తూటిపాల – అనకాపల్లి"
+          }
+        ],
+        [
+          {
+            "en": "Capacity / investment",
+            "te": "సామర్థ్యం / పెట్టుబడి"
+          },
+          {
+            "en": "1,800 MW / ₹1,03,018.10 crore",
+            "te": "1,800 MW / ₹1,03,018.10 కోట్లు"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Connect AP Data Centre Policy 4.0 (2024–29), APIIC and Anakapalli district; distinguish proposed capacity and investment from completed infrastructure.",
+        "te": "AP డేటా సెంటర్ పాలసీ 4.0, APIIC, అనకాపల్లి జిల్లాను అనుసంధానించండి. ప్రతిపాదిత సామర్థ్యం/పెట్టుబడిని ఇప్పటికే పూర్తైన మౌలిక సదుపాయాలుగా భావించవద్దు."
+      },
+      "refs": [
+        {
+          "t": "The New Indian Express, 1 Jan 2027 — AP clears AirTrunk data-centre projects",
+          "u": "https://www.newindianexpress.com/states/andhra-pradesh/2027/Jan/01/andhra-clears-airtrunks-rs-103-lakh-crore-data-centre-projects-3120-jobs-expected"
+        },
+        {
+          "t": "AirTrunk — proposed AP campuses, 16 Nov 2026",
+          "u": "https://airtrunk.com/airtrunk-signs-mou-for-proposed-data-centre-campuses-in-andhra-pradesh/"
+        }
+      ]
+    },
+    {
+      "id": "anganwadi-teacher",
+      "cat": "ap",
+      "title": {
+        "en": "Andhra Pradesh redesignates Anganwadi Workers as Anganwadi Teachers",
+        "te": "అంగన్‌వాడీ వర్కర్ల హోదాను అంగన్‌వాడీ టీచర్లుగా మార్చిన ఆంధ్రప్రదేశ్"
+      },
+      "pts": [
+        {
+          "en": "The State issued G.O.Ms.No.30 dated 31 December 2026 changing the nomenclature of Anganwadi Worker (AWW) to Anganwadi Teacher.",
+          "te": "అంగన్‌వాడీ వర్కర్ (AWW) పేరును అంగన్‌వాడీ టీచర్‌గా మార్చుతూ రాష్ట్ర ప్రభుత్వం 31 డిసెంబర్ 2026న G.O.Ms.No.30 జారీ చేసింది."
+        },
+        {
+          "en": "The order is associated with the Department for Women, Children, Differently Abled and Senior Citizens and aligns the designation with the early-childhood education role under the national Saksham Anganwadi and POSHAN 2.0 framework.",
+          "te": "ఈ ఉత్తర్వు మహిళలు, పిల్లలు, దివ్యాంగులు మరియు వృద్ధుల శాఖకు సంబంధించినది. జాతీయ సక్షమ్ అంగన్‌వాడీ, POSHAN 2.0 విధానంలో ఉన్న బాల్య విద్య పాత్రకు అనుగుణంగా హోదా పేరును మార్చింది."
+        },
+        {
+          "en": "A change in nomenclature should not automatically be read as a change in recruitment rules, pay, service conditions or statutory status unless the order separately provides for it.",
+          "te": "హోదా పేరు మారిందని మాత్రమే నియామక నిబంధనలు, వేతనం, సేవా షరతులు లేదా చట్టబద్ధ హోదా కూడా మారాయని భావించకూడదు. ఉత్తర్వులో ప్రత్యేకంగా పేర్కొంటేనే అలా అర్థం చేసుకోవాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "G.O.",
+            "te": "జి.ఓ."
+          },
+          {
+            "en": "G.O.Ms.No.30, 31 Dec 2026",
+            "te": "G.O.Ms.No.30, 31 డిసెంబర్ 2026"
+          }
+        ],
+        [
+          {
+            "en": "Old designation",
+            "te": "పాత హోదా"
+          },
+          {
+            "en": "Anganwadi Worker (AWW)",
+            "te": "అంగన్‌వాడీ వర్కర్ (AWW)"
+          }
+        ],
+        [
+          {
+            "en": "New designation",
+            "te": "కొత్త హోదా"
+          },
+          {
+            "en": "Anganwadi Teacher",
+            "te": "అంగన్‌వాడీ టీచర్"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Link Anganwadi services with ECCE, nutrition and POSHAN 2.0; do not infer salary/service changes from a nomenclature order alone.",
+        "te": "అంగన్‌వాడీ సేవలను ECCE, పోషణ, POSHAN 2.0తో అనుసంధానించండి. పేరు మార్పు ఉత్తర్వు ఆధారంగా వేతన మార్పును ఊహించవద్దు."
+      },
+      "refs": [
+        {
+          "t": "AP Treasury — G.O.Ms.No.30 dated 31.12.2026",
+          "u": "https://dev.aptreasury.info/document/chnage-of-the-nomenclature-of-anganwadi-worker-aww-as-anganwadi-teacher"
+        },
+        {
+          "t": "Amaravati Patrika, 1 Jan 2027 — AP redesignates Anganwadi Workers",
+          "u": "https://amaravatipatrika.in/topic/andhra-pradesh/"
+        }
+      ]
+    },
+    {
+      "id": "iti-ai-attendance",
+      "cat": "science",
+      "title": {
+        "en": "AI facial-recognition attendance pilot planned across 519 Andhra Pradesh ITIs",
+        "te": "ఆంధ్రప్రదేశ్‌లోని 519 ఐటీఐల్లో AI ముఖ గుర్తింపు హాజరు పైలట్"
+      },
+      "pts": [
+        {
+          "en": "A paid pilot work order was reported for an AI-based facial-recognition attendance management system for about 1.22 lakh students across 519 government and private ITIs in Andhra Pradesh.",
+          "te": "ఆంధ్రప్రదేశ్‌లోని 519 ప్రభుత్వ, ప్రైవేట్ ఐటీఐల్లో సుమారు 1.22 లక్షల మంది విద్యార్థుల కోసం AI ఆధారిత ముఖ గుర్తింపు హాజరు వ్యవస్థకు చెల్లింపు పైలట్ వర్క్ ఆర్డర్ ఇచ్చినట్లు వెల్లడైంది."
+        },
+        {
+          "en": "The pilot is intended to automate attendance records. It raises governance questions about accuracy, consent, data minimisation, retention, cybersecurity and grievance redressal.",
+          "te": "హాజరు నమోదు ప్రక్రియను ఆటోమేట్ చేయడం దీని ఉద్దేశ్యం. ఖచ్చితత్వం, సమ్మతి, అవసరమైనంత డేటా మాత్రమే సేకరణ, డేటా నిల్వ కాలం, సైబర్ భద్రత, ఫిర్యాదు పరిష్కారం వంటి పాలనా ప్రశ్నలు కూడా వస్తాయి."
+        },
+        {
+          "en": "This is a pilot/work-order stage, not proof that the system has already been fully deployed or that it has improved attendance or learning outcomes.",
+          "te": "ఇది పైలట్/వర్క్ ఆర్డర్ దశ మాత్రమే. వ్యవస్థ పూర్తిగా అమలైందని లేదా హాజరు, విద్యా ఫలితాలు మెరుగయ్యాయని దీనితో నిర్ధారణ కాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Institutions",
+            "te": "సంస్థలు"
+          },
+          {
+            "en": "519 Government and private ITIs",
+            "te": "519 ప్రభుత్వ, ప్రైవేట్ ఐటీఐలు"
+          }
+        ],
+        [
+          {
+            "en": "Coverage",
+            "te": "పరిధి"
+          },
+          {
+            "en": "About 1.22 lakh students",
+            "te": "సుమారు 1.22 లక్షల విద్యార్థులు"
+          }
+        ],
+        [
+          {
+            "en": "System",
+            "te": "వ్యవస్థ"
+          },
+          {
+            "en": "AI facial-recognition attendance",
+            "te": "AI ముఖ గుర్తింపు హాజరు"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Apply privacy-by-design and proportionality to biometric attendance; distinguish a pilot from a completed statewide rollout.",
+        "te": "బయోమెట్రిక్ హాజరులో గోప్యతా రక్షణ, అవసరానికి తగిన వినియోగం ముఖ్యం. పైలట్‌ను రాష్ట్రవ్యాప్త పూర్తి అమలుగా చూడవద్దు."
+      },
+      "refs": [
+        {
+          "t": "RNIT AI corporate disclosure, 31 Dec 2026",
+          "u": "https://bazaarwatch.com/announcement/412953/rnit-ai-solutions-ltd-receipt-of-paid-pilot-work-order-from-the-department-of-skill-development-empl"
+        },
+        {
+          "t": "Amaravati Patrika, 1 Jan 2027 — AI attendance pilot",
+          "u": "https://amaravatipatrika.in/topic/andhra-pradesh/"
+        }
+      ]
+    },
+    {
+      "id": "rbi-fx-helpdesk",
+      "cat": "economy",
+      "title": {
+        "en": "RBI starts structured foreign-exchange customer help desks",
+        "te": "విదేశీ మారకద్రవ్య సేవల కోసం ప్రత్యేక హెల్ప్‌డెస్క్‌లను ప్రారంభించిన RBI"
+      },
+      "pts": [
+        {
+          "en": "From 1 January 2027, each RBI Foreign Exchange Department office has a dedicated help desk for one hour on working days, from 3:30 pm to 4:30 pm.",
+          "te": "2027 జనవరి 1 నుంచి RBI విదేశీ మారకద్రవ్య విభాగంలోని ప్రతి కార్యాలయంలో పని దినాల్లో మధ్యాహ్నం 3:30 నుంచి 4:30 వరకు గంటపాటు ప్రత్యేక హెల్ప్‌డెస్క్ అందుబాటులో ఉంటుంది."
+        },
+        {
+          "en": "Customers, authorised representatives and authorised persons can seek clarification in person; office-specific email channels are also provided.",
+          "te": "వినియోగదారులు, అధీకృత ప్రతినిధులు, అధీకృత వ్యక్తులు నేరుగా వివరణలు కోరవచ్చు. కార్యాలయాల వారీగా ప్రత్యేక ఇ-మెయిల్ మార్గాలు కూడా ఏర్పాటు చేశారు."
+        },
+        {
+          "en": "The mechanism supplements existing channels such as PRAVAAH and the Complaint Management System. It is not a replacement for the RBI Integrated Ombudsman Scheme or law-enforcement processes.",
+          "te": "ఈ విధానం PRAVAAH, Complaint Management System వంటి ప్రస్తుత మార్గాలకు అదనంగా ఉంటుంది. RBI Integrated Ombudsman Scheme లేదా చట్ట అమలు ప్రక్రియలకు ఇది ప్రత్యామ్నాయం కాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Effective from",
+            "te": "అమలు"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "2027 జనవరి 1"
+          }
+        ],
+        [
+          {
+            "en": "Help-desk hours",
+            "te": "సమయం"
+          },
+          {
+            "en": "3:30–4:30 pm on working days",
+            "te": "పని దినాల్లో మధ్యాహ్నం 3:30–4:30"
+          }
+        ],
+        [
+          {
+            "en": "Department",
+            "te": "విభాగం"
+          },
+          {
+            "en": "Foreign Exchange Department, RBI",
+            "te": "విదేశీ మారకద్రవ్య విభాగం, RBI"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Remember the distinction between an RBI customer-interface help desk, PRAVAAH and the RBI Integrated Ombudsman Scheme, 2021.",
+        "te": "RBI హెల్ప్‌డెస్క్, PRAVAAH, RBI Integrated Ombudsman Scheme, 2021 మధ్య తేడాను గుర్తుంచుకోండి."
+      },
+      "refs": [
+        {
+          "t": "RBI Press Release 2026-2027/1816, 31 Dec 2026",
+          "u": "https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=5&prid=64294"
+        }
+      ]
+    },
+    {
+      "id": "steel-carbon-market",
+      "cat": "env",
+      "title": {
+        "en": "Iron and steel sector brought under India’s Carbon Credit Trading Scheme",
+        "te": "భారత కార్బన్ క్రెడిట్ ట్రేడింగ్ పథకం పరిధిలోకి ఇనుము–ఉక్కు రంగం"
+      },
+      "pts": [
+        {
+          "en": "The Environment Ministry notified greenhouse-gas emission-intensity targets for 255 obligated iron and steel entities under the Carbon Credit Trading Scheme (CCTS).",
+          "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) కింద 255 ఇనుము, ఉక్కు సంస్థలకు గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాలను పర్యావరణ మంత్రిత్వ శాఖ ప్రకటించింది."
+        },
+        {
+          "en": "With this addition, the compliance mechanism of the Indian Carbon Market covers 745 obligated entities across emission-intensive industries.",
+          "te": "ఈ రంగాన్ని చేర్చడంతో భారత కార్బన్ మార్కెట్‌లోని అనుసరణ విధానం అధిక ఉద్గార రంగాల్లో మొత్తం 745 సంస్థలను కవర్ చేస్తోంది."
+        },
+        {
+          "en": "Entities that perform better than their notified emission-intensity targets may receive Carbon Credit Certificates; entities that fall short must surrender certificates equivalent to the shortfall.",
+          "te": "నిర్దేశిత ఉద్గార తీవ్రత లక్ష్యాల కంటే మెరుగైన పనితీరు చూపిన సంస్థలకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు. లక్ష్యాన్ని చేరుకోని సంస్థలు లోటుకు సమానమైన సర్టిఫికెట్లు సమర్పించాలి."
+        },
+        {
+          "en": "Emission intensity measures emissions per unit of output; it is not identical to an absolute cap on total emissions.",
+          "te": "ఉద్గార తీవ్రత అంటే ఉత్పత్తి యూనిట్‌కు విడుదలయ్యే ఉద్గారాలు. ఇది మొత్తం ఉద్గారాలపై విధించే సంపూర్ణ పరిమితితో ఒకటే కాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Newly covered entities",
+            "te": "కొత్తగా చేర్చిన సంస్థలు"
+          },
+          {
+            "en": "255",
+            "te": "255"
+          }
+        ],
+        [
+          {
+            "en": "Total covered entities",
+            "te": "మొత్తం పరిధిలో సంస్థలు"
+          },
+          {
+            "en": "745",
+            "te": "745"
+          }
+        ],
+        [
+          {
+            "en": "Scheme",
+            "te": "పథకం"
+          },
+          {
+            "en": "Carbon Credit Trading Scheme, 2023",
+            "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్, 2023"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Understand emission intensity versus absolute emissions, compliance versus offset mechanisms, and tradable Carbon Credit Certificates.",
+        "te": "ఉద్గార తీవ్రత–మొత్తం ఉద్గారాలు, అనుసరణ–ఆఫ్‌సెట్ విధానాలు, కార్బన్ క్రెడిట్ సర్టిఫికెట్ల మధ్య తేడా తెలుసుకోండి."
+      },
+      "refs": [
+        {
+          "t": "PIB, 1 Jan 2027 — GEI targets for iron and steel",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&lang=1&reg=48"
+        },
+        {
+          "t": "News on AIR, 1 Jan 2027 — Steel sector under CCTS",
+          "u": "https://newsonair.gov.in/india-brings-iron-and-steel-sector-under-carbon-credit-trading-scheme-to-accelerate-decarbonisation-of-most-emission-intensive-industries/"
+        }
+      ]
+    },
+    {
+      "id": "telecom-broadcast-rules",
+      "cat": "polity",
+      "title": {
+        "en": "New Telecommunications Rules create unified framework for TV and radio broadcasting",
+        "te": "టీవీ, రేడియో ప్రసారాలకు ఏకీకృత నియంత్రణ వ్యవస్థగా కొత్త టెలికమ్యూనికేషన్స్ నిబంధనలు"
+      },
+      "pts": [
+        {
+          "en": "The Union Government notified the Telecommunications (Television, Radio and Associated Services) Rules, 2026 on 1 January 2027.",
+          "te": "కేంద్ర ప్రభుత్వం Telecommunications (Television, Radio and Associated Services) Rules, 2026ను 2027 జనవరి 1న ప్రకటించింది."
+        },
+        {
+          "en": "The rules consolidate the regulatory framework for television and radio broadcasting under the Telecommunications Act, 2023 and move from a traditional licence-based approach to an authorisation framework.",
+          "te": "ఈ నిబంధనలు Telecommunications Act, 2023 కింద టీవీ, రేడియో ప్రసార నియంత్రణను ఏకీకృతం చేస్తాయి. సంప్రదాయ లైసెన్స్ విధానానికి బదులుగా ఆథరైజేషన్ విధానాన్ని తీసుకొస్తాయి."
+        },
+        {
+          "en": "Applications and approvals are to be processed digitally through a designated portal. Live-event advance registration periods are reduced to seven days where a fee applies and three days where no fee applies.",
+          "te": "దరఖాస్తులు, అనుమతులు ప్రత్యేక ఆన్‌లైన్ పోర్టల్ ద్వారా డిజిటల్‌గా ప్రాసెస్ అవుతాయి. ఫీజు వర్తించే ప్రత్యక్ష కార్యక్రమాలకు ముందస్తు నమోదు గడువు 7 రోజులు; ఫీజు లేని సందర్భాల్లో 3 రోజులకు తగ్గించబడింది."
+        },
+        {
+          "en": "The framework also provides graded penalties and changes validity/renewal periods for specified authorisations; the exact category matters when answering a question.",
+          "te": "ఈ విధానంలో దశలవారీ జరిమానాలు, కొన్ని అనుమతుల చెల్లుబాటు/పునరుద్ధరణ కాలాల్లో మార్పులు ఉన్నాయి. పరీక్షలో సంబంధిత కేటగిరీని ఖచ్చితంగా గుర్తించాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Parent Act",
+            "te": "మూల చట్టం"
+          },
+          {
+            "en": "Telecommunications Act, 2023",
+            "te": "టెలికమ్యూనికేషన్స్ చట్టం, 2023"
+          }
+        ],
+        [
+          {
+            "en": "Rules",
+            "te": "నిబంధనలు"
+          },
+          {
+            "en": "Telecommunications (Television, Radio and Associated Services) Rules, 2026",
+            "te": "టెలికమ్యూనికేషన్స్ (టెలివిజన్, రేడియో మరియు అనుబంధ సేవలు) నిబంధనలు, 2026"
+          }
+        ],
+        [
+          {
+            "en": "Notification date",
+            "te": "ప్రకటన తేదీ"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "2027 జనవరి 1"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Distinguish the parent Act (2023) from the subordinate Rules (2026); note the shift to authorisation and digital processing.",
+        "te": "మూల చట్టం (2023), దాని కింద రూపొందిన నిబంధనలు (2026) వేర్వేరు. ఆథరైజేషన్, డిజిటల్ ప్రాసెసింగ్ మార్పులను గుర్తుంచుకోండి."
+      },
+      "refs": [
+        {
+          "t": "News on AIR, 1 Jan 2027 — Telecommunications Rules 2026",
+          "u": "https://newsonair.gov.in/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/"
+        },
+        {
+          "t": "DD India, 1 Jan 2027 — unified framework",
+          "u": "https://ddindia.co.in/2027/01/centre-notifies-telecom-rules-2026-introduces-unified-regulatory-framework-for-tv-and-radio-broadcasting/"
+        }
+      ]
+    },
+    {
+      "id": "unhcr-maritime-routes",
+      "cat": "ir",
+      "title": {
+        "en": "UNHCR reports at least 4,400 deaths or disappearances on major sea routes in 2026",
+        "te": "2026లో ప్రధాన సముద్ర వలస మార్గాల్లో కనీసం 4,400 మంది మరణాలు లేదా గల్లంతు: UNHCR"
+      },
+      "pts": [
+        {
+          "en": "In a statement dated 30 December 2026, UNHCR reported at least 4,400 refugees and migrants dead or missing across six major maritime routes during 2026.",
+          "te": "2026 డిసెంబర్ 30న విడుదల చేసిన ప్రకటనలో, 2026లో ఆరు ప్రధాన సముద్ర మార్గాల్లో కనీసం 4,400 మంది శరణార్థులు, వలసదారులు మరణించారని లేదా గల్లంతయ్యారని UNHCR తెలిపింది."
+        },
+        {
+          "en": "UNHCR cautioned that these are minimum reported estimates and likely understate the true toll. Falling arrivals do not necessarily mean safer journeys.",
+          "te": "ఇవి నివేదించబడిన కనిష్ఠ అంచనాలని, వాస్తవ సంఖ్య ఇంకా ఎక్కువగా ఉండవచ్చని UNHCR హెచ్చరించింది. వలస రాకపోకలు తగ్గడం వల్ల ప్రయాణాలు సురక్షితమయ్యాయని అర్థం కాదు."
+        },
+        {
+          "en": "The six routes include Central, Eastern and Western Mediterranean; Western Africa Atlantic; South and South-East Asia; and Eastern Africa–Yemen.",
+          "te": "ఆరు మార్గాల్లో మధ్యధరా సముద్రంలోని మధ్య, తూర్పు, పశ్చిమ మార్గాలు; పశ్చిమ ఆఫ్రికా అట్లాంటిక్; దక్షిణ, ఆగ్నేయ ఆసియా; తూర్పు ఆఫ్రికా–యెమెన్ మార్గాలు ఉన్నాయి."
+        },
+        {
+          "en": "UNHCR calls for search-and-rescue cooperation, safe disembarkation, access to asylum and safer regular pathways. Refugees and other migrants may have different legal grounds and protection needs.",
+          "te": "శోధన–రక్షణ సహకారం, సురక్షితంగా తీరానికి చేర్చడం, ఆశ్రయం కోరే హక్కుకు ప్రవేశం, చట్టబద్ధ సురక్షిత మార్గాలను UNHCR కోరింది. శరణార్థులు, ఇతర వలసదారుల చట్టపరమైన స్థితి, రక్షణ అవసరాలు వేర్వేరు కావచ్చు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Reporting period",
+            "te": "నివేదిక కాలం"
+          },
+          {
+            "en": "January–November 2026 (statement 30 Dec)",
+            "te": "జనవరి–నవంబర్ 2026 (ప్రకటన 30 డిసెంబర్)"
+          }
+        ],
+        [
+          {
+            "en": "Minimum reported deaths/missing",
+            "te": "కనిష్ఠ నివేదిత మరణాలు/గల్లంతు"
+          },
+          {
+            "en": "4,400 across six routes",
+            "te": "ఆరు మార్గాల్లో 4,400"
+          }
+        ],
+        [
+          {
+            "en": "UN agency",
+            "te": "ఐక్యరాజ్యసమితి సంస్థ"
+          },
+          {
+            "en": "UNHCR — UN Refugee Agency",
+            "te": "UNHCR — ఐరాస శరణార్థుల సంస్థ"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Know UNHCR’s mandate, the 1951 Refugee Convention context and the distinction between refugees and migrants; treat the 4,400 as a minimum estimate.",
+        "te": "UNHCR బాధ్యతలు, 1951 శరణార్థుల కన్వెన్షన్ నేపథ్యం, శరణార్థులు–వలసదారుల మధ్య తేడా తెలుసుకోండి. 4,400ను కనిష్ఠ అంచనాగా పేర్కొనాలి."
+      },
+      "refs": [
+        {
+          "t": "UNHCR Press Release, 30 Dec 2026",
+          "u": "https://www.unhcr.org/news/press-releases/unhcr-urges-action-even-declining-maritime-arrivals-deaths-are-rising-places"
+        }
+      ]
+    },
+    {
+      "id": "rozgar-mela-21",
+      "cat": "schemes",
+      "title": {
+        "en": "21st Rozgar Mela to distribute over 71,000 appointment letters on 2 January",
+        "te": "జనవరి 2న 21వ రోజ్‌గార్ మేళాలో 71,000కు పైగా నియామక పత్రాల పంపిణీ"
+      },
+      "pts": [
+        {
+          "en": "The Prime Minister’s Office announced that more than 71,000 appointment letters will be distributed to newly recruited youth under the 21st Rozgar Mela on 2 January 2027.",
+          "te": "21వ రోజ్‌గార్ మేళా కింద కొత్తగా ఎంపికైన యువతకు 2027 జనవరి 2న 71,000కు పైగా నియామక పత్రాలు పంపిణీ చేయనున్నట్లు ప్రధానమంత్రి కార్యాలయం ప్రకటించింది."
+        },
+        {
+          "en": "Rozgar Melas are a recruitment and appointment-letter distribution initiative involving multiple Central Government departments and organisations.",
+          "te": "రోజ్‌గార్ మేళాలు కేంద్ర ప్రభుత్వంలోని పలు శాఖలు, సంస్థల్లో నియామక ప్రక్రియకు సంబంధించిన కార్యక్రమం; ఎంపికైన వారికి నియామక పత్రాలు అందజేస్తారు."
+        },
+        {
+          "en": "The announcement is about appointment letters scheduled for distribution; it should not be interpreted as 71,000 newly created vacancies announced on 1 January.",
+          "te": "ఇది పంపిణీ చేయనున్న నియామక పత్రాల ప్రకటన మాత్రమే. జనవరి 1న కొత్తగా 71,000 ఖాళీలు ప్రకటించారని అర్థం చేసుకోరాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Edition",
+            "te": "సంచిక"
+          },
+          {
+            "en": "21st Rozgar Mela",
+            "te": "21వ రోజ్‌గార్ మేళా"
+          }
+        ],
+        [
+          {
+            "en": "Date",
+            "te": "తేదీ"
+          },
+          {
+            "en": "2 January 2027",
+            "te": "2027 జనవరి 2"
+          }
+        ],
+        [
+          {
+            "en": "Appointment letters",
+            "te": "నియామక పత్రాలు"
+          },
+          {
+            "en": "Over 71,000",
+            "te": "71,000కు పైగా"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Differentiate recruitment, vacancy notification, selection and distribution of appointment letters; this is a governance/employment initiative.",
+        "te": "రిక్రూట్‌మెంట్, ఖాళీల ప్రకటన, ఎంపిక, నియామక పత్రాల పంపిణీ వేర్వేరు దశలు. ఇది పాలన–ఉపాధి అంశం."
+      },
+      "refs": [
+        {
+          "t": "PIB, 1 Jan 2027 — 21st Rozgar Mela",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=1"
+        }
+      ]
+    },
+    {
+      "id": "pariksha-pe-charcha",
+      "cat": "education",
+      "title": {
+        "en": "Registrations open for Pariksha Pe Charcha 2027",
+        "te": "పరీక్షా పే చర్చా 2027కు రిజిస్ట్రేషన్లు ప్రారంభం"
+      },
+      "pts": [
+        {
+          "en": "The Ministry of Education announced on 1 January 2027 that registrations are open for the tenth edition of Pariksha Pe Charcha.",
+          "te": "పరీక్షా పే చర్చా పదో సంచికకు రిజిస్ట్రేషన్లు ప్రారంభమైనట్లు విద్యా మంత్రిత్వ శాఖ 2027 జనవరి 1న ప్రకటించింది."
+        },
+        {
+          "en": "The initiative provides a platform for interaction on examination stress, preparation, student well-being and the role of parents and teachers.",
+          "te": "పరీక్షల ఒత్తిడి, సిద్ధత, విద్యార్థుల శ్రేయస్సు, తల్లిదండ్రులు–ఉపాధ్యాయుల పాత్రపై చర్చించేందుకు ఈ కార్యక్రమం వేదిక కల్పిస్తుంది."
+        },
+        {
+          "en": "For exam purposes, connect it with student mental well-being and the National Education Policy’s broader emphasis on holistic education, while avoiding claims not stated in the official notice.",
+          "te": "పరీక్షల దృష్ట్యా విద్యార్థుల మానసిక శ్రేయస్సు, సమగ్ర విద్యపై జాతీయ విద్యా విధానం దృష్టితో అనుసంధానించండి. అధికారిక ప్రకటనలో లేని వివరాలను జోడించవద్దు."
+        }
+      ],
+      "exam": {
+        "en": "Identify the Ministry of Education and the programme’s focus on student interaction and examination stress; do not confuse it with a scholarship or entrance test.",
+        "te": "విద్యా మంత్రిత్వ శాఖ, విద్యార్థుల పరస్పర చర్చ, పరీక్షల ఒత్తిడి తగ్గింపు దీని ముఖ్యాంశాలు. దీనిని స్కాలర్‌షిప్ లేదా ప్రవేశ పరీక్షగా భావించవద్దు."
+      },
+      "refs": [
+        {
+          "t": "PIB, 1 Jan 2027 — Pariksha Pe Charcha 2027 registrations",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=1"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "ap-data-centres",
+      "q": {
+        "en": "Consider the AP data-centre approval. Which statements are correct?",
+        "te": "ఏపీ డేటా సెంటర్ ఆమోదానికి సంబంధించి సరైన ప్రకటనలను గుర్తించండి."
+      },
+      "st": [
+        {
+          "en": "I. The campuses are proposed at Rambilli and Tootipala.",
+          "te": "I. ఈ క్యాంపస్‌లు రాంబిల్లి, తూటిపాల వద్ద ప్రతిపాదించబడ్డాయి."
+        },
+        {
+          "en": "II. Their combined proposed capacity is 1,800 MW.",
+          "te": "II. మొత్తం ప్రతిపాదిత సామర్థ్యం 1,800 MW."
+        },
+        {
+          "en": "III. The projects are located in Anakapalli district.",
+          "te": "III. ఈ ప్రాజెక్టులు అనకాపల్లి జిల్లాలో ఉన్నాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "All three statements match the reported approval. Trap: 1,800 MW is proposed capacity, not commissioned capacity.",
+        "te": "మూడు ప్రకటనలూ ఆమోద వివరాలకు సరిపోతాయి. జాగ్రత్త: 1,800 MW ప్రతిపాదిత సామర్థ్యం మాత్రమే; ఇప్పటికే ప్రారంభమైన సామర్థ్యం కాదు."
+      }
+    },
+    {
+      "topic": "anganwadi-teacher",
+      "q": {
+        "en": "G.O.Ms.No.30 of Andhra Pradesh dated 31 December 2026 concerns which change?",
+        "te": "2026 డిసెంబర్ 31న జారీ చేసిన ఏపీ G.O.Ms.No.30 దేనికి సంబంధించినది?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "Anganwadi Worker renamed Anganwadi Teacher",
+          "te": "అంగన్‌వాడీ వర్కర్ పేరును అంగన్‌వాడీ టీచర్‌గా మార్చడం"
+        },
+        {
+          "en": "ASHA worker renamed nurse",
+          "te": "ఆశా వర్కర్ పేరును నర్సుగా మార్చడం"
+        },
+        {
+          "en": "PM POSHAN renamed ICDS",
+          "te": "PM POSHAN పేరును ICDSగా మార్చడం"
+        },
+        {
+          "en": "All Anganwadis transferred to ULBs",
+          "te": "అన్ని అంగన్‌వాడీలను పట్టణ స్థానిక సంస్థలకు బదిలీ చేయడం"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "The order changes the nomenclature of Anganwadi Worker to Anganwadi Teacher. It does not by itself prove a pay revision.",
+        "te": "ఈ ఉత్తర్వు అంగన్‌వాడీ వర్కర్ హోదా పేరును అంగన్‌వాడీ టీచర్‌గా మార్చింది. దీనివల్ల వేతన సవరణ జరిగిందని స్వయంగా నిర్ధారణ కాదు."
+      }
+    },
+    {
+      "topic": "iti-ai-attendance",
+      "q": {
+        "en": "The reported AP ITI facial-recognition attendance system is at which stage?",
+        "te": "ఏపీ ఐటీఐ ముఖ గుర్తింపు హాజరు వ్యవస్థ ఏ దశలో ఉందని నివేదించబడింది?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "Completed statewide rollout",
+          "te": "రాష్ట్రవ్యాప్తంగా పూర్తి అమలు"
+        },
+        {
+          "en": "Paid pilot work order",
+          "te": "చెల్లింపు పైలట్ వర్క్ ఆర్డర్"
+        },
+        {
+          "en": "A new national law",
+          "te": "కొత్త జాతీయ చట్టం"
+        },
+        {
+          "en": "A scholarship scheme",
+          "te": "స్కాలర్‌షిప్ పథకం"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The disclosure concerns a paid pilot work order covering about 1.22 lakh students in 519 ITIs, not proof of full rollout.",
+        "te": "సుమారు 1.22 లక్షల విద్యార్థులు, 519 ఐటీఐలకు సంబంధించిన చెల్లింపు పైలట్ వర్క్ ఆర్డర్ ఇది; పూర్తి అమలు కాదు."
+      }
+    },
+    {
+      "topic": "rbi-fx-helpdesk",
+      "q": {
+        "en": "RBI’s new Foreign Exchange Department help desks operate during which period on working days?",
+        "te": "RBI విదేశీ మారకద్రవ్య హెల్ప్‌డెస్క్‌లు పని దినాల్లో ఏ సమయంలో పనిచేస్తాయి?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "9:00–10:00 am",
+          "te": "ఉదయం 9:00–10:00"
+        },
+        {
+          "en": "12:00–1:00 pm",
+          "te": "మధ్యాహ్నం 12:00–1:00"
+        },
+        {
+          "en": "3:30–4:30 pm",
+          "te": "మధ్యాహ్నం 3:30–4:30"
+        },
+        {
+          "en": "4:30–5:30 pm",
+          "te": "సాయంత్రం 4:30–5:30"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "RBI specified one hour from 3:30 pm to 4:30 pm on working days.",
+        "te": "RBI పని దినాల్లో మధ్యాహ్నం 3:30 నుంచి 4:30 వరకు గంట సమయాన్ని నిర్ణయించింది."
+      }
+    },
+    {
+      "topic": "steel-carbon-market",
+      "q": {
+        "en": "Under the CCTS, what does greenhouse-gas emission intensity measure?",
+        "te": "CCTSలో గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత దేనిని కొలుస్తుంది?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "Total national emissions",
+          "te": "దేశంలోని మొత్తం ఉద్గారాలు"
+        },
+        {
+          "en": "Emissions per unit of output",
+          "te": "ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు"
+        },
+        {
+          "en": "Only household emissions",
+          "te": "గృహాల ఉద్గారాలు మాత్రమే"
+        },
+        {
+          "en": "The number of carbon-credit traders",
+          "te": "కార్బన్ క్రెడిట్ వ్యాపారుల సంఖ్య"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Emission intensity is emissions relative to a unit of output. It is distinct from an absolute emissions cap.",
+        "te": "ఉద్గార తీవ్రత అంటే ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు. ఇది మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితికి భిన్నం."
+      }
+    },
+    {
+      "topic": "steel-carbon-market",
+      "q": {
+        "en": "With iron and steel added, how many obligated entities are covered by the Indian Carbon Market compliance mechanism?",
+        "te": "ఇనుము–ఉక్కు రంగాన్ని చేర్చిన తర్వాత భారత కార్బన్ మార్కెట్ అనుసరణ విధానంలో ఎన్ని సంస్థలు ఉన్నాయి?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "255",
+          "te": "255"
+        },
+        {
+          "en": "490",
+          "te": "490"
+        },
+        {
+          "en": "745",
+          "te": "745"
+        },
+        {
+          "en": "1,000",
+          "te": "1,000"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "The new 255 iron and steel entities bring the total to 745 obligated entities.",
+        "te": "కొత్తగా చేర్చిన 255 ఇనుము–ఉక్కు సంస్థలతో మొత్తం సంఖ్య 745కు చేరింది."
+      }
+    },
+    {
+      "topic": "telecom-broadcast-rules",
+      "q": {
+        "en": "The Telecommunications (Television, Radio and Associated Services) Rules, 2026 are framed under which parent Act?",
+        "te": "Telecommunications (Television, Radio and Associated Services) Rules, 2026 ఏ మూల చట్టం కింద రూపొందించబడ్డాయి?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "Information Technology Act, 2000",
+          "te": "సమాచార సాంకేతిక చట్టం, 2000"
+        },
+        {
+          "en": "Telecommunications Act, 2023",
+          "te": "టెలికమ్యూనికేషన్స్ చట్టం, 2023"
+        },
+        {
+          "en": "Cable Television Networks Act, 1995 only",
+          "te": "కేబుల్ టెలివిజన్ నెట్‌వర్క్స్ చట్టం, 1995 మాత్రమే"
+        },
+        {
+          "en": "Indian Telegraph Act, 1885 only",
+          "te": "ఇండియన్ టెలిగ్రాఫ్ చట్టం, 1885 మాత్రమే"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The rules are aligned with and framed under the Telecommunications Act, 2023.",
+        "te": "ఈ నిబంధనలు Telecommunications Act, 2023కు అనుగుణంగా రూపొందించబడ్డాయి."
+      }
+    },
+    {
+      "topic": "unhcr-maritime-routes",
+      "q": {
+        "en": "UNHCR’s 4,400 figure for 2026 refers to what?",
+        "te": "2026కు సంబంధించి UNHCR తెలిపిన 4,400 సంఖ్య దేనిని సూచిస్తుంది?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "Confirmed arrivals in Europe",
+          "te": "యూరప్‌కు చేరిన వారి సంఖ్య"
+        },
+        {
+          "en": "Minimum reported dead or missing across six sea routes",
+          "te": "ఆరు సముద్ర మార్గాల్లో కనిష్ఠంగా నివేదించిన మరణాలు లేదా గల్లంతు"
+        },
+        {
+          "en": "Refugees resettled by UNHCR",
+          "te": "UNHCR పునరావాసం కల్పించిన శరణార్థులు"
+        },
+        {
+          "en": "People registered in camps",
+          "te": "శిబిరాల్లో నమోదు చేసిన వ్యక్తులు"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "UNHCR reported at least 4,400 dead or missing across six major maritime routes and warned the true toll may be higher.",
+        "te": "ఆరు ప్రధాన సముద్ర మార్గాల్లో కనీసం 4,400 మంది మరణించారని లేదా గల్లంతయ్యారని UNHCR తెలిపింది; వాస్తవ సంఖ్య ఎక్కువగా ఉండవచ్చని హెచ్చరించింది."
+      }
+    },
+    {
+      "topic": "rozgar-mela-21",
+      "q": {
+        "en": "The 21st Rozgar Mela announced on 1 January 2027 was scheduled for which date?",
+        "te": "2027 జనవరి 1న ప్రకటించిన 21వ రోజ్‌గార్ మేళా ఏ తేదీన జరగనుంది?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "1 January 2027",
+          "te": "2027 జనవరి 1"
+        },
+        {
+          "en": "2 January 2027",
+          "te": "2027 జనవరి 2"
+        },
+        {
+          "en": "10 January 2027",
+          "te": "2027 జనవరి 10"
+        },
+        {
+          "en": "26 January 2027",
+          "te": "2027 జనవరి 26"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The Prime Minister’s Office said more than 71,000 appointment letters would be distributed on 2 January 2027.",
+        "te": "2027 జనవరి 2న 71,000కు పైగా నియామక పత్రాలు పంపిణీ చేయనున్నట్లు ప్రధానమంత్రి కార్యాలయం తెలిపింది."
+      }
+    },
+    {
+      "topic": "pariksha-pe-charcha",
+      "q": {
+        "en": "Pariksha Pe Charcha is primarily associated with which theme?",
+        "te": "పరీక్షా పే చర్చా ప్రధానంగా ఏ అంశంతో సంబంధం కలిగి ఉంది?"
+      },
+      "st": [],
+      "o": [
+        {
+          "en": "Student interaction and examination stress",
+          "te": "విద్యార్థుల పరస్పర చర్చ, పరీక్షల ఒత్తిడి"
+        },
+        {
+          "en": "Monetary policy decisions",
+          "te": "ద్రవ్య విధాన నిర్ణయాలు"
+        },
+        {
+          "en": "Election expenditure monitoring",
+          "te": "ఎన్నికల ఖర్చుల పర్యవేక్షణ"
+        },
+        {
+          "en": "Agricultural price support",
+          "te": "వ్యవసాయ ధరల మద్దతు"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "The programme promotes interaction on exams, preparation and student well-being; it is not a scholarship or entrance test.",
+        "te": "ఈ కార్యక్రమం పరీక్షలు, సిద్ధత, విద్యార్థుల శ్రేయస్సుపై చర్చకు వేదిక. ఇది స్కాలర్‌షిప్ లేదా ప్రవేశ పరీక్ష కాదు."
+      }
+    }
+  ]
+}
