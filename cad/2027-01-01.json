@@ -555,7 +555,7 @@
     },
     {
       "id": "pariksha-pe-charcha",
-      "cat": "education",
+      "cat": "schemes",
       "title": {
         "en": "Registrations open for Pariksha Pe Charcha 2027",
         "te": "పరీక్షా పే చర్చా 2027కు రిజిస్ట్రేషన్లు ప్రారంభం"
@@ -580,8 +580,8 @@
       },
       "refs": [
         {
-          "t": "PIB, 1 Jan 2027 — Pariksha Pe Charcha 2027 registrations",
-          "u": "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=1"
+          "t": "PIB, 1 Jan 2027 — Registrations open for the tenth edition of Pariksha Pe Charcha 2027",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358094&lang=1&reg=3"
         }
       ]
     }
