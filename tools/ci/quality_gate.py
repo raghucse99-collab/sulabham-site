@@ -192,7 +192,37 @@ def check_browser(latest: str, edition: dict) -> None:
                 fail("Loading placeholder returned after switching to Telugu")
             if errors:
                 fail("Browser JavaScript errors: " + " | ".join(errors))
-            print("Browser smoke test passed: English and Telugu render; topics and all 10 quiz questions are visible; no page errors.")
+
+            # Open both District Court lessons at phone width and exercise the interactive MCQ UI.
+            for lesson_name, expected_questions in (
+                ("lesson-01-constitution.html", 21),
+                ("lesson-02-fundamental-rights.html", 31),
+            ):
+                lesson_page = context.new_page()
+                lesson_page.set_viewport_size({"width": 390, "height": 844})
+                lesson_page.on("pageerror", lambda error: errors.append(str(error)))
+                lesson_url = f"http://127.0.0.1:{server.server_port}/district-court-course/junior-assistant/{lesson_name}"
+                lesson_response = lesson_page.goto(lesson_url, wait_until="domcontentloaded", timeout=30000)
+                if lesson_response is None or lesson_response.status != 200:
+                    fail(f"District Court lesson returned HTTP {lesson_response.status if lesson_response else 'no response'}: {lesson_name}")
+                lesson_page.locator("#qcount").wait_for(state="visible", timeout=10000)
+                if lesson_page.locator("#qcount").inner_text() != f"Question 1 of {expected_questions}":
+                    fail(f"Question bank count did not render correctly in {lesson_name}")
+                if lesson_page.locator("#opts .opt").count() != 4:
+                    fail(f"Four answer options did not render in {lesson_name}")
+                if not lesson_page.locator("#qtelugu").inner_text().strip():
+                    fail(f"Telugu question text is missing in {lesson_name}")
+                lesson_page.locator("#opts .opt").first.click()
+                lesson_page.locator("#explain.show").wait_for(state="visible", timeout=5000)
+                if "తెలుగు వివరణ" not in lesson_page.locator("#explain").inner_text():
+                    fail(f"Bilingual answer explanation is missing in {lesson_name}")
+                lesson_page.locator("#next").click()
+                if lesson_page.locator("#qcount").inner_text() != "Question 2 of " + str(expected_questions):
+                    fail(f"Next-question navigation failed in {lesson_name}")
+                lesson_page.close()
+            if errors:
+                fail("Browser JavaScript errors: " + " | ".join(errors))
+            print("Browser smoke test passed: Current Affairs English/Telugu and both District Court lesson quizzes render and respond at phone width; no page errors.")
             context.close()
             browser.close()
     finally:
