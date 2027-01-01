@@ -705,3 +705,7 @@ sendPoll rate limited; retrying after 31s
 sendPoll rate limited; retrying after 32s
 posted days/2027-01-01.json ['te', 'en']
 required poster image missing: /home/runner/work/sulabham-site/sulabham-site/cards/cad/2027-01-01/summary-te.png
+poster photo sent: summary-te.png message_id=3761
+poster photo sent: summary-en.png message_id=3762
+sendPoll rate limited; retrying after 26s
+posted cad/2027-01-01.json ['te', 'en']
