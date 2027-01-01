@@ -585,7 +585,7 @@ BILINGUAL AND FACTUAL CONTROL:
         print(f"Telugu language check: found unexpected CJK characters in {len(cjk_paths)} Telugu field(s); requesting focused correction.")
 
         def path_tokens(path):
-            matches = re.findall(r"\\[(\\d+)\\]|([^\\.\\[\\]]+)", path)
+            matches = re.findall(r"\[(\d+)\]|([^.\[\]]+)", path)
             return [int(index) if index else key for index, key in matches]
 
         def get_path(root, path):
