@@ -516,45 +516,42 @@ BILINGUAL AND FACTUAL CONTROL:
         found = []
         if isinstance(value, dict):
             for key, child in value.items():
-                found.extend(collect_cjk(child, f"{path}.{key}" if path else str(key)))
+                child_path = f"{path}.{key}" if path else str(key)
+                # Only inspect Telugu-language fields, not URLs, IDs, or English prose.
+                if key == "te" and isinstance(child, str) and re.search(r"[\\u4e00-\\u9fff]", child):
+                    found.append(child_path)
+                elif isinstance(child, (dict, list)):
+                    found.extend(collect_cjk(child, child_path))
         elif isinstance(value, list):
             for index, child in enumerate(value):
                 found.extend(collect_cjk(child, f"{path}[{index}]"))
-        elif isinstance(value, str) and re.search(r"[\\u4e00-\\u9fff]", value):
-            found.append(path)
         return found
 
     cjk_paths = collect_cjk(draft)
     if cjk_paths:
-        print(f"Telugu language check: found unexpected CJK characters in {len(cjk_paths)} field(s); requesting focused correction.")
+        print(f"Telugu language check: found unexpected CJK characters in {len(cjk_paths)} Telugu field(s); requesting focused correction.")
+
+        def path_tokens(path):
+            matches = re.findall(r"\\[(\\d+)\\]|([^\\.\\[\\]]+)", path)
+            return [int(index) if index else key for index, key in matches]
+
         def get_path(root, path):
             current = root
-            for part in re.findall(r"[^.\\[\\]]+|\\[\\d+\\]", path):
-                if part.startswith("["):
-                    current = current[int(part[1:-1])]
-                else:
-                    current = current[part]
+            for token in path_tokens(path):
+                current = current[token]
             return current
 
         def set_path(root, path, value):
-            parts = re.findall(r"[^.\\[\\]]+|\\[\\d+\\]", path)
+            tokens = path_tokens(path)
             current = root
-            for part in parts[:-1]:
-                current = current[int(part[1:-1])] if part.startswith("[") else current[part]
-            last = parts[-1]
-            if last.startswith("["):
-                current[int(last[1:-1])] = value
-            else:
-                current[last] = value
+            for token in tokens[:-1]:
+                current = current[token]
+            current[tokens[-1]] = value
 
         fields = []
         for path in cjk_paths:
             parent_path, _, field = path.rpartition(".")
-            if field == "te":
-                en_path = parent_path + ".en"
-                en_value = get_path(draft, en_path) if parent_path else ""
-            else:
-                en_value = ""
+            en_value = get_path(draft, parent_path + ".en") if field == "te" else ""
             fields.append({"path": path, "en": en_value, "te": get_path(draft, path)})
         correction_prompt = (
             "Correct ONLY the Telugu strings listed below. One or more Telugu strings contain accidental Chinese/CJK characters. "
