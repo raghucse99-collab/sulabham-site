@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "day": {
     "en": "Friday, January 1, 2027",
-    "te": "శుక్రవారం, 1 01 2027"
+    "te": "శుక్రవారం, 1 జనవరి 2027"
   },
   "words": [
     {
@@ -10,35 +10,40 @@
       "en": "A flagship social welfare pension scheme of Andhra Pradesh providing financial assistance to vulnerable sections.",
       "te": "దుర్బల వర్గాలకు ఆర్థిక సహాయం అందించే ఆంధ్రప్రదేశ్ ప్రభుత్వ ప్రతిష్టాత్మక సామాజిక పింఛను పథకం.",
       "ex": "AP introduced a revised pension payment system under NTR Bharosa from January 2027.",
-      "topic": "item1"
+      "topic": "item1",
+      "ex_te": "జనవరి 2027 నుంచి ఎన్టీఆర్ భరోసా పింఛన్ల చెల్లింపు విధానంలో మార్పులు అమల్లోకి వచ్చాయి."
     },
     {
       "w": "Quantum Valley",
       "en": "An innovation ecosystem and technological hub initiative in Amaravati for quantum research and technologies.",
       "te": "క్వాంటమ్ పరిశోధన మరియు సాంకేతికత కోసం అమరావతిలో ఏర్పాటు చేసిన ఆవిష్కరణ పర్యావరణ వ్యవస్థ మరియు సాంకేతిక కేంద్రం.",
       "ex": "The AP government approved the Amaravati Quantum Valley Declaration to attract global investments.",
-      "topic": "item2"
+      "topic": "item2",
+      "ex_te": "ప్రపంచ స్థాయి క్వాంటమ్ పరిశోధన, ఆవిష్కరణలను ప్రోత్సహించేందుకు అమరావతిలో క్వాంటమ్ వ్యాలీని అభివృద్ధి చేయాలని ఏపీ ప్రభుత్వం లక్ష్యంగా పెట్టుకుంది."
     },
     {
       "w": "DRDO",
       "en": "India's premier defence research and development agency under the Ministry of Defence, established in 1958.",
       "te": "రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలోని భారతదేశ ప్రధాన రక్షణ పరిశోధన మరియు అభివృద్ధి సంస్థ, 1958లో స్థాపించబడింది.",
       "ex": "January 1, 2027 marks the foundation anniversary of the Defence Research and Development Organisation.",
-      "topic": "item3"
+      "topic": "item3",
+      "ex_te": "జనవరి 1న DRDO స్థాపన దినోత్సవాన్ని జరుపుకుంటారు; ఈ సంస్థ 1958లో ఏర్పాటైంది."
     },
     {
       "w": "NITI Aayog",
       "en": "The apex public policy think tank of the Government of India, established in 2015 to foster cooperative federalism.",
       "te": "సహకార సమాఖ్యను ప్రోత్సహించడానికి 2015లో స్థాపించబడిన భారతదేశ ప్రభుత్వ అత్యున్నత ప్రజా విధాన థింక్ ట్యాంక్.",
       "ex": "January 1 marks the foundation anniversary of NITI Aayog which replaced the Planning Commission.",
-      "topic": "item4"
+      "topic": "item4",
+      "ex_te": "జనవరి 1, 2015న ప్రణాళికా సంఘం స్థానంలో NITI ఆయోగ్ ఏర్పాటైంది."
     },
     {
       "w": "Financial Stability",
       "en": "A condition where the financial system is resilient to economic shocks and efficiently allocates financial resources.",
       "te": "ఆర్థిక వ్యవస్థ ఆర్థిక షాక్‌లను తట్టుకోగల మరియు వనరులను సమర్థవంతంగా కేటాయించగల స్థితి.",
       "ex": "The Reserve Bank of India published the second edition of its Financial Stability Report.",
-      "topic": "item5"
+      "topic": "item5",
+      "ex_te": "RBI విడుదల చేసే ఆర్థిక స్థిరత్వ నివేదిక దేశ ఆర్థిక వ్యవస్థలోని నష్టాలను, బ్యాంకింగ్ రంగం స్థిరత్వాన్ని అంచనా వేస్తుంది."
     }
   ],
   "items": [
@@ -431,7 +436,7 @@
       },
       "title": {
         "en": "DRDO Foundation Day 2027",
-        "te": "DRDO स्थापना దినోత్సవం 2027"
+        "te": "DRDO స్థాపన దినోత్సవం 2027"
       },
       "line": {
         "en": "Marking the establishment of India's premier defence research and development organisation on January 1, 1958.",
