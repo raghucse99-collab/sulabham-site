@@ -810,32 +810,45 @@
     {
       "topic": "steel-carbon-market",
       "q": {
-        "en": "With iron and steel added, how many obligated entities are covered by the Indian Carbon Market compliance mechanism?",
-        "te": "ఇనుము–ఉక్కు రంగాన్ని చేర్చిన తర్వాత భారత కార్బన్ మార్కెట్ అనుసరణ విధానంలో ఎన్ని సంస్థలు ఉన్నాయి?"
+        "en": "With iron and steel added, consider the following statements about the Indian Carbon Market. Which are correct?",
+        "te": "ఇనుము–ఉక్కు రంగాన్ని చేర్చిన తర్వాత భారత కార్బన్ మార్కెట్‌కు సంబంధించి సరైన ప్రకటనలను గుర్తించండి."
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "255",
-          "te": "255"
+          "en": "I. The newly covered iron and steel entities number 255.",
+          "te": "I. కొత్తగా చేర్చిన ఇనుము–ఉక్కు సంస్థల సంఖ్య 255."
         },
         {
-          "en": "490",
-          "te": "490"
+          "en": "II. The total obligated entities after this addition is 745.",
+          "te": "II. ఈ చేర్పు తర్వాత మొత్తం బాధ్యత కలిగిన సంస్థలు 745."
         },
         {
-          "en": "745",
-          "te": "745"
-        },
-        {
-          "en": "1,000",
-          "te": "1,000"
+          "en": "III. Emission intensity means emissions per unit of output.",
+          "te": "III. ఉద్గార తీవ్రత అంటే ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు."
         }
       ],
-      "a": 2,
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
       "why": {
-        "en": "The new 255 iron and steel entities bring the total to 745 obligated entities.",
-        "te": "కొత్తగా చేర్చిన 255 ఇనుము–ఉక్కు సంస్థలతో మొత్తం సంఖ్య 745కు చేరింది."
+        "en": "All three statements are correct. The 255 newly covered entities bring the total to 745; emission intensity is measured relative to output.",
+        "te": "మూడు ప్రకటనలూ సరైనవి. కొత్తగా చేర్చిన 255 సంస్థలతో మొత్తం 745 అవుతుంది; ఉద్గార తీవ్రత ఉత్పత్తితో పోల్చి కొలుస్తారు."
       }
     },
     {
