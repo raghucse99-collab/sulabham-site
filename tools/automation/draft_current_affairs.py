@@ -426,13 +426,26 @@ BILINGUAL AND FACTUAL CONTROL:
         if not isinstance(quiz, list):
             return
         aliases = {
-            "en": ("en", "english", "English", "eng"),
-            "te": ("te", "telugu", "Telugu", "తెలుగు")
+            "en": ("en", "english", "English", "eng", "en_text", "english_text", "text_en", "statement_en", "option_en", "value_en", "label_en"),
+            "te": ("te", "telugu", "Telugu", "తెలుగు", "te_text", "telugu_text", "text_te", "statement_te", "option_te", "value_te", "label_te")
         }
         def normalize(value):
+            if isinstance(value, str):
+                return value
             if not isinstance(value, dict):
                 return value
             out = dict(value)
+            # Some model responses wrap bilingual text one level deeper.
+            for wrapper in ("statement", "option", "text", "content", "value"):
+                nested = out.get(wrapper)
+                if isinstance(nested, dict):
+                    for target, keys in aliases.items():
+                        if not isinstance(out.get(target), str) or not out[target].strip():
+                            for key in keys:
+                                candidate = nested.get(key)
+                                if isinstance(candidate, str) and candidate.strip():
+                                    out[target] = candidate.strip()
+                                    break
             for target, keys in aliases.items():
                 if not isinstance(out.get(target), str) or not out[target].strip():
                     for key in keys[1:]:
@@ -450,6 +463,17 @@ BILINGUAL AND FACTUAL CONTROL:
                 values = question.get(field)
                 if isinstance(values, list):
                     question[field] = [normalize(value) for value in values]
+            # Accept a model's named statement/options collections, then map them to the renderer schema.
+            if not isinstance(question.get("st"), list):
+                for alias in ("statements", "statements_list"):
+                    if isinstance(question.get(alias), list):
+                        question["st"] = [normalize(value) for value in question[alias]]
+                        break
+            if not isinstance(question.get("o"), list):
+                for alias in ("options", "choices"):
+                    if isinstance(question.get(alias), list):
+                        question["o"] = [normalize(value) for value in question[alias]]
+                        break
 
     normalize_bilingual_quiz_fields(draft.get("quiz"))
     quiz_errors = quiz_shape_errors(draft.get("quiz"))
