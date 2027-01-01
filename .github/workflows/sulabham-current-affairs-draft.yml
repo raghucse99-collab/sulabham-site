@@ -1,6 +1,11 @@
 name: Sulabham current-affairs draft research
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/automation/draft_current_affairs.py"
+      - ".github/workflows/sulabham-current-affairs-draft.yml"
   schedule:
     - cron: "15 2 * * *"   # 07:45 Asia/Kolkata primary morning run
     - cron: "45 2 * * *"   # 08:15 Asia/Kolkata morning fallback
@@ -46,6 +51,10 @@ jobs:
           if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
             TASK="$INPUT_TASK"
             DATE="$INPUT_DATE"
+          elif [[ "$EVENT_NAME" == "push" ]]; then
+            # A targeted automation-code change gets one same-day morning verification run.
+            TASK=morning
+            DATE=""
           elif [[ "$SCHEDULE" == "15 2 * * *" || "$SCHEDULE" == "45 2 * * *" ]]; then
             TASK=morning
             DATE=""
