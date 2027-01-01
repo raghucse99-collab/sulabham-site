@@ -52,6 +52,36 @@ jobs:
           test -f _site/dp777/index.html
           test -f _site/dp777/data/results.json
 
+      - name: Generate downloadable District Court lesson PDFs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+
+          root = Path("_site/district-court-course/junior-assistant").resolve()
+          lessons = [
+              ("lesson-01-constitution.html", "lesson-01-constitution.pdf"),
+              ("lesson-02-fundamental-rights.html", "lesson-02-fundamental-rights.pdf"),
+          ]
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              page = browser.new_page(viewport={"width": 1200, "height": 900}, device_scale_factor=1)
+              for source, output in lessons:
+                  html = root / source
+                  pdf = root / output
+                  if not html.is_file():
+                      raise SystemExit(f"Missing lesson source: {html}")
+                  page.goto(html.as_uri(), wait_until="networkidle")
+                  page.emulate_media(media="print")
+                  page.evaluate("() => document.fonts.ready.then(() => true)")
+                  page.pdf(path=str(pdf), format="A4", print_background=True, prefer_css_page_size=True,
+                           display_header_footer=False, margin={"top":"15mm","right":"14mm","bottom":"17mm","left":"14mm"})
+                  if not pdf.is_file() or pdf.stat().st_size < 5000:
+                      raise SystemExit(f"PDF generation failed or output too small: {pdf}")
+                  print(f"Created {pdf.name}: {pdf.stat().st_size} bytes")
+              browser.close()
+          PY
+
       - name: Optimize image copies only (keep source files untouched)
         run: |
           python -m pip install --quiet Pillow
