@@ -33,7 +33,7 @@ const subjects=[
 const host=document.getElementById("catalog");
 subjects.forEach((s,idx)=>{const free=s.slice(2,4),locked=s.slice(4);const card=document.createElement("section");card.className="access";card.innerHTML='<h2>'+String(idx+1).padStart(2,"0")+'. '+s[0]+'</h2><p>Subject sample: two topics are free to everyone. Remaining syllabus topics are paid-course content.</p><div class="items"></div>';const items=card.querySelector(".items");const topicRoutes={
 "Indian History & National Movement":{
-"Historical sources and dating":"./lesson-03-ancient-india.html#prehistory",
+"Historical sources and dating":"./topic-historical-sources-dating.html",
 "Indus / Harappan civilisation":"./lesson-04-harappan-civilisation.html"
 },
 "Indian Polity & Constitution":{
