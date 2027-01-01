@@ -1,0 +1,1297 @@
+{
+  "date": "2027-01-01",
+  "day": {
+    "en": "Friday, January 1, 2027",
+    "te": "శుక్రవారం, 1 జనవరి 2027"
+  },
+  "words": [
+    {
+      "w": "NTR Bharosa",
+      "en": "A flagship social welfare pension scheme of Andhra Pradesh providing financial assistance to vulnerable sections.",
+      "te": "దుర్బల వర్గాలకు ఆర్థిక సహాయం అందించే ఆంధ్రప్రదేశ్ ప్రభుత్వ ప్రతిష్టాత్మక సామాజిక పింఛను పథకం.",
+      "ex": "AP introduced a revised pension payment system under NTR Bharosa from January 2027.",
+      "topic": "item1",
+      "ex_te": "జనవరి 2027 నుంచి ఎన్టీఆర్ భరోసా పింఛన్ల చెల్లింపు విధానంలో మార్పులు అమల్లోకి వచ్చాయి."
+    },
+    {
+      "w": "Quantum Valley",
+      "en": "An innovation ecosystem and technological hub initiative in Amaravati for quantum research and technologies.",
+      "te": "క్వాంటమ్ పరిశోధన మరియు సాంకేతికత కోసం అమరావతిలో ఏర్పాటు చేసిన ఆవిష్కరణ పర్యావరణ వ్యవస్థ మరియు సాంకేతిక కేంద్రం.",
+      "ex": "The AP government approved the Amaravati Quantum Valley Declaration to attract global investments.",
+      "topic": "item2",
+      "ex_te": "ప్రపంచ స్థాయి క్వాంటమ్ పరిశోధన, ఆవిష్కరణలను ప్రోత్సహించేందుకు అమరావతిలో క్వాంటమ్ వ్యాలీని అభివృద్ధి చేయాలని ఏపీ ప్రభుత్వం లక్ష్యంగా పెట్టుకుంది."
+    },
+    {
+      "w": "DRDO",
+      "en": "India's premier defence research and development agency under the Ministry of Defence, established in 1958.",
+      "te": "రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలోని భారతదేశ ప్రధాన రక్షణ పరిశోధన మరియు అభివృద్ధి సంస్థ, 1958లో స్థాపించబడింది.",
+      "ex": "January 1, 2027 marks the foundation anniversary of the Defence Research and Development Organisation.",
+      "topic": "item3",
+      "ex_te": "జనవరి 1న DRDO స్థాపన దినోత్సవాన్ని జరుపుకుంటారు; ఈ సంస్థ 1958లో ఏర్పాటైంది."
+    },
+    {
+      "w": "NITI Aayog",
+      "en": "The apex public policy think tank of the Government of India, established in 2015 to foster cooperative federalism.",
+      "te": "సహకార సమాఖ్యను ప్రోత్సహించడానికి 2015లో స్థాపించబడిన భారతదేశ ప్రభుత్వ అత్యున్నత ప్రజా విధాన థింక్ ట్యాంక్.",
+      "ex": "January 1 marks the foundation anniversary of NITI Aayog which replaced the Planning Commission.",
+      "topic": "item4",
+      "ex_te": "జనవరి 1, 2015న ప్రణాళికా సంఘం స్థానంలో NITI ఆయోగ్ ఏర్పాటైంది."
+    },
+    {
+      "w": "Financial Stability",
+      "en": "A condition where the financial system is resilient to economic shocks and efficiently allocates financial resources.",
+      "te": "ఆర్థిక వ్యవస్థ ఆర్థిక షాక్‌లను తట్టుకోగల మరియు వనరులను సమర్థవంతంగా కేటాయించగల స్థితి.",
+      "ex": "The Reserve Bank of India published the second edition of its Financial Stability Report.",
+      "topic": "item5",
+      "ex_te": "RBI విడుదల చేసే ఆర్థిక స్థిరత్వ నివేదిక దేశ ఆర్థిక వ్యవస్థలోని నష్టాలను, బ్యాంకింగ్ రంగం స్థిరత్వాన్ని అంచనా వేస్తుంది."
+    }
+  ],
+  "items": [
+    {
+      "id": "item1",
+      "kind": "article",
+      "color": "#1B365D",
+      "icon": "rupee",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding the revised pension payment system under NTR Bharosa effective from January 2027:\nI. The Centre's share in the pension is credited directly to the beneficiaries' Aadhaar-linked bank accounts via DBT.\nII. The State government's contribution continues to be delivered in cash at the doorsteps of the eligible pensioners.\nIII. The revised system applies uniformly to all welfare categories without exception to the State's doorstep delivery model.",
+          "te": "జనవరి 2027 నుండి అమల్లోకి వచ్చిన ఎన్టీఆర్ భరోసా కింద సవరించిన పింఛన్ చెల్లింపు వ్యవస్థకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. పింఛనులో కేంద్ర వాటా నేరుగా లబ్ధిదారుల ఆధార్-లింక్డ్ బ్యాంక్ ఖాతాలకు DBT ద్వారా జమ చేయబడుతుంది.\nII. రాష్ట్ర ప్రభుత్వ వాటా అర్హులైన పింఛనుదారుల ఇళ్ల వద్దే నగదు రూపంలో పంపిణీ చేయడం కొనసాగుతుంది.\nIII. సవరించిన వ్యవస్థ రాష్ట్ర డోర్‌స్టెప్ డెలివరీ మోడల్‌తో సంబంధం లేకుండా అన్ని సంక్షేమ వర్గాలకు ఒకేలా వర్తిస్తుంది."
+        },
+        "st": [
+          {
+            "en": "I. The Centre's share in the pension is credited directly toಗೊಳ beneficiaries' Aadhaar-linked bank accounts via DBT.",
+            "te": "I. పింఛనులో కేంద్ర వాటా నేరుగా లబ్ధిదారుల ఆధార్-లింక్డ్ బ్యాంక్ ఖాతాలకు DBT ద్వారా జమ చేయబడుతుంది."
+          },
+          {
+            "en": "II. The State government's contribution continues to be delivered in cash at the doorsteps of the eligible pensioners.",
+            "te": "II. రాష్ట్ర ప్రభుత్వ వాటా అర్హులైన పింఛనుదారుల ఇళ్ల వద్దే నగదు రూపంలో పంపిణీ చేయడం కొనసాగుతుంది."
+          },
+          {
+            "en": "III. The revised system applies uniformly to all welfare categories without exception to the State's doorstep delivery model.",
+            "te": "III. సవరించిన వ్యవస్థ రాష్ట్ర డోర్‌స్టెప్ డెలివరీ మోడల్‌తో సంబంధం లేకుండా అన్ని సంక్షేమ వర్గాలకు ఒకేలా వర్తిస్తుంది."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statement I and II are correct. Under the revised NTR Bharosa system introduced in January 2027, the Central government's share is credited directly to Aadhaar-linked bank accounts, while the State government's share continues as doorstep cash delivery. Statement III is incorrect because the system combines DBT for the Central share and cash delivery for the State share specifically for eligible beneficiaries rather than eliminating doorstep delivery entirely.",
+          "te": "ప్రకటన I మరియు II సరైనవి. జనవరి 2027లో ప్రవేశపెట్టిన సవరించిన ఎన్టీఆర్ భరోసా వ్యవస్థ ప్రకారం, కేంద్ర ప్రభుత్వ వాటా నేరుగా ఆధార్-లింక్డ్ బ్యాంక్ ఖాతాలకు జమ చేయబడుతుంది, అయితే రాష్ట్ర ప్రభుత్వ వాటా డోర్‌స్టెప్ క్యాష్ డెలివరీగా కొనసాగుతుంది. ప్రకటన III తప్పు ఎందుకంటే ఈ వ్యవస్థ డోర్‌స్టెప్ డెలివరీని పూర్తిగా తొలగించలేదు."
+        }
+      },
+      "tag": {
+        "en": "Andhra Pradesh Welfare Schemes",
+        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ పథకాలు"
+      },
+      "title": {
+        "en": "AP Introduces Revised Pension Payment System Under NTR Bharosa",
+        "te": "ఎన్టీఆర్ భరోసా కింద సవరించిన పింఛన్ చెల్లింపు వ్యవస్థను ప్రవేశపెట్టిన ఏపీ ప్రభుత్వం"
+      },
+      "line": {
+        "en": "Centre's share credited via DBT while State share continues as doorstep cash delivery from January 2027.",
+        "te": "జనవరి 2027 నుండి కేంద్ర వాటా DBT ద్వారా జమ కాగా, రాష్ట్ర వాటా ఇళ్ల వద్దే నగదు రూపంలో పంపిణీ."
+      },
+      "easy": [
+        {
+          "en": "The Andhra Pradesh government has implemented a revised pension payment system under the NTR Bharosa scheme starting January 2027. Covering 9.34 lakh beneficiaries eligible for the Centre's share, this dual-mode arrangement splits the disbursement mechanism between the Union and State governments to streamline financial transfers while preserving grassroots welfare delivery.",
+          "te": "ఆంధ్రప్రదేశ్ ప్రభుత్వం జనవరి 2027 నుండి ఎన్టీఆర్ భరోసా పథకం కింద సవరించిన పింఛన్ చెల్లింపు వ్యవస్థను అమలులోకి తెచ్చింది. కేంద్ర వాటాకు అర్హులైన 9.34 లక్షల మంది లబ్ధిదారులను కవర్ చేస్తూ, ఈ ద్వంద్వ-విధాన ఏర్పాట్లు ఆర్థిక బదిలీలను క్రమబద్ధీకరించడానికి కేంద్ర మరియు రాష్ట్ర ప్రభుత్వాల మధ్య పంపిణీ విధానాన్ని విభజించాయి."
+        },
+        {
+          "en": "Under the revised framework, the Central government's financial component is credited directly through Direct Benefit Transfer (DBT) to the pensioners' Aadhaar-linked bank accounts with mandatory NPCI mapping. Concurrently, the Andhra Pradesh government's substantial contribution continues to be delivered as physical cash directly at the doorsteps of elderly and vulnerable beneficiaries, following successful pilot testing in Gajapathinagaram mandal.",
+          "te": "సవరించిన విధానం ప్రకారం, కేంద్ర ప్రభుత్వ ఆర్థిక భాగం ప్రత్యక్ష ప్రయోజన బదిలీ (DBT) ద్వారా నేరుగా పింఛనుదారుల ఆధార్-లింక్డ్ బ్యాంక్ ఖాతాలకు జమ చేయబడుతుంది. అదే సమయంలో, ఏపీ ప్రభుత్వ భాగం వృద్ధులు మరియు దుర్బల లబ్ధిదారుల ఇళ్ల వద్దే భౌతిక నగదు రూపంలో పంపిణీ చేయడం కొనసాగుతుంది."
+        },
+        {
+          "en": "This policy change is tied to broader administrative updates, including enhanced additional pension rates for senior citizens aged 70 and above. For APPSC aspirants, understanding the interplay between DBT architecture and state-level fiscal commitments under welfare schemes is vital for governance and public administration modules.",
+          "te": "ఈ విధాన మార్పు 70 ఏళ్లు మరియు అంతకంటే ఎక్కువ వయస్సు ఉన్న సీనియర్ సిటిజన్లకు పెంచిన అదనపు పింఛన్ రేట్లతో ముడిపడి ఉంది. APPSC అభ్యర్థులకు, పాలనా విభాగాల కోసం సంక్షేమ పథకాల క్రింద DBT ఆర్కిటెక్చర్ మరియు రాష్ట్ర స్థాయి ఆర్థిక నిబద్ధతల మధ్య సంబంధాన్ని అర్థం చేసుకోవడం చాలా ముఖ్యం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Implementation Date",
+            "te": "అమలు తేదీ"
+          },
+          {
+            "en": "January 1, 2027",
+            "te": "జనవరి 1, 2027"
+          }
+        ],
+        [
+          {
+            "en": "Beneficiaries Covered",
+            "te": "కవర్ చేయబడిన లబ్ధిదారులు"
+          },
+          {
+            "en": "9.34 lakh beneficiaries",
+            "te": "9.34 లక్షల మంది లబ్ధిదారులు"
+          }
+        ],
+        [
+          {
+            "en": "Payment Mechanism",
+            "te": "చెల్లింపు విధానం"
+          },
+          {
+            "en": "Centre via DBT; State via Doorstep Cash",
+            "te": "కేంద్రం DBT ద్వారా; రాష్ట్రం ఇళ్ల వద్ద నగదు"
+          }
+        ],
+        [
+          {
+            "en": "Nodal Department / Agency",
+            "te": "నోడల్ శాఖ / సంస్థ"
+          },
+          {
+            "en": "SERP (Society for Elimination of Rural Poverty)",
+            "te": "సెర్ప్ (గ్రామీణ పేదరిక నిర్మూలన సొసైటీ)"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Deccan Chronicle - AP To Change Pension Payment System From January 2027",
+          "u": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-to-change-pension-payment-system-from-january-2027-2013103"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "NTR Bharosa Dual Pension Payment Mechanism",
+            "te": "ఎన్టీఆర్ భరోసా ద్వంద్వ పింఛన్ చెల్లింపు విధానం"
+          },
+          "items": [
+            {
+              "i": "🏛️",
+              "t": {
+                "en": "Central Share: Credited directly via Aadhaar-linked DBT",
+                "te": "కేంద్ర వాటా: ఆధార్-లింక్డ్ DBT ద్వారా నేరుగా జమ"
+              }
+            },
+            {
+              "i": "🏠",
+              "t": {
+                "en": "State Share: Delivered as cash at beneficiaries' doorsteps",
+                "te": "రాష్ట్ర వాటా: లబ్ధిదారుల ఇళ్ల వద్దే నగదు రూపంలో పంపిణీ"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing the dual delivery mechanism by assuming the entire pension is now shifted exclusively to bank accounts or entirely to cash delivery.",
+        "te": "పింఛను మొత్తాన్ని పూర్తిగా బ్యాంక్ ఖాతాలకు లేదా పూర్తిగా నగదు పంపిణీకి మార్చేశారని భ్రమపడటం."
+      },
+      "tip": {
+        "en": "Remember: Centre goes to bank (DBT), State comes to door (Cash).",
+        "te": "గుర్తుంచుకోండి: కేంద్ర వాటా బ్యాంకుకు (DBT), రాష్ట్ర వాటా ఇంటికి (నగదు)."
+      },
+      "mains": {
+        "en": "Examine the role of Direct Benefit Transfer (DBT) in plugging leakages in social security pensions while balancing administrative outreach for vulnerable rural demographics.",
+        "te": "సామాజిక భద్రతా పింఛన్లలో లీకేజీలను అరికట్టడంలో మరియు దుర్బల గ్రామీణ వర్గాలకు పరిపాలనా చేరవేతను సమతుల్యం చేయడంలో ప్రత్యక్ష ప్రయోజన బదిలీ (DBT) పాత్రను పరిశీలించండి."
+      },
+      "src": {
+        "en": "Deccan Chronicle & The Hans India reports on AP Welfare Pension System",
+        "te": "డెక్కన్ క్రానికల్ & ది హన్స్ ఇండియా నివేదికలు"
+      }
+    },
+    {
+      "id": "item2",
+      "kind": "article",
+      "color": "#0B6623",
+      "icon": "rocket",
+      "mcq": {
+        "q": {
+          "en": "With reference to the Amaravati Quantum Valley (AQV) initiative approved by the Andhra Pradesh government, consider the following statements:\nI. The initiative aims to attract USD 1 billion in total investments into the state's quantum technology ecosystem by January 1, 2029.\nII. It includes the establishment of QChipIN, designated as India's largest open quantum testbed.\nIII. The declaration mandates that all quantum computing hardware must be exclusively imported without domestic supply chain development.",
+          "te": "ఆంధ్రప్రదేశ్ ప్రభుత్వం ఆమోదించిన అమరావతి క్వాంటమ్ వ్యాలీ (AQV) पहलకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఈ చొరవ జనవరి 1, 2029 నాటికి రాష్ట్ర క్వాంటమ్ సాంకేతిక పర్యావరణ వ్యవస్థలోకి 1 బిలియన్ డాలర్ల పెట్టుబడులను ఆకర్షించాలని లక్ష్యంగా పెట్టుకుంది.\nII. ఇది భారతదేశపు అతిపెద్ద ఓపెన్ క్వాంటమ్ టెస్ట్‌బెడ్‌గా రూపుదిద్దుకున్న QChipIN ఏర్పాటును కలిగి ఉంది.\nIII. దేశీయ సరఫరా గొలుసు అభివృద్ధి లేకుండా క్వాంటమ్ హార్డ్‌వేర్‌ను పూర్తిగా దిగుమతి చేసుకోవాలని ఈ ప్రకటన నిర్దేశిస్తుంది."
+        },
+        "st": [
+          {
+            "en": "I. The initiative aims to attract USD 1 billion in total investments into the state's quantum technology ecosystem by January 1, 2029.",
+            "te": "I. ఈ చొరవ జనవరి 1, 2029 నాటికి రాష్ట్ర క్వాంటమ్ సాంకేతిక పర్యావరణ వ్యవస్థలోకి 1 బిలియన్ డాలర్ల పెట్టుబడులను ఆకర్షించాలని లక్ష్యంగా పెట్టుకుంది."
+          },
+          {
+            "en": "II. It includes the establishment of QChipIN, designated as India's largest open quantum testbed.",
+            "te": "II. ఇది భారతదేశపు అతిపెద్ద ఓపెన్ క్వాంటమ్ టెస్ట్‌బెడ్‌గా రూపుదిద్దుకున్న QChipIN ఏర్పాటును కలిగి ఉంది."
+          },
+          {
+            "en": "III. The declaration mandates that all quantum computing hardware must be exclusively imported without domestic supply chain development.",
+            "te": "III. దేశీయ సరఫరా గొలుసు అభివృద్ధి లేకుండా క్వಾంటమ్ హార్డ్‌వేర్‌ను పూర్తిగా దిగుమతి చేసుకోవాలని ఈ ప్రకటన నిర్దేశిస్తుంది."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. The Amaravati Quantum Valley Declaration targets USD 1 billion in investments by January 1, 2029, and establishes QChipIN as India's largest open quantum testbed. Statement III is incorrect because AQV explicitly aims to anchor the indigenous supply chain for qubit platforms, cryo-electronics, and quantum chips rather than relying solely on imports.",
+          "te": "ప్రకటనలు I మరియు II సరైనవి. అమరావతి క్వాంటమ్ వ్యాలీ డిక్లరేషన్ జనవరి 1, 2029 నాటికి 1 బిలియన్ డాలర్ల పెట్టుబడులను లక్ష్యంగా పెట్టుకుంది మరియు QChipIN ను ఏర్పాటు చేస్తుంది. ప్రకటన III తప్పు ఎందుకంటే ఇది దేశీయ సరఫరా గొలుసును అభివృద్ధి చేయాలని లక్ష్యంగా పెట్టుకుంది."
+        }
+      },
+      "tag": {
+        "en": "Science & Technology / State Economy",
+        "te": "సైన్స్ & టెక్నాలజీ / రాష్ట్ర ఆర్థిక వ్యవస్థ"
+      },
+      "title": {
+        "en": "Andhra Pradesh Unveils Amaravati Quantum Valley Plan",
+        "te": "అమరావతి క్వాంటమ్ వ్యాలీ ప్రణాళికను ప్రకటించిన ఆంధ్రప్రదేశ్ ప్రభుత్వం"
+      },
+      "line": {
+        "en": "State targets USD 1 billion in quantum technology investments by 2029 and establishes QChipIN testbed.",
+        "te": "2029 నాటికి క్వాంటమ్ టెక్నాలజీ పెట్టుబడులలో 1 బిలియన్ డాలర్లను ఆకర్షించాలని మరియు QChipIN టెస్ట్‌బెడ్‌ను ఏర్పాటు చేయాలని రాష్ట్రం లక్ష్యంగా పెట్టుకుంది."
+      },
+      "easy": [
+        {
+          "en": "The Andhra Pradesh government has officially approved the Amaravati Quantum Valley (AQV) Declaration, aiming to position Amaravati as a globally competitive hub for quantum science, computing, and innovation. The initiative targets USD 500 million in investments by January 1, 2027, scaling up to USD 1 billion by January 1, 2029.",
+          "te": "ఆంధ్రప్రదేశ్ ప్రభుత్వం అధికారికంగా అమరావతి క్వాంటమ్ వ్యాలీ (AQV) డిక్లరేషన్‌ను ఆమోదించింది. అమరావతిని క్వాంటమ్ సైన్స్, కంప్యూటింగ్ మరియు ఇన్నోవేషన్‌లో గ్లోబల్ హబ్‌గా మార్చాలని ఇది లక్ష్యంగా పెట్టుకుంది. ఈ చొరవ జనవరి 1, 2027 నాటికి 500 మిలియన్ డాలర్లు మరియు జనవరి 1, 2029 నాటికి 1 బిలియన్ డాలర్ల పెట్టుబడులను లక్ష్యంగా పెట్టుకుంది."
+        },
+        {
+          "en": "A cornerstone of the AQV plan is the establishment of Living Lab Infrastructure, prominently featuring QChipIN—projected as India's largest open quantum testbed. This facility integrates quantum computers, QKD (Quantum Key Distribution) fibre links, and deployable sensor platforms to support pilot projects across health-tech, BFSI, logistics, defence, and space sectors.",
+          "te": "AQV ప్రణాళికలో ప్రధానమైనది లివింగ్ ల్యాబ్ ఇన్‌ఫ్రాస్ట్రక్చర్ ఏర్పాటు, ఇందులో భారతదేశపు అతిపెద్ద ఓపెన్ క్వాంటమ్ టెస్ట్‌బెడ్‌గా ప్రణాళిక చేయబడిన QChipIN ఉంది. ఈ సౌకర్యం ఆరోగ్య సాంకేతికత, BFSI, లాజిస్టిక్స్, రక్షణ మరియు అంతరిక్ష రంగాలలో పైలట్ ప్రాజెక్ట్‌లకు మద్దతు ఇస్తుంది."
+        },
+        {
+          "en": "In addition to research infrastructure, the declaration outlines plans for an indigenous supply chain for quantum chips, cryo-electronics, and control systems, alongside a dedicated Rs 1,000 crore Quantum Fund to nurture startups. For APPSC aspirants, this represents a major leap in state-led high-tech industrial policy and emerging technologies.",
+          "te": "పరిశోధనా మౌలిక సదుపాయాలతో పాటు, స్టార్టప్‌లను పెంపొందించడానికి రూ. 1,000 కోట్ల ప్రత్యేక క్వాంటమ్ ఫండ్‌తో పాటు క్వాంటమ్ చిప్స్ కోసం దేశీయ సరఫరా గొలుసును రూపొందించాలని ఈ డిక్లరేషన్ ప్రణాళిక వేసింది. APPSC అభ్యర్థులకు, ఇది రాష్ట్ర స్థాయి హై-టెక్ పారిశ్రామిక విధానంలో ఒక పెద్ద మురుగు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Target Investment (2027)",
+            "te": "లక్షిత పెట్టుబడి (2027)"
+          },
+          {
+            "en": "USD 500 million",
+            "te": "500 మిలియన్ US డాలర్లు"
+          }
+        ],
+        [
+          {
+            "en": "Target Investment (2029)",
+            "te": "లక్షిత పెట్టుబడి (2029)"
+          },
+          {
+            "en": "USD 1 billion",
+            "te": "1 బిలియన్ US డాలర్లు"
+          }
+        ],
+        [
+          {
+            "en": "Key Infrastructure Project",
+            "te": "ప్రధాన మౌలిక సదుపాయాల ప్రాజెక్ట్"
+          },
+          {
+            "en": "QChipIN (Open Quantum Testbed)",
+            "te": "QChipIN (ఓపెన్ క్వాంటమ్ టెస్ట్‌బెడ్)"
+          }
+        ],
+        [
+          {
+            "en": "Dedicated Startup Fund",
+            "te": "ప్రత్యేక స్టార్టప్ నిధి"
+          },
+          {
+            "en": "Rs 1,000 crore Quantum Fund",
+            "te": "రూ. 1,000 కోట్ల క్వాంటమ్ ఫండ్"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "The Economic Times - Andhra govt unveils Amaravati Quantum Valley plan, eyes USD 1 bn investment by 2029",
+          "u": "https://m.economictimes.com/news/india/andhra-govt-unveils-amaravati-quantum-valley-plan-eyes-usd-1-bn-investment-by-2029/articleshow/122298618.cms"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Amaravati Quantum Valley Growth Milestones",
+            "te": "అమరావతి క్వాంటమ్ వ్యాలీ వృద్ధి మైలురాళ్లు"
+          },
+          "items": [
+            {
+              "i": "🌱",
+              "t": {
+                "en": "Phase 1: AQV Declaration & QChipIN Testbed setup",
+                "te": "దశ 1: AQV డిక్లరేషన్ & QChipIN టెస్ట్‌బెడ్ ఏర్పాటు"
+              }
+            },
+            {
+              "i": "📈",
+              "t": {
+                "en": "Phase 2: Attracting USD 500M investment by Jan 2027",
+                "te": "దశ 2: జనవరి 2027 నాటికి 500 మిలియన్ డాలర్ల పెట్టుబడి"
+              }
+            },
+            {
+              "i": "🚀",
+              "t": {
+                "en": "Phase 3: Reaching USD 1 Billion investment by Jan 2029",
+                "te": "దశ 3: జనవరి 2029 నాటికి 1 బిలియన్ డాలర్ల పెట్టుబడి"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing the 2027 milestone of USD 500 million investment with the final 2029 target of USD 1 billion.",
+        "te": "2027 నాటి 500 మిలియన్ డాలర్ల పెట్టుబడి మైలురాయిని 2029 నాటి 1 బిలియన్ డాలర్ల తుది లక్ష్యంతో గందరగోళానికి గురిచేయడం."
+      },
+      "tip": {
+        "en": "Remember: 500M by 2027, 1B by 2029 for Amaravati Quantum Valley.",
+        "te": "గుర్తుంచుకోండి: అమరావతి క్వాంటమ్ వ్యాలీ కోసం 2027 నాటికి 500 మిలియన్లు, 2029 నాటికి 1 బిలియన్."
+      },
+      "mains": {
+        "en": "Discuss the significance of state-level emerging technology initiatives in transforming regional economies into global innovation hubs, with special reference to quantum computing.",
+        "te": "క్వాంటమ్ కంప్యూటింగ్ ప్రత్యేక సూచనతో ప్రాంతీయ ఆర్థిక వ్యవస్థలను గ్లోబల్ ఇన్నోవేশন హబ్‌లుగా మార్చడంలో రాష్ట్ర స్థాయి ఉద్భవిస్తున్న సాంకేతిక కార్యక్రమాల ప్రాముఖ్యతను చర్చించండి."
+      },
+      "src": {
+        "en": "The Economic Times report on Amaravati Quantum Valley Declaration",
+        "te": "ది ఎకనామిక్ టైమ్స్ నివేదిక"
+      }
+    },
+    {
+      "id": "item3",
+      "kind": "day",
+      "color": "#8B0000",
+      "icon": "shield",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding the Defence Research and Development Organisation (DRDO):\nI. DRDO was established on January 1, 1958, by amalgamating the then Technical Development Establishment and the Directorate of Technical Development & Production.\nII. It functions as the premier agency under the Ministry of Defence charged with military research and development.\nIII. DRDO operates under the administrative control of the Department of Space.",
+          "te": "రక్షణ పరిశోధన మరియు అభివృద్ధి సంస్థ (DRDO)కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. అప్పటి టెక్నికల్ డెవలప్‌మెంట్ ఎస్టాబ్లిష్‌మెంట్ మరియు డైరెక్టరేట్ ఆఫ్ టెక్నికల్ డెవలప్‌మెంట్ & ప్రొడక్షన్‌లను విలీనం చేయడం ద్వారా జనవరి 1, 1958న DRDO స్థాపించబడింది.\nII. ఇది రక్షణ పరిశోధన మరియు అభివృద్ధికి బాధ్యత వహించే రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలోని ప్రధాన సంస్థగా పనిచేస్తుంది.\nIII. DRDO అంతరిక్ష శాఖ పరిపాలనా నియంత్రణలో పనిచేస్తుంది."
+        },
+        "st": [
+          {
+            "en": "I. DRDO was established on January 1, 1958, by amalgamating the then Technical Development Establishment and the Directorate of Technical Development & Production.",
+            "te": "I. అప్పటి టెక్నికల్ డెవలప్‌మెంట్ ఎస్టాబ్లిష్‌మెంట్ మరియు డైరెక్టరేట్ ఆఫ్ టెక్నికల్ డెవలప్‌మెంట్ & ప్రొడక్షన్‌లను విలీనం చేయడం ద్వారా జనవరి 1, 1958న DRDO స్థాపించబడింది."
+          },
+          {
+            "en": "II. It functions as the premier agency under the Ministry of Defence charged with military research and development.",
+            "te": "II. ఇది రక్షణ పరిశోధన మరియు అభివృద్ధికి బాధ్యత వహించే రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలోని ప్రధాన సంస్థగా పనిచేస్తుంది."
+          },
+          {
+            "en": "III. DRDO operates under the administrative control of the Department of Space.",
+            "te": "III. DRDO అంతరిక్ష శాఖ పరిపాలనా నియంత్రణలో పనిచేస్తుంది."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. DRDO was formed on January 1, 1958, under the Ministry of Defence. Statement III is incorrect because DRDO functions under the Department of Defence Research and Development within the Ministry of Defence, not the Department of Space (which oversees ISRO).",
+          "te": "ప్రకటనలు I మరియు II సరైనవి. DRDO జనవరి 1, 1958న రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలో ఏర్పడింది. ప్రకటన III తప్పు ఎందుకంటే DRDO అంతరిక్ష శాఖ కింద కాకుండా రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలో పనిచేస్తుంది."
+        }
+      },
+      "tag": {
+        "en": "Defence Technology / Important Days",
+        "te": "రక్షణ సాంకేతికత / ముఖ్యమైన రోజులు"
+      },
+      "title": {
+        "en": "DRDO Foundation Day 2027",
+        "te": "DRDO స్థాపన దినోత్సవం 2027"
+      },
+      "line": {
+        "en": "Marking the establishment of India's premier defence research and development organisation on January 1, 1958.",
+        "te": "జనవరి 1, 1958న భారతదేశ ప్రధాన రక్షణ పరిశోధన మరియు అభివృద్ధి సంస్థ ఏర్పాటును సూచిస్తుంది."
+      },
+      "easy": [
+        {
+          "en": "January 1 marks the Foundation Day of the Defence Research and Development Organisation (DRDO), established in 1958. Formed by amalgamating the Defence Science Organisation with technical development establishments, DRDO was created to spearhead indigenous research and provide technological self-reliance to India's armed forces.",
+          "te": "జనవరి 1న రక్షణ పరిశోధన మరియు అభివృద్ధి సంస్థ (DRDO) స్థాపన దినోత్సవాన్ని జరుపుకుంటారు, ఇది 1958లో స్థాపించబడింది. డిఫెన్స్ సైన్స్ ఆర్గనైజేషన్‌ను సాంకేతిక అభివృద్ధి సంస్థలతో విలీనం చేయడం ద్వారా ఏర్పడిన DRDO, భారతదేశ సాయుధ బలగాలకు దేశీయ పరిశోధనలు అందించడానికి సృష్టించబడింది."
+        },
+        {
+          "en": "Operating under the Department of Defence Research and Development in the Ministry of Defence, DRDO coordinates an extensive network of laboratories working on critical military technologies including missiles, avionics, armament systems, electronic warfare, and advanced materials.",
+          "te": "రక్షణ మంత్రిత్వ శాఖలోని డిపార్ట్‌మెంట్ ఆఫ్ డిఫెన్స్ రీసెర్చ్ అండ్ డెవలప్‌మెంట్ ఆధ్వర్యంలో పనిచేస్తున్న DRDO, క్షిపణులు, ఏవియానిక్స్, ఆయుధ వ్యవస్థలు మరియు అధునాతన పదార్థాలతో సహా కీలకమైన సైనిక సాంకేతికతలపై పనిచేస్తున్న విస్తృత ప్రయోగశాలల నెట్‌వర్క్‌ను సమన్వయం చేస్తుంది."
+        },
+        {
+          "en": "For civil services aspirants, DRDO's evolution reflects India's strategic pursuit of Atmanirbhar Bharat in defence manufacturing, reducing import dependency and strengthening national security architecture.",
+          "te": "సివిల్ సర్వీసెస్ అభ్యర్థులకు, DRDO పరిణామం రక్షణ తయారీలో ఆత్మనిర్భర్ భారత్ కోసం భారతదేశ వ్యూహాత్మక అన్వేషణను ప్రతిబింబిస్తుంది, దిగుమతి ఆధారపడటాన్ని తగ్గిస్తుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Establishment Date",
+            "te": "స్థాపన తేదీ"
+          },
+          {
+            "en": "January 1, 1958",
+            "te": "జనవరి 1, 1958"
+          }
+        ],
+        [
+          {
+            "en": "Parent Ministry",
+            "te": "మాతృ మంత్రిత్వ శాఖ"
+          },
+          {
+            "en": "Ministry of Defence",
+            "te": "రక్షణ మంత్రిత్వ శాఖ"
+          }
+        ],
+        [
+          {
+            "en": "Core Mandate",
+            "te": "ప్రధాన ఆదేశం"
+          },
+          {
+            "en": "Indigenous Defence R&D",
+            "te": "దేశీయ రక్షణ R&D"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "DRDO official website - When was DRDO formed?",
+          "u": "https://drdo.gov.in/drdo/en/when-was-drdo-formed"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "DRDO Organisational Framework",
+            "te": "DRDO సంస్థాగత నిర్మాణం"
+          },
+          "items": [
+            {
+              "i": "🛡️",
+              "t": {
+                "en": "Formed in 1958 under Ministry of Defence",
+                "te": "1958లో రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలో ఏర్పాటు"
+              }
+            },
+            {
+              "i": "🔬",
+              "t": {
+                "en": "Network of labs for indigenous military R&D",
+                "te": "దేశీయ సైనిక R&D కోసం ప్రయోగశాలల నెట్‌వర్క్"
+              }
+            },
+            {
+              "i": "🚀",
+              "t": {
+                "en": "Developing missiles, radar & defense systems",
+                "te": "క్షిపణులు, రాడార్ & రక్షణ వ్యవస్థల అభివృద్ధి"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing DRDO's founding year (1958) with ISRO's founding year (1969).",
+        "te": "DRDO స్థాపన సంవత్సరం (1958) మరియు ISRO స్థాపన సంవత్సరం (1969) మధ్య గందరగోళం చెందడం."
+      },
+      "tip": {
+        "en": "Remember: DRDO was established a decade before ISRO (1958 vs 1969).",
+        "te": "గుర్తుంచుకోండి: ISRO కంటే ఒక దశాబ్దం ముందు DRDO స్థాపించబడింది (1958 vs 1969)."
+      },
+      "mains": {
+        "en": "Evaluate the contribution of indigenous R&D institutions in achieving strategic autonomy and self-reliance in India's defence sector.",
+        "te": "భారతదేశ రక్షణ రంగంలో వ్యూహాత్మక స్వయంప్రతిపత్తి మరియు స్వావలంబన సాధించడంలో దేశీయ R&D సంస్థల பங்கदानాన్ని అంచనా వేయండి."
+      },
+      "src": {
+        "en": "Careerindia & Vajiram January 2027 Calendar",
+        "te": "కెరీరిండియా & వజ్రిరామ్ జనవరి 2027 క్యాలెండర్"
+      }
+    },
+    {
+      "id": "item4",
+      "kind": "day",
+      "color": "#123456",
+      "icon": "calendar",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding NITI Aayog:\nI. NITI Aayog was established on January 1, 2015, replacing the erstwhile Planning Commission.\nII. It functions as the premier policy think tank of the Government of India providing both directional and policy inputs.\nIII. The Prime Minister of India serves as the Chairperson of NITI Aayog.",
+          "te": "NITI ఆయోగ్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. NITI ఆయోగ్ జనవరి 1, 2015న ప్రణాళికా సంఘం స్థానంలో స్థాపించబడింది.\nII. ఇది భారతదేశ ప్రభుత్వ ప్రధాన విధాన థింక్ ట్యాంక్‌గా పనిచేస్తుంది.\nIII. భారతదేశ ప్రధాన మంత్రి NITI ఆయోగ్ చైర్‌పర్సన్‌గా వ్యవహరిస్తారు."
+        },
+        "st": [
+          {
+            "en": "I. NITI Aayog was established on January 1, 2015, replacing the erstwhile Planning Commission.",
+            "te": "I. NITI ఆయోగ్ జనవరి 1, 2015న ప్రణాళికా సంఘం స్థానంలో స్థాపించబడింది."
+          },
+          {
+            "en": "II. It functions as the premier policy think tank of the Government of India providing both directional and policy inputs.",
+            "te": "II. ఇది భారతదేశ ప్రభుత్వ ప్రధాన విధాన థింక్ ట్యాంక్‌గా పనిచేస్తుంది."
+          },
+          {
+            "en": "III. The Prime Minister of India serves as the Chairperson of NITI Aayog.",
+            "te": "III. భారతదేశ ప్రధాన మంత్రి NITI ఆయోగ్ చైర్‌పర్సన్‌గా వ్యవహరిస్తారు."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I మరియు III మాత్రమే"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 3,
+        "why": {
+          "en": "All three statements are correct. NITI Aayog (National Institution for Transforming India) was formed on January 1, 2015, replacing the Planning Commission. It is the Government of India's apex policy think tank, and the Prime Minister serves as its Chairperson, fostering cooperative federalism.",
+          "te": "మూడు ప్రకటనలు సరైనవి. NITI ఆయోగ్ జనవరి 1, 2015న ప్రణాళికా సంఘం స్థానంలో ఏర్పడింది. ఇది ప్రభుత్వ అత్యున్నత విధాన థింక్ ట్యాంక్ మరియు ప్రధాన మంత్రి దీని చైర్‌పర్సన్‌గా వ్యవహరిస్తారు."
+        }
+      },
+      "tag": {
+        "en": "Polity & Governance / Important Days",
+        "te": "రాజకీయాలు & పాలన / ముఖ్యమైన రోజులు"
+      },
+      "title": {
+        "en": "NITI Aayog Foundation Anniversary",
+        "te": "NITI ఆయోగ్ స్థాపన వార్షికోత్సవం"
+      },
+      "line": {
+        "en": "Marking the establishment of India's apex public policy think tank on January 1, 2015.",
+        "te": "జనవరి 1, 2015న భారతదేశ అత్యున్నత ప్రజా విధాన థింక్ ట్యాంక్ ఏర్పాటును గుర్తుచేస్తుంది."
+      },
+      "easy": [
+        {
+          "en": "January 1 marks the anniversary of NITI Aayog (National Institution for Transforming India), established in 2015. Replacing the erstwhile Planning Commission, NITI Aayog was created to move away from command-and-control planning towards cooperative federalism, actively involving states in economic policy formulation.",
+          "te": "జనవరి 1న 2015లో స్థాపించబడిన NITI ఆయోగ్ వార్షికోత్సవాన్ని జరుపుకుంటారు. అప్పటి ప్రణాళికా సంఘం స్థానంలో, NITI ఆయోగ్ ఆర్థిక విధాన రూపకల్పనలో రాష్ట్రాలను సక్రియంగా భాగస్వామ్యం చేయడం ద్వారా సహకార సమాఖ్య వైపు వెళ్లడానికి సృష్టించబడింది."
+        },
+        {
+          "en": "Unlike the Planning Commission, which had powers to allocate plan funds, NITI Aayog operates as a knowledge and advisory hub providing strategic and technical input on economic policy, social sector development, and sustainable development goals (SDGs).",
+          "te": "ప్రణాళికా నిధులను కేటాయించే అధికారాలు ఉన్న ప్రణాళికా సంఘం వలె కాకుండా, NITI ఆయోగ్ ఆర్థిక విధానం మరియు సామాజిక రంగ అభివృద్ధిపై వ్యూహాత్మక మరియు సాంకేతిక ఇన్‌పుట్‌లను అందించే జ్ఞాన మరియు సలహా కేంద్రంగా పనిచేస్తుంది."
+        },
+        {
+          "en": "The Prime Minister serves as the Chairperson, while the Governing Council comprises all Chief Ministers and Lieutenant Governors of Union Territories, institutionalizing consultative governance.",
+          "te": "ప్రధాన మంత్రి చైర్‌పర్సన్‌గా వ్యవహరిస్తారు, అయితే గవర్నింగ్ కౌన్సిల్‌లో ముఖ్యమంత్రులు మరియు లెఫ్టినెంట్ గవర్నర్లు సభ్యులుగా ఉంటారు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Establishment Date",
+            "te": "స్థాపన తేదీ"
+          },
+          {
+            "en": "January 1, 2015",
+            "te": "జనవరి 1, 2015"
+          }
+        ],
+        [
+          {
+            "en": "Chairperson",
+            "te": "చైర్‌పర్సన్"
+          },
+          {
+            "en": "Prime Minister of India",
+            "te": "భారత ప్రధాన మంత్రి"
+          }
+        ],
+        [
+          {
+            "en": "Core Objective",
+            "te": "ప్రధాన లక్ష్యం"
+          },
+          {
+            "en": "Cooperative Federalism",
+            "te": "సహకార సమాఖ్య"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "NITI Aayog official website - Objectives and Features",
+          "u": "https://www.niti.gov.in/about-us/objectives-and-features"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Evolution from Planning Commission to NITI Aayog",
+            "te": "ప్రణాళికా సంఘం నుండి NITI ఆయోగ్ వరకు పరిణామం"
+          },
+          "items": [
+            {
+              "i": "📊",
+              "t": {
+                "en": "Planning Commission: Top-down financial allocation",
+                "te": "ప్రణాళికా సంఘం: టాప్-డౌన్ ఆర్థిక కేటాయింపు"
+              }
+            },
+            {
+              "i": "🤝",
+              "t": {
+                "en": "NITI Aayog (Jan 1, 2015): Cooperative federalism & Think Tank",
+                "te": "NITI ఆయోగ్ (జనవరి 1, 2015): సహకార సమాఖ్య & థింక్ ట్యాంక్"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Assuming NITI Aayog allocates financial grants to states like the former Planning Commission.",
+        "te": "గత ప్రణాళికా సంఘం లాగే NITI ఆయోగ్ కూడా రాష్ట్రాలకు ఆర్థిక గ్రాంట్లు కేటాయిస్తుందని భావించడం."
+      },
+      "tip": {
+        "en": "Remember: NITI Aayog is a 'Think Tank' with no financial allocation powers.",
+        "te": "గుర్తుంచుకోండి: NITI ఆయోగ్ అనేది ఆర్థిక కేటాయింపు అధికారాలు లేని 'థింక్ ట్యాంక్'."
+      },
+      "mains": {
+        "en": "Analyze how NITI Aayog has transformed Centre-State relations through cooperative federalism and competitive governance indices.",
+        "te": "సహకార సమాఖ్య మరియు పోటీ పాలనా సూచికల ద్వారా NITI ఆయోగ్ కేంద్ర-రాష్ట్ర సంబంధాలను ఎలా మార్చిందో విశ్లేషించండి."
+      },
+      "src": {
+        "en": "Vajiram & Ravi January 2027 Calendar",
+        "te": "వజ్రిరామ్ & రవి జనవరి 2027 క్యాలెండర్"
+      }
+    },
+    {
+      "id": "item5",
+      "kind": "article",
+      "color": "#4A6B82",
+      "icon": "shield",
+      "mcq": {
+        "q": {
+          "en": "Consider the following statements regarding the Financial Stability Report (FSR):\nI. The FSR is published periodically by the Reserve Bank of India (RBI) to assess the resilience of the Indian financial system.\nII. It evaluates macro-stress tests on banking stability, credit growth, and liquidity buffers.\nIII. The preparation of the FSR falls under the statutory mandate of the Securities and Exchange Board of India (SEBI).",
+          "te": "ఫైనాన్షియల్ స్టెబిలిటీ రిపోర్ట్ (FSR)కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. భారతీయ ఆర్థిక వ్యవస్థ యొక్క స్థితిస్థాపకతను అంచనా వేయడానికి రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) క్రమానుగతంగా FSRను ప్రచురిస్తుంది.\nII. ఇది బ్యాంకింగ్ స్థిరత్వం, రుణ వృద్ధి మరియు ద్రవ్యత బఫర్‌లపై మాక్రో-స్ట్రెస్ పరీక్షలను అంచనా వేస్తుంది.\nIII. FSR తయారీ సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) చట్టపరమైన ఆదేశం కిందకు వస్తుంది."
+        },
+        "st": [
+          {
+            "en": "I. The FSR is published periodically by the Reserve Bank of India (RBI) to assess the resilience of the Indian financial system.",
+            "te": "I. భారతీయ ఆర్థిక వ్యవస్థ యొక్క స్థితిస్థాపకతను అంచనా వేయడానికి రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) క్రమానుగతంగా FSRను ప్రచురిస్తుంది."
+          },
+          {
+            "en": "II. It evaluates macro-stress tests on banking stability, credit growth, and liquidity buffers.",
+            "te": "II. ఇది బ్యాంకింగ్ స్థిరత్వం, రుణ వృద్ధి మరియు ద్రవ్యత బఫర్‌లపై మాక్రో-స్ట్రెస్ పరీక్షలను అంచనా వేస్తుంది."
+          },
+          {
+            "en": "III. The preparation of the FSR falls under the statutory mandate of the Securities and Exchange Board of India (SEBI).",
+            "te": "III. FSR తయారీ సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) చట్టపరమైన ఆదేశం కిందకు వస్తుంది."
+          }
+        ],
+        "o": [
+          {
+            "en": "I and II only",
+            "te": "I మరియు II మాత్రమే"
+          },
+          {
+            "en": "II and III only",
+            "te": "II మరియు III మాత్రమే"
+          },
+          {
+            "en": "I and III only",
+            "te": "I and III only"
+          },
+          {
+            "en": "I, II and III",
+            "te": "I, II మరియు III"
+          }
+        ],
+        "a": 0,
+        "why": {
+          "en": "Statements I and II are correct. The Financial Stability Report is published by the Reserve Bank of India to evaluate risks to financial stability and resilience. Statement III is incorrect because the FSR is published by the RBI through the Sub-Committee of the Financial Stability and Development Council (FSDC), not SEBI.",
+          "te": "ప్రకటనలు I మరియు II సరైనవి. ఫైనాన్షియల్ స్టెబిలిటీ రిపోర్ట్‌ను రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా ప్రచురిస్తుంది. ప్రకటన III తప్పు ఎందుకంటే దీనిని RBI ప్రచురిస్తుంది, SEBI కాదు."
+        }
+      },
+      "tag": {
+        "en": "Indian Economy / Banking",
+        "te": "भारतीय ఆర్థిక వ్యవస్థ / బ్యాంకింగ్"
+      },
+      "title": {
+        "en": "RBI Publishes Financial Stability Report",
+        "te": "ఆర్థిక స్థిరత్వ నివేదికను విడుదల చేసిన RBI"
+      },
+      "line": {
+        "en": "Evaluating systemic risks, banking resilience, and macroeconomic stability in the Indian financial sector.",
+        "te": "భారతీయ ఆర్థిక రంగంలో దైహిక నష్టాలు, బ్యాంకింగ్ స్థితిస్థాపకత మరియు స్థూల ఆర్థిక స్థిరత్వాన్ని అంచనా వేయడం."
+      },
+      "easy": [
+        {
+          "en": "The Reserve Bank of India (RBI) publishes the Financial Stability Report (FSR), a comprehensive assessment of the health of the Indian financial system. The report evaluates risks arising from global and domestic macroeconomic environments, assessing vulnerabilities in banking, financial institutions, and markets.",
+          "te": "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) ఫైనాన్షియల్ స్టెబిలిటీ రిపోర్ట్ (FSR)ను ప్రచురించింది, ఇది భారతీయ ఆర్థిక వ్యవస్థ ఆరోగ్యంపై సమగ్ర అంచనా. ఈ నివేదిక ప్రపంచ మరియు దేశీయ స్థూల ఆర్థిక వాతావరణాల నుండి ఉత్పన్నమయ్యే నష్టాలను అంచనా వేస్తుంది."
+        },
+        {
+          "en": "A key component of the FSR is conducting macro-stress tests on scheduled commercial banks to measure resilience against hypothetical severe economic shocks. These tests evaluate Capital to Risk-Weighted Assets Ratio (CRAR), asset quality, and liquidity coverage ratios under adverse scenarios.",
+          "te": "FSR యొక్క ప్రధాన భాగం ఊహాసచిత్ర తీవ్ర ఆర్థిక షాక్‌లకు వ్యతిరేకంగా స్థితిస్థాపకతను కొలవడానికి షెడ్యూల్డ్ వాణిజ్య బ్యాంకులపై మాక్రో-స్ట్రెస్ పరీక్షలను నిర్వహించడం. ఈ పరీక్షలు CRAR మరియు ఆస్తి నాణ్యతను అంచనా వేస్తాయి."
+        },
+        {
+          "en": "For APPSC Group 1 and 2 aspirants, understanding RBI's supervisory role and financial stability metrics is crucial for questions related to monetary policy, banking sector reforms, and systemic risk management.",
+          "te": "APPSC అభ్యర్థులకు, ద్రవ్య విధానం, బ్యాంకింగ్ రంగ సంస్కరణలు మరియు దైహిక జోక్య నిర్వహణకు సంబంధించిన ప్రశ్నలకు RBI యొక్క పర్యవేక్షక పాత్రను అర్థం చేసుకోవడం చాలా ముఖ్యం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Publishing Authority",
+            "te": "ప్రచురణ సంస్థ"
+          },
+          {
+            "en": "Reserve Bank of India (RBI)",
+            "te": "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI)"
+          }
+        ],
+        [
+          {
+            "en": "Core Purpose",
+            "te": "ప్రధాన ఉద్దేశ్యం"
+          },
+          {
+            "en": "Assessing Systemic Financial Stability",
+            "te": "దైహిక ఆర్థిక స్థిరత్వాన్ని అంచనా వేయడం"
+          }
+        ],
+        [
+          {
+            "en": "Key Diagnostic Tool",
+            "te": "ప్రధాన రోగనిర్ధారణ సాధనం"
+          },
+          {
+            "en": "Macro-Stress Tests on Banks",
+            "te": "బ్యాంకులపై మాక్రో-స్ట్రెస్ పరీక్షలు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Reserve Bank of India - Financial Stability Report, December 2026",
+          "u": "https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64288"
+        }
+      ],
+      "pics": [
+        {
+          "type": "flow",
+          "h": {
+            "en": "Financial Stability Report Assessment Framework",
+            "te": "ఫైనాన్షియల్ స్టెబిలిటీ రిపోర్ట్ అంచనా ఫ్రేమ్‌వర్క్"
+          },
+          "items": [
+            {
+              "i": "📊",
+              "t": {
+                "en": "Macroeconomic Risk Analysis: Global & Domestic factors",
+                "te": "స్థూల ఆర్థిక రిస్క్ విశ్లేషణ: ప్రపంచ & దేశీయ కారకాలు"
+              }
+            },
+            {
+              "i": "🏦",
+              "t": {
+                "en": "Bank Stress Testing: Assessing capital adequacy (CRAR)",
+                "te": "బ్యాంక్ స్ట్రెస్ టెస్టింగ్: మూలధన సమృద్ధిని అంచనా వేయడం (CRAR)"
+              }
+            }
+          ]
+        }
+      ],
+      "trap": {
+        "en": "Confusing the Financial Stability Report (published by RBI) with the Economic Survey (published by the Ministry of Finance).",
+        "te": "ఫైనాన్షియల్ స్టెబిలిటీ రిపోర్ట్‌ను (RBI ప్రచురించింది) ఆర్థిక సర్వేతో (ఆర్థిక మంత్రిత్వ శాఖ ప్రచురించింది) గందరగోళానికి గురిచేయడం."
+      },
+      "tip": {
+        "en": "Remember: FSR comes from RBI; Economic Survey comes from Ministry of Finance.",
+        "te": "గుర్తుంచుకోండి: FSR ను RBI ఇస్తుంది; ఆర్థిక సర్వేను ఆర్థిక మంత్రిత్వ శాఖ ఇస్తుంది."
+      },
+      "mains": {
+        "en": "Analyze the role of macro-stress testing by central banks in maintaining banking sector resilience and preventing systemic financial crises.",
+        "te": "బ్యాంకింగ్ రంగ స్థితిస్థాపకతను కాపాడటంలో మరియు దైహిక ఆర్థిక సంక్షోభాలను నివారించడంలో కేంద్ర బ్యాంకుల మాక్రో-స్ట్రెస్ టెస్టింగ్ పాత్రను విశ్లేషించండి."
+      },
+      "src": {
+        "en": "Shankar IAS Academy Current Affairs Analysis",
+        "te": "శంకర్ ఐఏఎస్ అకాడమీ కరెంట్ అఫైర్స్ విశ్లేషణ"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "item1",
+      "q": {
+        "en": "Consider the following statements regarding the revised pension payment system under NTR Bharosa introduced in Andhra Pradesh:\nI. The Centre's share is credited directly through DBT to Aadhaar-linked bank accounts.\nII. The State government's contribution is disbursed in cash at the doorsteps of beneficiaries.\nIII. The system eliminates all physical cash distribution across the entire state.\nWhich of the statements given above are correct?",
+        "te": "ఆంధ్రప్రదేశ్‌లో ప్రవేశపెట్టిన ఎన్టీఆర్ భరోసా సవరించిన పింఛన్ చెల్లింపు వ్యవస్థకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. కేంద్ర వాటా ఆధార్-లింక్డ్ బ్యాంక్ ఖాతాలకు DBT ద్వారా నేరుగా జమ చేయబడుతుంది.\nII. రాష్ట్ర ప్రభుత్వ వాటా లబ్ధిదారుల ఇళ్ల వద్ద నగదు రూపంలో పంపిణీ చేయబడుతుంది.\nIII. ఈ వ్యవస్థ రాష్ట్రవ్యాప్తంగా అన్ని భౌతిక నగదు పంపిణీని తొలగిస్తుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "I. The Centre's share is credited directly through DBT to Aadhaar-linked bank accounts.",
+          "te": "ప్రకటన I: I. కేంద్ర వాటా ఆధార్-లింక్డ్ బ్యాంక్ ఖాతాలకు DBT ద్వారా నేరుగా జమ చేయబడుతుంది."
+        },
+        {
+          "en": "II. The State government's contribution is disbursed in cash at the doorsteps of beneficiaries.",
+          "te": "ప్రకటన II: II. రాష్ట్ర ప్రభుత్వ వాటా లబ్ధిదారుల ఇళ్ల వద్ద నగదు రూపంలో పంపిణీ చేయబడుతుంది."
+        },
+        {
+          "en": "III. The system eliminates all physical cash distribution across the entire state.",
+          "te": "ప్రకటన III: III. ఈ వ్యవస్థ రాష్ట్రవ్యాప్తంగా అన్ని భౌతిక నగదు పంపిణీని తొలగిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statements I and II are correct as the revised system splits payment into Central DBT and State doorstep cash. Statement III is incorrect because doorstep cash delivery of the State share continues.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు ఎందుకంటే రాష్ట్ర వాటా నగదు పంపిణీ కొనసాగుతుంది."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "Consider the following statements regarding the Amaravati Quantum Valley (AQV) Declaration:\nI. It aims to attract USD 1 billion in total investments by January 1, 2029.\nII. It features the establishment of QChipIN as India's largest open quantum testbed.\nIII. It relies exclusively on imported foreign hardware without any domestic supply chain goals.\nWhich of the statements given above are correct?",
+        "te": "అమరావతి క్వాంటమ్ వ్యాలీ (AQV) డిక్లరేషన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇది జనవరి 1, 2029 నాటికి 1 బిలియన్ డాలర్ల పెట్టుబడులను ఆకర్షించాలని లక్ష్యంగా పెట్టుకుంది.\nII. ఇది భారతదేశపు అతిపెద్ద ఓపెన్ క్వాంటమ్ టెస్ట్‌బెడ్‌గా QChipIN ఏర్పాటును కలిగి ఉంది.\nIII. ఇది దేశీయ సరఫరా గొలుసు లక్ష్యాలు లేకుండా పూర్తిగా దిగుమతి చేసుకున్న విదేశీ హార్డ్‌వేర్‌పై ఆధారపడుతుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "I. It aims to attract USD 1 billion in total investments by January 1, 2029.",
+          "te": "ప్రకటన I: I. ఇది జనవరి 1, 2029 నాటికి 1 బిలియన్ డాలర్ల పెట్టుబడులను ఆకర్షించాలని లక్ష్యంగా పెట్టుకుంది."
+        },
+        {
+          "en": "II. It features the establishment of QChipIN as India's largest open quantum testbed.",
+          "te": "ప్రకటన II: II. ఇది భారతదేశపు అతిపెద్ద ఓపెన్ క్వాంటమ్ టెస్ట్‌బెడ్‌గా QChipIN ఏర్పాటును కలిగి ఉంది."
+        },
+        {
+          "en": "III. It relies exclusively on imported foreign hardware without any domestic supply chain goals.",
+          "te": "ప్రకటన III: III. ఇది దేశీయ సరఫరా గొలుసు లక్ష్యాలు లేకుండా పూర్తిగా దిగుమతి చేసుకున్న విదేశీ హార్డ్‌వేర్‌పై ఆధారపడుతుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Statement III is incorrect because AQV explicitly aims to anchor an indigenous supply chain for quantum components.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు ఎందుకంటే ఇది దేశీయ సరఫరా గొలుసును అభివృద్ధి చేయాలని లక్ష్యంగా పెట్టుకుంది."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "Consider the following statements regarding the Defence Research and Development Organisation (DRDO):\nI. DRDO was established on January 1, 1958.\nII. It functions under the Ministry of Defence.\nIII. It operates under the administrative control of the Department of Space.\nWhich of the statements given above are correct?",
+        "te": "రక్షణ పరిశోధన మరియు అభివృద్ధి సంస్థ (DRDO)కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. DRDO జనవరి 1, 1958న స్థాపించబడింది.\nII. ఇది రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలో పనిచేస్తుంది.\nIII. ఇది అంతరిక్ష శాఖ పరిపాలనా నియంత్రణలో పనిచేస్తుంది.\nపైన ఇచ్చిన ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "I. DRDO was established on January 1, 1958.",
+          "te": "ప్రకటన I: I. DRDO జనవరి 1, 1958న స్థాపించబడింది."
+        },
+        {
+          "en": "II. It functions under the Ministry of Defence.",
+          "te": "ప్రకటన II: II. ఇది రక్షణ మంత్రిత్వ శాఖ ఆధ్వర్యంలో పనిచేస్తుంది."
+        },
+        {
+          "en": "III. It operates under the administrative control of the Department of Space.",
+          "te": "ప్రకటన III: III. ఇది అంతరిక్ష శాఖ పరిపాలనా నియంత్రణలో పనిచేస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statements I and II are correct. Statement III is incorrect because DRDO operates under the Ministry of Defence, not the Department of Space.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు ఎందుకంటే ఇది అంతరిక్ష శాఖ కింద కాదు, రక్షణ మంత్రిత్వ శాఖ కింద పనిచేస్తుంది."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "Consider the following statements regarding NITI Aayog:\nI. It was established on January 1, 2015, replacing the Planning Commission.\nII. The Prime Minister of India serves as its Chairperson.\nIII. It has statutory powers to allocate plan funds directly to state governments.\nWhich of the statements given above are correct?",
+        "te": "NITI ఆయోగ్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. ఇది ప్రణాళికా సంఘం స్థానంలో జనవరి 1, 2015న స్థాపించబడింది.\nII. భారతదేశ ప్రధాన మంత్రి దీని చైర్‌పర్సన్‌గా వ్యవహరిస్తారు.\nIII. రాష్ట్ర ప్రభుత్వాలకు నేరుగా ప్రణాళికా నిధులను కేటాయించే చట్టపరమైన అధికారాలు దీనికి ఉన్నాయి.\nపైన ఇచ్చిన ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "I. It was established on January 1, 2015, replacing the Planning Commission.",
+          "te": "ప్రకటన I: I. ఇది ప్రణాళికా సంఘం స్థానంలో జనవరి 1, 2015న స్థాపించబడింది."
+        },
+        {
+          "en": "II. The Prime Minister of India serves as its Chairperson.",
+          "te": "ప్రకటన II: II. భారతదేశ ప్రధాన మంత్రి దీని చైర్‌పర్సన్‌గా వ్యవహరిస్తారు."
+        },
+        {
+          "en": "III. It has statutory powers to allocate plan funds directly to state governments.",
+          "te": "ప్రకటన III: III. రాష్ట్ర ప్రభుత్వాలకు నేరుగా ప్రణాళికా నిధులను కేటాయించే చట్టపరమైన అధికారాలు దీనికి ఉన్నాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "Statements I and II are correct. Statement III is incorrect because NITI Aayog is a policy think tank and does not possess fund allocation powers like the former Planning Commission.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు ఎందుకంటే NITI ఆయోగ్ నిధుల కేటాయింపు అధికారాలు లేని థింక్ ట్యాంక్."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "Consider the following statements regarding the Financial Stability Report (FSR):\nI. It is published periodically by the Reserve Bank of India (RBI).\nII. It assesses the resilience of the financial system through macro-stress tests.\nIII. Its publication is a statutory requirement under the purview of SEBI.\nWhich of the statements given above are correct?",
+        "te": "ఫైనాన్షియల్ స్టెబిలిటీ రిపోర్ట్ (FSR)కి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:\nI. దీనిని రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) క్రమానుగతంగా ప్రచురిస్తుంది.\nII. ఇది మాక్రో-స్ట్రెస్ పరీక్షల ద్వారా ఆర్థిక వ్యవస్థ స్థితిస్థాపకతను అంచనా వేస్తుంది.\nIII. దీని ప్రచురణ SEBI పరిధిలోని చట్టపరమైన అవసరం.\nపైన ఇచ్చిన ప్రకటనలలో ఏది సరైనది?"
+      },
+      "st": [
+        {
+          "en": "I. It is published periodically by the Reserve Bank of India (RBI).",
+          "te": "ప్రకటన I: I. దీనిని రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) క్రమానుగతంగా ప్రచురిస్తుంది."
+        },
+        {
+          "en": "II. It assesses the resilience of the financial system through macro-stress tests.",
+          "te": "ప్రకటన II: II. ఇది మాక్రో-స్ట్రెస్ పరీక్షల ద్వారా ఆర్థిక వ్యవస్థ స్థితిస్థాపకతను అంచనా వేస్తుంది."
+        },
+        {
+          "en": "III. Its publication is a statutory requirement under the purview of SEBI.",
+          "te": "ప్రకటన III: III. దీని ప్రచురణ SEBI పరిధిలోని చట్టపరమైన అవసరం."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. Statement III is incorrect because FSR is published by the RBI, not SEBI.",
+        "te": "ప్రకటనలు I మరియు II సరైనవి. ప్రకటన III తప్పు ఎందుకంటే FSR ను RBI ప్రచురిస్తుంది."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "What is the primary administrative rationale behind the revised NTR Bharosa pension disbursement system adopted in Andhra Pradesh?",
+        "te": "ఆంధ్రప్రదేశ్‌లో ఆమోదించబడిన సవరించిన ఎన్టీఆర్ భరోసా పింఛన్ పంపిణీ వ్యవస్థ వెనుక ఉన్న ప్రాథమిక పరిపాలనా హేతువు ఏమిటి?"
+      },
+      "st": [
+        {
+          "en": "I. It leverages Central DBT integration for central share while retaining doorstep cash delivery for state share.",
+          "te": "ప్రకటన I: I. ఇది రాష్ట్ర వాటాకు డోర్‌స్టెప్ క్యాష్ డెలివరీని కొనసాగిస్తూనే కేంద్ర వాటా కోసం సెంట్రల్ DBT ఇంటిగ్రేషన్‌ను ఉపయోగిస్తుంది."
+        },
+        {
+          "en": "II. It abolishes all state-funded pension contributions entirely.",
+          "te": "ప్రకటన II: II. ఇది రాష్ట్ర ప్రభుత్వ నిధుల పింఛన్లను పూర్తిగా రద్దు చేస్తుంది."
+        },
+        {
+          "en": "III. It shifts all pension disbursements exclusively to commercial banks without cash options.",
+          "te": "ప్రకటన III: III. ఇది అన్ని పింఛన్ల పంపిణీని నగదు ఎంపికలు లేకుండా పూర్తిగా వాణిజ్య బ్యాంకులకు మారుస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        },
+        {
+          "en": "II only",
+          "te": "II మాత్రమే"
+        }
+      ],
+      "a": 2,
+      "why": {
+        "en": "Statement I is correct as the system combines Central DBT with State doorstep cash delivery. Statements II and III are incorrect.",
+        "te": "ప్రకటన I సరైనది ఎందుకంటే ఈ వ్యవస్థ కేంద్ర DBT మరియు రాష్ట్ర డోర్‌స్టెప్ నగదు పంపిణీని మిళితం చేస్తుంది."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "Which of the following best describes the core objective of the QChipIN facility under the Amaravati Quantum Valley initiative?",
+        "te": "అమరావతి క్వాంటమ్ వ్యాలీ చొరవ క్రింద QChipIN సౌకర్యం యొక్క ప్రధాన ఉద్దేశ్యాన్ని క్రింది వాటిలో ఏది ఉత్తమంగా వర్ణిస్తుంది?"
+      },
+      "st": [
+        {
+          "en": "I. Functioning as India's largest open quantum testbed to support pilot projects across multiple sectors.",
+          "te": "ప్రకటన I: I. బహుళ రంగాలలో పైలట్ ప్రాజెక్ట్‌లకు మద్దతు ఇవ్వడానికి భారతదేశపు అతిపెద్ద ఓపెన్ క్వాంటమ్ టెస్ట్‌బెడ్‌గా పనిచేయడం."
+        },
+        {
+          "en": "II. Serving as a conventional agricultural research station for crop yield enhancement.",
+          "te": "ప్రకటన II: II. పంట దిగుబడి మెరుగుదల కోసం సాంప్రదాయ వ్యవసాయ పరిశోధనా కేంద్రంగా పనిచేయడం."
+        },
+        {
+          "en": "III. Operating strictly as a non-commercial thermal power generation plant.",
+          "te": "ప్రకటన III: III. వాణిజ్యేతర థర్మల్ విద్యుత్ ఉత్పత్తి కేంద్రంగా మాత్రమే పనిచేయడం."
+        }
+      ],
+      "o": [
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        },
+        {
+          "en": "II only",
+          "te": "II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Statement I is correct. QChipIN is India's largest open quantum testbed for quantum research. Statements II and III are unrelated distractors.",
+        "te": "ప్రకటన I సరైనది. QChipIN అనేది క్వాంటమ్ పరిశోధన కోసం భారతదేశపు అతిపెద్ద ఓపెన్ క్వాంటమ్ టెస్ట్‌బెడ్."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "Consider the historical evolution of DRDO: When was it established and what was its immediate precursor?",
+        "te": "DRDO యొక్క చారిత్రక పరిణామాన్ని పరిశీలించండి: ఇది ఎప్పుడు స్థాపించబడింది మరియు దీని తక్షణ పూర్వగామి ఏమిటి?"
+      },
+      "st": [
+        {
+          "en": "I. Established on January 1, 1958, by amalgamating the Defence Science Organisation with technical development establishments.",
+          "te": "ప్రకటన I: I. డిఫెన్స్ సైన్స్ ఆర్గనైజేషన్‌ను సాంకేతిక అభివృద్ధి సంస్థలతో విలీనం చేయడం ద్వారా జనవరి 1, 1958న స్థాపించబడింది."
+        },
+        {
+          "en": "II. Established in 1947 directly under the Ministry of External Affairs.",
+          "te": "ప్రకటన II: II. విదేశీ వ్యవహారాల మంత్రిత్వ శాఖ ఆధ్వర్యంలో నేరుగా 1947లో స్థాపించబడింది."
+        },
+        {
+          "en": "III. Formed in 1969 as a specialized department of the Department of Atomic Energy.",
+          "te": "ప్రకటన III: III. అణు శక్తి శాఖ యొక్క ప్రత్యేక విభాగంగా 1969లో ఏర్పడింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "II only",
+          "te": "II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "Statement I is correct. DRDO was formed on January 1, 1958, through the amalgamation of the Defence Science Organisation and technical development units.",
+        "te": "ప్రకటన I సరైనది. DRDO జనవరి 1, 1958న ఏర్పడింది."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "What is the structural distinction between NITI Aayog and the erstwhile Planning Commission regarding state participation?",
+        "te": "రాష్ట్ర భాగస్వామ్యానికి సంబంధించి NITI ఆయోగ్ మరియు గత ప్రణాళికా సంఘం మధ్య నిర్మాణపరమైన వ్యత్యాసం ఏమిటి?"
+      },
+      "st": [
+        {
+          "en": "I. NITI Aayog includes all Chief Ministers in its Governing Council to promote cooperative federalism.",
+          "te": "ప్రకటన I: I. NITI ఆయోగ్ సహకార సమాఖ్యను ప్రోత్సహించడానికి తన గవర్నింగ్ కౌన్సిల్‌లో అందరు ముఖ్యమంత్రులను కలిగి ఉంటుంది."
+        },
+        {
+          "en": "II. The Planning Commission had no mechanism for state consultation.",
+          "te": "ప్రకటన II: II. ప్రణాళికా సంఘంలో రాష్ట్ర సంప్రదింపులకు ఎటువంటి విధానం లేదు."
+        },
+        {
+          "en": "III. NITI Aayog functions exclusively as a financial granting agency without advisory roles.",
+          "te": "ప్రకటన III: III. NITI ఆయోగ్ సలహా పాత్ర లేకుండా ప్రత్యేకంగా ఆర్థిక గ్రాంటులందించే సంస్థగా పనిచేస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "II only",
+          "te": "II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "Statement I is correct. NITI Aayog institutionalizes cooperative federalism through its Governing Council comprising all Chief Ministers. Statements II and III are incorrect.",
+        "te": "ప్రకటన I సరైనది. NITI ఆయోగ్ తన గవర్నింగ్ కౌన్సిల్ ద్వారా సహకార సమాఖ్యను సంస్థగతీకరిస్తుంది."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "Why are macro-stress tests considered essential in the Reserve Bank of India's Financial Stability Report?",
+        "te": "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా యొక్క ఫైనాన్షియల్ స్టెబిలిటీ రిపోర్ట్‌లో మాక్రో-స్ట్రెస్ పరీక్షలు ఎందుకు ముఖ్యమైనవిగా పరిగణించబడతాయి?"
+      },
+      "st": [
+        {
+          "en": "I. They evaluate the resilience of scheduled commercial banks against severe macroeconomic shocks.",
+          "te": "ప్రకటన I: I. అవి తీవ్రమైన స్థూల ఆర్థిక షాక్‌లకు వ్యతిరేకంగా షెడ్యూల్డ్ వాణిజ్య బ్యాంకుల స్థితిస్థాపకతను అంచనా వేస్తాయి."
+        },
+        {
+          "en": "II. They determine daily retail commodity prices across agricultural markets.",
+          "te": "ప్రకటన II: II. అవి వ్యవసాయ మార్కెట్లలో రోజువారీ రిటైల్ వస్తువుల ధరలను నిర్ణయిస్తాయి."
+        },
+        {
+          "en": "III. They regulate international trade tariffs and customs duties.",
+          "te": "ప్రకటన III: III. అవి అంతర్జాతీయ వాణిజ్య సుంకాలు మరియు కస్టమ్స్ డ్యూటీలను నియంత్రిస్తాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        },
+        {
+          "en": "II only",
+          "te": "II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statement I is correct. Macro-stress tests are diagnostic tools used by RBI to assess banking resilience against economic shocks. Statements II and III are incorrect.",
+        "te": "ప్రకటన I సరైనది. ఆర్థిక షాక్‌లకు వ్యతిరేకంగా బ్యాంకింగ్ స్థితిస్థాపకతను అంచనా వేయడానికి మాక్రో-స్ట్రెస్ పరీక్షలను RBI ఉపయోగిస్తుంది."
+      }
+    }
+  ]
+}
