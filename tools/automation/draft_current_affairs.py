@@ -479,6 +479,74 @@ BILINGUAL AND FACTUAL CONTROL:
         "en": f"{expected_day_en}, {day.strftime('%B')} {day.day}, {day.year}",
         "te": f"{expected_day_te}, {day.day} {day.strftime('%m')} {day.year}"
     }
+    # Repair accidental CJK glyph contamination in Telugu strings before strict validators run.
+    # Preserve the English counterpart and all factual meaning; never silently delete characters.
+    def collect_cjk(value, path=""):
+        found = []
+        if isinstance(value, dict):
+            for key, child in value.items():
+                found.extend(collect_cjk(child, f"{path}.{key}" if path else str(key)))
+        elif isinstance(value, list):
+            for index, child in enumerate(value):
+                found.extend(collect_cjk(child, f"{path}[{index}]"))
+        elif isinstance(value, str) and re.search(r"[\\u4e00-\\u9fff]", value):
+            found.append(path)
+        return found
+
+    cjk_paths = collect_cjk(draft)
+    if cjk_paths:
+        print(f"Telugu language check: found unexpected CJK characters in {len(cjk_paths)} field(s); requesting focused correction.")
+        def get_path(root, path):
+            current = root
+            for part in re.findall(r"[^.\\[\\]]+|\\[\\d+\\]", path):
+                if part.startswith("["):
+                    current = current[int(part[1:-1])]
+                else:
+                    current = current[part]
+            return current
+
+        def set_path(root, path, value):
+            parts = re.findall(r"[^.\\[\\]]+|\\[\\d+\\]", path)
+            current = root
+            for part in parts[:-1]:
+                current = current[int(part[1:-1])] if part.startswith("[") else current[part]
+            last = parts[-1]
+            if last.startswith("["):
+                current[int(last[1:-1])] = value
+            else:
+                current[last] = value
+
+        fields = []
+        for path in cjk_paths:
+            parent_path, _, field = path.rpartition(".")
+            if field == "te":
+                en_path = parent_path + ".en"
+                en_value = get_path(draft, en_path) if parent_path else ""
+            else:
+                en_value = ""
+            fields.append({"path": path, "en": en_value, "te": get_path(draft, path)})
+        correction_prompt = (
+            "Correct ONLY the Telugu strings listed below. One or more Telugu strings contain accidental Chinese/CJK characters. "
+            "Rewrite each as natural, accurate Telugu suitable for APPSC Group 2/Group 1 learners. "
+            "Use the English counterpart only to preserve meaning; do not add facts. Keep technical English terms in parentheses only when useful. "
+            "Return ONLY valid JSON: {\"fixes\":[{\"path\":\"exact supplied path\",\"te\":\"corrected Telugu\"}, ...]}. "
+            "Return exactly one correction for every supplied path and no other keys.\nFIELDS:\n" +
+            json.dumps(fields, ensure_ascii=False)
+        )
+        correction = gemini_json(correction_prompt, source_bundle, gemini)
+        fixes = correction.get("fixes") if isinstance(correction, dict) else None
+        if not isinstance(fixes, list) or len(fixes) != len(cjk_paths):
+            raise SystemExit("Telugu language correction failed: incomplete CJK text repair; stopping without publishing.")
+        fixed_paths = set()
+        for fix in fixes:
+            if not isinstance(fix, dict) or fix.get("path") not in cjk_paths or not isinstance(fix.get("te"), str) or not fix["te"].strip() or re.search(r"[\\u4e00-\\u9fff]", fix["te"]):
+                raise SystemExit("Telugu language correction failed: invalid or still-contaminated replacement; stopping without publishing.")
+            set_path(draft, fix["path"], fix["te"].strip())
+            fixed_paths.add(fix["path"])
+        if fixed_paths != set(cjk_paths):
+            raise SystemExit("Telugu language correction failed: not every contaminated field was repaired.")
+        print(f"Telugu language correction passed: repaired {len(fixed_paths)} field(s).")
+
     balance_quiz_answer_positions(draft, args.task, args.date)
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
