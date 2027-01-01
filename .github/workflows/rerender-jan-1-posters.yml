@@ -1,0 +1,51 @@
+name: Re-render January 1 bilingual posters
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/rerender-jan-1-posters.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sulabham-rerender-jan-1
+  cancel-in-progress: false
+
+jobs:
+  rerender:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the existing review branch
+        uses: actions/checkout@v4
+        with:
+          ref: content-review/morning-2027-01-01-run-53102321221-1
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install rendering dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright Pillow
+          python -m playwright install --with-deps chromium
+
+      - name: Re-render from the corrected review JSON
+        run: python tools/daily/make_day.py days/2027-01-01.json
+
+      - name: Commit refreshed posters to the existing review PR
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards/2027-01-01/
+          if git diff --cached --quiet; then
+            echo "Renderer produced no file changes."
+            exit 0
+          fi
+          git commit -m "Re-render January 1 bilingual posters from corrected content"
+          git push origin HEAD:content-review/morning-2027-01-01-run-53102321221-1
