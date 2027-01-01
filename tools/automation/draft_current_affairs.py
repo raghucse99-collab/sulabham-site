@@ -421,6 +421,37 @@ BILINGUAL AND FACTUAL CONTROL:
                         errors.append(f"question {qi} option {oi} must have nonempty English and Telugu")
         return errors
 
+    def normalize_bilingual_quiz_fields(quiz):
+        """Normalize common bilingual key aliases without changing wording."""
+        if not isinstance(quiz, list):
+            return
+        aliases = {
+            "en": ("en", "english", "English", "eng"),
+            "te": ("te", "telugu", "Telugu", "తెలుగు")
+        }
+        def normalize(value):
+            if not isinstance(value, dict):
+                return value
+            out = dict(value)
+            for target, keys in aliases.items():
+                if not isinstance(out.get(target), str) or not out[target].strip():
+                    for key in keys[1:]:
+                        candidate = out.get(key)
+                        if isinstance(candidate, str) and candidate.strip():
+                            out[target] = candidate.strip()
+                            break
+            return out
+        for question in quiz:
+            if not isinstance(question, dict):
+                continue
+            for field in ("q", "why"):
+                question[field] = normalize(question.get(field))
+            for field in ("st", "o"):
+                values = question.get(field)
+                if isinstance(values, list):
+                    question[field] = [normalize(value) for value in values]
+
+    normalize_bilingual_quiz_fields(draft.get("quiz"))
     quiz_errors = quiz_shape_errors(draft.get("quiz"))
     if quiz_errors:
         print("Quiz schema check failed; requesting one focused correction: " + "; ".join(quiz_errors[:8]))
