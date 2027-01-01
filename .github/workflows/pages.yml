@@ -60,8 +60,10 @@ jobs:
 
           root = Path("_site/district-court-course/junior-assistant").resolve()
           lessons = [
-              ("lesson-01-constitution.html", "lesson-01-constitution.pdf"),
-              ("lesson-02-fundamental-rights.html", "lesson-02-fundamental-rights.pdf"),
+              ("english/lesson-01-constitution.html", "english/lesson-01-constitution.pdf"),
+              ("english/lesson-02-fundamental-rights.html", "english/lesson-02-fundamental-rights.pdf"),
+              ("telugu/lesson-01-constitution.html", "telugu/lesson-01-constitution.pdf"),
+              ("telugu/lesson-02-fundamental-rights.html", "telugu/lesson-02-fundamental-rights.pdf"),
           ]
           with sync_playwright() as p:
               browser = p.chromium.launch()
