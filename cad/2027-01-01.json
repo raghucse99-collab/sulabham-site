@@ -634,125 +634,177 @@
     {
       "topic": "anganwadi-teacher",
       "q": {
-        "en": "G.O.Ms.No.30 of Andhra Pradesh dated 31 December 2026 concerns which change?",
-        "te": "2026 డిసెంబర్ 31న జారీ చేసిన ఏపీ G.O.Ms.No.30 దేనికి సంబంధించినది?"
+        "en": "Consider the following statements about the AP Anganwadi designation order. Which are correct?",
+        "te": "ఏపీ అంగన్‌వాడీ హోదా ఉత్తర్వుకు సంబంధించి క్రింది ప్రకటనల్లో సరైనవి ఏవి?"
       },
-      "st": [],
+      "st": [
+        {
+          "en": "I. G.O.Ms.No.30 was dated 31 December 2026.",
+          "te": "I. G.O.Ms.No.30 తేదీ 31 డిసెంబర్ 2026."
+        },
+        {
+          "en": "II. Anganwadi Worker was redesignated as Anganwadi Teacher.",
+          "te": "II. అంగన్‌వాడీ వర్కర్ హోదాను అంగన్‌వాడీ టీచర్‌గా మార్చారు."
+        },
+        {
+          "en": "III. The order itself confirms a uniform pay increase for all workers.",
+          "te": "III. ఈ ఉత్తర్వు ద్వారా అందరికీ వేతన పెంపు కూడా నిర్ధారించబడింది."
+        }
+      ],
       "o": [
         {
-          "en": "Anganwadi Worker renamed Anganwadi Teacher",
-          "te": "అంగన్‌వాడీ వర్కర్ పేరును అంగన్‌వాడీ టీచర్‌గా మార్చడం"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "ASHA worker renamed nurse",
-          "te": "ఆశా వర్కర్ పేరును నర్సుగా మార్చడం"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "PM POSHAN renamed ICDS",
-          "te": "PM POSHAN పేరును ICDSగా మార్చడం"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "All Anganwadis transferred to ULBs",
-          "te": "అన్ని అంగన్‌వాడీలను పట్టణ స్థానిక సంస్థలకు బదిలీ చేయడం"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 0,
       "why": {
-        "en": "The order changes the nomenclature of Anganwadi Worker to Anganwadi Teacher. It does not by itself prove a pay revision.",
-        "te": "ఈ ఉత్తర్వు అంగన్‌వాడీ వర్కర్ హోదా పేరును అంగన్‌వాడీ టీచర్‌గా మార్చింది. దీనివల్ల వేతన సవరణ జరిగిందని స్వయంగా నిర్ధారణ కాదు."
+        "en": "Statements I and II are supported. The order changes nomenclature; a pay revision cannot be inferred without a separate provision.",
+        "te": "I, II ప్రకటనలు సరైనవి. ఉత్తర్వు హోదా పేరును మాత్రమే మారుస్తుంది; ప్రత్యేక నిబంధన లేకుండా వేతన పెంపును ఊహించరాదు."
       }
     },
     {
       "topic": "iti-ai-attendance",
       "q": {
-        "en": "The reported AP ITI facial-recognition attendance system is at which stage?",
-        "te": "ఏపీ ఐటీఐ ముఖ గుర్తింపు హాజరు వ్యవస్థ ఏ దశలో ఉందని నివేదించబడింది?"
+        "en": "Consider the reported AI attendance pilot for AP ITIs. Which statements are correct?",
+        "te": "ఏపీ ఐటీఐల AI హాజరు పైలట్‌కు సంబంధించి సరైన ప్రకటనలను గుర్తించండి."
       },
-      "st": [],
+      "st": [
+        {
+          "en": "I. It covers about 1.22 lakh students.",
+          "te": "I. ఇది సుమారు 1.22 లక్షల విద్యార్థులను కవర్ చేస్తుంది."
+        },
+        {
+          "en": "II. It concerns 519 government and private ITIs.",
+          "te": "II. ఇది 519 ప్రభుత్వ, ప్రైవేట్ ఐటీఐలకు సంబంధించినది."
+        },
+        {
+          "en": "III. The report establishes that statewide rollout is already complete.",
+          "te": "III. రాష్ట్రవ్యాప్తంగా పూర్తి అమలు ఇప్పటికే పూర్తైందని నివేదిక నిర్ధారిస్తుంది."
+        }
+      ],
       "o": [
         {
-          "en": "Completed statewide rollout",
-          "te": "రాష్ట్రవ్యాప్తంగా పూర్తి అమలు"
+          "en": "I only",
+          "te": "I మాత్రమే"
         },
         {
-          "en": "Paid pilot work order",
-          "te": "చెల్లింపు పైలట్ వర్క్ ఆర్డర్"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "A new national law",
-          "te": "కొత్త జాతీయ చట్టం"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "A scholarship scheme",
-          "te": "స్కాలర్‌షిప్ పథకం"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 1,
       "why": {
-        "en": "The disclosure concerns a paid pilot work order covering about 1.22 lakh students in 519 ITIs, not proof of full rollout.",
-        "te": "సుమారు 1.22 లక్షల విద్యార్థులు, 519 ఐటీఐలకు సంబంధించిన చెల్లింపు పైలట్ వర్క్ ఆర్డర్ ఇది; పూర్తి అమలు కాదు."
+        "en": "I and II describe the paid pilot. III overstates the stage: a pilot work order is not proof of completed rollout.",
+        "te": "I, II పైలట్ వివరాలు. III తప్పు: పైలట్ వర్క్ ఆర్డర్ అంటే రాష్ట్రవ్యాప్త పూర్తి అమలు కాదు."
       }
     },
     {
       "topic": "rbi-fx-helpdesk",
       "q": {
-        "en": "RBI’s new Foreign Exchange Department help desks operate during which period on working days?",
-        "te": "RBI విదేశీ మారకద్రవ్య హెల్ప్‌డెస్క్‌లు పని దినాల్లో ఏ సమయంలో పనిచేస్తాయి?"
+        "en": "Consider the following statements about RBI’s new foreign-exchange help desks. Which are correct?",
+        "te": "RBI కొత్త విదేశీ మారకద్రవ్య హెల్ప్‌డెస్క్‌లపై సరైన ప్రకటనలను గుర్తించండి."
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "9:00–10:00 am",
-          "te": "ఉదయం 9:00–10:00"
+          "en": "I. They operate on working days from 3:30 pm to 4:30 pm.",
+          "te": "I. పని దినాల్లో మధ్యాహ్నం 3:30 నుంచి 4:30 వరకు పనిచేస్తాయి."
         },
         {
-          "en": "12:00–1:00 pm",
-          "te": "మధ్యాహ్నం 12:00–1:00"
+          "en": "II. They are located in RBI Foreign Exchange Department offices.",
+          "te": "II. ఇవి RBI విదేశీ మారకద్రవ్య విభాగ కార్యాలయాల్లో ఉంటాయి."
         },
         {
-          "en": "3:30–4:30 pm",
-          "te": "మధ్యాహ్నం 3:30–4:30"
-        },
-        {
-          "en": "4:30–5:30 pm",
-          "te": "సాయంత్రం 4:30–5:30"
+          "en": "III. They replace the RBI Integrated Ombudsman Scheme.",
+          "te": "III. ఇవి RBI Integrated Ombudsman Scheme స్థానాన్ని పూర్తిగా భర్తీ చేస్తాయి."
         }
       ],
-      "a": 2,
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
       "why": {
-        "en": "RBI specified one hour from 3:30 pm to 4:30 pm on working days.",
-        "te": "RBI పని దినాల్లో మధ్యాహ్నం 3:30 నుంచి 4:30 వరకు గంట సమయాన్ని నిర్ణయించింది."
+        "en": "The help desks supplement existing channels and do not replace the Ombudsman Scheme.",
+        "te": "హెల్ప్‌డెస్క్‌లు ప్రస్తుత మార్గాలకు అదనం; Ombudsman Schemeకు ప్రత్యామ్నాయం కావు."
       }
     },
     {
       "topic": "steel-carbon-market",
       "q": {
-        "en": "Under the CCTS, what does greenhouse-gas emission intensity measure?",
-        "te": "CCTSలో గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత దేనిని కొలుస్తుంది?"
+        "en": "Consider the compliance mechanism under CCTS. Which statements are correct?",
+        "te": "CCTS అనుసరణ విధానానికి సంబంధించి సరైన ప్రకటనలను గుర్తించండి."
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "Total national emissions",
-          "te": "దేశంలోని మొత్తం ఉద్గారాలు"
+          "en": "I. Better-than-target performance may earn Carbon Credit Certificates.",
+          "te": "I. లక్ష్యాన్ని మించిన పనితీరుకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు."
         },
         {
-          "en": "Emissions per unit of output",
-          "te": "ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు"
+          "en": "II. Entities missing targets must surrender certificates for the shortfall.",
+          "te": "II. లక్ష్యాన్ని చేరుకోని సంస్థలు లోటుకు సరిపడా సర్టిఫికెట్లు సమర్పించాలి."
         },
         {
-          "en": "Only household emissions",
-          "te": "గృహాల ఉద్గారాలు మాత్రమే"
-        },
-        {
-          "en": "The number of carbon-credit traders",
-          "te": "కార్బన్ క్రెడిట్ వ్యాపారుల సంఖ్య"
+          "en": "III. Emission intensity is identical to an absolute cap on total emissions.",
+          "te": "III. ఉద్గార తీవ్రత మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితితో సమానం."
         }
       ],
-      "a": 1,
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
       "why": {
-        "en": "Emission intensity is emissions relative to a unit of output. It is distinct from an absolute emissions cap.",
-        "te": "ఉద్గార తీవ్రత అంటే ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు. ఇది మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితికి భిన్నం."
+        "en": "I and II describe the compliance mechanism. III is false because intensity is output-relative, not an absolute total cap.",
+        "te": "I, II అనుసరణ విధానాన్ని వివరిస్తాయి. III తప్పు: తీవ్రత ఉత్పత్తితో సంబంధం కలిగి ఉంటుంది; మొత్తం ఉద్గారాల సంపూర్ణ పరిమితి కాదు."
       }
     },
     {
@@ -789,125 +841,177 @@
     {
       "topic": "telecom-broadcast-rules",
       "q": {
-        "en": "The Telecommunications (Television, Radio and Associated Services) Rules, 2026 are framed under which parent Act?",
-        "te": "Telecommunications (Television, Radio and Associated Services) Rules, 2026 ఏ మూల చట్టం కింద రూపొందించబడ్డాయి?"
+        "en": "Consider the Telecommunications (Television, Radio and Associated Services) Rules, 2026. Which statements are correct?",
+        "te": "Telecommunications (Television, Radio and Associated Services) Rules, 2026కు సంబంధించి సరైన ప్రకటనలను గుర్తించండి."
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "Information Technology Act, 2000",
-          "te": "సమాచార సాంకేతిక చట్టం, 2000"
+          "en": "I. They are framed under the Telecommunications Act, 2023.",
+          "te": "I. ఇవి Telecommunications Act, 2023 కింద రూపొందించబడ్డాయి."
         },
         {
-          "en": "Telecommunications Act, 2023",
-          "te": "టెలికమ్యూనికేషన్స్ చట్టం, 2023"
+          "en": "II. They introduce an authorisation framework for specified services.",
+          "te": "II. నిర్దిష్ట సేవలకు ఆథరైజేషన్ విధానాన్ని ప్రవేశపెడతాయి."
         },
         {
-          "en": "Cable Television Networks Act, 1995 only",
-          "te": "కేబుల్ టెలివిజన్ నెట్‌వర్క్స్ చట్టం, 1995 మాత్రమే"
-        },
-        {
-          "en": "Indian Telegraph Act, 1885 only",
-          "te": "ఇండియన్ టెలిగ్రాఫ్ చట్టం, 1885 మాత్రమే"
+          "en": "III. They concern only print newspapers and magazines.",
+          "te": "III. ఇవి ముద్రిత వార్తాపత్రికలు, పత్రికలకు మాత్రమే సంబంధించినవి."
         }
       ],
-      "a": 1,
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
       "why": {
-        "en": "The rules are aligned with and framed under the Telecommunications Act, 2023.",
-        "te": "ఈ నిబంధనలు Telecommunications Act, 2023కు అనుగుణంగా రూపొందించబడ్డాయి."
+        "en": "I and II are correct. The rules concern television, radio and associated services, not print media alone.",
+        "te": "I, II సరైనవి. ఈ నిబంధనలు టీవీ, రేడియో, అనుబంధ సేవలకు సంబంధించినవి; ముద్రిత మీడియాకు మాత్రమే కాదు."
       }
     },
     {
       "topic": "unhcr-maritime-routes",
       "q": {
-        "en": "UNHCR’s 4,400 figure for 2026 refers to what?",
-        "te": "2026కు సంబంధించి UNHCR తెలిపిన 4,400 సంఖ్య దేనిని సూచిస్తుంది?"
+        "en": "Consider UNHCR’s 2026 maritime-route statement. Which statements are correct?",
+        "te": "UNHCR 2026 సముద్ర వలస మార్గాల ప్రకటనకు సంబంధించి సరైనవి ఏవి?"
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "Confirmed arrivals in Europe",
-          "te": "యూరప్‌కు చేరిన వారి సంఖ్య"
+          "en": "I. It reported at least 4,400 dead or missing people.",
+          "te": "I. కనీసం 4,400 మంది మరణించారని లేదా గల్లంతయ్యారని తెలిపింది."
         },
         {
-          "en": "Minimum reported dead or missing across six sea routes",
-          "te": "ఆరు సముద్ర మార్గాల్లో కనిష్ఠంగా నివేదించిన మరణాలు లేదా గల్లంతు"
+          "en": "II. The figure covered six major maritime routes.",
+          "te": "II. ఈ సంఖ్య ఆరు ప్రధాన సముద్ర మార్గాలకు సంబంధించినది."
         },
         {
-          "en": "Refugees resettled by UNHCR",
-          "te": "UNHCR పునరావాసం కల్పించిన శరణార్థులు"
-        },
-        {
-          "en": "People registered in camps",
-          "te": "శిబిరాల్లో నమోదు చేసిన వ్యక్తులు"
+          "en": "III. UNHCR said the figure was a complete and exact count.",
+          "te": "III. ఈ సంఖ్య పూర్తి, ఖచ్చితమైన మొత్తం అని UNHCR తెలిపింది."
         }
       ],
-      "a": 1,
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
       "why": {
-        "en": "UNHCR reported at least 4,400 dead or missing across six major maritime routes and warned the true toll may be higher.",
-        "te": "ఆరు ప్రధాన సముద్ర మార్గాల్లో కనీసం 4,400 మంది మరణించారని లేదా గల్లంతయ్యారని UNHCR తెలిపింది; వాస్తవ సంఖ్య ఎక్కువగా ఉండవచ్చని హెచ్చరించింది."
+        "en": "UNHCR described 4,400 as a minimum reported estimate and warned the real toll could be higher.",
+        "te": "4,400 కనిష్ఠ నివేదిత అంచనా మాత్రమేనని, వాస్తవ సంఖ్య ఎక్కువగా ఉండవచ్చని UNHCR తెలిపింది."
       }
     },
     {
       "topic": "rozgar-mela-21",
       "q": {
-        "en": "The 21st Rozgar Mela announced on 1 January 2027 was scheduled for which date?",
-        "te": "2027 జనవరి 1న ప్రకటించిన 21వ రోజ్‌గార్ మేళా ఏ తేదీన జరగనుంది?"
+        "en": "Consider the 21st Rozgar Mela announcement. Which statements are correct?",
+        "te": "21వ రోజ్‌గార్ మేళా ప్రకటనకు సంబంధించి సరైన ప్రకటనలను గుర్తించండి."
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "1 January 2027",
-          "te": "2027 జనవరి 1"
+          "en": "I. It was scheduled for 2 January 2027.",
+          "te": "I. ఇది 2027 జనవరి 2న జరగాల్సి ఉంది."
         },
         {
-          "en": "2 January 2027",
-          "te": "2027 జనవరి 2"
+          "en": "II. More than 71,000 appointment letters were to be distributed.",
+          "te": "II. 71,000కు పైగా నియామక పత్రాలు పంపిణీ చేయాల్సి ఉంది."
         },
         {
-          "en": "10 January 2027",
-          "te": "2027 జనవరి 10"
-        },
-        {
-          "en": "26 January 2027",
-          "te": "2027 జనవరి 26"
+          "en": "III. The announcement described 71,000 new vacancies created on 1 January.",
+          "te": "III. జనవరి 1న 71,000 కొత్త ఖాళీలు సృష్టించినట్లు ప్రకటన తెలిపింది."
         }
       ],
-      "a": 1,
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
       "why": {
-        "en": "The Prime Minister’s Office said more than 71,000 appointment letters would be distributed on 2 January 2027.",
-        "te": "2027 జనవరి 2న 71,000కు పైగా నియామక పత్రాలు పంపిణీ చేయనున్నట్లు ప్రధానమంత్రి కార్యాలయం తెలిపింది."
+        "en": "The announcement concerns distribution of appointment letters on 2 January, not creation of 71,000 vacancies on 1 January.",
+        "te": "ఈ ప్రకటన జనవరి 2న నియామక పత్రాల పంపిణీ గురించి; జనవరి 1న 71,000 ఖాళీల సృష్టి గురించి కాదు."
       }
     },
     {
       "topic": "pariksha-pe-charcha",
       "q": {
-        "en": "Pariksha Pe Charcha is primarily associated with which theme?",
-        "te": "పరీక్షా పే చర్చా ప్రధానంగా ఏ అంశంతో సంబంధం కలిగి ఉంది?"
+        "en": "Consider the following statements about Pariksha Pe Charcha 2027. Which are correct?",
+        "te": "పరీక్షా పే చర్చా 2027కు సంబంధించి సరైన ప్రకటనలను గుర్తించండి."
       },
-      "st": [],
+      "st": [
+        {
+          "en": "I. It is an initiative associated with the Ministry of Education.",
+          "te": "I. ఇది విద్యా మంత్రిత్వ శాఖకు సంబంధించిన కార్యక్రమం."
+        },
+        {
+          "en": "II. It focuses on interaction around examinations and student well-being.",
+          "te": "II. పరీక్షలు, విద్యార్థుల శ్రేయస్సుపై పరస్పర చర్చకు ప్రాధాన్యం ఇస్తుంది."
+        },
+        {
+          "en": "III. It is a national entrance examination for university admission.",
+          "te": "III. ఇది విశ్వవిద్యాలయ ప్రవేశాల కోసం జాతీయ ప్రవేశ పరీక్ష."
+        }
+      ],
       "o": [
         {
-          "en": "Student interaction and examination stress",
-          "te": "విద్యార్థుల పరస్పర చర్చ, పరీక్షల ఒత్తిడి"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Monetary policy decisions",
-          "te": "ద్రవ్య విధాన నిర్ణయాలు"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "Election expenditure monitoring",
-          "te": "ఎన్నికల ఖర్చుల పర్యవేక్షణ"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Agricultural price support",
-          "te": "వ్యవసాయ ధరల మద్దతు"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 0,
       "why": {
-        "en": "The programme promotes interaction on exams, preparation and student well-being; it is not a scholarship or entrance test.",
-        "te": "ఈ కార్యక్రమం పరీక్షలు, సిద్ధత, విద్యార్థుల శ్రేయస్సుపై చర్చకు వేదిక. ఇది స్కాలర్‌షిప్ లేదా ప్రవేశ పరీక్ష కాదు."
+        "en": "I and II describe the initiative. It is an interactive programme, not an entrance examination.",
+        "te": "I, II సరైనవి. ఇది పరస్పర చర్చా కార్యక్రమం; ప్రవేశ పరీక్ష కాదు."
       }
     }
   ]
