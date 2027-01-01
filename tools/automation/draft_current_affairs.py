@@ -628,6 +628,45 @@ BILINGUAL AND FACTUAL CONTROL:
             raise SystemExit("Telugu language correction failed: not every contaminated field was repaired.")
         print(f"Telugu language correction passed: repaired {len(fixed_paths)} field(s).")
 
+    # Repair quiz topic identifiers against the actual item IDs before the renderer validates coverage.
+    # Questions/options/answers remain untouched; Gemini only assigns each question to its matching item.
+    valid_item_ids = [item.get("id") for item in draft.get("items", []) if isinstance(item, dict) and item.get("id")]
+    quiz = draft.get("quiz")
+    if isinstance(quiz, list) and valid_item_ids:
+        invalid_topic_questions = [
+            {"index": index, "topic": question.get("topic"), "q": question.get("q"),
+             "st": question.get("st"), "items": [
+                 {"id": item.get("id"), "title": item.get("title"), "line": item.get("line")}
+                 for item in draft.get("items", []) if isinstance(item, dict)
+             ]}
+            for index, question in enumerate(quiz)
+            if isinstance(question, dict) and question.get("topic") not in valid_item_ids
+        ]
+        if invalid_topic_questions:
+            print(f"Quiz topic check: repairing {len(invalid_topic_questions)} invalid item reference(s).")
+            topic_prompt = (
+                "Assign each listed quiz question to the ONE best matching news item. "
+                "Use ONLY the exact item IDs supplied. Do not change question wording or infer new facts. "
+                "Return ONLY JSON: {\\"topics\\":[{\\"index\\":0,\\"topic\\":\\"exact-item-id\\"}, ...]}. "
+                "Return exactly one mapping for each supplied question index.\n"
+                + json.dumps(invalid_topic_questions, ensure_ascii=False)
+            )
+            topic_result = gemini_json(topic_prompt, source_bundle, gemini)
+            mappings = topic_result.get("topics") if isinstance(topic_result, dict) else None
+            if not isinstance(mappings, list) or len(mappings) != len(invalid_topic_questions):
+                raise SystemExit("Quiz topic repair failed: incomplete mappings; stopping without publishing.")
+            expected_indexes = {entry["index"] for entry in invalid_topic_questions}
+            repaired_indexes = set()
+            for mapping in mappings:
+                if (not isinstance(mapping, dict) or mapping.get("index") not in expected_indexes
+                        or mapping.get("topic") not in valid_item_ids):
+                    raise SystemExit("Quiz topic repair failed: invalid index or unknown item ID.")
+                quiz[mapping["index"]]["topic"] = mapping["topic"]
+                repaired_indexes.add(mapping["index"])
+            if repaired_indexes != expected_indexes:
+                raise SystemExit("Quiz topic repair failed: not every invalid topic was repaired.")
+            print(f"Quiz topic repair passed: {len(repaired_indexes)} question(s) now reference valid items.")
+
     balance_quiz_answer_positions(draft, args.task, args.date)
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
