@@ -248,7 +248,7 @@ If fewer than 6 distinct items are supported, return an error object rather than
         ]
         prompt = """Create a draft Sulabham morning Today JSON for DATE.
 Follow tools/daily/README.md and tools/CONTENT_STANDARD.md. Return date, day:{en,te},
-words (exactly 5 objects {w,en,te,ex,topic}), items (exactly 5: 2 kind=day and 3 kind=article), quiz (exactly 10).
+words (exactly 5 objects {w,en,te,ex,ex_te,topic}; ex is a natural English example sentence and ex_te is its accurate Telugu translation), items (exactly 5: 2 kind=day and 3 kind=article), quiz (exactly 10).
 Each item: id, kind, color (dark hex), icon (one of sirsyed,poverty,food,ghats,unsc,oci,law,rocket,trophy,rupee,leaf,shield,calendar),
 mcq:{q:{en,te},st:[{en,te}],o:[four {en,te}],a:0-3,why:{en,te}},
 tag:{en,te}, title:{en,te}, line:{en,te},
