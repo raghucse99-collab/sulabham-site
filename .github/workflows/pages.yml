@@ -73,7 +73,7 @@ jobs:
                       raise SystemExit(f"Missing lesson source: {html}")
                   page.goto(html.as_uri(), wait_until="networkidle")
                   page.emulate_media(media="print")
-                  page.evaluate("document.fonts.ready")
+                  page.evaluate("() => document.fonts.ready.then(() => true)")
                   page.pdf(path=str(pdf), format="A4", print_background=True, prefer_css_page_size=True,
                            display_header_footer=False, margin={"top":"15mm","right":"14mm","bottom":"17mm","left":"14mm"})
                   if not pdf.is_file() or pdf.stat().st_size < 5000:
