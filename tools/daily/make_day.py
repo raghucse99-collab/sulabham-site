@@ -349,7 +349,7 @@ def words_text(D, cdir):
         for n, w in enumerate(W, 1):
             definition = w['en'] if m == 'en' else w['te']
             L.append(f"{n}. *{w['w']}* — {definition}")
-            L.append(f"   Example: “{w['ex']}”" if m == 'en' else f"   ఉదాహరణ: “{w['ex']}”")
+            L.append(f"   Example: “{w['ex']}”" if m == 'en' else f"   ఉదాహరణ: “{w.get('ex_te') or w['ex']}”")
         L += ['', ('👉 ' + ('నేటి అంశాలు: ' if m == 'te' else "Today's topics: ") + f"https://{SITE_URL}/today.html?d={D['date']}" + ('&m=te' if m == 'te' else ''))]
         open(os.path.join(cdir, f'words-{m}.txt'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 
