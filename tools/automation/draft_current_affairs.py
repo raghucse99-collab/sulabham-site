@@ -480,15 +480,28 @@ BILINGUAL AND FACTUAL CONTROL:
     if quiz_errors:
         print("Quiz schema check failed; requesting one focused correction: " + "; ".join(quiz_errors[:8]))
         quiz_repair_prompt = (
-            "Return ONLY a JSON object with one key, quiz, containing exactly 10 corrected questions. "
-            "Use the supplied ITEMS and ORIGINAL QUIZ. Preserve the factual meaning and correct answers; "
-            "repair missing or malformed options/answer indices. Every question must have topic, "
-            "q:{en,te}, st (an array of bilingual statements; use the appropriate format already present), "
-            "o: exactly four bilingual {en,te} option objects, a: integer 0-3, and why:{en,te}. "
-            "st must contain 3-4 factual statements. Each English statement MUST begin with I., II., III. or IV. in sequence; each Telugu statement must have the matching ప్రకటన I:, ప్రకటన II:, ప్రకటన III: or ప్రకటన IV: label. Put answer combinations only in o, never in st. "
-            "All English and Telugu strings must be nonempty and equivalent. Options must be distinct, "
-            "the answer index must identify the correct option, and do not invent facts. "
-            "Return valid JSON only.\nTASK=" + args.task + " DATE=" + args.date +
+            "Return ONLY one JSON object: {\"quiz\":[...]} with exactly 10 question objects. "
+            "STRICT OUTPUT SCHEMA — do not use aliases or alternate nesting: "
+            "each question must be exactly shaped as "
+            "{\"topic\":\"one supplied item id\","
+            "\"q\":{\"en\":\"English question\",\"te\":\"తెలుగు ప్రశ్న\"},"
+            "\"st\":[{\"en\":\"I. English factual statement\",\"te\":\"ప్రకటన I: తెలుగు వాస్తవ ప్రకటన\"},"
+            "{\"en\":\"II. English factual statement\",\"te\":\"ప్రకటన II: తెలుగు వాస్తవ ప్రకటన\"},"
+            "{\"en\":\"III. English factual statement\",\"te\":\"ప్రకటన III: తెలుగు వాస్తవ ప్రకటన\"}],"
+            "\"o\":[{\"en\":\"English answer choice\",\"te\":\"తెలుగు జవాబు ఎంపిక\"},"
+            "{\"en\":\"English answer choice\",\"te\":\"తెలుగు జవాబు ఎంపిక\"},"
+            "{\"en\":\"English answer choice\",\"te\":\"తెలుగు జవాబు ఎంపిక\"},"
+            "{\"en\":\"English answer choice\",\"te\":\"తెలుగు జవాబు ఎంపిక\"}],"
+            "\"a\":0,\"why\":{\"en\":\"Reasoned explanation\",\"te\":\"కారణంతో కూడిన వివరణ\"}}. "
+            "For every st entry and every o entry, output a JSON OBJECT with both string keys en and te. "
+            "Never output a statement or option as a bare string, array of strings, null, or nested object. "
+            "Do not use keys english, telugu, statement, text, content, statements, options or choices. "
+            "Each question must have 3 or 4 factual statements; English labels I., II., III., IV. and matching Telugu labels ప్రకటన I:, ప్రకటన II:, ప్రకటన III:, ప్రకటన IV:. "
+            "Answer combinations belong only in the four o objects, never in st. Keep English and Telugu equivalent. "
+            "Preserve the factual meaning and correct answer from the original quiz; make exactly one option correct. "
+            "Use only supplied items and source extracts; do not invent facts or citations. Return valid JSON only. "
+            "Before responding, verify all 10 questions and every st/o object has nonempty en and te strings. "
+            "TASK=" + args.task + " DATE=" + args.date +
             "\nITEMS AND ORIGINAL QUIZ:\n" +
             json.dumps({"items": draft.get("items", []), "quiz": draft.get("quiz", [])}, ensure_ascii=False)
         )
