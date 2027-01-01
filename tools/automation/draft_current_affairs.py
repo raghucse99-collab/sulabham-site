@@ -647,7 +647,7 @@ BILINGUAL AND FACTUAL CONTROL:
             topic_prompt = (
                 "Assign each listed quiz question to the ONE best matching news item. "
                 "Use ONLY the exact item IDs supplied. Do not change question wording or infer new facts. "
-                "Return ONLY JSON: {\\"topics\\":[{\\"index\\":0,\\"topic\\":\\"exact-item-id\\"}, ...]}. "
+                'Return ONLY JSON: {"topics":[{"index":0,"topic":"exact-item-id"}, ...]}. '
                 "Return exactly one mapping for each supplied question index.\n"
                 + json.dumps(invalid_topic_questions, ensure_ascii=False)
             )
