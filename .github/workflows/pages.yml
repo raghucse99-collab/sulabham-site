@@ -3,6 +3,8 @@ name: Deploy Sulabham to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -60,8 +62,10 @@ jobs:
 
           root = Path("_site/district-court-course/junior-assistant").resolve()
           lessons = [
-              ("lesson-01-constitution.html", "lesson-01-constitution.pdf"),
-              ("lesson-02-fundamental-rights.html", "lesson-02-fundamental-rights.pdf"),
+              ("english/lesson-01-constitution.html", "english/lesson-01-constitution.pdf"),
+              ("english/lesson-02-fundamental-rights.html", "english/lesson-02-fundamental-rights.pdf"),
+              ("telugu/lesson-01-constitution.html", "telugu/lesson-01-constitution.pdf"),
+              ("telugu/lesson-02-fundamental-rights.html", "telugu/lesson-02-fundamental-rights.pdf"),
           ]
           with sync_playwright() as p:
               browser = p.chromium.launch()
@@ -150,6 +154,7 @@ jobs:
           path: _site
 
   deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
