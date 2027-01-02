@@ -42,6 +42,53 @@ The Union Environment Ministry notified greenhouse-gas emission-intensity target
 
 **Exam link:** Climate policy; market-based instruments; industrial decarbonisation; carbon credits versus carbon offsets.
 
+
+
+## 4. National consumer protection: SAJAG dashboard and National Consumer Helpline
+**Date: 1 January 2027 (PIB release; dashboard launched on National Consumer Day 2026).**
+
+The Ministry of Consumer Affairs announced the SAJAG (Statistical Alert & objective Analysis of Grievances) Dashboard to analyse grievances received through the National Consumer Helpline (NCH). It displays grievance status, registration channels, geographic distribution, consumer feedback and refunds, and uses statistical alerts to flag unusual increases against companies, sectors or cities. PIB reported that NCH facilitated refunds exceeding ₹165 crore between 25 April 2025 and 30 November 2026; average monthly grievances reached 2.18 lakh in 2026 as of 30 November. The helpline is free, works at the pre-litigation stage and is accessible through 1915 in 17 languages, including Telugu.
+
+**తెలుగు:** వినియోగదారుల వ్యవహారాల మంత్రిత్వ శాఖ SAJAG (Statistical Alert & objective Analysis of Grievances) డాష్‌బోర్డ్‌ను ప్రకటించింది. జాతీయ వినియోగదారుల హెల్ప్‌లైన్ (NCH) ద్వారా వచ్చిన ఫిర్యాదుల స్థితి, నమోదు మార్గాలు, భౌగోళిక పంపిణీ, వినియోగదారుల అభిప్రాయాలు, రీఫండ్‌లను ఇది విశ్లేషిస్తుంది. కంపెనీలు, రంగాలు లేదా నగరాలపై ఫిర్యాదులు అసాధారణంగా పెరిగితే గణాంక హెచ్చరికలు ఇస్తుంది. 2025 ఏప్రిల్ 25 నుంచి 2026 నవంబర్ 30 వరకు ₹165 కోట్లకు పైగా రీఫండ్‌లు జరిగాయని PIB తెలిపింది. 1915 నంబర్ ద్వారా 17 భాషల్లో, తెలుగులో కూడా ఉచిత సహాయం లభిస్తుంది.
+
+**Background / exam link:** NCH is a pre-litigation grievance facilitation mechanism; it is not a Consumer Commission issuing judicial orders. Link this topic to consumer rights, digital governance, data analytics and grievance redressal.
+
+## 5. Education: Pariksha Pe Charcha 2027 — tenth edition
+**Date: 1 January 2027 (registration announcement); last date: 23 January 2027.**
+
+The Ministry of Education opened registration for the tenth edition of Pariksha Pe Charcha (PPC 2027) through an MCQ-based online competition on the MyGov portal. Students in Classes VI–XII, teachers and parents from government and private schools in India and Indian schools abroad may participate. Participants may submit questions on examination stress, career aspirations and life. Activities are scheduled from 12 to 23 January 2027, linking the programme period with National Youth Day (12 January) and Parakram Diwas (23 January).
+
+**తెలుగు:** పరీక్షా పే చర్చా (PPC 2027) పదవ ఎడిషన్‌కు MyGov పోర్టల్‌లో MCQ ఆధారిత ఆన్‌లైన్ పోటీ ద్వారా నమోదు ప్రారంభమైంది. 6–12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులు పాల్గొనవచ్చు. పరీక్షల ఒత్తిడి, వృత్తి ఆశయాలు, జీవితం వంటి అంశాలపై ప్రశ్నలు పంపవచ్చు. చివరి తేదీ 2027 జనవరి 23. జనవరి 12 నుంచి 23 వరకు విద్యాసంస్థల్లో వివిధ కార్యక్రమాలు నిర్వహించనున్నారు.
+
+**Background / exam link:** Organised by the Department of School Education & Literacy, Ministry of Education. Remember the date linkage: 12 January — National Youth Day; 23 January — Parakram Diwas.
+
+## 6. Energy and economy: Coal production and dispatch in December 2026
+**Date: 1 January 2027 (PIB provisional figures for December 2026).**
+
+Provisional coal production reached 111.22 million tonnes (MT) in December 2026, up 9.48% from 101.58 MT in December 2025. Dispatch reached 104.95 MT, up 16.46% from 90.11 MT. During April–December FY 2026–27, cumulative production was 748.80 MT (+3.81%) and dispatch was 819.36 MT (+10.21%).
+
+**తెలుగు:** 2026 డిసెంబర్‌లో తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 మిలియన్ టన్నులు (MT)గా నమోదై, గత ఏడాది ఇదే నెలతో పోలిస్తే 9.48% పెరిగింది. బొగ్గు రవాణా 104.95 MTకు చేరి 16.46% వృద్ధి సాధించింది. 2026–27 ఆర్థిక సంవత్సరంలో ఏప్రిల్–డిసెంబర్ వరకు ఉత్పత్తి 748.80 MT, రవాణా 819.36 MTగా నమోదయ్యాయి.
+
+**Background / exam link:** Production means coal extracted; dispatch means coal sent to consumers or destinations. They are different stages. The figures are provisional. Connect this with energy security, domestic supply chains and the energy transition.
+
+## 7. Investor protection: IEPFA clears dividend-payment backlog
+**Date: 1 January 2027 (PIB release; backlog processed by 18 December 2026).**
+
+The Investor Education and Protection Fund Authority (IEPFA), under the Ministry of Corporate Affairs, reported that it had processed the entire identified backlog of about 79,500 pending dividend claims through a dedicated banking channel. More than ₹188 crore was disbursed in about two months. PIB compared this with approximately ₹133 crore in cumulative dividend disbursements during the preceding decade since IEPFA's inception.
+
+**తెలుగు:** కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ పరిధిలోని ఇన్వెస్టర్ ఎడ్యుకేషన్ అండ్ ప్రొటెక్షన్ ఫండ్ అథారిటీ (IEPFA) ప్రత్యేక బ్యాంకింగ్ మార్గం ద్వారా సుమారు 79,500 పెండింగ్ డివిడెండ్ క్లెయిమ్‌లను పరిష్కరించినట్లు తెలిపింది. దాదాపు రెండు నెలల్లో ₹188 కోట్లకు పైగా చెల్లించింది. IEPFA ప్రారంభమైనప్పటి నుంచి అంతకుముందు దశాబ్దంలో జరిగిన సుమారు ₹133 కోట్ల మొత్తం చెల్లింపులతో PIB దీనిని పోల్చింది.
+
+**Background / exam link:** IEPFA concerns investor education and protection, including eligible unclaimed dividends and shares. Distinguish its role from SEBI's securities-market regulatory functions.
+
+## 8. Trade and textiles: Cotton-import customs-duty exemption extended
+**Date: 1 January 2027 (PIB announcement); notification dated 31 December 2026.**
+
+The Government extended the existing customs-duty exemption on cotton imports by six months, up to 30 June 2027. The Department of Revenue issued Notification No. 48/2026-Customs on 31 December 2026. The stated objective is to improve raw-cotton availability, ease input-cost pressures and support the domestic textile and apparel value chain, including MSMEs.
+
+**తెలుగు:** పత్తి దిగుమతులపై ఉన్న కస్టమ్స్ సుంకం మినహాయింపును భారత ప్రభుత్వం మరో ఆరు నెలలు, 2027 జూన్ 30 వరకు పొడిగించింది. రెవెన్యూ విభాగం 2026 డిసెంబర్ 31న నోటిఫికేషన్ నం. 48/2026-Customs జారీ చేసింది. ముడి పత్తి లభ్యతను మెరుగుపరచడం, ముడి సరుకు ఖర్చుల ఒత్తిడిని తగ్గించడం, దేశీయ వస్త్ర పరిశ్రమ మరియు MSMEలకు మద్దతు ఇవ్వడం దీని లక్ష్యం.
+
+**Background / exam link:** A customs-duty exemption is a trade/tax measure affecting import costs; it is not a direct cash subsidy or an import ban. Consider possible effects on textile manufacturers, consumers and domestic cotton growers.
+
 ## Five vocabulary words
 1. **Disbursement** — పంపిణీ / చెల్లింపు. *Example:* Pension disbursement was monitored district-wise. — పింఛన్ల పంపిణీని జిల్లాల వారీగా పర్యవేక్షించారు.
 2. **Obligated** — బాధ్యత విధించబడిన / తప్పనిసరి బాధ్యత కలిగిన. *Example:* Obligated entities must meet notified targets. — బాధ్యత విధించబడిన సంస్థలు ప్రకటించిన లక్ష్యాలను చేరుకోవాలి.
