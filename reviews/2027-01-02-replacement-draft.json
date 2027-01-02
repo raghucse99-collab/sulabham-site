@@ -1,0 +1,989 @@
+{
+  "date": "2027-01-02",
+  "status": "review_only_not_for_publication",
+  "note": "Editorial replacement draft. Not wired into the live days feed. Mangampeta barytes is excluded pending primary Government Order verification.",
+  "day": {
+    "en": "Saturday, January 2, 2027",
+    "te": "శనివారం, 2 జనవరి 2027"
+  },
+  "items": [
+    {
+      "id": "item1",
+      "kind": "article",
+      "color": "#245B75",
+      "icon": "bank",
+      "tag": {
+        "en": "State Finance and RBI",
+        "te": "రాష్ట్ర ఆర్థిక వ్యవహారాలు మరియు RBI"
+      },
+      "title": {
+        "en": "RBI Raises Ways and Means Advances Limit for States; Andhra Pradesh Limit Fixed at ₹3,197 Crore",
+        "te": "రాష్ట్రాల WMA పరిమితిని పెంచిన RBI; ఆంధ్రప్రదేశ్‌కు ₹3,197 కోట్లు"
+      },
+      "line": {
+        "en": "The aggregate WMA limit rises to ₹67,839 crore from 1 January 2027; Andhra Pradesh's state-wise limit is ₹3,197 crore.",
+        "te": "2027 జనవరి 1 నుంచి మొత్తం WMA పరిమితి ₹67,839 కోట్లకు పెరిగింది; ఆంధ్రప్రదేశ్ రాష్ట్ర పరిమితి ₹3,197 కోట్లు."
+      },
+      "easy": [
+        {
+          "en": "On 31 December 2026, the Reserve Bank of India announced a review of Ways and Means Advances (WMA), Special Drawing Facility (SDF) and overdraft arrangements for State Governments and Union Territories. The revised arrangements took effect on 1 January 2027. The aggregate WMA limit was raised from ₹61,008 crore to ₹67,839 crore.",
+          "te": "2026 డిసెంబర్ 31న భారతీయ రిజర్వ్ బ్యాంక్ రాష్ట్ర ప్రభుత్వాలు, కేంద్రపాలిత ప్రాంతాల కోసం Ways and Means Advances (WMA), Special Drawing Facility (SDF), ఓవర్‌డ్రాఫ్ట్ సదుపాయాలను సమీక్షించింది. సవరించిన నిబంధనలు 2027 జనవరి 1 నుంచి అమల్లోకి వచ్చాయి. మొత్తం WMA పరిమితిని ₹61,008 కోట్ల నుంచి ₹67,839 కోట్లకు పెంచింది."
+        },
+        {
+          "en": "Andhra Pradesh's revised WMA limit is ₹3,197 crore. WMA is a short-term liquidity facility that helps a State manage temporary mismatches between receipts and expenditure. It is not a grant and does not create additional tax revenue.",
+          "te": "ఆంధ్రప్రదేశ్‌కు సవరించిన WMA పరిమితి ₹3,197 కోట్లు. ఆదాయ వసూళ్లు, ఖర్చుల మధ్య తాత్కాలిక నగదు అంతరాన్ని నిర్వహించేందుకు రాష్ట్రానికి సహాయపడే స్వల్పకాలిక ద్రవ్య సదుపాయమే WMA. ఇది గ్రాంటు కాదు; అదనపు పన్ను ఆదాయాన్ని సృష్టించదు."
+        },
+        {
+          "en": "The RBI also raised the maximum SDF limit against eligible reserve-fund balances from 50% to 75%, subject to the prescribed calculation. These facilities support cash management but must be distinguished from long-term borrowing and fiscal transfers.",
+          "te": "అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై గరిష్ఠ SDF పరిమితిని కూడా నిర్దేశిత లెక్కింపు విధానానికి లోబడి 50 శాతం నుంచి 75 శాతానికి పెంచింది. ఈ సదుపాయాలు నగదు నిర్వహణకు తోడ్పడతాయి; అయితే దీర్ఘకాలిక అప్పులు, కేంద్ర ఆర్థిక బదిలీలతో వీటిని కలపరాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Effective date",
+            "te": "అమలులోకి వచ్చిన తేదీ"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "1 జనవరి 2027"
+          }
+        ],
+        [
+          {
+            "en": "Aggregate WMA limit",
+            "te": "మొత్తం WMA పరిమితి"
+          },
+          {
+            "en": "₹67,839 crore (earlier ₹61,008 crore)",
+            "te": "₹67,839 కోట్లు (గతంలో ₹61,008 కోట్లు)"
+          }
+        ],
+        [
+          {
+            "en": "Andhra Pradesh WMA limit",
+            "te": "ఆంధ్రప్రదేశ్ WMA పరిమితి"
+          },
+          {
+            "en": "₹3,197 crore",
+            "te": "₹3,197 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "SDF against reserve funds",
+            "te": "రిజర్వ్ ఫండ్‌లపై SDF"
+          },
+          {
+            "en": "50% to 75%",
+            "te": "50% నుంచి 75%"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "RBI, Review of Ways and Means Advances to State Governments, 31 December 2026",
+          "u": "https://web.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64302"
+        }
+      ],
+      "trap": {
+        "en": "WMA is a short-term cash-management facility, not a grant or permanent revenue source.",
+        "te": "WMA స్వల్పకాలిక నగదు నిర్వహణ సదుపాయం మాత్రమే; గ్రాంటు లేదా శాశ్వత ఆదాయ వనరు కాదు."
+      },
+      "tip": {
+        "en": "Remember: AP WMA ₹3,197 crore; aggregate States/UTs ₹67,839 crore.",
+        "te": "గుర్తుంచుకోండి: AP WMA ₹3,197 కోట్లు; అన్ని రాష్ట్రాలు/UTలు కలిపి ₹67,839 కోట్లు."
+      },
+      "mains": {
+        "en": "Explain how RBI liquidity facilities help States manage temporary cash-flow mismatches without replacing fiscal discipline.",
+        "te": "ఆర్థిక క్రమశిక్షణకు ప్రత్యామ్నాయంగా మారకుండా, RBI ద్రవ్య సదుపాయాలు రాష్ట్రాల తాత్కాలిక నగదు కొరతను ఎలా నిర్వహించడంలో సహాయపడతాయో వివరించండి."
+      },
+      "src": {
+        "en": "Reserve Bank of India",
+        "te": "భారతీయ రిజర్వ్ బ్యాంక్"
+      }
+    },
+    {
+      "id": "item2",
+      "kind": "article",
+      "color": "#315B7D",
+      "icon": "landmark",
+      "tag": {
+        "en": "Cooperative Federalism and e-Governance",
+        "te": "సహకార సమాఖ్యవాదం మరియు ఈ-గవర్నెన్స్"
+      },
+      "title": {
+        "en": "e-Samanvay Dashboard Launched to Track Centre–State Follow-up",
+        "te": "కేంద్ర–రాష్ట్ర ఆదేశాల అమలు పర్యవేక్షణకు e-Samanvay డాష్‌బోర్డ్"
+      },
+      "line": {
+        "en": "The Ministry of Home Affairs launched a dedicated dashboard to monitor compliance with directions issued in review meetings with States.",
+        "te": "రాష్ట్రాలతో సమీక్షా సమావేశాల్లో ఇచ్చిన ఆదేశాల అమలును పర్యవేక్షించేందుకు హోం వ్యవహారాల మంత్రిత్వ శాఖ ప్రత్యేక డాష్‌బోర్డ్‌ను ప్రారంభించింది."
+      },
+      "easy": [
+        {
+          "en": "The Union Home Minister launched e-Samanvay on 1 January 2027. The dedicated dashboard is intended to monitor compliance with important directions issued during review meetings with States and the progress of action plans submitted by State governments.",
+          "te": "కేంద్ర హోంమంత్రి 2027 జనవరి 1న e-Samanvayను ప్రారంభించారు. రాష్ట్రాలతో జరిగే సమీక్షా సమావేశాల్లో ఇచ్చిన ముఖ్యమైన ఆదేశాల అమలు, రాష్ట్ర ప్రభుత్వాలు సమర్పించిన కార్యాచరణ ప్రణాళికల పురోగతిని పర్యవేక్షించడం ఈ ప్రత్యేక డాష్‌బోర్డ్ ఉద్దేశం."
+        },
+        {
+          "en": "The stated objective is better coordination among the Union Government, the Ministry of Home Affairs and State governments, with coordinated and time-bound action on identified issues. It is an administrative monitoring tool, not a constitutional institution.",
+          "te": "గుర్తించిన సమస్యలపై సమన్వయంతో, గడువులోపు చర్యలు తీసుకునేలా కేంద్ర ప్రభుత్వం, హోం వ్యవహారాల మంత్రిత్వ శాఖ, రాష్ట్ర ప్రభుత్వాల మధ్య మెరుగైన సమన్వయం కల్పించడం దీని లక్ష్యం. ఇది పరిపాలనా పర్యవేక్షణ సాధనం మాత్రమే; రాజ్యాంగ సంస్థ కాదు."
+        },
+        {
+          "en": "The PIB release separately described a broader MHA dashboard for real-time monitoring of schemes, projects and service delivery, targeted to go live by 15 January 2027. Do not confuse that broader MHA dashboard with e-Samanvay, which specifically tracks State-related directions and action plans.",
+          "te": "అదే PIB ప్రకటనలో పథకాలు, ప్రాజెక్టులు, సేవల పంపిణీని ప్రత్యక్షంగా పర్యవేక్షించే విస్తృత MHA డాష్‌బోర్డ్‌ను వేరుగా వివరించింది; అది 2027 జనవరి 15 నాటికి ప్రారంభం కావాలని లక్ష్యంగా పెట్టుకున్నారు. ఆ విస్తృత MHA డాష్‌బోర్డ్‌ను రాష్ట్రాలకు సంబంధించిన ఆదేశాలు, కార్యాచరణ ప్రణాళికలను పర్యవేక్షించే e-Samanvayతో కలపకూడదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Launch date",
+            "te": "ప్రారంభ తేదీ"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "1 జనవరి 2027"
+          }
+        ],
+        [
+          {
+            "en": "Nodal ministry",
+            "te": "నోడల్ మంత్రిత్వ శాఖ"
+          },
+          {
+            "en": "Ministry of Home Affairs",
+            "te": "హోం వ్యవహారాల మంత్రిత్వ శాఖ"
+          }
+        ],
+        [
+          {
+            "en": "Core function",
+            "te": "ప్రధాన విధి"
+          },
+          {
+            "en": "Track directions and State action plans",
+            "te": "ఆదేశాలు, రాష్ట్ర కార్యాచరణ ప్రణాళికల పర్యవేక్షణ"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB, Ministry of Home Affairs, Release ID 2358136, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358136&lang=2&reg=48"
+        }
+      ],
+      "trap": {
+        "en": "e-Samanvay is an administrative dashboard; it does not amend the Seventh Schedule or redistribute constitutional powers.",
+        "te": "e-Samanvay పరిపాలనా డాష్‌బోర్డ్ మాత్రమే; ఇది ఏడవ షెడ్యూల్‌ను లేదా రాజ్యాంగ అధికారాల పంపిణీని మార్చదు."
+      },
+      "tip": {
+        "en": "e-Samanvay = monitoring State-wise compliance with directions and action plans.",
+        "te": "e-Samanvay = రాష్ట్రాల వారీగా ఆదేశాల అమలు, కార్యాచరణ ప్రణాళికల పర్యవేక్షణ."
+      },
+      "mains": {
+        "en": "Discuss how digital monitoring platforms can strengthen cooperative federalism while preserving constitutional autonomy of States.",
+        "te": "రాష్ట్రాల రాజ్యాంగ స్వయంప్రతిపత్తిని కాపాడుతూ డిజిటల్ పర్యవేక్షణ వేదికలు సహకార సమాఖ్యవాదాన్ని ఎలా బలోపేతం చేయగలవో చర్చించండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Ministry of Home Affairs",
+        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, హోం వ్యవహారాల మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item3",
+      "kind": "article",
+      "color": "#0B6623",
+      "icon": "sprout",
+      "tag": {
+        "en": "Agriculture and Risk Management",
+        "te": "వ్యవసాయం మరియు ప్రమాద నిర్వహణ"
+      },
+      "title": {
+        "en": "PM Fasal Bima Yojana Completes Ten Years: Claims Reach ₹2.10 Lakh Crore",
+        "te": "PM ఫసల్ బీమా యోజనకు పదేళ్లు: క్లెయిమ్‌లు ₹2.10 లక్షల కోట్లు"
+      },
+      "line": {
+        "en": "The 2026 year-end review reports approximately 6.40 crore farmers covered during the decade and ₹2.10 lakh crore in cumulative crop-insurance claims.",
+        "te": "2026 సంవత్సరాంత సమీక్ష ప్రకారం దశాబ్ద కాలంలో సుమారు 6.40 కోట్ల మంది రైతులు పథకం పరిధిలోకి వచ్చారు; సమీకృత పంట బీమా క్లెయిమ్‌లు ₹2.10 లక్షల కోట్లకు చేరాయి."
+      },
+      "easy": [
+        {
+          "en": "Pradhan Mantri Fasal Bima Yojana (PMFBY), launched in 2016, completed ten years of implementation in 2026. The Ministry of Agriculture's year-end review reported that approximately 6.40 crore farmers were covered during this period.",
+          "te": "2016లో ప్రారంభమైన ప్రధానమంత్రి ఫసల్ బీమా యోజన (PMFBY) 2026లో అమలులో పది సంవత్సరాలు పూర్తి చేసుకుంది. ఈ కాలంలో సుమారు 6.40 కోట్ల మంది రైతులు ఈ పథకం పరిధిలోకి వచ్చినట్లు వ్యవసాయ మంత్రిత్వ శాఖ సంవత్సరాంత సమీక్ష తెలిపింది."
+        },
+        {
+          "en": "The review reported cumulative crop-insurance claims of ₹2.10 lakh crore over the decade. It also stated that farmers paid approximately ₹40,000 crore in premiums, and ₹18,000 crore had been transferred to farmers towards claims during 2026 alone (as reported in the year-end review). These are different indicators: farmer coverage, farmer-paid premium and claims paid.",
+          "te": "ఈ దశాబ్దంలో మొత్తం ₹2.10 లక్షల కోట్ల పంట బీమా క్లెయిమ్‌లు చెల్లించినట్లు సమీక్ష తెలిపింది. రైతులు సుమారు ₹40,000 కోట్ల ప్రీమియం చెల్లించారని, 2026 సంవత్సరంలోనే క్లెయిమ్‌ల రూపంలో ₹18,000 కోట్లు రైతులకు బదిలీ చేసినట్లు కూడా పేర్కొంది. ఇవి వేర్వేరు సూచికలు: రైతుల బీమా పరిధి, రైతులు చెల్లించిన ప్రీమియం, చెల్లించిన క్లెయిమ్‌లు."
+        },
+        {
+          "en": "For examination analysis, assess insurance coverage, awareness, crop-loss assessment, timeliness of claim settlement and the distribution of risks between farmers, insurers and governments. High cumulative claims alone do not establish that every eligible farmer received a timely and adequate settlement.",
+          "te": "పరీక్షా విశ్లేషణలో బీమా పరిధి, అవగాహన, పంట నష్టం అంచనా, క్లెయిమ్‌ల చెల్లింపు సమయపాలన, రైతులు–బీమా సంస్థలు–ప్రభుత్వాల మధ్య ప్రమాదాల పంపిణీని పరిశీలించాలి. మొత్తం క్లెయిమ్‌లు అధికంగా ఉన్నాయనే కారణంతో ప్రతి అర్హ రైతుకు సకాలంలో, తగిన పరిహారం అందిందని నిర్ధారించలేం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Launch year",
+            "te": "ప్రారంభ సంవత్సరం"
+          },
+          {
+            "en": "2016",
+            "te": "2016"
+          }
+        ],
+        [
+          {
+            "en": "Milestone",
+            "te": "మైలురాయి"
+          },
+          {
+            "en": "Ten years completed in 2026",
+            "te": "2026లో పదేళ్లు పూర్తి"
+          }
+        ],
+        [
+          {
+            "en": "Farmers covered during the decade",
+            "te": "దశాబ్ద కాలంలో పథకం పరిధిలోకి వచ్చిన రైతులు"
+          },
+          {
+            "en": "Approximately 6.40 crore",
+            "te": "సుమారు 6.40 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Cumulative claims disbursed",
+            "te": "సమీకృత క్లెయిమ్‌ల చెల్లింపులు"
+          },
+          {
+            "en": "₹2.10 lakh crore",
+            "te": "₹2.10 లక్షల కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Farmers' premium over decade",
+            "te": "దశాబ్దంలో రైతులు చెల్లించిన ప్రీమియం"
+          },
+          {
+            "en": "About ₹40,000 crore",
+            "te": "సుమారు ₹40,000 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Claims transferred in 2026",
+            "te": "2026లో బదిలీ చేసిన క్లెయిమ్‌లు"
+          },
+          {
+            "en": "₹18,000 crore (as reported)",
+            "te": "₹18,000 కోట్లు (నివేదిక ప్రకారం)"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB, Ministry of Agriculture year-end review, 2026 — PMFBY ten-year performance",
+          "u": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357080&lang=1&reg=1"
+        },
+        {
+          "t": "PIB, Ministry of Agriculture year-end review, PMFBY section",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1"
+        }
+      ],
+      "trap": {
+        "en": "Farmers covered during the decade and cumulative claims disbursed are different indicators; neither is the annual premium total.",
+        "te": "కనీసం ఒక్కసారైనా బీమా పొందిన రైతుల సంఖ్య, సమీకృత క్లెయిమ్‌ల చెల్లింపులు వేర్వేరు సూచికలు; ఇవేవీ వార్షిక ప్రీమియం మొత్తం కావు."
+      },
+      "tip": {
+        "en": "PMFBY: launched 2016; 10-year review; 6.40 crore+ farmers; ₹2.10 lakh crore cumulative claims.",
+        "te": "PMFBY: 2016 ప్రారంభం; పదేళ్ల సమీక్ష; సుమారు 6.40 కోట్లు రైతులు; ₹2.10 లక్షల కోట్ల సమీకృత క్లెయిమ్‌లు."
+      },
+      "mains": {
+        "en": "Critically examine crop insurance as an instrument of agricultural risk management, focusing on coverage, assessment and claim settlement.",
+        "te": "బీమా పరిధి, నష్టం అంచనా, క్లెయిమ్‌ల చెల్లింపుపై దృష్టి సారిస్తూ వ్యవసాయ ప్రమాద నిర్వహణ సాధనంగా పంట బీమాను విమర్శనాత్మకంగా పరిశీలించండి."
+      },
+      "src": {
+        "en": "PIB, Ministry of Agriculture and Farmers Welfare",
+        "te": "PIB, వ్యవసాయ మరియు రైతు సంక్షేమ మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item4",
+      "kind": "article",
+      "color": "#315B7D",
+      "icon": "leaf",
+      "tag": {
+        "en": "Environment and Biodiversity",
+        "te": "పర్యావరణం మరియు జీవవైవిధ్యం"
+      },
+      "title": {
+        "en": "Project Cheetah: Five Cubs Born at Kuno; Population Reaches 68",
+        "te": "ప్రాజెక్ట్ చీతా: కునోలో ఐదు పిల్లల జననం; మొత్తం సంఖ్య 68కు చేరిక"
+      },
+      "line": {
+        "en": "Five cubs were born to Veera at Kuno National Park on 1 January 2027; the reported national population reached 68, including 49 India-born cheetahs.",
+        "te": "2027 జనవరి 1న కునో జాతీయ ఉద్యానవనంలో వీరాకు ఐదు పిల్లలు పుట్టాయి; భారతదేశంలో మొత్తం చిరుతల సంఖ్య 68కు, అందులో భారతదేశంలో పుట్టినవి 49కు చేరినట్లు ప్రకటించారు."
+      },
+      "easy": [
+        {
+          "en": "The Ministry of Environment, Forest and Climate Change reported that seven-year-old female cheetah Veera gave birth to five cubs at Kuno National Park, Madhya Pradesh, on 1 January 2027. This was her second litter.",
+          "te": "మధ్యప్రదేశ్‌లోని కునో జాతీయ ఉద్యానవనంలో ఏడేళ్ల ఆడ చిరుత వీరా 2027 జనవరి 1న ఐదు పిల్లలకు జన్మనిచ్చినట్లు పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ తెలిపింది. ఇది వీరాకు రెండవ ఈత."
+        },
+        {
+          "en": "The release stated that India's cheetah population had reached 68, including 49 India-born animals. The birth is a positive demographic development, but population growth alone is not a complete measure of conservation success.",
+          "te": "భారతదేశంలో చిరుతల సంఖ్య 68కు చేరిందని, వాటిలో 49 భారతదేశంలో పుట్టినవని ప్రకటన తెలిపింది. ఈ జననం జనాభా పరంగా సానుకూల పరిణామం అయినప్పటికీ, జనాభా పెరుగుదల ఒక్కటే సంరక్షణ విజయానికి పూర్తి కొలమానం కాదు."
+        },
+        {
+          "en": "A sound evaluation of Project Cheetah must also examine survival rates, genetic diversity, habitat connectivity, prey availability, disease surveillance, human–wildlife conflict and long-term ecological carrying capacity.",
+          "te": "ప్రాజెక్ట్ చీతాను సమగ్రంగా అంచనా వేయాలంటే జీవన శాతం, జన్యు వైవిధ్యం, నివాస ప్రాంతాల అనుసంధానం, ఆహార జంతువుల లభ్యత, వ్యాధుల పర్యవేక్షణ, మానవ–వన్యప్రాణి సంఘర్షణ, దీర్ఘకాల పర్యావరణ భరణ సామర్థ్యాన్ని కూడా పరిశీలించాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Location",
+            "te": "ప్రాంతం"
+          },
+          {
+            "en": "Kuno National Park, Madhya Pradesh",
+            "te": "కునో జాతీయ ఉద్యానవనం, మధ్యప్రదేశ్"
+          }
+        ],
+        [
+          {
+            "en": "Date reported",
+            "te": "ప్రకటన తేదీ"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "1 జనవరి 2027"
+          }
+        ],
+        [
+          {
+            "en": "New cubs",
+            "te": "కొత్తగా పుట్టిన పిల్లలు"
+          },
+          {
+            "en": "5",
+            "te": "5"
+          }
+        ],
+        [
+          {
+            "en": "Reported population",
+            "te": "ప్రకటించిన మొత్తం సంఖ్య"
+          },
+          {
+            "en": "68 total; 49 India-born",
+            "te": "మొత్తం 68; భారతదేశంలో పుట్టినవి 49"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB, Ministry of Environment, Forest and Climate Change, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358273&lang=2&reg=48"
+        }
+      ],
+      "trap": {
+        "en": "Population growth is not by itself proof of long-term ecological viability; habitat, genetics and survival matter.",
+        "te": "జనాభా పెరుగుదల ఒక్కటే దీర్ఘకాల పర్యావరణ స్థిరత్వానికి రుజువు కాదు; నివాస ప్రాంతం, జన్యు వైవిధ్యం, జీవన శాతం కూడా ముఖ్యం."
+      },
+      "tip": {
+        "en": "Total cheetahs: 68; India-born: 49 (as reported on 1 January 2027).",
+        "te": "మొత్తం చిరుతలు: 68; భారతదేశంలో పుట్టినవి: 49 (2027 జనవరి 1నాటి ప్రకటన ప్రకారం)."
+      },
+      "mains": {
+        "en": "Assess the ecological and institutional requirements for the long-term success of species reintroduction programmes.",
+        "te": "జాతుల పునఃప్రవేశ కార్యక్రమాలు దీర్ఘకాలం విజయవంతం కావడానికి అవసరమైన పర్యావరణ, సంస్థాగత అంశాలను అంచనా వేయండి."
+      },
+      "src": {
+        "en": "PIB, Ministry of Environment, Forest and Climate Change",
+        "te": "PIB, పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item5",
+      "kind": "article",
+      "color": "#315B7D",
+      "icon": "factory",
+      "tag": {
+        "en": "Climate Policy and Industrial Regulation",
+        "te": "వాతావరణ విధానం మరియు పారిశ్రామిక నియంత్రణ"
+      },
+      "title": {
+        "en": "Carbon Credit Trading Scheme: Emission-Intensity Targets for 255 Steel Entities",
+        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్: 255 ఉక్కు సంస్థలకు ఉద్గార తీవ్రత లక్ష్యాలు"
+      },
+      "line": {
+        "en": "India's CCTS compliance framework added 255 iron and steel entities, taking the reported total to 745 obligated entities.",
+        "te": "భారత CCTS అనుసరణ వ్యవస్థలో 255 ఇనుము–ఉక్కు సంస్థలను చేర్చడంతో బాధ్యత కలిగిన సంస్థల మొత్తం 745కు చేరినట్లు ప్రకటించారు."
+      },
+      "easy": [
+        {
+          "en": "A PIB release dated 1 January 2027 reported greenhouse-gas emission-intensity targets for 255 obligated iron and steel entities under the Carbon Credit Trading Scheme (CCTS).",
+          "te": "2027 జనవరి 1నాటి PIB ప్రకటన ప్రకారం కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) కింద 255 బాధ్యత కలిగిన ఇనుము–ఉక్కు సంస్థలకు గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాలను ప్రకటించారు."
+        },
+        {
+          "en": "The release stated that the compliance mechanism would cover 745 obligated entities across emission-intensive industries after this addition. Emission intensity measures greenhouse-gas emissions per unit of output; it is not the same as a fixed cap on total emissions.",
+          "te": "ఈ చేరికతో అధిక ఉద్గార పరిశ్రమల్లో అనుసరణ వ్యవస్థ పరిధిలో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉంటాయని ప్రకటన తెలిపింది. ఉద్గార తీవ్రత అంటే ఉత్పత్తి యూనిట్‌కు గ్రీన్‌హౌస్ వాయు ఉద్గారాల పరిమాణం; ఇది మొత్తం ఉద్గారాలపై స్థిర పరిమితికి సమానం కాదు."
+        },
+        {
+          "en": "An entity performing better than its notified target may earn Carbon Credit Certificates, while an entity falling short must meet the applicable compliance obligation. The scheme uses a market-based mechanism, but its effectiveness depends on credible measurement, reporting, verification and enforcement.",
+          "te": "ప్రకటించిన లక్ష్యాన్ని మించి మెరుగైన పనితీరు కనబరిచిన సంస్థకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు; లక్ష్యాన్ని చేరుకోని సంస్థ వర్తించే అనుసరణ బాధ్యతను నెరవేర్చాలి. ఈ పథకం మార్కెట్ ఆధారిత విధానాన్ని ఉపయోగిస్తుంది; అయితే కొలతలు, నివేదికలు, ధృవీకరణ, అమలు విశ్వసనీయతపై దీని ఫలితాలు ఆధారపడతాయి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Newly covered sector",
+            "te": "కొత్తగా చేర్చిన రంగం"
+          },
+          {
+            "en": "Iron and steel",
+            "te": "ఇనుము మరియు ఉక్కు"
+          }
+        ],
+        [
+          {
+            "en": "Entities added",
+            "te": "చేర్చిన సంస్థలు"
+          },
+          {
+            "en": "255",
+            "te": "255"
+          }
+        ],
+        [
+          {
+            "en": "Total obligated entities stated",
+            "te": "ప్రకటించిన మొత్తం బాధ్యతగల సంస్థలు"
+          },
+          {
+            "en": "745",
+            "te": "745"
+          }
+        ],
+        [
+          {
+            "en": "Key metric",
+            "te": "ప్రధాన కొలమానం"
+          },
+          {
+            "en": "Emissions per unit of output",
+            "te": "ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB, Carbon Credit Trading Scheme iron and steel targets, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&lang=1"
+        }
+      ],
+      "trap": {
+        "en": "Emission intensity can fall while absolute emissions rise if output expands sufficiently.",
+        "te": "ఉత్పత్తి విస్తరణ ఎక్కువైతే ఉద్గార తీవ్రత తగ్గినా మొత్తం ఉద్గారాలు పెరగవచ్చు."
+      },
+      "tip": {
+        "en": "Intensity = emissions per unit of output; do not confuse it with an absolute emissions cap.",
+        "te": "తీవ్రత = ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు; దీన్ని మొత్తం ఉద్గారాల సంపూర్ణ పరిమితితో కలపకండి."
+      },
+      "mains": {
+        "en": "Evaluate market-based carbon-credit mechanisms as instruments for industrial decarbonisation, including measurement and enforcement challenges.",
+        "te": "పారిశ్రామిక ఉద్గారాల తగ్గింపుకు కార్బన్ క్రెడిట్ వంటి మార్కెట్ ఆధారిత విధానాలను, కొలతలు మరియు అమలు సవాళ్లతో సహా, విశ్లేషించండి."
+      },
+      "src": {
+        "en": "PIB, Ministry of Environment, Forest and Climate Change",
+        "te": "PIB, పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "item1",
+      "q": {
+        "en": "With reference to RBI's revised Ways and Means Advances (WMA) framework effective from 1 January 2027, consider the following statements:",
+        "te": "2027 జనవరి 1 నుంచి అమల్లోకి వచ్చిన RBI సవరించిన WMA విధానానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. The aggregate WMA limit for States/UTs was raised to ₹67,839 crore.",
+          "te": "I. రాష్ట్రాలు/UTల మొత్తం WMA పరిమితిని ₹67,839 కోట్లకు పెంచారు."
+        },
+        {
+          "en": "II. Andhra Pradesh's revised WMA limit is ₹3,197 crore.",
+          "te": "II. ఆంధ్రప్రదేశ్ సవరించిన WMA పరిమితి ₹3,197 కోట్లు."
+        },
+        {
+          "en": "III. WMA is a permanent grant from the Union Government.",
+          "te": "III. WMA కేంద్ర ప్రభుత్వం ఇచ్చే శాశ్వత గ్రాంటు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and II are correct. WMA is a short-term RBI liquidity facility, not a permanent Union grant.",
+        "te": "I, II సరైనవి. WMA అనేది RBI ఇచ్చే స్వల్పకాలిక ద్రవ్య సదుపాయం; కేంద్ర ప్రభుత్వ శాశ్వత గ్రాంటు కాదు."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "Which of the following best explains the purpose of WMA?",
+        "te": "WMA ప్రధాన ఉద్దేశాన్ని కింది వాటిలో ఏది సరిగ్గా వివరిస్తుంది?"
+      },
+      "st": [
+        {
+          "en": "I. To bridge temporary mismatches between receipts and expenditure.",
+          "te": "I. ఆదాయ వసూళ్లు, ఖర్చుల మధ్య తాత్కాలిక అంతరాన్ని పూడ్చడం."
+        },
+        {
+          "en": "II. To permanently finance a State's fiscal deficit.",
+          "te": "II. రాష్ట్ర ఆర్థిక లోటును శాశ్వతంగా భర్తీ చేయడం."
+        },
+        {
+          "en": "III. To replace tax devolution under the Finance Commission.",
+          "te": "III. ఆర్థిక సంఘం పన్నుల పంపిణీకి ప్రత్యామ్నాయంగా ఉండడం."
+        }
+      ],
+      "o": [
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Only I is correct. WMA is a short-term cash-management facility and does not replace grants, tax devolution or long-term fiscal planning.",
+        "te": "I మాత్రమే సరైనది. WMA స్వల్పకాలిక నగదు నిర్వహణ సదుపాయం; గ్రాంట్లు, పన్నుల పంపిణీ లేదా దీర్ఘకాలిక ఆర్థిక ప్రణాళికకు ప్రత్యామ్నాయం కాదు."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "With reference to the revised Special Drawing Facility (SDF) arrangement, consider the following statements:",
+        "te": "సవరించిన Special Drawing Facility (SDF) విధానానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. The maximum limit against eligible reserve-fund balances was raised from 50% to 75%.",
+          "te": "I. అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై గరిష్ఠ పరిమితిని 50% నుంచి 75%కు పెంచారు."
+        },
+        {
+          "en": "II. The revised arrangement took effect on 1 January 2027.",
+          "te": "II. సవరించిన విధానం 2027 జనవరి 1 నుంచి అమల్లోకి వచ్చింది."
+        },
+        {
+          "en": "III. The enhanced limit means that every State automatically receives a grant equal to 75% of its reserve fund.",
+          "te": "III. పెంచిన పరిమితి ప్రకారం ప్రతి రాష్ట్రానికి తన రిజర్వ్ ఫండ్‌లో 75% మొత్తాన్ని గ్రాంటుగా ఆటోమేటిక్‌గా ఇస్తారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and II are correct. The 75% figure is a ceiling for SDF against eligible reserve-fund balances under the prescribed calculation; it is not a grant entitlement.",
+        "te": "I, II సరైనవి. 75% అనేది నిర్దేశిత లెక్కింపు ప్రకారం అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై SDF గరిష్ఠ పరిమితి మాత్రమే; అది గ్రాంటు హక్కు కాదు."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "With reference to e-Samanvay, consider the following statements:",
+        "te": "e-Samanvayకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. It monitors compliance with directions issued in review meetings with States.",
+          "te": "I. రాష్ట్రాలతో సమీక్షా సమావేశాల్లో ఇచ్చిన ఆదేశాల అమలును పర్యవేక్షిస్తుంది."
+        },
+        {
+          "en": "II. It tracks progress of action plans submitted by State governments.",
+          "te": "II. రాష్ట్ర ప్రభుత్వాలు సమర్పించిన కార్యాచరణ ప్రణాళికల పురోగతిని పర్యవేక్షిస్తుంది."
+        },
+        {
+          "en": "III. It is a constitutional body created by an amendment to the Constitution.",
+          "te": "III. రాజ్యాంగ సవరణ ద్వారా ఏర్పడిన రాజ్యాంగ సంస్థ."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and II are correct. e-Samanvay is an administrative dashboard launched by the Ministry of Home Affairs, not a constitutional body.",
+        "te": "I, II సరైనవి. e-Samanvay హోం వ్యవహారాల మంత్రిత్వ శాఖ ప్రారంభించిన పరిపాలనా డాష్‌బోర్డ్; రాజ్యాంగ సంస్థ కాదు."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "With reference to e-Samanvay and Centre–State relations, consider the following statements:",
+        "te": "e-Samanvay మరియు కేంద్ర–రాష్ట్ర సంబంధాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Cooperative federalism emphasises coordination between the Union and States in areas of shared or interdependent governance.",
+          "te": "I. సహకార సమాఖ్యవాదం ఉమ్మడి లేదా పరస్పర ఆధారిత పరిపాలనా అంశాల్లో కేంద్రం, రాష్ట్రాల మధ్య సమన్వయాన్ని ప్రోత్సహిస్తుంది."
+        },
+        {
+          "en": "II. The launch of an administrative dashboard by itself transfers legislative powers from States to the Union.",
+          "te": "II. పరిపాలనా డాష్‌బోర్డ్ ప్రారంభించడం మాత్రమే రాష్ట్రాల శాసనాధికారాలను కేంద్రానికి బదిలీ చేస్తుంది."
+        },
+        {
+          "en": "III. e-Samanvay is intended to track follow-up on directions and State action plans.",
+          "te": "III. ఆదేశాలపై తదుపరి చర్యలు, రాష్ట్ర కార్యాచరణ ప్రణాళికల పురోగతిని పర్యవేక్షించడం e-Samanvay ఉద్దేశం."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and III are correct. An administrative monitoring platform can facilitate coordination but cannot, merely by its launch, alter the constitutional distribution of legislative powers.",
+        "te": "I, III సరైనవి. పరిపాలనా పర్యవేక్షణ వేదిక సమన్వయానికి తోడ్పడవచ్చు; కానీ దాని ప్రారంభం మాత్రమే రాజ్యాంగంలోని శాసనాధికారాల పంపిణీని మార్చదు."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "With reference to the ten-year milestone of PM Fasal Bima Yojana (PMFBY), consider the following statements:",
+        "te": "PM ఫసల్ బీమా యోజన (PMFBY) పదేళ్ల మైలురాయికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. PMFBY was launched in 2016 and completed ten years of implementation in 2026.",
+          "te": "I. PMFBY 2016లో ప్రారంభమై 2026లో అమలులో పదేళ్లు పూర్తి చేసుకుంది."
+        },
+        {
+          "en": "II. The year-end review reported approximately ₹2.10 lakh crore in cumulative claims over the decade.",
+          "te": "II. దశాబ్ద కాలంలో సమీకృత క్లెయిమ్‌లు సుమారు ₹2.10 లక్షల కోట్లుగా సంవత్సరాంత సమీక్ష తెలిపింది."
+        },
+        {
+          "en": "III. Farmer coverage, farmer-paid premium and claims paid are distinct performance indicators.",
+          "te": "III. రైతుల బీమా పరిధి, రైతులు చెల్లించిన ప్రీమియం, చెల్లించిన క్లెయిమ్‌లు వేర్వేరు పనితీరు సూచికలు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three are correct. The indicators measure different dimensions: reach, contribution by farmers and claim settlement. A high cumulative claim figure alone does not prove timely settlement for every eligible farmer.",
+        "te": "మూడు ప్రకటనలూ సరైనవి. ఈ సూచికలు వేర్వేరు అంశాలను కొలుస్తాయి: పథకం పరిధి, రైతుల ప్రీమియం వాటా, క్లెయిమ్ చెల్లింపులు. మొత్తం క్లెయిమ్‌లు అధికంగా ఉండటం మాత్రమే ప్రతి అర్హ రైతుకు సకాలంలో చెల్లింపులు జరిగాయని నిరూపించదు."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "Which of the following are distinct performance indicators for a crop-insurance programme?",
+        "te": "పంట బీమా కార్యక్రమానికి సంబంధించి కింది వాటిలో ఏవి వేర్వేరు పనితీరు సూచికలు?"
+      },
+      "st": [
+        {
+          "en": "I. Number of farmers insured.",
+          "te": "I. బీమా పొందిన రైతుల సంఖ్య."
+        },
+        {
+          "en": "II. Premium collected.",
+          "te": "II. వసూలైన ప్రీమియం."
+        },
+        {
+          "en": "III. Claims disbursed.",
+          "te": "III. చెల్లించిన క్లెయిమ్‌లు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three are separate indicators. Enrolment, premium and claims measure different parts of insurance coverage and performance.",
+        "te": "మూడు వేర్వేరు సూచికలే. నమోదు, ప్రీమియం, క్లెయిమ్‌లు బీమా పరిధి మరియు పనితీరులో వేర్వేరు అంశాలను కొలుస్తాయి."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "According to the 1 January 2027 PIB release on Project Cheetah, consider the following statements:",
+        "te": "ప్రాజెక్ట్ చిరుతపై 2027 జనవరి 1 PIB ప్రకటన ప్రకారం క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Five cubs were born to cheetah Veera at Kuno National Park.",
+          "te": "I. కునో జాతీయ ఉద్యానవనంలో చిరుత వీరాకు ఐదు పిల్లలు పుట్టాయి."
+        },
+        {
+          "en": "II. India's reported cheetah population stood at 68.",
+          "te": "II. భారతదేశంలో చిరుతల మొత్తం సంఖ్య 68గా ప్రకటించారు."
+        },
+        {
+          "en": "III. Of the reported population, 49 were India-born cheetahs.",
+          "te": "III. ప్రకటించిన మొత్తం సంఖ్యలో 49 చిరుతలు భారతదేశంలో పుట్టినవి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements match the PIB release. For conservation assessment, however, population size should be considered alongside survival, breeding success, habitat quality, prey availability and genetic health.",
+        "te": "మూడు ప్రకటనలూ PIB విడుదలకు అనుగుణంగా ఉన్నాయి. అయితే సంరక్షణ విజయాన్ని అంచనా వేయడంలో జంతువుల సంఖ్యతో పాటు జీవన శాతం, సంతానోత్పత్తి విజయం, నివాస నాణ్యత, ఆహార జంతువుల లభ్యత, జన్యు ఆరోగ్యాన్ని కూడా పరిశీలించాలి."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "A scientifically sound assessment of a species reintroduction programme should consider:",
+        "te": "ఒక జాతి పునఃప్రవేశ కార్యక్రమాన్ని శాస్త్రీయంగా అంచనా వేయాలంటే ఏ అంశాలను పరిశీలించాలి?"
+      },
+      "st": [
+        {
+          "en": "I. Survival and breeding success.",
+          "te": "I. జీవన శాతం, సంతానోత్పత్తి విజయం."
+        },
+        {
+          "en": "II. Habitat connectivity and prey availability.",
+          "te": "II. నివాస ప్రాంతాల అనుసంధానం, ఆహార జంతువుల లభ్యత."
+        },
+        {
+          "en": "III. Genetic diversity and disease surveillance.",
+          "te": "III. జన్యు వైవిధ్యం, వ్యాధుల పర్యవేక్షణ."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three are essential. A rising headcount alone cannot establish ecological viability or long-term conservation success.",
+        "te": "మూడు అంశాలూ అవసరం. జంతువుల సంఖ్య పెరగడం ఒక్కటే పర్యావరణ స్థిరత్వం లేదా దీర్ఘకాల సంరక్షణ విజయాన్ని నిర్ధారించదు."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "In the context of the Carbon Credit Trading Scheme (CCTS), consider the following statements about emission intensity:",
+        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) సందర్భంలో ఉద్గార తీవ్రతకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Emission intensity measures greenhouse-gas emissions per unit of output.",
+          "te": "I. ఉద్గార తీవ్రత అనేది ఉత్పత్తి యూనిట్‌కు గ్రీన్‌హౌస్ వాయు ఉద్గారాలను కొలుస్తుంది."
+        },
+        {
+          "en": "II. A decline in emission intensity necessarily guarantees a decline in an entity's total emissions, irrespective of output growth.",
+          "te": "II. ఉత్పత్తి ఎంత పెరిగినా ఉద్గార తీవ్రత తగ్గితే సంస్థ మొత్తం ఉద్గారాలు తప్పనిసరిగా తగ్గుతాయి."
+        },
+        {
+          "en": "III. Total emissions may rise even when emission intensity falls, if output expands sufficiently.",
+          "te": "III. ఉత్పత్తి తగినంతగా పెరిగితే ఉద్గార తీవ్రత తగ్గినా మొత్తం ఉద్గారాలు పెరగవచ్చు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and III are correct. Intensity is a ratio relative to output; it is not an absolute cap. Therefore, production growth can offset efficiency gains and increase total emissions.",
+        "te": "I, III సరైనవి. ఉద్గార తీవ్రత అనేది ఉత్పత్తితో పోల్చిన నిష్పత్తి; ఇది మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితి కాదు. అందువల్ల ఉత్పత్తి పెరుగుదల సామర్థ్య మెరుగుదల వల్ల వచ్చిన లాభాన్ని మించి మొత్తం ఉద్గారాలను పెంచవచ్చు."
+      }
+    }
+  ],
+  "words": [
+    {
+      "w": "Liquidity",
+      "en": "Availability of cash or easily usable funds to meet payments.",
+      "te": "చెల్లింపులు చేయడానికి అందుబాటులో ఉండే నగదు లేదా సులభంగా వినియోగించగల నిధులు.",
+      "ex": "WMA supports short-term liquidity management.",
+      "ex_te": "WMA స్వల్పకాలిక ద్రవ్య నిర్వహణకు తోడ్పడుతుంది.",
+      "topic": "item1"
+    },
+    {
+      "w": "Compliance",
+      "en": "Acting in accordance with a rule, direction or legal requirement.",
+      "te": "నియమం, ఆదేశం లేదా చట్టపరమైన అవసరానికి అనుగుణంగా వ్యవహరించడం.",
+      "ex": "The dashboard tracks compliance with directions.",
+      "ex_te": "డాష్‌బోర్డ్ ఆదేశాల అమలును పర్యవేక్షిస్తుంది.",
+      "topic": "item2"
+    },
+    {
+      "w": "Cumulative",
+      "en": "Formed by adding amounts or results over a period.",
+      "te": "ఒక కాలవ్యవధిలో మొత్తాలను కలిపి ఏర్పడిన సమీకృత పరిమాణం.",
+      "ex": "The report gives cumulative claims over ten years.",
+      "ex_te": "నివేదిక పదేళ్ల సమీకృత క్లెయిమ్‌లను చూపిస్తుంది.",
+      "topic": "item3"
+    },
+    {
+      "w": "Reintroduction",
+      "en": "Returning a species to an area where it previously occurred.",
+      "te": "గతంలో నివసించిన ప్రాంతానికి ఒక జాతిని తిరిగి ప్రవేశపెట్టడం.",
+      "ex": "Cheetah reintroduction requires long-term monitoring.",
+      "ex_te": "చిరుతల పునఃప్రవేశానికి దీర్ఘకాల పర్యవేక్షణ అవసరం.",
+      "topic": "item4"
+    },
+    {
+      "w": "Intensity",
+      "en": "Emissions or resource use measured per unit of output.",
+      "te": "ఉత్పత్తి యూనిట్‌కు కొలిచే ఉద్గారాలు లేదా వనరుల వినియోగం.",
+      "ex": "Emission intensity is measured per unit of steel output.",
+      "ex_te": "ఉక్కు ఉత్పత్తి యూనిట్‌కు ఉద్గార తీవ్రతను కొలుస్తారు.",
+      "topic": "item5"
+    }
+  ]
+}
