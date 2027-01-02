@@ -852,7 +852,7 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 0,
+      "a": 1,
       "why": {
         "en": "CCS is an executive Cabinet committee, not a constitutional body. I and III are correct.",
         "te": "CCS కార్యనిర్వాహక కేబినెట్ కమిటీ; రాజ్యాంగ సంస్థ కాదు. I, III సరైనవి."
@@ -882,7 +882,7 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 0,
       "why": {
         "en": "DRDO was established in 1958 and works under the Ministry of Defence; it is distinct from ISRO.",
         "te": "DRDO 1958లో స్థాపించబడింది; రక్షణ మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది. ఇది ISROకు భిన్నమైన సంస్థ."
@@ -926,7 +926,7 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 0,
       "why": {
         "en": "BIS is the national standards body under the BIS Act, 2016. Publication of a standard does not by itself make certification compulsory.",
         "te": "BIS జాతీయ ప్రమాణాల సంస్థ; BIS చట్టం, 2016 కింద పనిచేస్తుంది. ప్రమాణం ప్రచురణతోనే ధృవీకరణ తప్పనిసరి కాదు."
@@ -970,7 +970,7 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 2,
+      "a": 1,
       "why": {
         "en": "Dispatch and production are different measures; stocks and logistics can separate them. Coal combustion emits greenhouse gases.",
         "te": "పంపిణీ, ఉత్పత్తి వేర్వేరు కొలమానాలు; నిల్వలు, రవాణా వల్ల తేడా రావచ్చు. బొగ్గు దహనం గ్రీన్‌హౌస్ వాయువులను విడుదల చేస్తుంది."
@@ -1102,7 +1102,7 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 0,
       "why": {
         "en": "The government bears ₹624 of ₹780 (80%); farmer pays ₹156. Tankers are emergency support, not a substitute for conservation.",
         "te": "ప్రభుత్వం ₹780లో ₹624 (80%) భరిస్తుంది; రైతు ₹156 చెల్లిస్తాడు. ట్యాంకర్ సహాయం దీర్ఘకాల జలసంరక్షణకు ప్రత్యామ్నాయం కాదు."
@@ -1190,7 +1190,7 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 0,
+      "a": 3,
       "why": {
         "en": "Girmitiya derives from 'girmit', a rendering of 'agreement'; games are scheduled in Kolkata.",
         "te": "గిర్మిటియా పదం 'agreement'కు రూపాంతరమైన 'గిర్మిట్' నుంచి వచ్చింది. తొలి క్రీడలు కోల్‌కతాలో జరగనున్నాయి."
@@ -1234,7 +1234,7 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 0,
+      "a": 1,
       "why": {
         "en": "The helpline is a pre-litigation facilitation mechanism, not an adjudicatory commission; SAJAG monitors grievance trends.",
         "te": "హెల్ప్‌లైన్ న్యాయపూర్వ ఫిర్యాదు పరిష్కారానికి సహాయపడుతుంది; అది తీర్పు ఇచ్చే కమిషన్ కాదు. SAJAG ఫిర్యాదుల ధోరణుల పర్యవేక్షణకు ఉపయోగపడుతుంది."
