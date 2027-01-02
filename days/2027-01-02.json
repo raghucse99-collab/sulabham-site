@@ -906,47 +906,47 @@
       }
     },
     {
-      "topic": "item1",
+      "topic": "item3",
       "q": {
-        "en": "Among the district figures listed in the edition, consider the following statements:",
-        "te": "ఈ ఎడిషన్‌లో పేర్కొన్న జిల్లా గణాంకాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+        "en": "Consider the following statements about the Carbon Credit Trading Scheme (CCTS):",
+        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS)కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. Polavaram recorded 93.71%.",
-          "te": "I. పోలవరం 93.71% నమోదు చేసింది."
+          "en": "I. The iron and steel sector was brought under notified greenhouse-gas emission-intensity targets.",
+          "te": "I. ఇనుము–ఉక్కు రంగాన్ని ప్రకటించిన గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాల పరిధిలోకి తీసుకువచ్చారు."
         },
         {
-          "en": "II. Annamayya recorded 92.22%.",
-          "te": "II. అన్నమయ్య 92.22% నమోదు చేసింది."
+          "en": "II. The addition covered 255 obligated entities.",
+          "te": "II. ఈ చేరికలో 255 బాధ్యత కలిగిన సంస్థలు ఉన్నాయి."
         },
         {
-          "en": "III. Tirupati recorded a higher percentage than Polavaram.",
-          "te": "III. తిరుపతి పోలవరం కంటే ఎక్కువ శాతం నమోదు చేసింది."
+          "en": "III. The Indian Carbon Market compliance mechanism then covered 745 obligated entities in total.",
+          "te": "III. ఆ తర్వాత భారత కార్బన్ మార్కెట్ అనుసరణ వ్యవస్థ పరిధిలో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉన్నాయి."
         }
       ],
       "o": [
         {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
         },
         {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         }
       ],
       "a": 2,
       "why": {
-        "en": "Polavaram was highest among the listed districts at 93.71%; Tirupati was at 91.91%.",
-        "te": "పేర్కొన్న జిల్లాల్లో పోలవరం 93.71%తో అత్యధికం; తిరుపతి 91.91% నమోదు చేసింది."
+        "en": "All three statements are correct. The notification dated 29 December 2026 added 255 iron-and-steel entities, taking the total covered obligated entities to 745.",
+        "te": "మూడు ప్రకటనలూ సరైనవి. 2026 డిసెంబర్ 29నాటి నోటిఫికేషన్ ద్వారా 255 ఇనుము–ఉక్కు సంస్థలను చేర్చడంతో మొత్తం బాధ్యత కలిగిన సంస్థలు 745కు చేరాయి."
       }
     },
     {
