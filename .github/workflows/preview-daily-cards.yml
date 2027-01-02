@@ -13,6 +13,11 @@ on:
         required: true
         type: string
         default: "content-review/morning-2027-01-02"
+      renderer_ref:
+        description: "Branch containing the poster renderer to test"
+        required: true
+        type: string
+        default: "feature/bilingual-topic-photo-cards"
 
 permissions:
   contents: read
@@ -31,6 +36,19 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: ${{ inputs.source_ref }}
+
+      - name: Check out selected renderer branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.renderer_ref }}
+          path: .renderer
+
+      - name: Use selected poster renderer
+        run: |
+          set -euo pipefail
+          test -s .renderer/tools/daily/make_day.py
+          cp .renderer/tools/daily/make_day.py tools/daily/make_day.py
+          echo "Renderer source: ${{ inputs.renderer_ref }}"
 
       - name: Validate edition date and source file
         env:
