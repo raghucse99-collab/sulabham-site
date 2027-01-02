@@ -1,7 +1,7 @@
 # Sulabham Morning Current Affairs — 2 January 2027
 **APPSC / Andhra Pradesh competitive examinations | Review draft — NOT PUBLISHED**
 
-> Research cut-off: 2 January 2027, 07:44 IST. Dates below distinguish announcement date, effective date and live dashboard update. No image assets are used, avoiding broken or unverified image links.
+> Research cut-off: 2 January 2027, 07:44 IST. The pension figures below are a dashboard snapshot checked at 06:55 IST. Dates distinguish announcement date, effective date and live dashboard update. No image assets are used, avoiding broken or unverified image links.
 
 ## 1. Andhra Pradesh: NTR Bharosa January pension disbursement
 **Date: 2 January 2027 (official dashboard snapshot at 06:10 IST); payment drive began 31 December 2026.**
@@ -55,8 +55,8 @@ The Union Environment Ministry notified greenhouse-gas emission-intensity target
 At 06:55 IST on 2 January 2027, which district had the highest pension-disbursement percentage among the five districts listed in this edition?
 A. Annamayya  B. Polavaram  C. Tirupati  D. Ananthapuramu
 
-**Answer: B. Polavaram.** It recorded 93.71%, higher than Annamayya (92.22%), Ananthapuramu (92.02%) and Tirupati (91.91%). The figure is a dashboard snapshot, not a final monthly ranking.
-**తెలుగు వివరణ:** ఇచ్చిన ఐదు జిల్లాల్లో పోలవరం 93.69%తో అత్యధిక శాతం నమోదు చేసింది. ఇది జనవరి 2 ఉదయం 6:10 గంటల గణాంకం మాత్రమే.
+**Answer: B. Polavaram.** It recorded 93.71%, higher than Annamayya (92.22%), Ananthapuramu (92.02%), Tirupati (91.91%) and Alluri Sitharama Raju (91.76%). The figure is a dashboard snapshot, not a final monthly ranking.
+**తెలుగు వివరణ:** ఇచ్చిన ఐదు జిల్లాల్లో పోలవరం 93.71%తో అత్యధిక శాతం నమోదు చేసింది. ఇది జనవరి 2 ఉదయం 6:55 గంటల గణాంకం మాత్రమే.
 
 ### Q2. Which statement best distinguishes “amount released” from “amount disbursed” in a welfare dashboard?
 A. Both always mean the same thing. B. Released is authorised/made available; disbursed is actually paid to beneficiaries. C. Disbursed means proposed in the budget. D. Released is always the audited expenditure.
