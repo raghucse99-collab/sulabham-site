@@ -88,9 +88,10 @@ def page(D, it, m):
     facts = ''.join(f'<div class="row"><div class="k">{e(L(k))}</div><div class="v">{e(L(v))}</div></div>' for k, v in [it['facts'][i] for i in it.get('cf', range(min(5, len(it.get('facts', [])))))])
     src = f'<span class="src">{e(L(it["src"]))}</span>' if it.get('src') else ''
     trap = f'<div class="trap"><b>{LAB[m]["trap"]}</b> {e(L(it["trap"]))}</div>' if it.get('trap') else ''
+    photo_html = (f'<img class="photo" src="{e(it[\"photo\"][\"u\"])}" alt="{e(L(it[\"photo\"][\"alt\"]))}"><span class="photo-credit">{e(L(it[\"photo\"][\"credit\"]))}</span>' if it.get('photo') else f'<svg class="art" viewBox="0 0 400 400">{ART.get(it.get(\"icon\") or it[\"id\"], ART[\"calendar\"])}</svg>')
     return f"""<!doctype html><html class="{m}"><head><meta charset="utf-8"><style>{FONTS}{CSS}</style></head>
 <body class="{m}"><div class="card" style="--c:{it['color']}">
-<div class="top">{(f'<img class="photo" src="{e(it[\"photo\"][\"u\"])}" alt="{e(L(it[\"photo\"][\"alt\"]))}"><span class="photo-credit">{e(L(it[\"photo\"][\"credit\"]))}</span>' if it.get('photo') else f'<svg class="art" viewBox="0 0 400 400">{ART.get(it.get(\"icon\") or it[\"id\"], ART[\"calendar\"])}</svg>')}
+<div class="top">{photo_html}
 <div class="brand"><img src="{LOGO}" alt="">{'<span>సులభం</span>' if m=='te' else '<span>Sula<b>bham</b></span>'}</div><div class="date">{date}</div>
 {src}<span class="tag">{e(L(it['tag']))}</span><h1>{e(L(it['title']))}</h1><p class="line">{e(L(it['line']))}</p></div>
 <div class="bot"><div class="facts">{facts}</div>{trap}</div>
