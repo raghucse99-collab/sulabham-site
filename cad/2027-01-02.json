@@ -1,0 +1,1262 @@
+{
+  "date": "2027-01-02",
+  "day": {
+    "en": "Saturday, 2 January 2027",
+    "te": "శనివారం, 2 జనవరి 2027"
+  },
+  "items": [
+    {
+      "id": "westasia",
+      "cat": "ir",
+      "title": {
+        "en": "Cabinet Committee on Security reviews developments in West Asia",
+        "te": "పశ్చిమాసియా పరిణామాలపై భద్రతా వ్యవహారాల కేబినెట్ కమిటీ సమీక్ష"
+      },
+      "pts": [
+        {
+          "en": "On 2 January 2027, the Prime Minister chaired a Cabinet Committee on Security (CCS) meeting to assess renewed hostilities in West Asia and review India's preparedness.",
+          "te": "2027 జనవరి 2న ప్రధానమంత్రి అధ్యక్షతన భద్రతా వ్యవహారాల కేబినెట్ కమిటీ (CCS) సమావేశమై పశ్చిమాసియాలో తిరిగి తీవ్రమైన ఘర్షణలను సమీక్షించి, భారతదేశ సన్నద్ధతను పరిశీలించింది."
+        },
+        {
+          "en": "For India, instability in the region can affect energy imports, shipping routes, trade, diaspora safety and remittance flows. The impact depends on duration, escalation and disruption to transport or supply chains.",
+          "te": "ఈ ప్రాంత అస్థిరత భారత ఇంధన దిగుమతులు, సముద్ర రవాణా మార్గాలు, వాణిజ్యం, ప్రవాస భారతీయుల భద్రత, విదేశీ నగదు పంపకాలపై ప్రభావం చూపవచ్చు. ప్రభావ తీవ్రత ఘర్షణల వ్యవధి, విస్తరణ, రవాణా లేదా సరఫరా గొలుసుల అంతరాయాలపై ఆధారపడి ఉంటుంది."
+        },
+        {
+          "en": "The meeting is a national security and preparedness review; it should not be described as a declaration of war or a specific military decision unless separately announced.",
+          "te": "ఇది జాతీయ భద్రత, సన్నద్ధతపై సమీక్ష మాత్రమే. వేరుగా ప్రకటించనంతవరకు దీనిని యుద్ధ ప్రకటనగా లేదా నిర్దిష్ట సైనిక నిర్ణయంగా పేర్కొనరాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Date",
+            "te": "తేదీ"
+          },
+          {
+            "en": "2 January 2027",
+            "te": "2027 జనవరి 2"
+          }
+        ],
+        [
+          {
+            "en": "Chair",
+            "te": "అధ్యక్షత"
+          },
+          {
+            "en": "Prime Minister of India",
+            "te": "భారత ప్రధానమంత్రి"
+          }
+        ],
+        [
+          {
+            "en": "Body",
+            "te": "సంస్థ"
+          },
+          {
+            "en": "Cabinet Committee on Security",
+            "te": "భద్రతా వ్యవహారాల కేబినెట్ కమిటీ"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "CCS is a Cabinet committee dealing with major national-security matters. Link West Asia to India's energy security, maritime trade and diaspora.",
+        "te": "CCS జాతీయ భద్రతకు సంబంధించిన ప్రధాన అంశాలను పరిశీలించే కేబినెట్ కమిటీ. పశ్చిమాసియాను భారత ఇంధన భద్రత, సముద్ర వాణిజ్యం, ప్రవాస భారతీయులతో అనుసంధానించండి."
+      },
+      "refs": [
+        {
+          "t": "PIB, Prime Minister's Office, 2 January 2027",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?Menuld=3&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "drdo",
+      "cat": "defence",
+      "title": {
+        "en": "DRDO marks its 69th Foundation Day",
+        "te": "DRDO 69వ వ్యవస్థాపక దినోత్సవం"
+      },
+      "pts": [
+        {
+          "en": "The Defence Research and Development Organisation (DRDO) marked its 69th Foundation Day on 2 January 2027. DRDO was established in 1958.",
+          "te": "రక్షణ పరిశోధన మరియు అభివృద్ధి సంస్థ (DRDO) 2027 జనవరి 2న 69వ వ్యవస్థాపక దినోత్సవాన్ని నిర్వహించింది. DRDO 1958లో స్థాపించబడింది."
+        },
+        {
+          "en": "It functions under the Ministry of Defence and develops technologies and systems for India's armed forces, including aeronautics, missiles, electronics, naval systems and life sciences.",
+          "te": "ఇది రక్షణ మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తూ భారత సాయుధ దళాల కోసం విమానయానం, క్షిపణులు, ఎలక్ట్రానిక్స్, నౌకాదళ వ్యవస్థలు, జీవశాస్త్ర రంగాల్లో సాంకేతికతలను అభివృద్ధి చేస్తుంది."
+        },
+        {
+          "en": "Indigenous research can strengthen strategic autonomy, but successful capability also requires testing, production capacity, timely procurement and reliable maintenance.",
+          "te": "దేశీయ పరిశోధన వ్యూహాత్మక స్వయంప్రతిపత్తిని బలోపేతం చేయగలదు. అయితే సామర్థ్యంగా మారాలంటే పరీక్షలు, ఉత్పత్తి సామర్థ్యం, సకాలపు కొనుగోళ్లు, విశ్వసనీయ నిర్వహణ కూడా అవసరం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Established",
+            "te": "స్థాపన"
+          },
+          {
+            "en": "1958",
+            "te": "1958"
+          }
+        ],
+        [
+          {
+            "en": "Administrative ministry",
+            "te": "పరిపాలనా మంత్రిత్వ శాఖ"
+          },
+          {
+            "en": "Ministry of Defence",
+            "te": "రక్షణ మంత్రిత్వ శాఖ"
+          }
+        ],
+        [
+          {
+            "en": "Foundation Day",
+            "te": "వ్యవస్థాపక దినోత్సవం"
+          },
+          {
+            "en": "2 January",
+            "te": "జనవరి 2"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "DRDO is under the Ministry of Defence; do not confuse it with ISRO, which is associated with the Department of Space.",
+        "te": "DRDO రక్షణ మంత్రిత్వ శాఖ పరిధిలో ఉంటుంది. ఇది అంతరిక్ష శాఖతో సంబంధం ఉన్న ISROతో వేరు."
+      },
+      "refs": [
+        {
+          "t": "PIB, Ministry of Defence, DRDO Foundation Day, 2 January 2027",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?Menuld=3&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "bis-shoes",
+      "cat": "economy",
+      "title": {
+        "en": "BIS introduces India's first standard for school shoes",
+        "te": "పాఠశాల షూలకు భారత తొలి ప్రమాణాన్ని BIS ప్రవేశపెట్టింది"
+      },
+      "pts": [
+        {
+          "en": "On 2 January 2027, the Bureau of Indian Standards announced India's first Indian Standard for school shoes, setting quality and safety benchmarks for children's footwear.",
+          "te": "2027 జనవరి 2న బ్యూరో ఆఫ్ ఇండియన్ స్టాండర్డ్స్ (BIS) పాఠశాల షూలకు భారత తొలి ప్రమాణాన్ని ప్రకటించి, పిల్లల పాదరక్షల నాణ్యత, భద్రతకు ప్రమాణాలను నిర్దేశించింది."
+        },
+        {
+          "en": "A product standard can address material quality, durability, fit and safety, helping buyers compare products and manufacturers follow measurable requirements. The exact technical clauses should be read from the notified standard, not inferred from a headline.",
+          "te": "ఉత్పత్తి ప్రమాణం పదార్థ నాణ్యత, మన్నిక, సరైన సరిపోవడం, భద్రత వంటి అంశాలను నియంత్రించి వినియోగదారులకు పోలిక, తయారీదారులకు కొలవగల అవసరాలను అందిస్తుంది. ఖచ్చితమైన సాంకేతిక నిబంధనలను వార్త శీర్షిక ఆధారంగా ఊహించకుండా అధికారిక ప్రమాణం నుంచే తెలుసుకోవాలి."
+        },
+        {
+          "en": "BIS is India's national standards body, established under the BIS Act, 2016. Standards support consumer protection and quality infrastructure; certification or compulsory compliance depends on the applicable order.",
+          "te": "BIS భారత జాతీయ ప్రమాణాల సంస్థ. BIS చట్టం, 2016 కింద దీనికి చట్టబద్ధ ఆధారం ఉంది. ప్రమాణాలు వినియోగదారుల రక్షణ, నాణ్యత మౌలిక వ్యవస్థకు తోడ్పడతాయి; ధృవీకరణ లేదా తప్పనిసరి అనుసరణ సంబంధిత ఆదేశంపై ఆధారపడి ఉంటుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Institution",
+            "te": "సంస్థ"
+          },
+          {
+            "en": "Bureau of Indian Standards",
+            "te": "బ్యూరో ఆఫ్ ఇండియన్ స్టాండర్డ్స్"
+          }
+        ],
+        [
+          {
+            "en": "Law",
+            "te": "చట్టం"
+          },
+          {
+            "en": "BIS Act, 2016",
+            "te": "BIS చట్టం, 2016"
+          }
+        ],
+        [
+          {
+            "en": "Subject",
+            "te": "విషయం"
+          },
+          {
+            "en": "Quality and safety of school footwear",
+            "te": "పాఠశాల పాదరక్షల నాణ్యత, భద్రత"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "BIS is the national standards body; distinguish a published Indian Standard from a product category being under mandatory certification.",
+        "te": "BIS జాతీయ ప్రమాణాల సంస్థ. భారత ప్రమాణం ప్రచురణను, తప్పనిసరి ధృవీకరణ పరిధిలో ఉత్పత్తి వర్గం ఉండటాన్ని వేరు చేయాలి."
+      },
+      "refs": [
+        {
+          "t": "PIB, Ministry of Consumer Affairs, 2 January 2027",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?Menuld=3&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "coal",
+      "cat": "economy",
+      "title": {
+        "en": "Coal dispatch rises 16.46% in December 2026",
+        "te": "2026 డిసెంబరులో బొగ్గు పంపిణీ 16.46 శాతం వృద్ధి"
+      },
+      "pts": [
+        {
+          "en": "The Ministry of Coal reported coal dispatch of 104.95 million tonnes (MT) in December 2026, a year-on-year increase of 16.46%.",
+          "te": "బొగ్గు మంత్రిత్వ శాఖ ప్రకారం 2026 డిసెంబరులో బొగ్గు పంపిణీ 104.95 మిలియన్ టన్నులకు (MT) చేరి, గత ఏడాది ఇదే నెలతో పోలిస్తే 16.46 శాతం పెరిగింది."
+        },
+        {
+          "en": "Dispatch refers to coal supplied or moved to consumers and destinations; it is not identical to coal production, imports or electricity generated.",
+          "te": "పంపిణీ అంటే వినియోగదారులు, గమ్యస్థానాలకు సరఫరా చేసిన లేదా తరలించిన బొగ్గు. ఇది బొగ్గు ఉత్పత్తి, దిగుమతులు లేదా విద్యుత్ ఉత్పత్తికి సమానం కాదు."
+        },
+        {
+          "en": "Higher dispatch may support power and industrial demand, but energy planning must also consider air pollution, mining impacts, renewable energy and storage.",
+          "te": "పంపిణీ పెరుగుదల విద్యుత్, పారిశ్రామిక అవసరాలకు తోడ్పడవచ్చు. అయితే ఇంధన ప్రణాళికలో వాయు కాలుష్యం, గనుల ప్రభావం, పునరుత్పాదక ఇంధనం, నిల్వ సదుపాయాలను కూడా పరిగణించాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "December dispatch",
+            "te": "డిసెంబరు పంపిణీ"
+          },
+          {
+            "en": "104.95 MT",
+            "te": "104.95 మిలియన్ టన్నులు"
+          }
+        ],
+        [
+          {
+            "en": "Year-on-year growth",
+            "te": "వార్షిక వృద్ధి"
+          },
+          {
+            "en": "16.46%",
+            "te": "16.46%"
+          }
+        ],
+        [
+          {
+            "en": "Reporting ministry",
+            "te": "నివేదించిన మంత్రిత్వ శాఖ"
+          },
+          {
+            "en": "Ministry of Coal",
+            "te": "బొగ్గు మంత్రిత్వ శాఖ"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Do not equate dispatch with production. Coal is a fossil fuel; combustion releases carbon dioxide and air pollutants.",
+        "te": "పంపిణీని ఉత్పత్తితో సమానంగా చూడకండి. బొగ్గు శిలాజ ఇంధనం; దహనం వల్ల కార్బన్ డయాక్సైడ్, వాయు కాలుష్యకాలు విడుదలవుతాయి."
+      },
+      "refs": [
+        {
+          "t": "PIB, Ministry of Coal, January 2027 releases",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?Menuld=3&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "landrecords",
+      "cat": "ap",
+      "title": {
+        "en": "Andhra Pradesh sets July 2027 target to resolve resurvey errors",
+        "te": "భూ రీసర్వే తప్పుల పరిష్కారానికి జూలై 2027 గడువు పెట్టిన ఆంధ్రప్రదేశ్"
+      },
+      "pts": [
+        {
+          "en": "On 2 January 2027, Andhra Pradesh Revenue Minister Anagani Satya Prasad said the State aims to resolve land-record discrepancies identified after resurvey by July 2027.",
+          "te": "2027 జనవరి 2న ఆంధ్రప్రదేశ్ రెవెన్యూ మంత్రి అనగాని సత్యప్రసాద్ రీసర్వే అనంతరం గుర్తించిన భూ రికార్డు వ్యత్యాసాలను జూలై 2027 నాటికి పరిష్కరించాలని లక్ష్యంగా పెట్టుకున్నట్లు తెలిపారు."
+        },
+        {
+          "en": "The report said errors had been corrected in nearly 10,000 villages; in 113 villages, discrepancies exceeded 50%, with work under way in 65. These are government-reported progress figures and should be read as such.",
+          "te": "దాదాపు 10,000 గ్రామాల్లో తప్పులు సరిచేసినట్లు, 113 గ్రామాల్లో వ్యత్యాసాలు 50 శాతానికి మించి ఉండగా 65 గ్రామాల్లో పనులు కొనసాగుతున్నట్లు నివేదిక తెలిపింది. ఇవి ప్రభుత్వం తెలిపిన పురోగతి గణాంకాలు; ఆ విధంగానే అర్థం చేసుకోవాలి."
+        },
+        {
+          "en": "Accurate land records support ownership certainty, credit, transactions and public projects. Corrections require transparent notice, access to survey maps, field verification and a functioning appeal or grievance process.",
+          "te": "ఖచ్చితమైన భూ రికార్డులు యాజమాన్య స్పష్టత, రుణాలు, లావాదేవీలు, ప్రజా ప్రాజెక్టులకు తోడ్పడతాయి. సవరణలకు పారదర్శక నోటీసు, సర్వే మ్యాపుల ప్రాప్యత, క్షేత్రస్థాయి ధృవీకరణ, సమర్థవంతమైన అప్పీల్ లేదా ఫిర్యాదు పరిష్కార వ్యవస్థ అవసరం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Target",
+            "te": "లక్ష్యం"
+          },
+          {
+            "en": "July 2027",
+            "te": "జూలై 2027"
+          }
+        ],
+        [
+          {
+            "en": "Villages with corrections reported",
+            "te": "సవరణలు చేసినట్లు తెలిపిన గ్రామాలు"
+          },
+          {
+            "en": "Nearly 10,000",
+            "te": "దాదాపు 10,000"
+          }
+        ],
+        [
+          {
+            "en": "High-discrepancy villages",
+            "te": "అధిక వ్యత్యాసాలున్న గ్రామాలు"
+          },
+          {
+            "en": "113; work ongoing in 65",
+            "te": "113; 65లో పనులు కొనసాగుతున్నాయి"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Land is primarily a State subject (State List, Entry 18); survey and record administration are governed by State laws. Distinguish record-of-rights entries from conclusive title.",
+        "te": "భూమి ప్రధానంగా రాష్ట్ర జాబితాలోని అంశం (ప్రవేశం 18). సర్వే, రికార్డుల నిర్వహణ రాష్ట్ర చట్టాల ప్రకారం జరుగుతుంది. హక్కుల రికార్డు నమోదును తుది యాజమాన్య నిర్ధారణతో కలపకండి."
+      },
+      "refs": [
+        {
+          "t": "The Times of India, Andhra Pradesh land-record correction target, 2 January 2027",
+          "u": "https://timesofindia.indiatimes.com/city/vijayawada/ap-sets-july-deadline-to-fix-land-record-errors/articleshow/137228477.cms"
+        }
+      ]
+    },
+    {
+      "id": "pmposhan",
+      "cat": "ap",
+      "title": {
+        "en": "AP releases ₹242.51 crore for PM POSHAN school meals",
+        "te": "PM POSHAN పాఠశాల భోజనాల కోసం ₹242.51 కోట్లు విడుదల చేసిన ఏపీ"
+      },
+      "pts": [
+        {
+          "en": "Andhra Pradesh has released ₹242.51 crore as the Central share under PM POSHAN for meals in government and eligible schools, according to a 2 January 2027 report.",
+          "te": "ప్రభుత్వ, అర్హ పాఠశాలల్లో భోజనాల కోసం PM POSHAN కింద కేంద్ర వాటాగా ఆంధ్రప్రదేశ్ ₹242.51 కోట్లు విడుదల చేసినట్లు 2027 జనవరి 2నాటి నివేదిక తెలిపింది."
+        },
+        {
+          "en": "PM POSHAN is the restructured national school-meal programme, intended to improve nutritional status and encourage attendance and retention among children in eligible classes.",
+          "te": "PM POSHAN పునర్వ్యవస్థీకరించిన జాతీయ పాఠశాల భోజన పథకం. అర్హ తరగతుల పిల్లల పోషక స్థితిని మెరుగుపరచడం, హాజరు మరియు పాఠశాలలో కొనసాగింపును ప్రోత్సహించడం దీని ఉద్దేశం."
+        },
+        {
+          "en": "The release of funds is an input, not proof by itself of meal quality. Monitoring must cover food safety, menu standards, regular supply, social audit and inclusion.",
+          "te": "నిధుల విడుదల ఒక వనరు మాత్రమే; అది ఒక్కటే భోజన నాణ్యతకు రుజువు కాదు. ఆహార భద్రత, మెనూ ప్రమాణాలు, నిరంతర సరఫరా, సామాజిక తనిఖీ, సమగ్రతను పర్యవేక్షించాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Programme",
+            "te": "పథకం"
+          },
+          {
+            "en": "PM POSHAN",
+            "te": "PM POSHAN"
+          }
+        ],
+        [
+          {
+            "en": "Amount reported",
+            "te": "నివేదించిన మొత్తం"
+          },
+          {
+            "en": "₹242.51 crore",
+            "te": "₹242.51 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Policy focus",
+            "te": "విధాన లక్ష్యం"
+          },
+          {
+            "en": "Nutrition, attendance and retention",
+            "te": "పోషణ, హాజరు, పాఠశాలలో కొనసాగింపు"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "PM POSHAN is a centrally sponsored school-meal scheme. Separate the Central share, State share and total expenditure when reading budget figures.",
+        "te": "PM POSHAN కేంద్ర ప్రాయోజిత పాఠశాల భోజన పథకం. బడ్జెట్ గణాంకాల్లో కేంద్ర వాటా, రాష్ట్ర వాటా, మొత్తం వ్యయాన్ని వేరు చేయాలి."
+      },
+      "refs": [
+        {
+          "t": "Amaravati Patrika, Andhra Pradesh section, 2 January 2027",
+          "u": "https://www.amaravatipatrika.in/section/andhra-pradesh/"
+        }
+      ]
+    },
+    {
+      "id": "udyana",
+      "cat": "ap",
+      "title": {
+        "en": "Udyana Sanjeevani offers subsidised tanker water for orchards in drought-hit districts",
+        "te": "కరువు ప్రభావిత జిల్లాల్లో తోటలకు రాయితీ ట్యాంకర్ నీరు: ఉద్యాన సంజీవని"
+      },
+      "pts": [
+        {
+          "en": "Andhra Pradesh has launched Udyana Sanjeevani, an emergency irrigation support programme for orchards in 10 drought-affected districts.",
+          "te": "కరువు ప్రభావిత 10 జిల్లాల్లోని పండ్ల తోటలకు అత్యవసర సాగునీటి సహాయం అందించేందుకు ఆంధ్రప్రదేశ్ ఉద్యాన సంజీవని కార్యక్రమాన్ని ప్రారంభించింది."
+        },
+        {
+          "en": "For a 5,000-litre tanker reported at ₹780, the government bears ₹624 and the farmer pays ₹156. The subsidy is intended to help protect perennial horticulture during water stress.",
+          "te": "5,000 లీటర్ల ట్యాంకర్‌కు నివేదించిన ₹780 ఖర్చులో ప్రభుత్వం ₹624 భరిస్తుంది; రైతు ₹156 చెల్లిస్తాడు. నీటి కొరత సమయంలో బహువార్షిక ఉద్యాన పంటలను కాపాడటం ఈ రాయితీ ఉద్దేశం."
+        },
+        {
+          "en": "Emergency tanker support can reduce immediate crop stress, but it is not a substitute for watershed restoration, efficient micro-irrigation, groundwater regulation and drought-resilient crop planning.",
+          "te": "అత్యవసర ట్యాంకర్ సహాయం తక్షణ పంట ఒత్తిడిని తగ్గించవచ్చు. అయితే ఇది జలసంరక్షణ, సమర్థ సూక్ష్మ సాగునీరు, భూగర్భజల నియంత్రణ, కరువు తట్టుకునే పంట ప్రణాళికలకు ప్రత్యామ్నాయం కాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Coverage",
+            "te": "పరిధి"
+          },
+          {
+            "en": "10 drought-hit districts",
+            "te": "10 కరువు ప్రభావిత జిల్లాలు"
+          }
+        ],
+        [
+          {
+            "en": "Tanker capacity",
+            "te": "ట్యాంకర్ సామర్థ్యం"
+          },
+          {
+            "en": "5,000 litres",
+            "te": "5,000 లీటర్లు"
+          }
+        ],
+        [
+          {
+            "en": "Government share",
+            "te": "ప్రభుత్వ వాటా"
+          },
+          {
+            "en": "₹624 of ₹780",
+            "te": "₹780లో ₹624"
+          }
+        ],
+        [
+          {
+            "en": "Farmer share",
+            "te": "రైతు వాటా"
+          },
+          {
+            "en": "₹156",
+            "te": "₹156"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "A 80% subsidy is provided in the reported example (₹624/₹780). Horticulture is distinct from seasonal field-crop cultivation.",
+        "te": "నివేదించిన ఉదాహరణలో రాయితీ 80 శాతం (₹624/₹780). ఉద్యానవనం కాలానుగుణ పొలపు పంటల సాగుతో భిన్నమైన రంగం."
+      },
+      "refs": [
+        {
+          "t": "Amaravati Patrika, Andhra Pradesh section, 2 January 2027",
+          "u": "https://www.amaravatipatrika.in/section/andhra-pradesh/"
+        }
+      ]
+    },
+    {
+      "id": "courtjobs",
+      "cat": "ap",
+      "title": {
+        "en": "Andhra Pradesh High Court notifies 292 Junior Assistant posts",
+        "te": "ఆంధ్రప్రదేశ్ హైకోర్టులో 292 జూనియర్ అసిస్టెంట్ పోస్టుల నోటిఫికేషన్"
+      },
+      "pts": [
+        {
+          "en": "The High Court of Andhra Pradesh has notified 292 Junior Assistant vacancies in district courts. The notification is dated 30 December 2026; online applications are scheduled from 18 January to 8 February 2027.",
+          "te": "ఆంధ్రప్రదేశ్ హైకోర్టు జిల్లా కోర్టుల్లో 292 జూనియర్ అసిస్టెంట్ ఖాళీలను ప్రకటించింది. నోటిఫికేషన్ తేదీ 2026 డిసెంబర్ 30; ఆన్‌లైన్ దరఖాస్తులు 2027 జనవరి 18 నుంచి ఫిబ్రవరి 8 వరకు స్వీకరించనున్నట్లు సమాచారం."
+        },
+        {
+          "en": "The report states that Kurnool district has 52 posts, the largest district allocation. Candidates must rely on the official notification for eligibility, reservation, fee, syllabus and selection rules.",
+          "te": "కర్నూలు జిల్లాకు అత్యధికంగా 52 పోస్టులు కేటాయించినట్లు నివేదిక పేర్కొంది. అర్హత, రిజర్వేషన్, ఫీజు, సిలబస్, ఎంపిక నిబంధనల కోసం అభ్యర్థులు అధికారిక నోటిఫికేషన్‌నే ఆధారంగా తీసుకోవాలి."
+        },
+        {
+          "en": "This is a recruitment update rather than a same-day notification: the notice was issued on 30 December and the application window is upcoming.",
+          "te": "ఇది అదే రోజు విడుదలైన నోటిఫికేషన్ కాదు; నోటీసు డిసెంబర్ 30న జారీ అయింది, దరఖాస్తుల గడువు ముందుకు ఉంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Posts",
+            "te": "పోస్టులు"
+          },
+          {
+            "en": "292 Junior Assistants",
+            "te": "292 జూనియర్ అసిస్టెంట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Notification date",
+            "te": "నోటిఫికేషన్ తేదీ"
+          },
+          {
+            "en": "30 December 2026",
+            "te": "2026 డిసెంబర్ 30"
+          }
+        ],
+        [
+          {
+            "en": "Applications",
+            "te": "దరఖాస్తులు"
+          },
+          {
+            "en": "18 January–8 February 2027",
+            "te": "2027 జనవరి 18–ఫిబ్రవరి 8"
+          }
+        ],
+        [
+          {
+            "en": "Kurnool allocation reported",
+            "te": "కర్నూలు కేటాయింపు"
+          },
+          {
+            "en": "52 posts",
+            "te": "52 పోస్టులు"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "For recruitment questions, distinguish notification date, application window and examination date. Verify all conditions in the High Court's original notification.",
+        "te": "ఉద్యోగ నోటిఫికేషన్ ప్రశ్నల్లో నోటిఫికేషన్ తేదీ, దరఖాస్తుల గడువు, పరీక్ష తేదీని వేరు చేయాలి. అన్ని షరతులను హైకోర్టు అసలు నోటిఫికేషన్‌లో ధృవీకరించాలి."
+      },
+      "refs": [
+        {
+          "t": "Amaravati Patrika, Andhra Pradesh section, 2 January 2027",
+          "u": "https://www.amaravatipatrika.in/section/andhra-pradesh/"
+        }
+      ]
+    },
+    {
+      "id": "girmitiya",
+      "cat": "ir",
+      "title": {
+        "en": "First World Girmitiya Games to be held in Kolkata, 3–5 January",
+        "te": "తొలి వరల్డ్ గిర్మిటియా క్రీడలు జనవరి 3–5 తేదీల్లో కోల్‌కతాలో"
+      },
+      "pts": [
+        {
+          "en": "The first World Girmitiya Games are scheduled in Kolkata from 3 to 5 January 2027, with participants from 12 countries, according to a PIB backgrounder dated 2 January.",
+          "te": "2027 జనవరి 2నాటి PIB నేపథ్య పత్రం ప్రకారం తొలి వరల్డ్ గిర్మిటియా క్రీడలు జనవరి 3 నుంచి 5 వరకు కోల్‌కతాలో జరగనున్నాయి; 12 దేశాల నుంచి పాల్గొనేవారు వస్తున్నారు."
+        },
+        {
+          "en": "Girmitiya refers to Indians taken overseas as indentured labourers under colonial rule from 1834. The term derives from the workers' pronunciation of the English word 'agreement' as 'girmit'.",
+          "te": "వలస పాలనలో 1834 నుంచి ఒప్పంద కార్మికులుగా విదేశాలకు తీసుకెళ్లబడిన భారతీయులను గిర్మిటియాలు అంటారు. 'Agreement' అనే ఆంగ్ల పదాన్ని కార్మికులు 'గిర్మిట్'గా పలకడం నుంచి ఈ పదం వచ్చింది."
+        },
+        {
+          "en": "The games connect sport with diaspora memory and the history of indenture in places such as Mauritius, Fiji, Guyana and South Africa. They should not be confused with Pravasi Bharatiya Divas, scheduled separately in Kolkata from 7 to 9 January.",
+          "te": "ఈ క్రీడలు క్రీడలను ప్రవాస భారతీయుల జ్ఞాపకాలు, మారిషస్, ఫిజీ, గయానా, దక్షిణాఫ్రికా వంటి ప్రాంతాల్లో ఒప్పంద కార్మికుల చరిత్రతో అనుసంధానిస్తాయి. కోల్‌కతాలో జనవరి 7–9 తేదీల్లో వేరుగా జరగనున్న ప్రవాసీ భారతీయ దివస్‌తో వీటిని కలపకూడదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Venue",
+            "te": "వేదిక"
+          },
+          {
+            "en": "Kolkata",
+            "te": "కోల్‌కతా"
+          }
+        ],
+        [
+          {
+            "en": "Dates",
+            "te": "తేదీలు"
+          },
+          {
+            "en": "3–5 January 2027",
+            "te": "2027 జనవరి 3–5"
+          }
+        ],
+        [
+          {
+            "en": "Countries represented",
+            "te": "పాల్గొనే దేశాలు"
+          },
+          {
+            "en": "12",
+            "te": "12"
+          }
+        ],
+        [
+          {
+            "en": "Indentured migration began",
+            "te": "ఒప్పంద కార్మిక వలస ప్రారంభం"
+          },
+          {
+            "en": "1834",
+            "te": "1834"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Girmitiya = indentured Indian diaspora; remember the colonial labour migration context beginning in 1834, not voluntary contemporary migration alone.",
+        "te": "గిర్మిటియా = ఒప్పంద కార్మికులుగా విదేశాలకు వెళ్లిన భారతీయ ప్రవాస సమూహం. 1834 నుంచి ప్రారంభమైన వలస పాలనా కాలపు కార్మిక వలస సందర్భాన్ని గుర్తుంచుకోండి."
+      },
+      "refs": [
+        {
+          "t": "PIB Backgrounder, World Girmitiya Games 2027, 2 January 2027",
+          "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2027/jan/doc_10922_20270102_10074101.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sajag",
+      "cat": "polity",
+      "title": {
+        "en": "SAJAG dashboard strengthens monitoring of consumer grievances",
+        "te": "వినియోగదారుల ఫిర్యాదుల పర్యవేక్షణకు SAJAG డాష్‌బోర్డ్"
+      },
+      "pts": [
+        {
+          "en": "The Government launched the SAJAG Dashboard on 1 January 2027 to strengthen monitoring and analysis of grievances received through the National Consumer Helpline.",
+          "te": "జాతీయ వినియోగదారుల హెల్ప్‌లైన్‌కు వచ్చే ఫిర్యాదుల పర్యవేక్షణ, విశ్లేషణను బలోపేతం చేసేందుకు ప్రభుత్వం 2027 జనవరి 1న SAJAG డాష్‌బోర్డ్‌ను ప్రారంభించింది."
+        },
+        {
+          "en": "The platform can help identify recurring complaint patterns and support administrative follow-up. A dashboard improves visibility, but redress still depends on response quality, time-bound action and effective consumer forums.",
+          "te": "పునరావృతమయ్యే ఫిర్యాదు ధోరణులను గుర్తించి పరిపాలనా చర్యలకు ఈ వేదిక సహాయపడగలదు. డాష్‌బోర్డ్ సమాచారం స్పష్టతను పెంచుతుంది; కానీ పరిష్కారం స్పందన నాణ్యత, గడువులో చర్య, సమర్థ వినియోగదారుల ఫోరమ్‌లపై ఆధారపడి ఉంటుంది."
+        },
+        {
+          "en": "The National Consumer Helpline is a pre-litigation grievance-redress mechanism; it does not replace the statutory Consumer Disputes Redressal Commissions.",
+          "te": "జాతీయ వినియోగదారుల హెల్ప్‌లైన్ న్యాయస్థానానికి వెళ్లే ముందు ఫిర్యాదు పరిష్కార వ్యవస్థ. ఇది చట్టబద్ధ వినియోగదారుల వివాద పరిష్కార కమిషన్లకు ప్రత్యామ్నాయం కాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Dashboard",
+            "te": "డాష్‌బోర్డ్"
+          },
+          {
+            "en": "SAJAG",
+            "te": "SAJAG"
+          }
+        ],
+        [
+          {
+            "en": "Launch",
+            "te": "ప్రారంభం"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "2027 జనవరి 1"
+          }
+        ],
+        [
+          {
+            "en": "Linked service",
+            "te": "సంబంధిత సేవ"
+          },
+          {
+            "en": "National Consumer Helpline",
+            "te": "జాతీయ వినియోగదారుల హెల్ప్‌లైన్"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Consumer Protection Act, 2019 provides the statutory framework for consumer dispute redressal; helpline-based pre-litigation facilitation is not the same as adjudication.",
+        "te": "వినియోగదారుల వివాద పరిష్కారానికి వినియోగదారుల పరిరక్షణ చట్టం, 2019 చట్టబద్ధ వ్యవస్థను అందిస్తుంది. హెల్ప్‌లైన్ ద్వారా న్యాయపూర్వ ఫిర్యాదు సహాయం తీర్పు ప్రక్రియతో సమానం కాదు."
+      },
+      "refs": [
+        {
+          "t": "PIB, Ministry of Consumer Affairs, January 2027 releases",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?Menuld=3&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "narihealth",
+      "cat": "health",
+      "title": {
+        "en": "Vice-President launches women’s empowerment and preventive-health initiatives in Madhya Pradesh",
+        "te": "మధ్యప్రదేశ్‌లో మహిళా సాధికారత, నివారణ ఆరోగ్య కార్యక్రమాలను ప్రారంభించిన ఉపరాష్ట్రపతి"
+      },
+      "pts": [
+        {
+          "en": "On 2 January 2027, the Vice-President visited Jabalpur and participated in the launch of Women Empowerment Year 2027 and a state-wide drug de-addiction campaign.",
+          "te": "2027 జనవరి 2న ఉపరాష్ట్రపతి జబల్‌పూర్‌ను సందర్శించి మహిళా సాధికారత సంవత్సరం 2027, రాష్ట్రవ్యాప్త మత్తు పదార్థాల వ్యసన విముక్తి ప్రచార ప్రారంభంలో పాల్గొన్నారు."
+        },
+        {
+          "en": "He also launched Arogya Vasundhara, a pilot initiative focused on early cancer detection and preventive healthcare. It is a pilot initiative of the Raj Krishna Tankha Foundation, not a national health scheme.",
+          "te": "ప్రారంభ దశలోనే క్యాన్సర్‌ను గుర్తించడం, నివారణ ఆరోగ్యంపై దృష్టి పెట్టే ఆరోగ్య వసుంధర పైలట్ కార్యక్రమాన్ని కూడా ప్రారంభించారు. ఇది రాజ్ కృష్ణ టంఖా ఫౌండేషన్ పైలట్ కార్యక్రమం; జాతీయ ఆరోగ్య పథకం కాదు."
+        },
+        {
+          "en": "The event highlights prevention and early diagnosis. Public-health outcomes require screening quality, referral pathways, follow-up care, affordability and informed consent.",
+          "te": "ఈ కార్యక్రమం నివారణ, ముందస్తు నిర్ధారణ ప్రాముఖ్యతను చూపుతుంది. ప్రజారోగ్య ఫలితాలకు నాణ్యమైన స్క్రీనింగ్, రిఫరల్ వ్యవస్థ, తదుపరి చికిత్స, అందుబాటు ధర, సమాచారంతో కూడిన సమ్మతి అవసరం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Place",
+            "te": "ప్రాంతం"
+          },
+          {
+            "en": "Jabalpur, Madhya Pradesh",
+            "te": "జబల్‌పూర్, మధ్యప్రదేశ్"
+          }
+        ],
+        [
+          {
+            "en": "Date",
+            "te": "తేదీ"
+          },
+          {
+            "en": "2 January 2027",
+            "te": "2027 జనవరి 2"
+          }
+        ],
+        [
+          {
+            "en": "Pilot",
+            "te": "పైలట్"
+          },
+          {
+            "en": "Arogya Vasundhara",
+            "te": "ఆరోగ్య వసుంధర"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Distinguish a state campaign and a foundation-led pilot from a centrally sponsored or national government scheme.",
+        "te": "రాష్ట్ర ప్రచారం, ఫౌండేషన్ ఆధ్వర్యంలోని పైలట్ కార్యక్రమాన్ని కేంద్ర ప్రాయోజిత లేదా జాతీయ ప్రభుత్వ పథకంతో వేరు చేయాలి."
+      },
+      "refs": [
+        {
+          "t": "PIB, Vice-President's Secretariat, 2 January 2027",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358220&lang=1&reg=1"
+        }
+      ]
+    },
+    {
+      "id": "editorial-digital",
+      "cat": "polity",
+      "title": {
+        "en": "Issue analysis: Digital dashboards need accountability, not just data",
+        "te": "విషయ విశ్లేషణ: డిజిటల్ డాష్‌బోర్డులకు డేటాతో పాటు జవాబుదారీతనం అవసరం"
+      },
+      "pts": [
+        {
+          "en": "New government dashboards can reduce information gaps, reveal delays and help administrators track commitments. Their success should be judged by measurable improvements in service delivery, not by launch announcements or the number of entries displayed.",
+          "te": "కొత్త ప్రభుత్వ డాష్‌బోర్డులు సమాచార లోటును తగ్గించి, ఆలస్యాలను బయటపెట్టి, పరిపాలకులకు హామీల అమలును పర్యవేక్షించడంలో సహాయపడగలవు. వాటి విజయాన్ని ప్రారంభ ప్రకటనలు లేదా చూపిన నమోదుల సంఖ్యతో కాకుండా సేవల పంపిణీలో కొలవగల మెరుగుదలతో అంచనా వేయాలి."
+        },
+        {
+          "en": "A credible system needs accurate data, named responsibility, deadlines, independent audit, privacy safeguards and an accessible appeal channel. Without these, digitisation may simply move old delays to a new screen.",
+          "te": "విశ్వసనీయ వ్యవస్థకు ఖచ్చితమైన డేటా, స్పష్టమైన బాధ్యత, గడువులు, స్వతంత్ర తనిఖీ, గోప్యతా రక్షణలు, సులభంగా చేరగల అప్పీల్ మార్గం అవసరం. ఇవి లేకపోతే పాత ఆలస్యాలు కొత్త తెరపైకి మాత్రమే మారవచ్చు."
+        },
+        {
+          "en": "The counterpoint is that dashboards can improve coordination and public oversight when data quality and institutional follow-through are strong. For APPSC, connect e-governance with transparency, accountability, cooperative federalism and the digital-divide challenge.",
+          "te": "మరోవైపు, డేటా నాణ్యత, సంస్థాగత చర్యలు బలంగా ఉన్నప్పుడు డాష్‌బోర్డులు సమన్వయం, ప్రజా పర్యవేక్షణను మెరుగుపరచగలవు. APPSC కోసం ఈ-గవర్నెన్స్‌ను పారదర్శకత, జవాబుదారీతనం, సహకార సమాఖ్యవాదం, డిజిటల్ అంతరాల సవాలుతో అనుసంధానించండి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Core test",
+            "te": "ప్రధాన పరీక్ష"
+          },
+          {
+            "en": "Outcomes, not dashboard launches",
+            "te": "డాష్‌బోర్డ్ ప్రారంభం కాదు — వాస్తవ ఫలితాలు"
+          }
+        ],
+        [
+          {
+            "en": "Safeguards",
+            "te": "రక్షణలు"
+          },
+          {
+            "en": "Data quality, privacy, audit, grievance redress",
+            "te": "డేటా నాణ్యత, గోప్యత, తనిఖీ, ఫిర్యాదు పరిష్కారం"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Mains framework: efficiency + transparency + accountability, balanced against privacy, exclusion and data-quality risks.",
+        "te": "మెయిన్స్ విశ్లేషణ: సామర్థ్యం + పారదర్శకత + జవాబుదారీతనం; వీటిని గోప్యత, డిజిటల్ మినహాయింపు, డేటా నాణ్యత ప్రమాదాలతో సమతుల్యం చేయాలి."
+      },
+      "refs": [
+        {
+          "t": "PIB, Ministry of Home Affairs and Ministry of Consumer Affairs releases, 1–2 January 2027",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?Menuld=3&lang=1&reg=3"
+        }
+      ]
+    }
+  ],
+  "editorial": {
+    "title": {
+      "en": "Editorial validation",
+      "te": "సంపాదకీయ ధృవీకరణ"
+    },
+    "body": [
+      {
+        "en": "No sufficiently important, well-verified national or international observance or historical anniversary specific to 2 January met the threshold; Important Days is therefore omitted. The morning edition's five topics were not repeated.",
+        "te": "జనవరి 2కు ప్రత్యేకంగా సంబంధించిన తగినంత ప్రాముఖ్యతగల, విశ్వసనీయంగా ధృవీకరించిన జాతీయ/అంతర్జాతీయ దినోత్సవం లేదా చారిత్రక వార్షికోత్సవం ప్రమాణాన్ని చేరలేదు; అందువల్ల ముఖ్యమైన దినాలు విభాగం మినహాయించబడింది. ఉదయం సంచికలోని ఐదు అంశాలు పునరావృతం కాలేదు."
+      }
+    ]
+  },
+  "importantDays": {
+    "included": false,
+    "reason": {
+      "en": "No sufficiently important, well-verified national or international observance or historical anniversary specific to 2 January met the edition's relevance threshold; the section is therefore omitted.",
+      "te": "జనవరి 2 తేదీకి సంబంధించిన తగినంత ప్రాముఖ్యతగల, విశ్వసనీయంగా ధృవీకరించిన జాతీయ లేదా అంతర్జాతీయ దినోత్సవం/చారిత్రక వార్షికోత్సవం ఈ సంచిక ప్రమాణాన్ని చేరలేదు. అందువల్ల ఈ విభాగాన్ని చేర్చలేదు."
+    }
+  },
+  "quiz": [
+    {
+      "topic": "westasia",
+      "q": {
+        "en": "With reference to the Cabinet Committee on Security (CCS), consider the following statements:",
+        "te": "భద్రతా వ్యవహారాల కేబినెట్ కమిటీ (CCS) గురించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. CCS is an executive Cabinet committee.",
+          "te": "ప్రకటన I. CCS is an executive Cabinet committee."
+        },
+        {
+          "en": "II. It is expressly established as a constitutional body by the Constitution.",
+          "te": "ప్రకటన II. It is expressly established as a constitutional body by the Constitution."
+        },
+        {
+          "en": "III. West Asian instability can affect India's energy and maritime interests.",
+          "te": "ప్రకటన III. West Asian instability can affect India's energy and maritime interests."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "CCS is an executive Cabinet committee, not a constitutional body. I and III are correct.",
+        "te": "CCS కార్యనిర్వాహక కేబినెట్ కమిటీ; రాజ్యాంగ సంస్థ కాదు. I, III సరైనవి."
+      }
+    },
+    {
+      "topic": "drdo",
+      "q": {
+        "en": "DRDO is administratively associated with which Union Ministry?",
+        "te": "DRDO ఏ కేంద్ర మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "DRDO was established in 1958 and works under the Ministry of Defence; it is distinct from ISRO.",
+        "te": "DRDO 1958లో స్థాపించబడింది; రక్షణ మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది. ఇది ISROకు భిన్నమైన సంస్థ."
+      },
+      "st": [
+        {
+          "en": "I. DRDO was established in 1958.",
+          "te": "ప్రకటన I. DRDO was established in 1958."
+        },
+        {
+          "en": "II. DRDO functions under the Ministry of Defence.",
+          "te": "ప్రకటన II. DRDO functions under the Ministry of Defence."
+        },
+        {
+          "en": "III. DRDO and ISRO are the same organisation.",
+          "te": "ప్రకటన III. DRDO and ISRO are the same organisation."
+        }
+      ]
+    },
+    {
+      "topic": "bis-shoes",
+      "q": {
+        "en": "Which statement best describes the role of BIS?",
+        "te": "BIS పాత్రను సరిగ్గా వివరించే ప్రకటన ఏది?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "BIS is the national standards body under the BIS Act, 2016. Publication of a standard does not by itself make certification compulsory.",
+        "te": "BIS జాతీయ ప్రమాణాల సంస్థ; BIS చట్టం, 2016 కింద పనిచేస్తుంది. ప్రమాణం ప్రచురణతోనే ధృవీకరణ తప్పనిసరి కాదు."
+      },
+      "st": [
+        {
+          "en": "I. BIS is India's national standards body.",
+          "te": "ప్రకటన I. BIS is India's national standards body."
+        },
+        {
+          "en": "II. BIS operates under the BIS Act, 2016.",
+          "te": "ప్రకటన II. BIS operates under the BIS Act, 2016."
+        },
+        {
+          "en": "III. Every published Indian Standard automatically makes certification compulsory.",
+          "te": "ప్రకటన III. Every published Indian Standard automatically makes certification compulsory."
+        }
+      ]
+    },
+    {
+      "topic": "coal",
+      "q": {
+        "en": "Coal dispatch is conceptually different from:",
+        "te": "బొగ్గు పంపిణీ భావనాపరంగా దేనికి భిన్నం?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "Dispatch and production are different measures; stocks and logistics can separate them. Coal combustion emits greenhouse gases.",
+        "te": "పంపిణీ, ఉత్పత్తి వేర్వేరు కొలమానాలు; నిల్వలు, రవాణా వల్ల తేడా రావచ్చు. బొగ్గు దహనం గ్రీన్‌హౌస్ వాయువులను విడుదల చేస్తుంది."
+      },
+      "st": [
+        {
+          "en": "I. Coal dispatch measures supply or movement of coal.",
+          "te": "ప్రకటన I. Coal dispatch measures supply or movement of coal."
+        },
+        {
+          "en": "II. Dispatch and production are always identical in a given month.",
+          "te": "ప్రకటన II. Dispatch and production are always identical in a given month."
+        },
+        {
+          "en": "III. Coal combustion contributes to greenhouse-gas emissions.",
+          "te": "ప్రకటన III. Coal combustion contributes to greenhouse-gas emissions."
+        }
+      ]
+    },
+    {
+      "topic": "landrecords",
+      "q": {
+        "en": "Under the Seventh Schedule, 'land' is primarily placed in which List?",
+        "te": "ఏడవ షెడ్యూల్ ప్రకారం 'భూమి' ప్రధానంగా ఏ జాబితాలో ఉంది?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Land is primarily in State List Entry 18. Revenue records are important evidence but are not invariably conclusive title.",
+        "te": "భూమి ప్రధానంగా రాష్ట్ర జాబితాలోని 18వ ప్రవేశం కింద ఉంటుంది. రెవెన్యూ రికార్డులు ముఖ్యమైన ఆధారాలే అయినా అవి ప్రతిసారి తుది యాజమాన్య రుజువు కావు."
+      },
+      "st": [
+        {
+          "en": "I. Land is primarily a State List subject under Entry 18.",
+          "te": "ప్రకటన I. Land is primarily a State List subject under Entry 18."
+        },
+        {
+          "en": "II. Survey and land-record administration are governed by State laws.",
+          "te": "ప్రకటన II. Survey and land-record administration are governed by State laws."
+        },
+        {
+          "en": "III. A record-of-rights entry is in every case conclusive proof of title.",
+          "te": "ప్రకటన III. A record-of-rights entry is in every case conclusive proof of title."
+        }
+      ]
+    },
+    {
+      "topic": "pmposhan",
+      "q": {
+        "en": "PM POSHAN primarily seeks to:",
+        "te": "PM POSHAN ప్రధానంగా ఏ లక్ష్యంతో అమలవుతుంది?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "PM POSHAN links school meals with nutrition and educational participation. Fund release does not independently establish quality.",
+        "te": "PM POSHAN పాఠశాల భోజనాన్ని పోషణ, విద్యా పాల్గొనికతో అనుసంధానిస్తుంది. నిధుల విడుదల ఒక్కటే భోజన నాణ్యతను నిరూపించదు."
+      },
+      "st": [
+        {
+          "en": "I. PM POSHAN is a school-meal programme.",
+          "te": "ప్రకటన I. PM POSHAN is a school-meal programme."
+        },
+        {
+          "en": "II. Nutrition is one of its central objectives.",
+          "te": "ప్రకటన II. Nutrition is one of its central objectives."
+        },
+        {
+          "en": "III. Fund release alone proves meal quality at every school.",
+          "te": "ప్రకటన III. Fund release alone proves meal quality at every school."
+        }
+      ]
+    },
+    {
+      "topic": "udyana",
+      "q": {
+        "en": "In the reported Udyana Sanjeevani example, what proportion of the ₹780 tanker cost is borne by the government?",
+        "te": "నివేదించిన ఉద్యాన సంజీవని ఉదాహరణలో ₹780 ట్యాంకర్ ఖర్చులో ప్రభుత్వం ఎంత వాటా భరిస్తుంది?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "The government bears ₹624 of ₹780 (80%); farmer pays ₹156. Tankers are emergency support, not a substitute for conservation.",
+        "te": "ప్రభుత్వం ₹780లో ₹624 (80%) భరిస్తుంది; రైతు ₹156 చెల్లిస్తాడు. ట్యాంకర్ సహాయం దీర్ఘకాల జలసంరక్షణకు ప్రత్యామ్నాయం కాదు."
+      },
+      "st": [
+        {
+          "en": "I. Udyana Sanjeevani targets orchard support in drought-hit districts.",
+          "te": "ప్రకటన I. Udyana Sanjeevani targets orchard support in drought-hit districts."
+        },
+        {
+          "en": "II. The farmer's reported share per 5,000-litre tanker is ₹156.",
+          "te": "ప్రకటన II. The farmer's reported share per 5,000-litre tanker is ₹156."
+        },
+        {
+          "en": "III. Tanker support replaces long-term water conservation.",
+          "te": "ప్రకటన III. Tanker support replaces long-term water conservation."
+        }
+      ]
+    },
+    {
+      "topic": "courtjobs",
+      "q": {
+        "en": "The reported application window for the 292 AP district-court Junior Assistant posts is:",
+        "te": "ఏపీ జిల్లా కోర్టుల 292 జూనియర్ అసిస్టెంట్ పోస్టులకు నివేదించిన దరఖాస్తుల గడువు ఏది?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "The reported figures are 292 posts, applications 18 Jan–8 Feb 2027, and notification dated 30 Dec 2026.",
+        "te": "నివేదించిన గణాంకాలు: 292 పోస్టులు; దరఖాస్తులు జనవరి 18–ఫిబ్రవరి 8, 2027; నోటిఫికేషన్ తేదీ డిసెంబర్ 30, 2026."
+      },
+      "st": [
+        {
+          "en": "I. The reported AP district-court Junior Assistant vacancies number 292.",
+          "te": "ప్రకటన I. The reported AP district-court Junior Assistant vacancies number 292."
+        },
+        {
+          "en": "II. The reported application window begins on 18 January 2027.",
+          "te": "ప్రకటన II. The reported application window begins on 18 January 2027."
+        },
+        {
+          "en": "III. The notification date reported is 30 December 2026.",
+          "te": "ప్రకటన III. The notification date reported is 30 December 2026."
+        }
+      ]
+    },
+    {
+      "topic": "girmitiya",
+      "q": {
+        "en": "The term 'Girmitiya' is historically associated with:",
+        "te": "'గిర్మిటియా' అనే పదం చారిత్రకంగా దేనితో సంబంధం కలిగి ఉంది?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "Girmitiya derives from 'girmit', a rendering of 'agreement'; games are scheduled in Kolkata.",
+        "te": "గిర్మిటియా పదం 'agreement'కు రూపాంతరమైన 'గిర్మిట్' నుంచి వచ్చింది. తొలి క్రీడలు కోల్‌కతాలో జరగనున్నాయి."
+      },
+      "st": [
+        {
+          "en": "I. Girmitiya is associated with indentured Indian labour migration.",
+          "te": "ప్రకటన I. Girmitiya is associated with indentured Indian labour migration."
+        },
+        {
+          "en": "II. The term is linked to the word 'agreement'.",
+          "te": "ప్రకటన II. The term is linked to the word 'agreement'."
+        },
+        {
+          "en": "III. The first World Girmitiya Games are scheduled in Kolkata.",
+          "te": "ప్రకటన III. The first World Girmitiya Games are scheduled in Kolkata."
+        }
+      ]
+    },
+    {
+      "topic": "sajag",
+      "q": {
+        "en": "The National Consumer Helpline is best described as:",
+        "te": "జాతీయ వినియోగదారుల హెల్ప్‌లైన్‌ను సరిగ్గా ఎలా వర్ణించాలి?"
+      },
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "The helpline is a pre-litigation facilitation mechanism, not an adjudicatory commission; SAJAG monitors grievance trends.",
+        "te": "హెల్ప్‌లైన్ న్యాయపూర్వ ఫిర్యాదు పరిష్కారానికి సహాయపడుతుంది; అది తీర్పు ఇచ్చే కమిషన్ కాదు. SAJAG ఫిర్యాదుల ధోరణుల పర్యవేక్షణకు ఉపయోగపడుతుంది."
+      },
+      "st": [
+        {
+          "en": "I. The National Consumer Helpline facilitates pre-litigation grievance resolution.",
+          "te": "ప్రకటన I. The National Consumer Helpline facilitates pre-litigation grievance resolution."
+        },
+        {
+          "en": "II. It replaces statutory Consumer Disputes Redressal Commissions.",
+          "te": "ప్రకటన II. It replaces statutory Consumer Disputes Redressal Commissions."
+        },
+        {
+          "en": "III. SAJAG is intended to strengthen grievance monitoring and analysis.",
+          "te": "ప్రకటన III. SAJAG is intended to strengthen grievance monitoring and analysis."
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "en": "Editorial validation: 10 topics selected; the five morning-edition themes (RBI WMA, e-Samanvay, PMFBY, cheetah births and CCTS steel targets) are not repeated. No sufficiently important 2 January observance or historical anniversary was verified, so Important Days is omitted. Two AP items are attributed to regional reporting and flagged for official-notification verification where applicable.",
+    "te": "సంపాదకీయ ధృవీకరణ: 10 అంశాలు ఎంపికయ్యాయి; ఉదయం సంచికలోని ఐదు అంశాలు (RBI WMA, e-Samanvay, PMFBY, చిరుత పిల్లల జననం, CCTS ఉక్కు లక్ష్యాలు) పునరావృతం కాలేదు. జనవరి 2కు తగిన ప్రాముఖ్యతగల దినోత్సవం లేదా చారిత్రక వార్షికోత్సవం ధృవీకరించబడలేదు; అందువల్ల ముఖ్యమైన దినాలు విభాగం మినహాయించబడింది. రెండు AP అంశాలు ప్రాంతీయ వార్తా ఆధారాలపై ఉన్నాయని, వర్తించే చోట అధికారిక నోటిఫికేషన్ ధృవీకరణ అవసరమని గుర్తించాం."
+  }
+}
