@@ -594,32 +594,45 @@
     {
       "topic": "item1",
       "q": {
-        "en": "The RBI's revision raised the SDF limit against eligible reserve-fund balances from:",
-        "te": "అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై SDF పరిమితిని RBI ఎంత నుంచి ఎంతకు పెంచింది?"
+        "en": "With reference to the revised Special Drawing Facility (SDF) arrangement, consider the following statements:",
+        "te": "సవరించిన Special Drawing Facility (SDF) విధానానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "25% to 50%",
-          "te": "25% నుంచి 50%"
+          "en": "I. The maximum limit against eligible reserve-fund balances was raised from 50% to 75%.",
+          "te": "I. అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై గరిష్ఠ పరిమితిని 50% నుంచి 75%కు పెంచారు."
         },
         {
-          "en": "50% to 75%",
-          "te": "50% నుంచి 75%"
+          "en": "II. The revised arrangement took effect on 1 January 2027.",
+          "te": "II. సవరించిన విధానం 2027 జనవరి 1 నుంచి అమల్లోకి వచ్చింది."
         },
         {
-          "en": "50% to 100%",
-          "te": "50% నుంచి 100%"
-        },
-        {
-          "en": "75% to 100%",
-          "te": "75% నుంచి 100%"
+          "en": "III. The enhanced limit means that every State automatically receives a grant equal to 75% of its reserve fund.",
+          "te": "III. పెంచిన పరిమితి ప్రకారం ప్రతి రాష్ట్రానికి తన రిజర్వ్ ఫండ్‌లో 75% మొత్తాన్ని గ్రాంటుగా ఆటోమేటిక్‌గా ఇస్తారు."
         }
       ],
-      "a": 1,
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
       "why": {
-        "en": "The maximum SDF limit against eligible reserve-fund balances was enhanced from 50% to 75%, subject to RBI's prescribed calculation.",
-        "te": "అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై గరిష్ఠ SDF పరిమితిని RBI నిర్దేశించిన లెక్కింపు ప్రకారం 50% నుంచి 75%కు పెంచారు."
+        "en": "I and II are correct. The 75% figure is a ceiling for SDF against eligible reserve-fund balances under the prescribed calculation; it is not a grant entitlement.",
+        "te": "I, II సరైనవి. 75% అనేది నిర్దేశిత లెక్కింపు ప్రకారం అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై SDF గరిష్ఠ పరిమితి మాత్రమే; అది గ్రాంటు హక్కు కాదు."
       }
     },
     {
@@ -669,63 +682,89 @@
     {
       "topic": "item2",
       "q": {
-        "en": "Which constitutional principle is most directly relevant when evaluating a Centre–State coordination platform such as e-Samanvay?",
-        "te": "e-Samanvay వంటి కేంద్ర–రాష్ట్ర సమన్వయ వేదికను విశ్లేషించేటప్పుడు ఏ రాజ్యాంగ సూత్రం అత్యంత సంబంధితం?"
+        "en": "With reference to e-Samanvay and Centre–State relations, consider the following statements:",
+        "te": "e-Samanvay మరియు కేంద్ర–రాష్ట్ర సంబంధాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
-      "st": [],
+      "st": [
+        {
+          "en": "I. Cooperative federalism emphasises coordination between the Union and States in areas of shared or interdependent governance.",
+          "te": "I. సహకార సమాఖ్యవాదం ఉమ్మడి లేదా పరస్పర ఆధారిత పరిపాలనా అంశాల్లో కేంద్రం, రాష్ట్రాల మధ్య సమన్వయాన్ని ప్రోత్సహిస్తుంది."
+        },
+        {
+          "en": "II. The launch of an administrative dashboard by itself transfers legislative powers from States to the Union.",
+          "te": "II. పరిపాలనా డాష్‌బోర్డ్ ప్రారంభించడం మాత్రమే రాష్ట్రాల శాసనాధికారాలను కేంద్రానికి బదిలీ చేస్తుంది."
+        },
+        {
+          "en": "III. e-Samanvay is intended to track follow-up on directions and State action plans.",
+          "te": "III. ఆదేశాలపై తదుపరి చర్యలు, రాష్ట్ర కార్యాచరణ ప్రణాళికల పురోగతిని పర్యవేక్షించడం e-Samanvay ఉద్దేశం."
+        }
+      ],
       "o": [
         {
-          "en": "Cooperative federalism",
-          "te": "సహకార సమాఖ్యవాదం"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Collective responsibility of the Council of Ministers",
-          "te": "మంత్రిమండలి సమిష్టి బాధ్యత"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Judicial review of subordinate legislation",
-          "te": "ఉపవిధులపై న్యాయ సమీక్ష"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "Anti-defection",
-          "te": "పార్టీ ఫిరాయింపుల నిరోధం"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 0,
       "why": {
-        "en": "The platform is designed to improve coordination and follow-up between Union and State administrations, making cooperative federalism the most relevant principle.",
-        "te": "కేంద్ర, రాష్ట్ర పరిపాలనల మధ్య సమన్వయం, తదుపరి చర్యలను మెరుగుపరచడం దీని ఉద్దేశం కాబట్టి సహకార సమాఖ్యవాదం అత్యంత సంబంధిత సూత్రం."
+        "en": "I and III are correct. An administrative monitoring platform can facilitate coordination but cannot, merely by its launch, alter the constitutional distribution of legislative powers.",
+        "te": "I, III సరైనవి. పరిపాలనా పర్యవేక్షణ వేదిక సమన్వయానికి తోడ్పడవచ్చు; కానీ దాని ప్రారంభం మాత్రమే రాజ్యాంగంలోని శాసనాధికారాల పంపిణీని మార్చదు."
       }
     },
     {
       "topic": "item3",
       "q": {
-        "en": "PMFBY completed ten years of implementation in which year?",
-        "te": "PMFBY అమలులో పది సంవత్సరాలు ఏ సంవత్సరంలో పూర్తి చేసుకుంది?"
+        "en": "With reference to the ten-year milestone of PM Fasal Bima Yojana (PMFBY), consider the following statements:",
+        "te": "PM ఫసల్ బీమా యోజన (PMFBY) పదేళ్ల మైలురాయికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "2024",
-          "te": "2024"
+          "en": "I. PMFBY was launched in 2016 and completed ten years of implementation in 2026.",
+          "te": "I. PMFBY 2016లో ప్రారంభమై 2026లో అమలులో పదేళ్లు పూర్తి చేసుకుంది."
         },
         {
-          "en": "2025",
-          "te": "2025"
+          "en": "II. The year-end review reported approximately ₹2.10 lakh crore in cumulative claims over the decade.",
+          "te": "II. దశాబ్ద కాలంలో సమీకృత క్లెయిమ్‌లు సుమారు ₹2.10 లక్షల కోట్లుగా సంవత్సరాంత సమీక్ష తెలిపింది."
         },
         {
-          "en": "2026",
-          "te": "2026"
-        },
-        {
-          "en": "2027",
-          "te": "2027"
+          "en": "III. Farmer coverage, farmer-paid premium and claims paid are distinct performance indicators.",
+          "te": "III. రైతుల బీమా పరిధి, రైతులు చెల్లించిన ప్రీమియం, చెల్లించిన క్లెయిమ్‌లు వేర్వేరు పనితీరు సూచికలు."
         }
       ],
-      "a": 2,
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
       "why": {
-        "en": "PMFBY was launched in 2016 and completed ten years of implementation in 2026.",
-        "te": "PMFBY 2016లో ప్రారంభమై 2026లో అమలులో పది సంవత్సరాలు పూర్తి చేసుకుంది."
+        "en": "All three are correct. The indicators measure different dimensions: reach, contribution by farmers and claim settlement. A high cumulative claim figure alone does not prove timely settlement for every eligible farmer.",
+        "te": "మూడు ప్రకటనలూ సరైనవి. ఈ సూచికలు వేర్వేరు అంశాలను కొలుస్తాయి: పథకం పరిధి, రైతుల ప్రీమియం వాటా, క్లెయిమ్ చెల్లింపులు. మొత్తం క్లెయిమ్‌లు అధికంగా ఉండటం మాత్రమే ప్రతి అర్హ రైతుకు సకాలంలో చెల్లింపులు జరిగాయని నిరూపించదు."
       }
     },
     {
@@ -775,32 +814,45 @@
     {
       "topic": "item4",
       "q": {
-        "en": "According to the 1 January 2027 PIB release, India's cheetah population after the birth of five cubs at Kuno stood at:",
-        "te": "కునోలో ఐదు పిల్లలు పుట్టిన తర్వాత 2027 జనవరి 1 PIB ప్రకటన ప్రకారం భారతదేశ చిరుతల సంఖ్య ఎంత?"
+        "en": "According to the 1 January 2027 PIB release on Project Cheetah, consider the following statements:",
+        "te": "ప్రాజెక్ట్ చిరుతపై 2027 జనవరి 1 PIB ప్రకటన ప్రకారం క్రింది ప్రకటనలను పరిశీలించండి:"
       },
-      "st": [],
+      "st": [
+        {
+          "en": "I. Five cubs were born to cheetah Veera at Kuno National Park.",
+          "te": "I. కునో జాతీయ ఉద్యానవనంలో చిరుత వీరాకు ఐదు పిల్లలు పుట్టాయి."
+        },
+        {
+          "en": "II. India's reported cheetah population stood at 68.",
+          "te": "II. భారతదేశంలో చిరుతల మొత్తం సంఖ్య 68గా ప్రకటించారు."
+        },
+        {
+          "en": "III. Of the reported population, 49 were India-born cheetahs.",
+          "te": "III. ప్రకటించిన మొత్తం సంఖ్యలో 49 చిరుతలు భారతదేశంలో పుట్టినవి."
+        }
+      ],
       "o": [
         {
-          "en": "49",
-          "te": "49"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "58",
-          "te": "58"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "63",
-          "te": "63"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "68",
-          "te": "68"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 3,
       "why": {
-        "en": "The release reported 68 cheetahs in India, including 49 India-born cheetahs.",
-        "te": "భారతదేశంలో మొత్తం 68 చిరుతలు ఉన్నాయని, వాటిలో 49 భారతదేశంలో పుట్టినవని ప్రకటన తెలిపింది."
+        "en": "All three statements match the PIB release. For conservation assessment, however, population size should be considered alongside survival, breeding success, habitat quality, prey availability and genetic health.",
+        "te": "మూడు ప్రకటనలూ PIB విడుదలకు అనుగుణంగా ఉన్నాయి. అయితే సంరక్షణ విజయాన్ని అంచనా వేయడంలో జంతువుల సంఖ్యతో పాటు జీవన శాతం, సంతానోత్పత్తి విజయం, నివాస నాణ్యత, ఆహార జంతువుల లభ్యత, జన్యు ఆరోగ్యాన్ని కూడా పరిశీలించాలి."
       }
     },
     {
@@ -850,32 +902,45 @@
     {
       "topic": "item5",
       "q": {
-        "en": "In the Carbon Credit Trading Scheme, emission intensity refers to:",
-        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్‌లో ఉద్గార తీవ్రత అంటే:"
+        "en": "In the context of the Carbon Credit Trading Scheme (CCTS), consider the following statements about emission intensity:",
+        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) సందర్భంలో ఉద్గార తీవ్రతకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
-      "st": [],
-      "o": [
+      "st": [
         {
-          "en": "Total emissions of an entity without reference to output",
-          "te": "ఉత్పత్తితో సంబంధం లేకుండా సంస్థ మొత్తం ఉద్గారాలు"
+          "en": "I. Emission intensity measures greenhouse-gas emissions per unit of output.",
+          "te": "I. ఉద్గార తీవ్రత అనేది ఉత్పత్తి యూనిట్‌కు గ్రీన్‌హౌస్ వాయు ఉద్గారాలను కొలుస్తుంది."
         },
         {
-          "en": "Emissions per unit of output",
-          "te": "ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు"
+          "en": "II. A decline in emission intensity necessarily guarantees a decline in an entity's total emissions, irrespective of output growth.",
+          "te": "II. ఉత్పత్తి ఎంత పెరిగినా ఉద్గార తీవ్రత తగ్గితే సంస్థ మొత్తం ఉద్గారాలు తప్పనిసరిగా తగ్గుతాయి."
         },
         {
-          "en": "Only emissions from household cooking",
-          "te": "గృహ వంటల నుంచి వచ్చే ఉద్గారాలు మాత్రమే"
-        },
-        {
-          "en": "The market price of a carbon credit",
-          "te": "కార్బన్ క్రెడిట్ మార్కెట్ ధర"
+          "en": "III. Total emissions may rise even when emission intensity falls, if output expands sufficiently.",
+          "te": "III. ఉత్పత్తి తగినంతగా పెరిగితే ఉద్గార తీవ్రత తగ్గినా మొత్తం ఉద్గారాలు పెరగవచ్చు."
         }
       ],
-      "a": 1,
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
       "why": {
-        "en": "Emission intensity is emissions relative to a unit of output. It differs from an absolute cap on total emissions.",
-        "te": "ఉద్గార తీవ్రత అనేది ఉత్పత్తి యూనిట్‌తో పోల్చిన ఉద్గారాల పరిమాణం. ఇది మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితికి భిన్నం."
+        "en": "I and III are correct. Intensity is a ratio relative to output; it is not an absolute cap. Therefore, production growth can offset efficiency gains and increase total emissions.",
+        "te": "I, III సరైనవి. ఉద్గార తీవ్రత అనేది ఉత్పత్తితో పోల్చిన నిష్పత్తి; ఇది మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితి కాదు. అందువల్ల ఉత్పత్తి పెరుగుదల సామర్థ్య మెరుగుదల వల్ల వచ్చిన లాభాన్ని మించి మొత్తం ఉద్గారాలను పెంచవచ్చు."
       }
     }
   ],
