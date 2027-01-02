@@ -1,183 +1,359 @@
 {
   "date": "2027-01-02",
+  "status": "review_only_not_for_publication",
+  "note": "Editorial replacement draft. Not wired into the live days feed. Mangampeta barytes is excluded pending primary Government Order verification.",
   "day": {
     "en": "Saturday, January 2, 2027",
     "te": "శనివారం, 2 జనవరి 2027"
   },
-  "words": [
-    {
-      "w": "Disbursement",
-      "en": "The act of paying out or distributing money.",
-      "te": "నిధులను చెల్లించడం లేదా పంపిణీ చేయడం.",
-      "ex": "The dashboard showed the pension disbursement progress.",
-      "ex_te": "డాష్‌బోర్డ్ పింఛన్ల పంపిణీ పురోగతిని చూపించింది.",
-      "topic": "item1"
-    },
-    {
-      "w": "Snapshot",
-      "en": "A record of a situation at a particular moment.",
-      "te": "ఒక నిర్దిష్ట సమయానికి సంబంధించిన స్థితి గణాంకం.",
-      "ex": "The snapshot was recorded at 06:55 IST.",
-      "ex_te": "ఆ గణాంకాన్ని భారత కాలమానం ప్రకారం ఉదయం 6:55కు నమోదు చేశారు.",
-      "topic": "item1"
-    },
-    {
-      "w": "Incentive",
-      "en": "A benefit offered to encourage a particular action.",
-      "te": "ఒక చర్యను ప్రోత్సహించడానికి ఇచ్చే ప్రయోజనం.",
-      "ex": "The scheme provides an incentive for formal job creation.",
-      "ex_te": "అధికారిక ఉద్యోగాల సృష్టికి ఈ పథకం ప్రోత్సాహకం అందిస్తుంది.",
-      "topic": "item2"
-    },
-    {
-      "w": "Obligated",
-      "en": "Legally or officially required to do something.",
-      "te": "చట్టపరంగా లేదా అధికారికంగా ఒక బాధ్యత నిర్వర్తించాల్సిన.",
-      "ex": "Obligated entities must meet the notified targets.",
-      "ex_te": "బాధ్యత కలిగిన సంస్థలు ప్రకటించిన లక్ష్యాలను చేరుకోవాలి.",
-      "topic": "item3"
-    },
-    {
-      "w": "Intensity",
-      "en": "The amount of an activity or emission relative to a unit of output.",
-      "te": "ఉత్పత్తి యూనిట్‌తో పోల్చిన చర్య లేదా ఉద్గార పరిమాణం.",
-      "ex": "Emission intensity is measured per unit of output.",
-      "ex_te": "ఉద్గార తీవ్రతను ఉత్పత్తి యూనిట్‌కు కొలుస్తారు.",
-      "topic": "item3"
-    }
-  ],
   "items": [
     {
       "id": "item1",
       "kind": "article",
-      "color": "#1B365D",
-      "icon": "rupee",
+      "color": "#245B75",
+      "icon": "bank",
       "tag": {
-        "en": "Andhra Pradesh Welfare Delivery",
-        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ సేవల పంపిణీ"
+        "en": "State Finance and RBI",
+        "te": "రాష్ట్ర ఆర్థిక వ్యవహారాలు మరియు RBI"
       },
       "title": {
-        "en": "NTR Bharosa January Pension Disbursement: Statewide Progress",
-        "te": "ఎన్టీఆర్ భరోసా జనవరి పింఛన్ల పంపిణీ: రాష్ట్రవ్యాప్త పురోగతి"
+        "en": "RBI Raises Ways and Means Advances Limit for States; Andhra Pradesh Limit Fixed at ₹3,197 Crore",
+        "te": "రాష్ట్రాల WMA పరిమితిని పెంచిన RBI; ఆంధ్రప్రదేశ్‌కు ₹3,197 కోట్లు"
       },
       "line": {
-        "en": "At 06:55 IST on 2 January, 55,06,226 of 61,40,652 pensions had been disbursed (89.67%).",
-        "te": "జనవరి 2 ఉదయం 6:55 గంటలకు 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయ్యాయి (89.67%)."
+        "en": "The aggregate WMA limit rises to ₹67,839 crore from 1 January 2027; Andhra Pradesh's state-wise limit is ₹3,197 crore.",
+        "te": "2027 జనవరి 1 నుంచి మొత్తం WMA పరిమితి ₹67,839 కోట్లకు పెరిగింది; ఆంధ్రప్రదేశ్ రాష్ట్ర పరిమితి ₹3,197 కోట్లు."
       },
       "easy": [
         {
-          "en": "The Andhra Pradesh NTR Bharosa dashboard recorded 55,06,226 disbursements out of 61,40,652 released pensions at 06:55 IST on 2 January 2027. This is a live snapshot, not a final monthly total.",
-          "te": "2027 జనవరి 2 ఉదయం 6:55 గంటలకు ఆంధ్రప్రదేశ్ ఎన్టీఆర్ భరోసా డాష్‌బోర్డ్‌లో విడుదలైన 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయినట్లు నమోదైంది. ఇది ఆ సమయపు ప్రత్యక్ష గణాంకం మాత్రమే; నెలాఖరు తుది మొత్తం కాదు."
+          "en": "On 31 December 2026, the Reserve Bank of India announced a review of Ways and Means Advances (WMA), Special Drawing Facility (SDF) and overdraft arrangements for State Governments and Union Territories. The revised arrangements took effect on 1 January 2027. The aggregate WMA limit was raised from ₹61,008 crore to ₹67,839 crore.",
+          "te": "2026 డిసెంబర్ 31న భారతీయ రిజర్వ్ బ్యాంక్ రాష్ట్ర ప్రభుత్వాలు, కేంద్రపాలిత ప్రాంతాల కోసం Ways and Means Advances (WMA), Special Drawing Facility (SDF), ఓవర్‌డ్రాఫ్ట్ సదుపాయాలను సమీక్షించింది. సవరించిన నిబంధనలు 2027 జనవరి 1 నుంచి అమల్లోకి వచ్చాయి. మొత్తం WMA పరిమితిని ₹61,008 కోట్ల నుంచి ₹67,839 కోట్లకు పెంచింది."
         },
         {
-          "en": "Among the districts highlighted in this edition, Polavaram recorded 93.71%, Annamayya 92.22%, Ananthapuramu 92.02%, Tirupati 91.91% and Alluri Sitharama Raju 91.76%.",
-          "te": "ఈ ఎడిషన్‌లో పేర్కొన్న జిల్లాల్లో పోలవరం 93.71%, అన్నమయ్య 92.22%, అనంతపురం 92.02%, తిరుపతి 91.91%, అల్లూరి సీతారామరాజు 91.76% పంపిణీ శాతాన్ని నమోదు చేశాయి."
+          "en": "Andhra Pradesh's revised WMA limit is ₹3,197 crore. WMA is a short-term liquidity facility that helps a State manage temporary mismatches between receipts and expenditure. It is not a grant and does not create additional tax revenue.",
+          "te": "ఆంధ్రప్రదేశ్‌కు సవరించిన WMA పరిమితి ₹3,197 కోట్లు. ఆదాయ వసూళ్లు, ఖర్చుల మధ్య తాత్కాలిక నగదు అంతరాన్ని నిర్వహించేందుకు రాష్ట్రానికి సహాయపడే స్వల్పకాలిక ద్రవ్య సదుపాయమే WMA. ఇది గ్రాంటు కాదు; అదనపు పన్ను ఆదాయాన్ని సృష్టించదు."
         },
         {
-          "en": "For public-administration analysis, distinguish pensions released from pensions actually disbursed. The gap can reflect pending last-mile delivery or other processing stages; a live dashboard should always be cited with its observation time.",
-          "te": "పరిపాలనా విశ్లేషణలో విడుదలైన పింఛన్లు, వాస్తవంగా పంపిణీ అయిన పింఛన్ల మధ్య తేడాను గుర్తించాలి. ఈ రెండింటి మధ్య తేడా చివరి దశ చెల్లింపులు లేదా ఇతర ప్రక్రియల్లో పెండింగ్‌ను సూచించవచ్చు. ప్రత్యక్ష డాష్‌బోర్డ్ గణాంకాన్ని పరిశీలించిన సమయంతో పేర్కొనాలి."
+          "en": "The RBI also raised the maximum SDF limit against eligible reserve-fund balances from 50% to 75%, subject to the prescribed calculation. These facilities support cash management but must be distinguished from long-term borrowing and fiscal transfers.",
+          "te": "అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై గరిష్ఠ SDF పరిమితిని కూడా నిర్దేశిత లెక్కింపు విధానానికి లోబడి 50 శాతం నుంచి 75 శాతానికి పెంచింది. ఈ సదుపాయాలు నగదు నిర్వహణకు తోడ్పడతాయి; అయితే దీర్ఘకాలిక అప్పులు, కేంద్ర ఆర్థిక బదిలీలతో వీటిని కలపరాదు."
         }
       ],
       "facts": [
         [
           {
-            "en": "Dashboard snapshot",
-            "te": "డాష్‌బోర్డ్ గణాంక సమయం"
+            "en": "Effective date",
+            "te": "అమలులోకి వచ్చిన తేదీ"
           },
           {
-            "en": "2 January 2027, 06:55 IST",
-            "te": "2 జనవరి 2027, ఉదయం 6:55"
+            "en": "1 January 2027",
+            "te": "1 జనవరి 2027"
           }
         ],
         [
           {
-            "en": "Pensions released",
-            "te": "విడుదలైన పింఛన్లు"
+            "en": "Aggregate WMA limit",
+            "te": "మొత్తం WMA పరిమితి"
           },
           {
-            "en": "61,40,652",
-            "te": "61,40,652"
+            "en": "₹67,839 crore (earlier ₹61,008 crore)",
+            "te": "₹67,839 కోట్లు (గతంలో ₹61,008 కోట్లు)"
           }
         ],
         [
           {
-            "en": "Pensions disbursed",
-            "te": "పంపిణీ అయిన పింఛన్లు"
+            "en": "Andhra Pradesh WMA limit",
+            "te": "ఆంధ్రప్రదేశ్ WMA పరిమితి"
           },
           {
-            "en": "55,06,226 (89.67%)",
-            "te": "55,06,226 (89.67%)"
+            "en": "₹3,197 crore",
+            "te": "₹3,197 కోట్లు"
           }
         ],
         [
           {
-            "en": "Highest district rate among listed districts",
-            "te": "పేర్కొన్న జిల్లాల్లో అత్యధిక శాతం"
+            "en": "SDF against reserve funds",
+            "te": "రిజర్వ్ ఫండ్‌లపై SDF"
           },
           {
-            "en": "Polavaram — 93.71%",
-            "te": "పోలవరం — 93.71%"
+            "en": "50% to 75%",
+            "te": "50% నుంచి 75%"
           }
         ]
       ],
       "refs": [
         {
-          "t": "Government of Andhra Pradesh — NTR Bharosa live dashboard (snapshot checked 2 January 2027, 06:55 IST)",
-          "u": "https://sspensions.ap.gov.in/SSP/Home/DashBoard"
+          "t": "RBI, Review of Ways and Means Advances to State Governments, 31 December 2026",
+          "u": "https://web.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64302"
         }
       ],
       "trap": {
-        "en": "Do not treat a time-stamped live snapshot as the final month-end disbursement figure.",
-        "te": "సమయంతో కూడిన ప్రత్యక్ష గణాంకాన్ని నెలాఖరు తుది పంపిణీ గణాంకంగా భావించకూడదు."
+        "en": "WMA is a short-term cash-management facility, not a grant or permanent revenue source.",
+        "te": "WMA స్వల్పకాలిక నగదు నిర్వహణ సదుపాయం మాత్రమే; గ్రాంటు లేదా శాశ్వత ఆదాయ వనరు కాదు."
       },
       "tip": {
-        "en": "Released ≠ disbursed; always record the dashboard's date and time.",
-        "te": "విడుదల ≠ పంపిణీ; డాష్‌బోర్డ్ తేదీ, సమయాన్ని తప్పనిసరిగా నమోదు చేయండి."
+        "en": "Remember: AP WMA ₹3,197 crore; aggregate States/UTs ₹67,839 crore.",
+        "te": "గుర్తుంచుకోండి: AP WMA ₹3,197 కోట్లు; అన్ని రాష్ట్రాలు/UTలు కలిపి ₹67,839 కోట్లు."
       },
       "mains": {
-        "en": "Explain how last-mile delivery indicators can be used to assess the effectiveness of social-security pension administration.",
-        "te": "సామాజిక భద్రతా పింఛన్ల పరిపాలనా సామర్థ్యాన్ని అంచనా వేయడానికి చివరి దశ పంపిణీ సూచికలను ఎలా ఉపయోగించవచ్చో వివరించండి."
+        "en": "Explain how RBI liquidity facilities help States manage temporary cash-flow mismatches without replacing fiscal discipline.",
+        "te": "ఆర్థిక క్రమశిక్షణకు ప్రత్యామ్నాయంగా మారకుండా, RBI ద్రవ్య సదుపాయాలు రాష్ట్రాల తాత్కాలిక నగదు కొరతను ఎలా నిర్వహించడంలో సహాయపడతాయో వివరించండి."
       },
       "src": {
-        "en": "Government of Andhra Pradesh — NTR Bharosa dashboard",
-        "te": "ఆంధ్రప్రదేశ్ ప్రభుత్వం — ఎన్టీఆర్ భరోసా డాష్‌బోర్డ్"
+        "en": "Reserve Bank of India",
+        "te": "భారతీయ రిజర్వ్ బ్యాంక్"
       }
     },
     {
       "id": "item2",
       "kind": "article",
-      "color": "#0B6623",
-      "icon": "people",
+      "color": "#315B7D",
+      "icon": "landmark",
       "tag": {
-        "en": "Employment and Labour Policy",
-        "te": "ఉపాధి మరియు కార్మిక విధానం"
+        "en": "Cooperative Federalism and e-Governance",
+        "te": "సహకార సమాఖ్యవాదం మరియు ఈ-గవర్నెన్స్"
       },
       "title": {
-        "en": "21st Rozgar Mela and PM-VBRY Employment Incentives",
-        "te": "21వ రోజ్‌గార్ మేళా మరియు PM-VBRY ఉపాధి ప్రోత్సాహకాలు"
+        "en": "e-Samanvay Dashboard Launched to Track Centre–State Follow-up",
+        "te": "కేంద్ర–రాష్ట్ర ఆదేశాల అమలు పర్యవేక్షణకు e-Samanvay డాష్‌బోర్డ్"
       },
       "line": {
-        "en": "PIB announced more than 71,000 appointment letters and around ₹3,900 crore in PM-VBRY incentives for 2 January.",
-        "te": "జనవరి 2న 71,000కు పైగా నియామక పత్రాలు, PM-VBRY కింద సుమారు ₹3,900 కోట్ల ప్రోత్సాహకాలు ప్రకటించినట్లు PIB తెలిపింది."
+        "en": "The Ministry of Home Affairs launched a dedicated dashboard to monitor compliance with directions issued in review meetings with States.",
+        "te": "రాష్ట్రాలతో సమీక్షా సమావేశాల్లో ఇచ్చిన ఆదేశాల అమలును పర్యవేక్షించేందుకు హోం వ్యవహారాల మంత్రిత్వ శాఖ ప్రత్యేక డాష్‌బోర్డ్‌ను ప్రారంభించింది."
       },
       "easy": [
         {
-          "en": "A PIB release dated 1 January 2027 said the 21st Rozgar Mela was scheduled for 2 January at 11:00 AM. More than 71,000 appointment letters were to be distributed to newly appointed youth through video conferencing.",
-          "te": "2027 జనవరి 1న విడుదలైన PIB ప్రకటన ప్రకారం 21వ రోజ్‌గార్ మేళా జనవరి 2న ఉదయం 11 గంటలకు నిర్వహించాల్సి ఉంది. వీడియో కాన్ఫరెన్స్ ద్వారా కొత్తగా నియమితులైన యువతకు 71,000కు పైగా నియామక పత్రాలు అందించాల్సి ఉంది."
+          "en": "The Union Home Minister launched e-Samanvay on 1 January 2027. The dedicated dashboard is intended to monitor compliance with important directions issued during review meetings with States and the progress of action plans submitted by State governments.",
+          "te": "కేంద్ర హోంమంత్రి 2027 జనవరి 1న e-Samanvayను ప్రారంభించారు. రాష్ట్రాలతో జరిగే సమీక్షా సమావేశాల్లో ఇచ్చిన ముఖ్యమైన ఆదేశాల అమలు, రాష్ట్ర ప్రభుత్వాలు సమర్పించిన కార్యాచరణ ప్రణాళికల పురోగతిని పర్యవేక్షించడం ఈ ప్రత్యేక డాష్‌బోర్డ్ ఉద్దేశం."
         },
         {
-          "en": "The same announcement referred to around ₹3,900 crore in incentives under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY), expected to benefit over 16.6 lakh first-time employees and more than one lakh employers.",
-          "te": "ప్రధానమంత్రి వికసిత్ భారత్ రోజ్‌గార్ యోజన (PM-VBRY) కింద సుమారు ₹3,900 కోట్ల ప్రోత్సాహకాలు ప్రకటించినట్లు అదే ప్రకటన పేర్కొంది. దీని ద్వారా 16.6 లక్షలకు పైగా తొలిసారి ఉద్యోగంలో చేరినవారు, ఒక లక్షకు పైగా యజమానులు ప్రయోజనం పొందుతారని అంచనా."
+          "en": "The stated objective is better coordination among the Union Government, the Ministry of Home Affairs and State governments, with coordinated and time-bound action on identified issues. It is an administrative monitoring tool, not a constitutional institution.",
+          "te": "గుర్తించిన సమస్యలపై సమన్వయంతో, గడువులోపు చర్యలు తీసుకునేలా కేంద్ర ప్రభుత్వం, హోం వ్యవహారాల మంత్రిత్వ శాఖ, రాష్ట్ర ప్రభుత్వాల మధ్య మెరుగైన సమన్వయం కల్పించడం దీని లక్ష్యం. ఇది పరిపాలనా పర్యవేక్షణ సాధనం మాత్రమే; రాజ్యాంగ సంస్థ కాదు."
         },
         {
-          "en": "Rozgar Mela concerns recruitment and appointment letters in Union government departments. PM-VBRY is an employment-incentive mechanism intended to encourage formal job creation. Announced or scheduled figures should not be reported as completed outcomes until confirmed.",
-          "te": "కేంద్ర ప్రభుత్వ విభాగాల్లో నియామకాలు, నియామక పత్రాల పంపిణీ రోజ్‌గార్ మేళాకు సంబంధించినవి. PM-VBRY అధికారిక ఉద్యోగాల సృష్టిని ప్రోత్సహించే ఉపాధి ప్రోత్సాహక విధానం. ధృవీకరణ వచ్చే వరకు ప్రకటించిన లేదా షెడ్యూల్ చేసిన గణాంకాలను పూర్తయిన ఫలితాలుగా పేర్కొనరాదు."
+          "en": "The PIB release separately described a broader MHA dashboard for real-time monitoring of schemes, projects and service delivery, targeted to go live by 15 January 2027. Do not confuse that broader MHA dashboard with e-Samanvay, which specifically tracks State-related directions and action plans.",
+          "te": "అదే PIB ప్రకటనలో పథకాలు, ప్రాజెక్టులు, సేవల పంపిణీని ప్రత్యక్షంగా పర్యవేక్షించే విస్తృత MHA డాష్‌బోర్డ్‌ను వేరుగా వివరించింది; అది 2027 జనవరి 15 నాటికి ప్రారంభం కావాలని లక్ష్యంగా పెట్టుకున్నారు. ఆ విస్తృత MHA డాష్‌బోర్డ్‌ను రాష్ట్రాలకు సంబంధించిన ఆదేశాలు, కార్యాచరణ ప్రణాళికలను పర్యవేక్షించే e-Samanvayతో కలపకూడదు."
         }
       ],
       "facts": [
         [
           {
-            "en": "Announcement date",
+            "en": "Launch date",
+            "te": "ప్రారంభ తేదీ"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "1 జనవరి 2027"
+          }
+        ],
+        [
+          {
+            "en": "Nodal ministry",
+            "te": "నోడల్ మంత్రిత్వ శాఖ"
+          },
+          {
+            "en": "Ministry of Home Affairs",
+            "te": "హోం వ్యవహారాల మంత్రిత్వ శాఖ"
+          }
+        ],
+        [
+          {
+            "en": "Core function",
+            "te": "ప్రధాన విధి"
+          },
+          {
+            "en": "Track directions and State action plans",
+            "te": "ఆదేశాలు, రాష్ట్ర కార్యాచరణ ప్రణాళికల పర్యవేక్షణ"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB, Ministry of Home Affairs, Release ID 2358136, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358136&lang=2&reg=48"
+        }
+      ],
+      "trap": {
+        "en": "e-Samanvay is an administrative dashboard; it does not amend the Seventh Schedule or redistribute constitutional powers.",
+        "te": "e-Samanvay పరిపాలనా డాష్‌బోర్డ్ మాత్రమే; ఇది ఏడవ షెడ్యూల్‌ను లేదా రాజ్యాంగ అధికారాల పంపిణీని మార్చదు."
+      },
+      "tip": {
+        "en": "e-Samanvay = monitoring State-wise compliance with directions and action plans.",
+        "te": "e-Samanvay = రాష్ట్రాల వారీగా ఆదేశాల అమలు, కార్యాచరణ ప్రణాళికల పర్యవేక్షణ."
+      },
+      "mains": {
+        "en": "Discuss how digital monitoring platforms can strengthen cooperative federalism while preserving constitutional autonomy of States.",
+        "te": "రాష్ట్రాల రాజ్యాంగ స్వయంప్రతిపత్తిని కాపాడుతూ డిజిటల్ పర్యవేక్షణ వేదికలు సహకార సమాఖ్యవాదాన్ని ఎలా బలోపేతం చేయగలవో చర్చించండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Ministry of Home Affairs",
+        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, హోం వ్యవహారాల మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item3",
+      "kind": "article",
+      "color": "#0B6623",
+      "icon": "sprout",
+      "tag": {
+        "en": "Agriculture and Risk Management",
+        "te": "వ్యవసాయం మరియు ప్రమాద నిర్వహణ"
+      },
+      "title": {
+        "en": "PM Fasal Bima Yojana Completes Ten Years: Claims Reach ₹2.10 Lakh Crore",
+        "te": "PM ఫసల్ బీమా యోజనకు పదేళ్లు: క్లెయిమ్‌లు ₹2.10 లక్షల కోట్లు"
+      },
+      "line": {
+        "en": "The 2026 year-end review reports approximately 6.40 crore farmers covered during the decade and ₹2.10 lakh crore in cumulative crop-insurance claims.",
+        "te": "2026 సంవత్సరాంత సమీక్ష ప్రకారం దశాబ్ద కాలంలో సుమారు 6.40 కోట్ల మంది రైతులు పథకం పరిధిలోకి వచ్చారు; సమీకృత పంట బీమా క్లెయిమ్‌లు ₹2.10 లక్షల కోట్లకు చేరాయి."
+      },
+      "easy": [
+        {
+          "en": "Pradhan Mantri Fasal Bima Yojana (PMFBY), launched in 2016, completed ten years of implementation in 2026. The Ministry of Agriculture's year-end review reported that approximately 6.40 crore farmers were covered during this period.",
+          "te": "2016లో ప్రారంభమైన ప్రధానమంత్రి ఫసల్ బీమా యోజన (PMFBY) 2026లో అమలులో పది సంవత్సరాలు పూర్తి చేసుకుంది. ఈ కాలంలో సుమారు 6.40 కోట్ల మంది రైతులు ఈ పథకం పరిధిలోకి వచ్చినట్లు వ్యవసాయ మంత్రిత్వ శాఖ సంవత్సరాంత సమీక్ష తెలిపింది."
+        },
+        {
+          "en": "The review reported cumulative crop-insurance claims of ₹2.10 lakh crore over the decade. It also stated that farmers paid approximately ₹40,000 crore in premiums, and ₹18,000 crore had been transferred to farmers towards claims during 2026 alone (as reported in the year-end review). These are different indicators: farmer coverage, farmer-paid premium and claims paid.",
+          "te": "ఈ దశాబ్దంలో మొత్తం ₹2.10 లక్షల కోట్ల పంట బీమా క్లెయిమ్‌లు చెల్లించినట్లు సమీక్ష తెలిపింది. రైతులు సుమారు ₹40,000 కోట్ల ప్రీమియం చెల్లించారని, 2026 సంవత్సరంలోనే క్లెయిమ్‌ల రూపంలో ₹18,000 కోట్లు రైతులకు బదిలీ చేసినట్లు కూడా పేర్కొంది. ఇవి వేర్వేరు సూచికలు: రైతుల బీమా పరిధి, రైతులు చెల్లించిన ప్రీమియం, చెల్లించిన క్లెయిమ్‌లు."
+        },
+        {
+          "en": "For examination analysis, assess insurance coverage, awareness, crop-loss assessment, timeliness of claim settlement and the distribution of risks between farmers, insurers and governments. High cumulative claims alone do not establish that every eligible farmer received a timely and adequate settlement.",
+          "te": "పరీక్షా విశ్లేషణలో బీమా పరిధి, అవగాహన, పంట నష్టం అంచనా, క్లెయిమ్‌ల చెల్లింపు సమయపాలన, రైతులు–బీమా సంస్థలు–ప్రభుత్వాల మధ్య ప్రమాదాల పంపిణీని పరిశీలించాలి. మొత్తం క్లెయిమ్‌లు అధికంగా ఉన్నాయనే కారణంతో ప్రతి అర్హ రైతుకు సకాలంలో, తగిన పరిహారం అందిందని నిర్ధారించలేం."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Launch year",
+            "te": "ప్రారంభ సంవత్సరం"
+          },
+          {
+            "en": "2016",
+            "te": "2016"
+          }
+        ],
+        [
+          {
+            "en": "Milestone",
+            "te": "మైలురాయి"
+          },
+          {
+            "en": "Ten years completed in 2026",
+            "te": "2026లో పదేళ్లు పూర్తి"
+          }
+        ],
+        [
+          {
+            "en": "Farmers covered during the decade",
+            "te": "దశాబ్ద కాలంలో పథకం పరిధిలోకి వచ్చిన రైతులు"
+          },
+          {
+            "en": "Approximately 6.40 crore",
+            "te": "సుమారు 6.40 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Cumulative claims disbursed",
+            "te": "సమీకృత క్లెయిమ్‌ల చెల్లింపులు"
+          },
+          {
+            "en": "₹2.10 lakh crore",
+            "te": "₹2.10 లక్షల కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Farmers' premium over decade",
+            "te": "దశాబ్దంలో రైతులు చెల్లించిన ప్రీమియం"
+          },
+          {
+            "en": "About ₹40,000 crore",
+            "te": "సుమారు ₹40,000 కోట్లు"
+          }
+        ],
+        [
+          {
+            "en": "Claims transferred in 2026",
+            "te": "2026లో బదిలీ చేసిన క్లెయిమ్‌లు"
+          },
+          {
+            "en": "₹18,000 crore (as reported)",
+            "te": "₹18,000 కోట్లు (నివేదిక ప్రకారం)"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB, Ministry of Agriculture year-end review, 2026 — PMFBY ten-year performance",
+          "u": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357080&lang=1&reg=1"
+        },
+        {
+          "t": "PIB, Ministry of Agriculture year-end review, PMFBY section",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1"
+        }
+      ],
+      "trap": {
+        "en": "Farmers covered during the decade and cumulative claims disbursed are different indicators; neither is the annual premium total.",
+        "te": "కనీసం ఒక్కసారైనా బీమా పొందిన రైతుల సంఖ్య, సమీకృత క్లెయిమ్‌ల చెల్లింపులు వేర్వేరు సూచికలు; ఇవేవీ వార్షిక ప్రీమియం మొత్తం కావు."
+      },
+      "tip": {
+        "en": "PMFBY: launched 2016; 10-year review; 6.40 crore+ farmers; ₹2.10 lakh crore cumulative claims.",
+        "te": "PMFBY: 2016 ప్రారంభం; పదేళ్ల సమీక్ష; సుమారు 6.40 కోట్లు రైతులు; ₹2.10 లక్షల కోట్ల సమీకృత క్లెయిమ్‌లు."
+      },
+      "mains": {
+        "en": "Critically examine crop insurance as an instrument of agricultural risk management, focusing on coverage, assessment and claim settlement.",
+        "te": "బీమా పరిధి, నష్టం అంచనా, క్లెయిమ్‌ల చెల్లింపుపై దృష్టి సారిస్తూ వ్యవసాయ ప్రమాద నిర్వహణ సాధనంగా పంట బీమాను విమర్శనాత్మకంగా పరిశీలించండి."
+      },
+      "src": {
+        "en": "PIB, Ministry of Agriculture and Farmers Welfare",
+        "te": "PIB, వ్యవసాయ మరియు రైతు సంక్షేమ మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item4",
+      "kind": "article",
+      "color": "#315B7D",
+      "icon": "leaf",
+      "tag": {
+        "en": "Environment and Biodiversity",
+        "te": "పర్యావరణం మరియు జీవవైవిధ్యం"
+      },
+      "title": {
+        "en": "Project Cheetah: Five Cubs Born at Kuno; Population Reaches 68",
+        "te": "ప్రాజెక్ట్ చీతా: కునోలో ఐదు పిల్లల జననం; మొత్తం సంఖ్య 68కు చేరిక"
+      },
+      "line": {
+        "en": "Five cubs were born to Veera at Kuno National Park on 1 January 2027; the reported national population reached 68, including 49 India-born cheetahs.",
+        "te": "2027 జనవరి 1న కునో జాతీయ ఉద్యానవనంలో వీరాకు ఐదు పిల్లలు పుట్టాయి; భారతదేశంలో మొత్తం చిరుతల సంఖ్య 68కు, అందులో భారతదేశంలో పుట్టినవి 49కు చేరినట్లు ప్రకటించారు."
+      },
+      "easy": [
+        {
+          "en": "The Ministry of Environment, Forest and Climate Change reported that seven-year-old female cheetah Veera gave birth to five cubs at Kuno National Park, Madhya Pradesh, on 1 January 2027. This was her second litter.",
+          "te": "మధ్యప్రదేశ్‌లోని కునో జాతీయ ఉద్యానవనంలో ఏడేళ్ల ఆడ చిరుత వీరా 2027 జనవరి 1న ఐదు పిల్లలకు జన్మనిచ్చినట్లు పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ తెలిపింది. ఇది వీరాకు రెండవ ఈత."
+        },
+        {
+          "en": "The release stated that India's cheetah population had reached 68, including 49 India-born animals. The birth is a positive demographic development, but population growth alone is not a complete measure of conservation success.",
+          "te": "భారతదేశంలో చిరుతల సంఖ్య 68కు చేరిందని, వాటిలో 49 భారతదేశంలో పుట్టినవని ప్రకటన తెలిపింది. ఈ జననం జనాభా పరంగా సానుకూల పరిణామం అయినప్పటికీ, జనాభా పెరుగుదల ఒక్కటే సంరక్షణ విజయానికి పూర్తి కొలమానం కాదు."
+        },
+        {
+          "en": "A sound evaluation of Project Cheetah must also examine survival rates, genetic diversity, habitat connectivity, prey availability, disease surveillance, human–wildlife conflict and long-term ecological carrying capacity.",
+          "te": "ప్రాజెక్ట్ చీతాను సమగ్రంగా అంచనా వేయాలంటే జీవన శాతం, జన్యు వైవిధ్యం, నివాస ప్రాంతాల అనుసంధానం, ఆహార జంతువుల లభ్యత, వ్యాధుల పర్యవేక్షణ, మానవ–వన్యప్రాణి సంఘర్షణ, దీర్ఘకాల పర్యావరణ భరణ సామర్థ్యాన్ని కూడా పరిశీలించాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Location",
+            "te": "ప్రాంతం"
+          },
+          {
+            "en": "Kuno National Park, Madhya Pradesh",
+            "te": "కునో జాతీయ ఉద్యానవనం, మధ్యప్రదేశ్"
+          }
+        ],
+        [
+          {
+            "en": "Date reported",
             "te": "ప్రకటన తేదీ"
           },
           {
@@ -187,115 +363,94 @@
         ],
         [
           {
-            "en": "Scheduled event",
-            "te": "షెడ్యూల్ చేసిన కార్యక్రమం"
+            "en": "New cubs",
+            "te": "కొత్తగా పుట్టిన పిల్లలు"
           },
           {
-            "en": "2 January 2027, 11:00 AM",
-            "te": "2 జనవరి 2027, ఉదయం 11:00"
+            "en": "5",
+            "te": "5"
           }
         ],
         [
           {
-            "en": "Appointment letters announced",
-            "te": "ప్రకటించిన నియామక పత్రాలు"
+            "en": "Reported population",
+            "te": "ప్రకటించిన మొత్తం సంఖ్య"
           },
           {
-            "en": "More than 71,000",
-            "te": "71,000కు పైగా"
-          }
-        ],
-        [
-          {
-            "en": "PM-VBRY incentives announced",
-            "te": "PM-VBRY ప్రోత్సాహకాలు"
-          },
-          {
-            "en": "Around ₹3,900 crore",
-            "te": "సుమారు ₹3,900 కోట్లు"
+            "en": "68 total; 49 India-born",
+            "te": "మొత్తం 68; భారతదేశంలో పుట్టినవి 49"
           }
         ]
       ],
       "refs": [
         {
-          "t": "Press Information Bureau — 21st Rozgar Mela and PM-VBRY announcement, 1 January 2027",
-          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358103&lang=1&reg=3"
+          "t": "PIB, Ministry of Environment, Forest and Climate Change, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358273&lang=2&reg=48"
         }
       ],
       "trap": {
-        "en": "Rozgar Mela appointment letters and PM-VBRY employer incentives are related to employment but are not the same instrument.",
-        "te": "రోజ్‌గార్ మేళా నియామక పత్రాలు, PM-VBRY యజమానుల ప్రోత్సాహకాలు ఉపాధికి సంబంధించినవే అయినా ఒకే విధానం కావు."
+        "en": "Population growth is not by itself proof of long-term ecological viability; habitat, genetics and survival matter.",
+        "te": "జనాభా పెరుగుదల ఒక్కటే దీర్ఘకాల పర్యావరణ స్థిరత్వానికి రుజువు కాదు; నివాస ప్రాంతం, జన్యు వైవిధ్యం, జీవన శాతం కూడా ముఖ్యం."
       },
       "tip": {
-        "en": "Separate direct recruitment from incentives for additional formal employment.",
-        "te": "ప్రత్యక్ష నియామకాలను, అదనపు అధికారిక ఉపాధికి ఇచ్చే ప్రోత్సాహకాలను వేరు చేయండి."
+        "en": "Total cheetahs: 68; India-born: 49 (as reported on 1 January 2027).",
+        "te": "మొత్తం చిరుతలు: 68; భారతదేశంలో పుట్టినవి: 49 (2027 జనవరి 1నాటి ప్రకటన ప్రకారం)."
       },
       "mains": {
-        "en": "Discuss the role of formal-employment incentives in expanding social-security coverage and improving labour-market participation.",
-        "te": "సామాజిక భద్రతా పరిధిని విస్తరించడంలో, కార్మిక మార్కెట్‌లో భాగస్వామ్యాన్ని మెరుగుపరచడంలో అధికారిక ఉపాధి ప్రోత్సాహకాల పాత్రను చర్చించండి."
+        "en": "Assess the ecological and institutional requirements for the long-term success of species reintroduction programmes.",
+        "te": "జాతుల పునఃప్రవేశ కార్యక్రమాలు దీర్ఘకాలం విజయవంతం కావడానికి అవసరమైన పర్యావరణ, సంస్థాగత అంశాలను అంచనా వేయండి."
       },
       "src": {
-        "en": "Press Information Bureau, Government of India",
-        "te": "భారత ప్రభుత్వ ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో"
-      },
-      "photo": {
-        "u": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Sep/I20260919216932.JPG",
-        "alt": {
-          "en": "A representative Rozgar Mela appointment-letter distribution event held on 19 September 2026; this is not a photograph of the 21st edition.",
-          "te": "2026 సెప్టెంబర్ 19న జరిగిన రోజ్‌గార్ మేళా నియామక పత్రాల పంపిణీ కార్యక్రమానికి సంబంధించిన ప్రతినిధి చిత్రం; ఇది 21వ ఎడిషన్ ఫోటో కాదు."
-        },
-        "credit": {
-          "en": "Photo: Press Information Bureau (PIB), Government of India — 19 September 2026",
-          "te": "ఫోటో: భారత ప్రభుత్వ ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో (PIB) — 19 సెప్టెంబర్ 2026"
-        }
+        "en": "PIB, Ministry of Environment, Forest and Climate Change",
+        "te": "PIB, పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ"
       }
     },
     {
-      "id": "item3",
+      "id": "item5",
       "kind": "article",
       "color": "#315B7D",
-      "icon": "leaf",
+      "icon": "factory",
       "tag": {
-        "en": "Environment and Industrial Decarbonisation",
-        "te": "పర్యావరణం మరియు పారిశ్రామిక ఉద్గారాల తగ్గింపు"
+        "en": "Climate Policy and Industrial Regulation",
+        "te": "వాతావరణ విధానం మరియు పారిశ్రామిక నియంత్రణ"
       },
       "title": {
-        "en": "Carbon Credit Trading Scheme: Emission Targets for Iron and Steel",
-        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్: ఇనుము–ఉక్కు రంగానికి ఉద్గార లక్ష్యాలు"
+        "en": "Carbon Credit Trading Scheme: Emission-Intensity Targets for 255 Steel Entities",
+        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్: 255 ఉక్కు సంస్థలకు ఉద్గార తీవ్రత లక్ష్యాలు"
       },
       "line": {
-        "en": "A 1 January PIB release reported emission-intensity targets for 255 iron and steel entities under CCTS.",
-        "te": "CCTS కింద 255 ఇనుము–ఉక్కు సంస్థలకు ఉద్గార తీవ్రత లక్ష్యాలను ప్రకటించినట్లు జనవరి 1 PIB విడుదల తెలిపింది."
+        "en": "India's CCTS compliance framework added 255 iron and steel entities, taking the reported total to 745 obligated entities.",
+        "te": "భారత CCTS అనుసరణ వ్యవస్థలో 255 ఇనుము–ఉక్కు సంస్థలను చేర్చడంతో బాధ్యత కలిగిన సంస్థల మొత్తం 745కు చేరినట్లు ప్రకటించారు."
       },
       "easy": [
         {
-          "en": "The Ministry of Environment, Forest and Climate Change notified greenhouse-gas emission-intensity targets for 255 obligated iron and steel entities under the Carbon Credit Trading Scheme (CCTS), according to a PIB release dated 1 January 2027.",
-          "te": "2027 జనవరి 1నాటి PIB ప్రకటన ప్రకారం, కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) కింద 255 బాధ్యత కలిగిన ఇనుము–ఉక్కు సంస్థలకు గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాలను పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ ప్రకటించింది."
+          "en": "A PIB release dated 1 January 2027 reported greenhouse-gas emission-intensity targets for 255 obligated iron and steel entities under the Carbon Credit Trading Scheme (CCTS).",
+          "te": "2027 జనవరి 1నాటి PIB ప్రకటన ప్రకారం కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) కింద 255 బాధ్యత కలిగిన ఇనుము–ఉక్కు సంస్థలకు గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాలను ప్రకటించారు."
         },
         {
-          "en": "The release stated that the compliance mechanism would cover 745 obligated entities across emission-intensive industries after this addition. Entities performing better than notified targets may receive Carbon Credit Certificates; entities falling short must surrender certificates equivalent to the shortfall.",
-          "te": "ఈ చేరికతో అధిక ఉద్గార పరిశ్రమల్లో అనుసరణ వ్యవస్థ పరిధిలో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉంటాయని ప్రకటన తెలిపింది. ప్రకటించిన లక్ష్యాల కంటే మెరుగైన పనితీరు కనబరిచిన సంస్థలకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు; లక్ష్యాన్ని చేరుకోని సంస్థలు లోటుకు సమానమైన సర్టిఫికెట్లను సమర్పించాలి."
+          "en": "The release stated that the compliance mechanism would cover 745 obligated entities across emission-intensive industries after this addition. Emission intensity measures greenhouse-gas emissions per unit of output; it is not the same as a fixed cap on total emissions.",
+          "te": "ఈ చేరికతో అధిక ఉద్గార పరిశ్రమల్లో అనుసరణ వ్యవస్థ పరిధిలో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉంటాయని ప్రకటన తెలిపింది. ఉద్గార తీవ్రత అంటే ఉత్పత్తి యూనిట్‌కు గ్రీన్‌హౌస్ వాయు ఉద్గారాల పరిమాణం; ఇది మొత్తం ఉద్గారాలపై స్థిర పరిమితికి సమానం కాదు."
         },
         {
-          "en": "Emission intensity means greenhouse-gas emissions per unit of output. It is not identical to an absolute cap on total emissions: total emissions may still rise if production expands enough, even when emissions per unit fall.",
-          "te": "ఉద్గార తీవ్రత అంటే ఉత్పత్తి యూనిట్‌కు విడుదలయ్యే గ్రీన్‌హౌస్ వాయువుల పరిమాణం. ఇది మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితికి సమానం కాదు. ఒక్కో యూనిట్‌కు ఉద్గారాలు తగ్గినా ఉత్పత్తి చాలా పెరిగితే మొత్తం ఉద్గారాలు పెరగవచ్చు."
+          "en": "An entity performing better than its notified target may earn Carbon Credit Certificates, while an entity falling short must meet the applicable compliance obligation. The scheme uses a market-based mechanism, but its effectiveness depends on credible measurement, reporting, verification and enforcement.",
+          "te": "ప్రకటించిన లక్ష్యాన్ని మించి మెరుగైన పనితీరు కనబరిచిన సంస్థకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు; లక్ష్యాన్ని చేరుకోని సంస్థ వర్తించే అనుసరణ బాధ్యతను నెరవేర్చాలి. ఈ పథకం మార్కెట్ ఆధారిత విధానాన్ని ఉపయోగిస్తుంది; అయితే కొలతలు, నివేదికలు, ధృవీకరణ, అమలు విశ్వసనీయతపై దీని ఫలితాలు ఆధారపడతాయి."
         }
       ],
       "facts": [
         [
           {
-            "en": "Notification reported",
-            "te": "ప్రకటనలో పేర్కొన్న తేదీ"
+            "en": "Newly covered sector",
+            "te": "కొత్తగా చేర్చిన రంగం"
           },
           {
-            "en": "1 January 2027",
-            "te": "1 జనవరి 2027"
+            "en": "Iron and steel",
+            "te": "ఇనుము మరియు ఉక్కు"
           }
         ],
         [
           {
-            "en": "Iron and steel entities",
-            "te": "ఇనుము–ఉక్కు సంస్థలు"
+            "en": "Entities added",
+            "te": "చేర్చిన సంస్థలు"
           },
           {
             "en": "255",
@@ -305,7 +460,7 @@
         [
           {
             "en": "Total obligated entities stated",
-            "te": "మొత్తం బాధ్యత కలిగిన సంస్థలు"
+            "te": "ప్రకటించిన మొత్తం బాధ్యతగల సంస్థలు"
           },
           {
             "en": "745",
@@ -318,512 +473,32 @@
             "te": "ప్రధాన కొలమానం"
           },
           {
-            "en": "Emission intensity per unit of output",
-            "te": "ఉత్పత్తి యూనిట్‌కు ఉద్గార తీవ్రత"
+            "en": "Emissions per unit of output",
+            "te": "ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు"
           }
         ]
       ],
       "refs": [
         {
-          "t": "Press Information Bureau — releases dated 1 January 2027, including CCTS iron and steel emission-intensity targets",
+          "t": "PIB, Carbon Credit Trading Scheme iron and steel targets, 1 January 2027",
           "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&lang=1"
         }
       ],
       "trap": {
-        "en": "Emission intensity is not the same as absolute emissions or an absolute emissions cap.",
-        "te": "ఉద్గార తీవ్రత అనేది మొత్తం ఉద్గారాలు లేదా మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితికి సమానం కాదు."
+        "en": "Emission intensity can fall while absolute emissions rise if output expands sufficiently.",
+        "te": "ఉత్పత్తి విస్తరణ ఎక్కువైతే ఉద్గార తీవ్రత తగ్గినా మొత్తం ఉద్గారాలు పెరగవచ్చు."
       },
       "tip": {
-        "en": "Intensity = emissions per unit of output; assess output changes too.",
-        "te": "తీవ్రత = ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు; ఉత్పత్తి మార్పులను కూడా పరిశీలించండి."
+        "en": "Intensity = emissions per unit of output; do not confuse it with an absolute emissions cap.",
+        "te": "తీవ్రత = ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు; దీన్ని మొత్తం ఉద్గారాల సంపూర్ణ పరిమితితో కలపకండి."
       },
       "mains": {
-        "en": "Evaluate the potential and limitations of market-based instruments such as carbon-credit trading in reducing industrial emissions.",
-        "te": "పారిశ్రామిక ఉద్గారాలను తగ్గించడంలో కార్బన్ క్రెడిట్ ట్రేడింగ్ వంటి మార్కెట్ ఆధారిత సాధనాల సామర్థ్యం, పరిమితులను విశ్లేషించండి."
+        "en": "Evaluate market-based carbon-credit mechanisms as instruments for industrial decarbonisation, including measurement and enforcement challenges.",
+        "te": "పారిశ్రామిక ఉద్గారాల తగ్గింపుకు కార్బన్ క్రెడిట్ వంటి మార్కెట్ ఆధారిత విధానాలను, కొలతలు మరియు అమలు సవాళ్లతో సహా, విశ్లేషించండి."
       },
       "src": {
-        "en": "Press Information Bureau, Government of India",
-        "te": "భారత ప్రభుత్వ ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో"
-      }
-    },
-    {
-      "id": "item4",
-      "kind": "article",
-      "color": "#6B3FA0",
-      "icon": "shield",
-      "tag": {
-        "en": "Consumer Protection and Governance",
-        "te": "వినియోగదారుల రక్షణ మరియు పరిపాలన"
-      },
-      "title": {
-        "en": "SAJAG Dashboard: Data-led Monitoring of Consumer Grievances",
-        "te": "SAJAG డాష్‌బోర్డ్: వినియోగదారుల ఫిర్యాదుల డేటా ఆధారిత పర్యవేక్షణ"
-      },
-      "line": {
-        "en": "Launched on National Consumer Day 2026, SAJAG flags unusual grievance spikes; NCH facilitated refunds exceeding ₹165 crore.",
-        "te": "జాతీయ వినియోగదారుల దినోత్సవం 2026న ప్రారంభించిన SAJAG అసాధారణ ఫిర్యాదుల పెరుగుదలను గుర్తిస్తుంది; NCH ద్వారా ₹165 కోట్లకు పైగా రీఫండ్‌లు జరిగాయి."
-      },
-      "easy": [
-        {
-          "en": "The Ministry of Consumer Affairs launched the SAJAG (Statistical Alert & objective Analysis of Grievances) Dashboard on 1 January 2027. It analyses complaints received through the National Consumer Helpline (NCH), including status, channels, geography, feedback and refunds.",
-          "te": "వినియోగదారుల వ్యవహారాల మంత్రిత్వ శాఖ 2027 జనవరి 1న SAJAG (Statistical Alert & objective Analysis of Grievances) డాష్‌బోర్డ్‌ను ప్రారంభించింది. జాతీయ వినియోగదారుల హెల్ప్‌లైన్ (NCH) ద్వారా వచ్చిన ఫిర్యాదుల స్థితి, నమోదు మార్గాలు, భౌగోళిక పంపిణీ, అభిప్రాయాలు, రీఫండ్‌లను ఇది విశ్లేషిస్తుంది."
-        },
-        {
-          "en": "The dashboard's statistical alert model flags unusual increases in complaints against companies, sectors or cities. The release reported over ₹165 crore in refunds facilitated between 25 April 2025 and 30 November 2026, and 2.18 lakh average monthly grievances in 2026 as of 30 November.",
-          "te": "కంపెనీలు, రంగాలు లేదా నగరాలపై ఫిర్యాదులు అసాధారణంగా పెరిగితే డాష్‌బోర్డ్ గణాంక హెచ్చరిక నమూనా గుర్తిస్తుంది. 2025 ఏప్రిల్ 25 నుంచి 2026 నవంబర్ 30 వరకు ₹165 కోట్లకు పైగా రీఫండ్‌లు జరిగాయని, 2026 నవంబర్ 30 నాటికి నెలకు సగటున 2.18 లక్షల ఫిర్యాదులు వచ్చాయని ప్రకటన తెలిపింది."
-        },
-        {
-          "en": "NCH offers free pre-litigation grievance assistance; it does not replace the statutory consumer commissions. Consumers can contact the helpline at 1915, available in 17 languages, including Telugu.",
-          "te": "NCH ఉచితంగా, న్యాయస్థానానికి వెళ్లే ముందరి దశలో ఫిర్యాదు పరిష్కార సహాయం అందిస్తుంది; ఇది చట్టబద్ధ వినియోగదారుల కమిషన్‌లకు ప్రత్యామ్నాయం కాదు. తెలుగుతో సహా 17 భాషల్లో అందుబాటులో ఉన్న 1915 నంబర్ ద్వారా హెల్ప్‌లైన్‌ను సంప్రదించవచ్చు."
-        }
-      ],
-      "facts": [
-        [
-          {
-            "en": "Dashboard",
-            "te": "డాష్‌బోర్డ్"
-          },
-          {
-            "en": "SAJAG — Statistical Alert & objective Analysis of Grievances",
-            "te": "SAJAG — ఫిర్యాదుల గణాంక హెచ్చరిక మరియు విశ్లేషణ"
-          }
-        ],
-        [
-          {
-            "en": "Refunds facilitated",
-            "te": "సహకరించిన రీఫండ్‌లు"
-          },
-          {
-            "en": "Over ₹165 crore (25 Apr 2025–30 Nov 2026)",
-            "te": "₹165 కోట్లకు పైగా (25 ఏప్రిల్ 2025–30 నవంబర్ 2026)"
-          }
-        ],
-        [
-          {
-            "en": "Average monthly grievances",
-            "te": "నెలవారీ సగటు ఫిర్యాదులు"
-          },
-          {
-            "en": "2.18 lakh in 2026 (as of 30 Nov)",
-            "te": "2026లో 2.18 లక్షలు (నవంబర్ 30 నాటికి)"
-          }
-        ],
-        [
-          {
-            "en": "National Consumer Helpline",
-            "te": "జాతీయ వినియోగదారుల హెల్ప్‌లైన్"
-          },
-          {
-            "en": "1915; 17 languages",
-            "te": "1915; 17 భాషలు"
-          }
-        ]
-      ],
-      "refs": [
-        {
-          "t": "PIB — SAJAG Dashboard and National Consumer Helpline, 1 January 2027",
-          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3"
-        }
-      ],
-      "trap": {
-        "en": "NCH is a pre-litigation grievance mechanism; it is not the same as a Consumer Commission adjudicating a case.",
-        "te": "NCH న్యాయస్థానానికి వెళ్లే ముందరి ఫిర్యాదు పరిష్కార వ్యవస్థ; వినియోగదారుల కమిషన్ విచారణతో ఇది సమానం కాదు."
-      },
-      "tip": {
-        "en": "Remember SAJAG as a data-alert dashboard linked to NCH grievance trends.",
-        "te": "SAJAGను NCH ఫిర్యాదుల ధోరణులకు అనుసంధానమైన డేటా హెచ్చరిక డాష్‌బోర్డ్‌గా గుర్తుంచుకోండి."
-      },
-      "mains": {
-        "en": "Examine how data analytics can improve consumer grievance redressal and regulatory coordination.",
-        "te": "వినియోగదారుల ఫిర్యాదుల పరిష్కారం, నియంత్రణ సంస్థల సమన్వయాన్ని డేటా విశ్లేషణ ఎలా మెరుగుపరుస్తుందో పరిశీలించండి."
-      },
-      "src": {
-        "en": "Press Information Bureau, Ministry of Consumer Affairs",
-        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, వినియోగదారుల వ్యవహారాల మంత్రిత్వ శాఖ"
-      }
-    },
-    {
-      "id": "item5",
-      "kind": "article",
-      "color": "#A35B20",
-      "icon": "calendar",
-      "tag": {
-        "en": "Education and Youth",
-        "te": "విద్య మరియు యువత"
-      },
-      "title": {
-        "en": "Pariksha Pe Charcha 2027: Registrations for the Tenth Edition",
-        "te": "పరీక్షా పే చర్చా 2027: పదవ ఎడిషన్‌కు రిజిస్ట్రేషన్లు"
-      },
-      "line": {
-        "en": "The tenth edition opened registration until 23 January 2027 through an MCQ-based MyGov competition for students, parents and teachers.",
-        "te": "పదవ ఎడిషన్‌కు విద్యార్థులు, తల్లిదండ్రులు, ఉపాధ్యాయులు 2027 జనవరి 23 వరకు MyGovలో MCQ పోటీ ద్వారా నమోదు చేసుకోవచ్చు."
-      },
-      "easy": [
-        {
-          "en": "The Ministry of Education announced on 1 January 2027 that registration for the tenth edition of Pariksha Pe Charcha (PPC 2027) had opened on the MyGov portal. The last date was 23 January 2027.",
-          "te": "పరీక్షా పే చర్చా (PPC 2027) పదవ ఎడిషన్‌కు MyGov పోర్టల్‌లో రిజిస్ట్రేషన్లు ప్రారంభమైనట్లు విద్యా మంత్రిత్వ శాఖ 2027 జనవరి 1న ప్రకటించింది. చివరి తేదీ 2027 జనవరి 23."
-        },
-        {
-          "en": "Students of Classes VI to XII, teachers and parents from government and private schools in India and Indian schools abroad could participate through an MCQ-based online competition. Participants could submit questions on examination stress, career aspirations and life.",
-          "te": "భారతదేశంలోని ప్రభుత్వ, ప్రైవేటు పాఠశాలల 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులు, విదేశాల్లోని భారతీయ పాఠశాలల వారు MCQ ఆధారిత ఆన్‌లైన్ పోటీలో పాల్గొనవచ్చు. పరీక్షల ఒత్తిడి, వృత్తి ఆశయాలు, జీవితం వంటి అంశాలపై ప్రశ్నలు పంపవచ్చు."
-        },
-        {
-          "en": "PPC is organised by the Department of School Education & Literacy under the Union Ministry of Education. Activities were scheduled from 12 to 23 January, linking the programme period with National Youth Day (12 January) and Parakram Diwas (23 January).",
-          "te": "కేంద్ర విద్యా మంత్రిత్వ శాఖలోని పాఠశాల విద్య మరియు అక్షరాస్యత విభాగం PPCని నిర్వహిస్తుంది. జనవరి 12 నుంచి 23 వరకు కార్యక్రమాలు షెడ్యూల్ చేశారు. ఈ తేదీలు జాతీయ యువజన దినోత్సవం (జనవరి 12), పరాక్రమ దివస్ (జనవరి 23)తో అనుసంధానమై ఉన్నాయి."
-        }
-      ],
-      "facts": [
-        [
-          {
-            "en": "Edition",
-            "te": "ఎడిషన్"
-          },
-          {
-            "en": "Tenth edition",
-            "te": "పదవ ఎడిషన్"
-          }
-        ],
-        [
-          {
-            "en": "Registration closes",
-            "te": "రిజిస్ట్రేషన్ చివరి తేదీ"
-          },
-          {
-            "en": "23 January 2027",
-            "te": "23 జనవరి 2027"
-          }
-        ],
-        [
-          {
-            "en": "Eligible participants",
-            "te": "అర్హులైన పాల్గొనేవారు"
-          },
-          {
-            "en": "Classes VI–XII students, teachers and parents",
-            "te": "6–12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులు"
-          }
-        ],
-        [
-          {
-            "en": "Activity period",
-            "te": "కార్యకలాపాల కాలం"
-          },
-          {
-            "en": "12–23 January 2027",
-            "te": "12–23 జనవరి 2027"
-          }
-        ]
-      ],
-      "refs": [
-        {
-          "t": "PIB — Registrations open for the tenth edition of Pariksha Pe Charcha 2027, 1 January 2027",
-          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358094&lang=1&reg=3"
-        }
-      ],
-      "trap": {
-        "en": "PPC participation does not guarantee a direct interaction with the Prime Minister; selected participants may be considered.",
-        "te": "PPCలో పాల్గొన్న ప్రతి ఒక్కరికీ ప్రధానమంత్రితో ప్రత్యక్ష సంభాషణ హామీ కాదు; ఎంపికైన వారిని మాత్రమే పరిగణించవచ్చు."
-      },
-      "tip": {
-        "en": "PPC 2027: tenth edition; registration deadline 23 January; activities 12–23 January.",
-        "te": "PPC 2027: పదవ ఎడిషన్; రిజిస్ట్రేషన్ చివరి తేదీ జనవరి 23; కార్యక్రమాలు జనవరి 12–23."
-      },
-      "mains": {
-        "en": "Discuss the role of student-centred public communication initiatives in addressing examination stress and promoting holistic education.",
-        "te": "పరీక్షల ఒత్తిడిని తగ్గించడంలో, సమగ్ర విద్యను ప్రోత్సహించడంలో విద్యార్థి కేంద్రిత ప్రజా సంభాషణ కార్యక్రమాల పాత్రను చర్చించండి."
-      },
-      "src": {
-        "en": "Press Information Bureau, Ministry of Education",
-        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, విద్యా మంత్రిత్వ శాఖ"
-      }
-    },
-    {
-      "id": "item6",
-      "kind": "article",
-      "color": "#4A6475",
-      "icon": "rocket",
-      "tag": {
-        "en": "Energy Security and Economy",
-        "te": "ఇంధన భద్రత మరియు ఆర్థిక వ్యవస్థ"
-      },
-      "title": {
-        "en": "Coal Production and Dispatch: December 2026 Growth",
-        "te": "బొగ్గు ఉత్పత్తి మరియు రవాణా: డిసెంబర్ 2026 వృద్ధి"
-      },
-      "line": {
-        "en": "Provisional December output reached 111.22 MT (+9.48%); dispatch reached 104.95 MT (+16.46%) year-on-year.",
-        "te": "డిసెంబర్‌లో తాత్కాలిక ఉత్పత్తి 111.22 MTకు (+9.48%), రవాణా 104.95 MTకు (+16.46%) పెరిగాయి."
-      },
-      "easy": [
-        {
-          "en": "The Ministry of Coal reported on 1 January 2027 that provisional coal production in December 2026 was 111.22 million tonnes (MT), 9.48% higher than 101.58 MT in December 2025.",
-          "te": "2026 డిసెంబర్‌లో తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 మిలియన్ టన్నులు (MT)గా నమోదై, 2025 డిసెంబర్‌లోని 101.58 MTతో పోలిస్తే 9.48% పెరిగిందని బొగ్గు మంత్రిత్వ శాఖ 2027 జనవరి 1న తెలిపింది."
-        },
-        {
-          "en": "Coal dispatch in December 2026 reached 104.95 MT, compared with 90.11 MT in December 2025, a 16.46% increase. Production means coal extracted; dispatch means coal sent to consumers or destinations. These are different stages.",
-          "te": "2026 డిసెంబర్‌లో బొగ్గు రవాణా 104.95 MTకు చేరింది; 2025 డిసెంబర్‌లో ఇది 90.11 MT. ఇది 16.46% పెరుగుదల. ఉత్పత్తి అంటే తవ్వి తీసిన బొగ్గు; రవాణా అంటే వినియోగదారులు లేదా గమ్యస్థానాలకు పంపిన బొగ్గు. ఇవి వేర్వేరు దశలు."
-        },
-        {
-          "en": "For April–December FY 2026–27, cumulative production was 748.80 MT (+3.81%), while cumulative dispatch was 819.36 MT (+10.21%). The figures were provisional and should be described as reported estimates, not final audited accounts.",
-          "te": "2026–27 ఆర్థిక సంవత్సరంలో ఏప్రిల్–డిసెంబర్ వరకు మొత్తం ఉత్పత్తి 748.80 MT (+3.81%), మొత్తం రవాణా 819.36 MT (+10.21%)గా నమోదైంది. ఈ గణాంకాలు తాత్కాలికమైనవి; తుది ఆడిట్ లెక్కలుగా పేర్కొనరాదు."
-        }
-      ],
-      "facts": [
-        [
-          {
-            "en": "December 2026 production",
-            "te": "డిసెంబర్ 2026 ఉత్పత్తి"
-          },
-          {
-            "en": "111.22 MT (+9.48%)",
-            "te": "111.22 MT (+9.48%)"
-          }
-        ],
-        [
-          {
-            "en": "December 2026 dispatch",
-            "te": "డిసెంబర్ 2026 రవాణా"
-          },
-          {
-            "en": "104.95 MT (+16.46%)",
-            "te": "104.95 MT (+16.46%)"
-          }
-        ],
-        [
-          {
-            "en": "April–December production",
-            "te": "ఏప్రిల్–డిసెంబర్ ఉత్పత్తి"
-          },
-          {
-            "en": "748.80 MT (+3.81%)",
-            "te": "748.80 MT (+3.81%)"
-          }
-        ],
-        [
-          {
-            "en": "April–December dispatch",
-            "te": "ఏప్రిల్–డిసెంబర్ రవాణా"
-          },
-          {
-            "en": "819.36 MT (+10.21%)",
-            "te": "819.36 MT (+10.21%)"
-          }
-        ]
-      ],
-      "refs": [
-        {
-          "t": "PIB — Coal production and dispatch figures for December 2026, 1 January 2027",
-          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358223&lang=1&reg=3"
-        }
-      ],
-      "trap": {
-        "en": "Production and dispatch are not interchangeable: dispatch can include stocks produced earlier.",
-        "te": "ఉత్పత్తి, రవాణా ఒకటే కావు: గతంలో ఉత్పత్తి చేసిన నిల్వలు కూడా రవాణాలో ఉండవచ్చు."
-      },
-      "tip": {
-        "en": "December year-on-year: production +9.48%; dispatch +16.46%.",
-        "te": "డిసెంబర్ వార్షిక పోలిక: ఉత్పత్తి +9.48%; రవాణా +16.46%."
-      },
-      "mains": {
-        "en": "Evaluate the relationship between domestic coal production, dispatch, energy security and India's energy transition.",
-        "te": "దేశీయ బొగ్గు ఉత్పత్తి, రవాణా, ఇంధన భద్రత మరియు భారత ఇంధన మార్పు మధ్య సంబంధాన్ని విశ్లేషించండి."
-      },
-      "src": {
-        "en": "Press Information Bureau, Ministry of Coal",
-        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, బొగ్గు మంత్రిత్వ శాఖ"
-      }
-    },
-    {
-      "id": "item7",
-      "kind": "article",
-      "color": "#245B75",
-      "icon": "rupee",
-      "tag": {
-        "en": "Investor Protection and Corporate Governance",
-        "te": "పెట్టుబడిదారుల రక్షణ మరియు సంస్థాగత పాలన"
-      },
-      "title": {
-        "en": "IEPFA Clears Dividend Payment Backlog",
-        "te": "IEPFA డివిడెండ్ చెల్లింపుల పెండింగ్‌ను పరిష్కరించింది"
-      },
-      "line": {
-        "en": "IEPFA processed about 79,500 identified claims and disbursed over ₹188 crore in roughly two months.",
-        "te": "IEPFA సుమారు 79,500 గుర్తించిన క్లెయిమ్‌లను ప్రాసెస్ చేసి, దాదాపు రెండు నెలల్లో ₹188 కోట్లకు పైగా చెల్లించింది."
-      },
-      "easy": [
-        {
-          "en": "The Investor Education and Protection Fund Authority (IEPFA), under the Ministry of Corporate Affairs, reported on 1 January 2027 that it had processed the entire identified backlog of pending dividend-payment cases through a dedicated banking channel.",
-          "te": "కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ పరిధిలోని ఇన్వెస్టర్ ఎడ్యుకేషన్ అండ్ ప్రొటెక్షన్ ఫండ్ అథారిటీ (IEPFA) ప్రత్యేక బ్యాంకింగ్ మార్గం ద్వారా గుర్తించిన పెండింగ్ డివిడెండ్ చెల్లింపులన్నింటినీ ప్రాసెస్ చేసినట్లు 2027 జనవరి 1న తెలిపింది."
-        },
-        {
-          "en": "The backlog covered about 79,500 claims. IEPFA disbursed approximately ₹188 crore in about two months. The release compared this with roughly ₹133 crore in cumulative dividend disbursements during the preceding decade since IEPFA's inception.",
-          "te": "ఈ పెండింగ్‌లో సుమారు 79,500 క్లెయిమ్‌లు ఉన్నాయి. దాదాపు రెండు నెలల్లో IEPFA సుమారు ₹188 కోట్లను చెల్లించింది. IEPFA ప్రారంభమైనప్పటి నుంచి అంతకుముందు దశాబ్దంలో మొత్తం సుమారు ₹133 కోట్ల డివిడెండ్ చెల్లింపులు జరిగాయని ప్రకటన పోల్చింది."
-        },
-        {
-          "en": "IEPFA works to protect investor interests and facilitate transfer/refund of eligible unclaimed amounts and shares under the applicable framework. Investors should use official claim procedures and verify their status rather than rely on intermediaries promising guaranteed recovery.",
-          "te": "వర్తించే చట్టపరమైన వ్యవస్థ కింద అర్హులైన క్లెయిమ్‌దారులకు క్లెయిమ్ కాని మొత్తాలు, షేర్ల బదిలీ/రీఫండ్‌ను సులభతరం చేయడం IEPFA లక్ష్యాల్లో భాగం. హామీతో డబ్బు తెప్పిస్తామని చెప్పే మధ్యవర్తులపై ఆధారపడకుండా అధికారిక క్లెయిమ్ విధానాన్ని అనుసరించి స్థితిని ధృవీకరించాలి."
-        }
-      ],
-      "facts": [
-        [
-          {
-            "en": "Authority",
-            "te": "అథారిటీ"
-          },
-          {
-            "en": "Investor Education and Protection Fund Authority (IEPFA)",
-            "te": "ఇన్వెస్టర్ ఎడ్యుకేషన్ అండ్ ప్రొటెక్షన్ ఫండ్ అథారిటీ"
-          }
-        ],
-        [
-          {
-            "en": "Identified backlog",
-            "te": "గుర్తించిన పెండింగ్ క్లెయిమ్‌లు"
-          },
-          {
-            "en": "About 79,500",
-            "te": "సుమారు 79,500"
-          }
-        ],
-        [
-          {
-            "en": "Recent disbursement",
-            "te": "ఇటీవలి చెల్లింపులు"
-          },
-          {
-            "en": "Over ₹188 crore in about two months",
-            "te": "దాదాపు రెండు నెలల్లో ₹188 కోట్లకు పైగా"
-          }
-        ],
-        [
-          {
-            "en": "Previous decade comparison",
-            "te": "మునుపటి దశాబ్దపు పోలిక"
-          },
-          {
-            "en": "About ₹133 crore cumulative",
-            "te": "మొత్తం సుమారు ₹133 కోట్లు"
-          }
-        ]
-      ],
-      "refs": [
-        {
-          "t": "PIB — IEPFA clears dividend payment backlog, 1 January 2027",
-          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358314&lang=1&reg=3"
-        }
-      ],
-      "trap": {
-        "en": "IEPFA's dividend-backlog settlement is distinct from SEBI's market-regulation and investor-grievance functions.",
-        "te": "IEPFA డివిడెండ్ పెండింగ్ పరిష్కారం, SEBI మార్కెట్ నియంత్రణ మరియు పెట్టుబడిదారుల ఫిర్యాదు విధులకంటే వేరు."
-      },
-      "tip": {
-        "en": "IEPFA is under the Ministry of Corporate Affairs and concerns the Investor Education and Protection Fund.",
-        "te": "IEPFA కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది; పెట్టుబడిదారుల విద్య, రక్షణ నిధికి సంబంధించినది."
-      },
-      "mains": {
-        "en": "Explain the importance of timely settlement of unclaimed dividends in strengthening investor protection and trust in capital markets.",
-        "te": "పెట్టుబడిదారుల రక్షణ, మూలధన మార్కెట్లపై నమ్మకాన్ని బలోపేతం చేయడంలో క్లెయిమ్ కాని డివిడెండ్‌లను సకాలంలో పరిష్కరించడం ప్రాముఖ్యతను వివరించండి."
-      },
-      "src": {
-        "en": "Press Information Bureau, Ministry of Corporate Affairs",
-        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ"
-      }
-    },
-    {
-      "id": "item8",
-      "kind": "article",
-      "color": "#8B5B25",
-      "icon": "leaf",
-      "tag": {
-        "en": "Textiles and Trade Policy",
-        "te": "వస్త్ర పరిశ్రమ మరియు వాణిజ్య విధానం"
-      },
-      "title": {
-        "en": "Cotton Imports: Customs Duty Exemption Extended to 30 June 2027",
-        "te": "పత్తి దిగుమతులు: కస్టమ్స్ సుంకం మినహాయింపు 30 జూన్ 2027 వరకు పొడిగింపు"
-      },
-      "line": {
-        "en": "The existing cotton-import customs duty exemption was extended by six months, through 30 June 2027.",
-        "te": "పత్తి దిగుమతులపై ఉన్న కస్టమ్స్ సుంకం మినహాయింపును మరో ఆరు నెలలు, 2027 జూన్ 30 వరకు పొడిగించారు."
-      },
-      "easy": [
-        {
-          "en": "The Government of India extended the existing customs-duty exemption on cotton imports until 30 June 2027. The extension was notified through Notification No. 48/2026-Customs dated 31 December 2026 by the Department of Revenue, Ministry of Finance.",
-          "te": "పత్తి దిగుమతులపై ఉన్న కస్టమ్స్ సుంకం మినహాయింపును భారత ప్రభుత్వం 2027 జూన్ 30 వరకు పొడిగించింది. ఆర్థిక మంత్రిత్వ శాఖలోని రెవెన్యూ విభాగం 2026 డిసెంబర్ 31న నోటిఫికేషన్ నం. 48/2026-Customs ద్వారా ఈ పొడిగింపును ప్రకటించింది."
-        },
-        {
-          "en": "The earlier exemption was available until 31 December 2026; the new extension adds six months. The stated policy rationale was to improve raw-cotton availability, ease input-cost pressures and support the domestic textile and apparel value chain, including MSMEs.",
-          "te": "గతంలో ఈ మినహాయింపు 2026 డిసెంబర్ 31 వరకు మాత్రమే అమల్లో ఉంది; తాజా నిర్ణయం మరో ఆరు నెలలు పొడిగించింది. దేశీయ వస్త్ర, దుస్తుల పరిశ్రమకు ముడి పత్తి అందుబాటును మెరుగుపరచడం, ముడి సరుకు ఖర్చుల ఒత్తిడిని తగ్గించడం, MSMEలకు మద్దతు ఇవ్వడం దీని విధాన ఉద్దేశ్యం."
-        },
-        {
-          "en": "A customs-duty exemption is a trade/tax measure affecting import costs; it is not a direct cash subsidy to textile manufacturers. Its effects depend on import volumes, domestic prices, exchange rates and market response.",
-          "te": "కస్టమ్స్ సుంకం మినహాయింపు దిగుమతి ఖర్చులను ప్రభావితం చేసే వాణిజ్య/పన్ను చర్య; ఇది వస్త్ర తయారీదారులకు నేరుగా నగదు సబ్సిడీ కాదు. దీని ప్రభావం దిగుమతి పరిమాణం, దేశీయ ధరలు, మారకపు విలువలు, మార్కెట్ స్పందనపై ఆధారపడి ఉంటుంది."
-        }
-      ],
-      "facts": [
-        [
-          {
-            "en": "Notification",
-            "te": "నోటిఫికేషన్"
-          },
-          {
-            "en": "No. 48/2026-Customs, dated 31 Dec 2026",
-            "te": "నం. 48/2026-Customs, తేదీ 31 డిసెంబర్ 2026"
-          }
-        ],
-        [
-          {
-            "en": "Earlier expiry",
-            "te": "గత గడువు"
-          },
-          {
-            "en": "31 December 2026",
-            "te": "31 డిసెంబర్ 2026"
-          }
-        ],
-        [
-          {
-            "en": "New validity",
-            "te": "కొత్త గడువు"
-          },
-          {
-            "en": "Up to 30 June 2027",
-            "te": "30 జూన్ 2027 వరకు"
-          }
-        ],
-        [
-          {
-            "en": "Policy objective",
-            "te": "విధాన లక్ష్యం"
-          },
-          {
-            "en": "Raw cotton availability and textile competitiveness",
-            "te": "ముడి పత్తి లభ్యత, వస్త్ర పరిశ్రమ పోటీతత్వం"
-          }
-        ]
-      ],
-      "refs": [
-        {
-          "t": "PIB — Customs duty exemption on cotton imports extended to 30 June 2027, 1 January 2027",
-          "u": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2358166&lang=1&reg=3"
-        }
-      ],
-      "trap": {
-        "en": "A customs-duty exemption is not the same as a direct production subsidy or a ban on cotton imports.",
-        "te": "కస్టమ్స్ సుంకం మినహాయింపు అనేది నేరుగా ఉత్పత్తి సబ్సిడీ కాదు; పత్తి దిగుమతుల నిషేధం కూడా కాదు."
-      },
-      "tip": {
-        "en": "Cotton import duty exemption: extended six months, ending 30 June 2027.",
-        "te": "పత్తి దిగుమతి సుంకం మినహాయింపు: ఆరు నెలలు పొడిగింపు; 30 జూన్ 2027తో ముగుస్తుంది."
-      },
-      "mains": {
-        "en": "Assess how temporary import-duty measures can influence domestic textile competitiveness, input prices and farmers' interests.",
-        "te": "తాత్కాలిక దిగుమతి సుంకం చర్యలు దేశీయ వస్త్ర పరిశ్రమ పోటీతత్వం, ముడి సరుకు ధరలు, రైతుల ప్రయోజనాలపై చూపే ప్రభావాన్ని అంచనా వేయండి."
-      },
-      "src": {
-        "en": "Press Information Bureau, Ministry of Textiles",
-        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, వస్త్ర మంత్రిత్వ శాఖ"
+        "en": "PIB, Ministry of Environment, Forest and Climate Change",
+        "te": "PIB, పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ"
       }
     }
   ],
@@ -831,21 +506,21 @@
     {
       "topic": "item1",
       "q": {
-        "en": "With reference to the 2 January 2027 NTR Bharosa dashboard snapshot, consider the following statements:",
-        "te": "2027 జనవరి 2 ఎన్టీఆర్ భరోసా డాష్‌బోర్డ్ గణాంకానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+        "en": "With reference to RBI's revised Ways and Means Advances (WMA) framework effective from 1 January 2027, consider the following statements:",
+        "te": "2027 జనవరి 1 నుంచి అమల్లోకి వచ్చిన RBI సవరించిన WMA విధానానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. The snapshot was checked at 06:55 IST.",
-          "te": "I. ఈ గణాంకాన్ని ఉదయం 6:55 గంటలకు పరిశీలించారు."
+          "en": "I. The aggregate WMA limit for States/UTs was raised to ₹67,839 crore.",
+          "te": "I. రాష్ట్రాలు/UTల మొత్తం WMA పరిమితిని ₹67,839 కోట్లకు పెంచారు."
         },
         {
-          "en": "II. The statewide disbursement count was 55,06,226.",
-          "te": "II. రాష్ట్రవ్యాప్తంగా పంపిణీ అయిన పింఛన్లు 55,06,226."
+          "en": "II. Andhra Pradesh's revised WMA limit is ₹3,197 crore.",
+          "te": "II. ఆంధ్రప్రదేశ్ సవరించిన WMA పరిమితి ₹3,197 కోట్లు."
         },
         {
-          "en": "III. The disbursement percentage was 98.67%.",
-          "te": "III. పంపిణీ శాతం 98.67%."
+          "en": "III. WMA is a permanent grant from the Union Government.",
+          "te": "III. WMA కేంద్ర ప్రభుత్వం ఇచ్చే శాశ్వత గ్రాంటు."
         }
       ],
       "o": [
@@ -868,28 +543,72 @@
       ],
       "a": 0,
       "why": {
-        "en": "Statements I and II are correct. The dashboard showed 55,06,226 of 61,40,652 pensions disbursed, equal to 89.67%, not 98.67%.",
-        "te": "I, II సరైనవి. 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయ్యాయి; ఇది 89.67%, 98.67% కాదు."
+        "en": "I and II are correct. WMA is a short-term RBI liquidity facility, not a permanent Union grant.",
+        "te": "I, II సరైనవి. WMA అనేది RBI ఇచ్చే స్వల్పకాలిక ద్రవ్య సదుపాయం; కేంద్ర ప్రభుత్వ శాశ్వత గ్రాంటు కాదు."
       }
     },
     {
       "topic": "item1",
       "q": {
-        "en": "Which inference about a live pension dashboard is methodologically sound?",
-        "te": "ప్రత్యక్ష పింఛను డాష్‌బోర్డ్‌పై ఏ నిర్ధారణ పద్ధతిపరంగా సరైనది?"
+        "en": "Which of the following best explains the purpose of WMA?",
+        "te": "WMA ప్రధాన ఉద్దేశాన్ని కింది వాటిలో ఏది సరిగ్గా వివరిస్తుంది?"
       },
       "st": [
         {
-          "en": "I. A live snapshot should carry its observation date and time.",
-          "te": "I. ప్రత్యక్ష గణాంకానికి పరిశీలించిన తేదీ, సమయం ఉండాలి."
+          "en": "I. To bridge temporary mismatches between receipts and expenditure.",
+          "te": "I. ఆదాయ వసూళ్లు, ఖర్చుల మధ్య తాత్కాలిక అంతరాన్ని పూడ్చడం."
         },
         {
-          "en": "II. Released pensions and disbursed pensions are necessarily identical.",
-          "te": "II. విడుదలైన, పంపిణీ అయిన పింఛన్లు తప్పనిసరిగా సమానంగా ఉంటాయి."
+          "en": "II. To permanently finance a State's fiscal deficit.",
+          "te": "II. రాష్ట్ర ఆర్థిక లోటును శాశ్వతంగా భర్తీ చేయడం."
         },
         {
-          "en": "III. A snapshot should not automatically be described as a final monthly total.",
-          "te": "III. ఒక సమయపు గణాంకాన్ని స్వయంచాలకంగా నెలవారీ తుది మొత్తంగా పేర్కొనరాదు."
+          "en": "III. To replace tax devolution under the Finance Commission.",
+          "te": "III. ఆర్థిక సంఘం పన్నుల పంపిణీకి ప్రత్యామ్నాయంగా ఉండడం."
+        }
+      ],
+      "o": [
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Only I is correct. WMA is a short-term cash-management facility and does not replace grants, tax devolution or long-term fiscal planning.",
+        "te": "I మాత్రమే సరైనది. WMA స్వల్పకాలిక నగదు నిర్వహణ సదుపాయం; గ్రాంట్లు, పన్నుల పంపిణీ లేదా దీర్ఘకాలిక ఆర్థిక ప్రణాళికకు ప్రత్యామ్నాయం కాదు."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "With reference to the revised Special Drawing Facility (SDF) arrangement, consider the following statements:",
+        "te": "సవరించిన Special Drawing Facility (SDF) విధానానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. The maximum limit against eligible reserve-fund balances was raised from 50% to 75%.",
+          "te": "I. అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై గరిష్ఠ పరిమితిని 50% నుంచి 75%కు పెంచారు."
+        },
+        {
+          "en": "II. The revised arrangement took effect on 1 January 2027.",
+          "te": "II. సవరించిన విధానం 2027 జనవరి 1 నుంచి అమల్లోకి వచ్చింది."
+        },
+        {
+          "en": "III. The enhanced limit means that every State automatically receives a grant equal to 75% of its reserve fund.",
+          "te": "III. పెంచిన పరిమితి ప్రకారం ప్రతి రాష్ట్రానికి తన రిజర్వ్ ఫండ్‌లో 75% మొత్తాన్ని గ్రాంటుగా ఆటోమేటిక్‌గా ఇస్తారు."
         }
       ],
       "o": [
@@ -910,41 +629,121 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 0,
       "why": {
-        "en": "I and III are correct. Release and actual beneficiary-level disbursement are different stages, and a live value may change later.",
-        "te": "I, III సరైనవి. నిధుల విడుదల, లబ్ధిదారునికి వాస్తవ చెల్లింపు వేర్వేరు దశలు; ప్రత్యక్ష గణాంకం తర్వాత మారవచ్చు."
+        "en": "I and II are correct. The 75% figure is a ceiling for SDF against eligible reserve-fund balances under the prescribed calculation; it is not a grant entitlement.",
+        "te": "I, II సరైనవి. 75% అనేది నిర్దేశిత లెక్కింపు ప్రకారం అర్హమైన రిజర్వ్ ఫండ్ నిల్వలపై SDF గరిష్ఠ పరిమితి మాత్రమే; అది గ్రాంటు హక్కు కాదు."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "With reference to e-Samanvay, consider the following statements:",
+        "te": "e-Samanvayకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. It monitors compliance with directions issued in review meetings with States.",
+          "te": "I. రాష్ట్రాలతో సమీక్షా సమావేశాల్లో ఇచ్చిన ఆదేశాల అమలును పర్యవేక్షిస్తుంది."
+        },
+        {
+          "en": "II. It tracks progress of action plans submitted by State governments.",
+          "te": "II. రాష్ట్ర ప్రభుత్వాలు సమర్పించిన కార్యాచరణ ప్రణాళికల పురోగతిని పర్యవేక్షిస్తుంది."
+        },
+        {
+          "en": "III. It is a constitutional body created by an amendment to the Constitution.",
+          "te": "III. రాజ్యాంగ సవరణ ద్వారా ఏర్పడిన రాజ్యాంగ సంస్థ."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and II are correct. e-Samanvay is an administrative dashboard launched by the Ministry of Home Affairs, not a constitutional body.",
+        "te": "I, II సరైనవి. e-Samanvay హోం వ్యవహారాల మంత్రిత్వ శాఖ ప్రారంభించిన పరిపాలనా డాష్‌బోర్డ్; రాజ్యాంగ సంస్థ కాదు."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "With reference to e-Samanvay and Centre–State relations, consider the following statements:",
+        "te": "e-Samanvay మరియు కేంద్ర–రాష్ట్ర సంబంధాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Cooperative federalism emphasises coordination between the Union and States in areas of shared or interdependent governance.",
+          "te": "I. సహకార సమాఖ్యవాదం ఉమ్మడి లేదా పరస్పర ఆధారిత పరిపాలనా అంశాల్లో కేంద్రం, రాష్ట్రాల మధ్య సమన్వయాన్ని ప్రోత్సహిస్తుంది."
+        },
+        {
+          "en": "II. The launch of an administrative dashboard by itself transfers legislative powers from States to the Union.",
+          "te": "II. పరిపాలనా డాష్‌బోర్డ్ ప్రారంభించడం మాత్రమే రాష్ట్రాల శాసనాధికారాలను కేంద్రానికి బదిలీ చేస్తుంది."
+        },
+        {
+          "en": "III. e-Samanvay is intended to track follow-up on directions and State action plans.",
+          "te": "III. ఆదేశాలపై తదుపరి చర్యలు, రాష్ట్ర కార్యాచరణ ప్రణాళికల పురోగతిని పర్యవేక్షించడం e-Samanvay ఉద్దేశం."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and III are correct. An administrative monitoring platform can facilitate coordination but cannot, merely by its launch, alter the constitutional distribution of legislative powers.",
+        "te": "I, III సరైనవి. పరిపాలనా పర్యవేక్షణ వేదిక సమన్వయానికి తోడ్పడవచ్చు; కానీ దాని ప్రారంభం మాత్రమే రాజ్యాంగంలోని శాసనాధికారాల పంపిణీని మార్చదు."
       }
     },
     {
       "topic": "item3",
       "q": {
-        "en": "Consider the following statements about the Carbon Credit Trading Scheme (CCTS):",
-        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS)కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+        "en": "With reference to the ten-year milestone of PM Fasal Bima Yojana (PMFBY), consider the following statements:",
+        "te": "PM ఫసల్ బీమా యోజన (PMFBY) పదేళ్ల మైలురాయికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. The iron and steel sector was brought under notified greenhouse-gas emission-intensity targets.",
-          "te": "I. ఇనుము–ఉక్కు రంగాన్ని ప్రకటించిన గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాల పరిధిలోకి తీసుకువచ్చారు."
+          "en": "I. PMFBY was launched in 2016 and completed ten years of implementation in 2026.",
+          "te": "I. PMFBY 2016లో ప్రారంభమై 2026లో అమలులో పదేళ్లు పూర్తి చేసుకుంది."
         },
         {
-          "en": "II. The addition covered 255 obligated entities.",
-          "te": "II. ఈ చేరికలో 255 బాధ్యత కలిగిన సంస్థలు ఉన్నాయి."
+          "en": "II. The year-end review reported approximately ₹2.10 lakh crore in cumulative claims over the decade.",
+          "te": "II. దశాబ్ద కాలంలో సమీకృత క్లెయిమ్‌లు సుమారు ₹2.10 లక్షల కోట్లుగా సంవత్సరాంత సమీక్ష తెలిపింది."
         },
         {
-          "en": "III. The Indian Carbon Market compliance mechanism then covered 745 obligated entities in total.",
-          "te": "III. ఆ తర్వాత భారత కార్బన్ మార్కెట్ అనుసరణ వ్యవస్థ పరిధిలో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉన్నాయి."
+          "en": "III. Farmer coverage, farmer-paid premium and claims paid are distinct performance indicators.",
+          "te": "III. రైతుల బీమా పరిధి, రైతులు చెల్లించిన ప్రీమియం, చెల్లించిన క్లెయిమ్‌లు వేర్వేరు పనితీరు సూచికలు."
         }
       ],
       "o": [
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        },
-        {
-          "en": "I only",
-          "te": "I మాత్రమే"
-        },
         {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
@@ -952,32 +751,40 @@
         {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 2,
+      "a": 3,
       "why": {
-        "en": "All three statements are correct. The notification dated 29 December 2026 added 255 iron-and-steel entities, taking the total covered obligated entities to 745.",
-        "te": "మూడు ప్రకటనలూ సరైనవి. 2026 డిసెంబర్ 29నాటి నోటిఫికేషన్ ద్వారా 255 ఇనుము–ఉక్కు సంస్థలను చేర్చడంతో మొత్తం బాధ్యత కలిగిన సంస్థలు 745కు చేరాయి."
+        "en": "All three are correct. The indicators measure different dimensions: reach, contribution by farmers and claim settlement. A high cumulative claim figure alone does not prove timely settlement for every eligible farmer.",
+        "te": "మూడు ప్రకటనలూ సరైనవి. ఈ సూచికలు వేర్వేరు అంశాలను కొలుస్తాయి: పథకం పరిధి, రైతుల ప్రీమియం వాటా, క్లెయిమ్ చెల్లింపులు. మొత్తం క్లెయిమ్‌లు అధికంగా ఉండటం మాత్రమే ప్రతి అర్హ రైతుకు సకాలంలో చెల్లింపులు జరిగాయని నిరూపించదు."
       }
     },
     {
-      "topic": "item2",
+      "topic": "item3",
       "q": {
-        "en": "With reference to the 21st Rozgar Mela announcement, consider the following statements:",
-        "te": "21వ రోజ్‌గార్ మేళా ప్రకటనకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+        "en": "Which of the following are distinct performance indicators for a crop-insurance programme?",
+        "te": "పంట బీమా కార్యక్రమానికి సంబంధించి కింది వాటిలో ఏవి వేర్వేరు పనితీరు సూచికలు?"
       },
       "st": [
         {
-          "en": "I. The PIB announcement was dated 1 January 2027.",
-          "te": "I. PIB ప్రకటన తేదీ 2027 జనవరి 1."
+          "en": "I. Number of farmers insured.",
+          "te": "I. బీమా పొందిన రైతుల సంఖ్య."
         },
         {
-          "en": "II. The event was scheduled for 2 January at 11:00 AM.",
-          "te": "II. కార్యక్రమం జనవరి 2న ఉదయం 11 గంటలకు షెడ్యూల్ అయింది."
+          "en": "II. Premium collected.",
+          "te": "II. వసూలైన ప్రీమియం."
         },
         {
-          "en": "III. More than 71,000 appointment letters were announced.",
-          "te": "III. 71,000కు పైగా నియామక పత్రాలు ప్రకటించారు."
+          "en": "III. Claims disbursed.",
+          "te": "III. చెల్లించిన క్లెయిమ్‌లు."
         }
       ],
       "o": [
@@ -1000,160 +807,28 @@
       ],
       "a": 3,
       "why": {
-        "en": "All three statements match the PIB announcement. The scheduled event should not be described as completed without post-event confirmation.",
-        "te": "మూడు ప్రకటనలూ PIB ప్రకటనకు సరిపోతాయి. కార్యక్రమం షెడ్యూల్ అయినదని మాత్రమే చెప్పాలి; తర్వాతి ధృవీకరణ లేకుండా పూర్తయిందని చెప్పరాదు."
-      }
-    },
-    {
-      "topic": "item2",
-      "q": {
-        "en": "Which statements correctly describe the distinction between Rozgar Mela and PM-VBRY?",
-        "te": "రోజ్‌గార్ మేళా, PM-VBRY మధ్య తేడాను ఏ ప్రకటనలు సరిగ్గా వివరిస్తాయి?"
-      },
-      "st": [
-        {
-          "en": "I. Rozgar Mela includes distribution of appointment letters to newly appointed candidates.",
-          "te": "I. రోజ్‌గార్ మేళాలో కొత్తగా నియమితులైన వారికి నియామక పత్రాల పంపిణీ ఉంటుంది."
-        },
-        {
-          "en": "II. PM-VBRY is associated with incentives for formal employment.",
-          "te": "II. PM-VBRY అధికారిక ఉపాధికి ప్రోత్సాహకాలతో సంబంధం కలిగి ఉంది."
-        },
-        {
-          "en": "III. Both terms refer exclusively to carbon-market compliance.",
-          "te": "III. ఈ రెండు పదాలు కార్బన్ మార్కెట్ అనుసరణకే ప్రత్యేకంగా సంబంధించినవి."
-        }
-      ],
-      "o": [
-        {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        }
-      ],
-      "a": 0,
-      "why": {
-        "en": "I and II are correct. The third statement wrongly assigns an environment-policy function to employment initiatives.",
-        "te": "I, II సరైనవి. మూడవ ప్రకటన ఉపాధి కార్యక్రమాలకు పర్యావరణ విధాన పనిని తప్పుగా ఆపాదిస్తుంది."
-      }
-    },
-    {
-      "topic": "item6",
-      "q": {
-        "en": "Consider the following statements about India's coal-sector figures for December 2026:",
-        "te": "2026 డిసెంబర్‌కు సంబంధించిన భారత బొగ్గు రంగ గణాంకాలపై క్రింది ప్రకటనలను పరిశీలించండి:"
-      },
-      "st": [
-        {
-          "en": "I. Provisional coal production was 111.22 MT, up 9.48% year-on-year.",
-          "te": "I. తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 MTగా ఉండి, వార్షికంగా 9.48% పెరిగింది."
-        },
-        {
-          "en": "II. Provisional coal dispatch was 104.95 MT, up 16.46% year-on-year.",
-          "te": "II. తాత్కాలిక బొగ్గు రవాణా 104.95 MTగా ఉండి, వార్షికంగా 16.46% పెరిగింది."
-        },
-        {
-          "en": "III. Production and dispatch are identical accounting measures.",
-          "te": "III. ఉత్పత్తి, రవాణా ఒకే లెక్కల ప్రమాణాలు."
-        }
-      ],
-      "o": [
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        },
-        {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        }
-      ],
-      "a": 1,
-      "why": {
-        "en": "I and II are correct. Production records extraction; dispatch records supply sent onward, and the two may differ.",
-        "te": "I, II సరైనవి. ఉత్పత్తి తవ్వి తీసిన పరిమాణాన్ని, రవాణా పంపిన సరఫరాను సూచిస్తాయి; రెండూ వేర్వేరు."
-      }
-    },
-    {
-      "topic": "item5",
-      "q": {
-        "en": "Consider the following statements about Pariksha Pe Charcha 2027:",
-        "te": "పరీక్షా పే చర్చా 2027కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
-      },
-      "st": [
-        {
-          "en": "I. The 2027 programme is the tenth edition.",
-          "te": "I. 2027 కార్యక్రమం పదవ ఎడిషన్."
-        },
-        {
-          "en": "II. Registration was open to students of Classes VI to XII, teachers and parents.",
-          "te": "II. 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులకు నమోదు అవకాశం ఉంది."
-        },
-        {
-          "en": "III. The registration deadline was 23 January 2027.",
-          "te": "III. రిజిస్ట్రేషన్ చివరి తేదీ 2027 జనవరి 23."
-        }
-      ],
-      "o": [
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        },
-        {
-          "en": "I only",
-          "te": "I మాత్రమే"
-        },
-        {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        }
-      ],
-      "a": 2,
-      "why": {
-        "en": "All three statements match the Ministry of Education announcement dated 1 January 2027.",
-        "te": "మూడు ప్రకటనలూ 2027 జనవరి 1నాటి విద్యా మంత్రిత్వ శాఖ ప్రకటనకు సరిపోతాయి."
+        "en": "All three are separate indicators. Enrolment, premium and claims measure different parts of insurance coverage and performance.",
+        "te": "మూడు వేర్వేరు సూచికలే. నమోదు, ప్రీమియం, క్లెయిమ్‌లు బీమా పరిధి మరియు పనితీరులో వేర్వేరు అంశాలను కొలుస్తాయి."
       }
     },
     {
       "topic": "item4",
       "q": {
-        "en": "With reference to the SAJAG Dashboard and National Consumer Helpline, consider the following statements:",
-        "te": "SAJAG డాష్‌బోర్డ్ మరియు జాతీయ వినియోగదారుల హెల్ప్‌లైన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+        "en": "According to the 1 January 2027 PIB release on Project Cheetah, consider the following statements:",
+        "te": "ప్రాజెక్ట్ చిరుతపై 2027 జనవరి 1 PIB ప్రకటన ప్రకారం క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. SAJAG analyses grievance trends received through the National Consumer Helpline.",
-          "te": "I. SAJAG జాతీయ వినియోగదారుల హెల్ప్‌లైన్ ద్వారా వచ్చిన ఫిర్యాదుల ధోరణులను విశ్లేషిస్తుంది."
+          "en": "I. Five cubs were born to cheetah Veera at Kuno National Park.",
+          "te": "I. కునో జాతీయ ఉద్యానవనంలో చిరుత వీరాకు ఐదు పిల్లలు పుట్టాయి."
         },
         {
-          "en": "II. It can flag unusual increases in complaints against companies, sectors or cities.",
-          "te": "II. కంపెనీలు, రంగాలు లేదా నగరాలపై ఫిర్యాదులు అసాధారణంగా పెరిగితే ఇది గుర్తించగలదు."
+          "en": "II. India's reported cheetah population stood at 68.",
+          "te": "II. భారతదేశంలో చిరుతల మొత్తం సంఖ్య 68గా ప్రకటించారు."
         },
         {
-          "en": "III. NCH is a statutory Consumer Commission that issues judicial orders.",
-          "te": "III. NCH న్యాయ ఉత్తర్వులు జారీ చేసే చట్టబద్ధ వినియోగదారుల కమిషన్."
+          "en": "III. Of the reported population, 49 were India-born cheetahs.",
+          "te": "III. ప్రకటించిన మొత్తం సంఖ్యలో 49 చిరుతలు భారతదేశంలో పుట్టినవి."
         }
       ],
       "o": [
@@ -1162,8 +837,96 @@
           "te": "I మరియు II మాత్రమే"
         },
         {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
           "en": "I and III only",
           "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements match the PIB release. For conservation assessment, however, population size should be considered alongside survival, breeding success, habitat quality, prey availability and genetic health.",
+        "te": "మూడు ప్రకటనలూ PIB విడుదలకు అనుగుణంగా ఉన్నాయి. అయితే సంరక్షణ విజయాన్ని అంచనా వేయడంలో జంతువుల సంఖ్యతో పాటు జీవన శాతం, సంతానోత్పత్తి విజయం, నివాస నాణ్యత, ఆహార జంతువుల లభ్యత, జన్యు ఆరోగ్యాన్ని కూడా పరిశీలించాలి."
+      }
+    },
+    {
+      "topic": "item4",
+      "q": {
+        "en": "A scientifically sound assessment of a species reintroduction programme should consider:",
+        "te": "ఒక జాతి పునఃప్రవేశ కార్యక్రమాన్ని శాస్త్రీయంగా అంచనా వేయాలంటే ఏ అంశాలను పరిశీలించాలి?"
+      },
+      "st": [
+        {
+          "en": "I. Survival and breeding success.",
+          "te": "I. జీవన శాతం, సంతానోత్పత్తి విజయం."
+        },
+        {
+          "en": "II. Habitat connectivity and prey availability.",
+          "te": "II. నివాస ప్రాంతాల అనుసంధానం, ఆహార జంతువుల లభ్యత."
+        },
+        {
+          "en": "III. Genetic diversity and disease surveillance.",
+          "te": "III. జన్యు వైవిధ్యం, వ్యాధుల పర్యవేక్షణ."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three are essential. A rising headcount alone cannot establish ecological viability or long-term conservation success.",
+        "te": "మూడు అంశాలూ అవసరం. జంతువుల సంఖ్య పెరగడం ఒక్కటే పర్యావరణ స్థిరత్వం లేదా దీర్ఘకాల సంరక్షణ విజయాన్ని నిర్ధారించదు."
+      }
+    },
+    {
+      "topic": "item5",
+      "q": {
+        "en": "In the context of the Carbon Credit Trading Scheme (CCTS), consider the following statements about emission intensity:",
+        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) సందర్భంలో ఉద్గార తీవ్రతకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Emission intensity measures greenhouse-gas emissions per unit of output.",
+          "te": "I. ఉద్గార తీవ్రత అనేది ఉత్పత్తి యూనిట్‌కు గ్రీన్‌హౌస్ వాయు ఉద్గారాలను కొలుస్తుంది."
+        },
+        {
+          "en": "II. A decline in emission intensity necessarily guarantees a decline in an entity's total emissions, irrespective of output growth.",
+          "te": "II. ఉత్పత్తి ఎంత పెరిగినా ఉద్గార తీవ్రత తగ్గితే సంస్థ మొత్తం ఉద్గారాలు తప్పనిసరిగా తగ్గుతాయి."
+        },
+        {
+          "en": "III. Total emissions may rise even when emission intensity falls, if output expands sufficiently.",
+          "te": "III. ఉత్పత్తి తగినంతగా పెరిగితే ఉద్గార తీవ్రత తగ్గినా మొత్తం ఉద్గారాలు పెరగవచ్చు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
           "en": "II and III only",
@@ -1176,97 +939,51 @@
       ],
       "a": 0,
       "why": {
-        "en": "I and II are correct. NCH is a pre-litigation grievance mechanism, not a Consumer Commission.",
-        "te": "I, II సరైనవి. NCH న్యాయస్థానానికి వెళ్లే ముందరి ఫిర్యాదు పరిష్కార వ్యవస్థ; వినియోగదారుల కమిషన్ కాదు."
+        "en": "I and III are correct. Intensity is a ratio relative to output; it is not an absolute cap. Therefore, production growth can offset efficiency gains and increase total emissions.",
+        "te": "I, III సరైనవి. ఉద్గార తీవ్రత అనేది ఉత్పత్తితో పోల్చిన నిష్పత్తి; ఇది మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితి కాదు. అందువల్ల ఉత్పత్తి పెరుగుదల సామర్థ్య మెరుగుదల వల్ల వచ్చిన లాభాన్ని మించి మొత్తం ఉద్గారాలను పెంచవచ్చు."
       }
+    }
+  ],
+  "words": [
+    {
+      "w": "Liquidity",
+      "en": "Availability of cash or easily usable funds to meet payments.",
+      "te": "చెల్లింపులు చేయడానికి అందుబాటులో ఉండే నగదు లేదా సులభంగా వినియోగించగల నిధులు.",
+      "ex": "WMA supports short-term liquidity management.",
+      "ex_te": "WMA స్వల్పకాలిక ద్రవ్య నిర్వహణకు తోడ్పడుతుంది.",
+      "topic": "item1"
     },
     {
-      "topic": "item7",
-      "q": {
-        "en": "Consider the following statements about IEPFA's dividend-payment backlog clearance:",
-        "te": "IEPFA డివిడెండ్ చెల్లింపుల పెండింగ్ పరిష్కారానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
-      },
-      "st": [
-        {
-          "en": "I. IEPFA functions under the Ministry of Corporate Affairs.",
-          "te": "I. IEPFA కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది."
-        },
-        {
-          "en": "II. The identified backlog covered about 79,500 claims.",
-          "te": "II. గుర్తించిన పెండింగ్‌లో సుమారు 79,500 క్లెయిమ్‌లు ఉన్నాయి."
-        },
-        {
-          "en": "III. The authority reported disbursing approximately ₹188 crore in about two months.",
-          "te": "III. దాదాపు రెండు నెలల్లో సుమారు ₹188 కోట్లను చెల్లించినట్లు అథారిటీ తెలిపింది."
-        }
-      ],
-      "o": [
-        {
-          "en": "I only",
-          "te": "I మాత్రమే"
-        },
-        {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        }
-      ],
-      "a": 3,
-      "why": {
-        "en": "All three statements are consistent with the PIB release dated 1 January 2027. IEPFA works on investor education and protection, including eligible unclaimed amounts.",
-        "te": "మూడు ప్రకటనలూ 2027 జనవరి 1నాటి PIB ప్రకటనకు అనుగుణంగా ఉన్నాయి. అర్హులైన క్లెయిమ్ కాని మొత్తాలతో సహా పెట్టుబడిదారుల విద్య, రక్షణకు IEPFA పనిచేస్తుంది."
-      }
+      "w": "Compliance",
+      "en": "Acting in accordance with a rule, direction or legal requirement.",
+      "te": "నియమం, ఆదేశం లేదా చట్టపరమైన అవసరానికి అనుగుణంగా వ్యవహరించడం.",
+      "ex": "The dashboard tracks compliance with directions.",
+      "ex_te": "డాష్‌బోర్డ్ ఆదేశాల అమలును పర్యవేక్షిస్తుంది.",
+      "topic": "item2"
     },
     {
-      "topic": "item8",
-      "q": {
-        "en": "With reference to the cotton-import customs-duty exemption, consider the following statements:",
-        "te": "పత్తి దిగుమతి కస్టమ్స్ సుంకం మినహాయింపుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
-      },
-      "st": [
-        {
-          "en": "I. The exemption was extended up to 30 June 2027.",
-          "te": "I. ఈ మినహాయింపును 2027 జూన్ 30 వరకు పొడిగించారు."
-        },
-        {
-          "en": "II. The extension was notified through Notification No. 48/2026-Customs dated 31 December 2026.",
-          "te": "II. 2026 డిసెంబర్ 31నాటి నోటిఫికేషన్ నం. 48/2026-Customs ద్వారా పొడిగింపును ప్రకటించారు."
-        },
-        {
-          "en": "III. The measure is a direct cash subsidy paid to cotton farmers.",
-          "te": "III. ఈ చర్య పత్తి రైతులకు నేరుగా చెల్లించే నగదు సబ్సిడీ."
-        }
-      ],
-      "o": [
-        {
-          "en": "I only",
-          "te": "I మాత్రమే"
-        },
-        {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        }
-      ],
-      "a": 1,
-      "why": {
-        "en": "I and II are correct. The measure is a customs-duty exemption affecting import costs, not a direct cash subsidy.",
-        "te": "I, II సరైనవి. ఇది దిగుమతి ఖర్చులను ప్రభావితం చేసే కస్టమ్స్ సుంకం మినహాయింపు; నేరుగా నగదు సబ్సిడీ కాదు."
-      }
+      "w": "Cumulative",
+      "en": "Formed by adding amounts or results over a period.",
+      "te": "ఒక కాలవ్యవధిలో మొత్తాలను కలిపి ఏర్పడిన సమీకృత పరిమాణం.",
+      "ex": "The report gives cumulative claims over ten years.",
+      "ex_te": "నివేదిక పదేళ్ల సమీకృత క్లెయిమ్‌లను చూపిస్తుంది.",
+      "topic": "item3"
+    },
+    {
+      "w": "Reintroduction",
+      "en": "Returning a species to an area where it previously occurred.",
+      "te": "గతంలో నివసించిన ప్రాంతానికి ఒక జాతిని తిరిగి ప్రవేశపెట్టడం.",
+      "ex": "Cheetah reintroduction requires long-term monitoring.",
+      "ex_te": "చిరుతల పునఃప్రవేశానికి దీర్ఘకాల పర్యవేక్షణ అవసరం.",
+      "topic": "item4"
+    },
+    {
+      "w": "Intensity",
+      "en": "Emissions or resource use measured per unit of output.",
+      "te": "ఉత్పత్తి యూనిట్‌కు కొలిచే ఉద్గారాలు లేదా వనరుల వినియోగం.",
+      "ex": "Emission intensity is measured per unit of steel output.",
+      "ex_te": "ఉక్కు ఉత్పత్తి యూనిట్‌కు ఉద్గార తీవ్రతను కొలుస్తారు.",
+      "topic": "item5"
     }
   ]
 }
