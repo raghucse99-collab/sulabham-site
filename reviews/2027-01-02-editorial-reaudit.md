@@ -43,9 +43,9 @@ WMA is a short-term RBI advance that helps governments manage temporary mismatch
 ### 3. PM Fasal Bima Yojana: ten-year review
 **Priority:** High | **Syllabus:** Agriculture, inclusive growth, risk management
 
-**English:** The Agriculture Ministry's year-end review reported that PMFBY had completed ten years since its 2016 launch. It stated that more than 6.40 crore farmers had been insured at least once and cumulative crop-insurance claims of ₹2.10 lakh crore had been disbursed over the decade. These are cumulative programme figures; they should not be presented as the number of farmers insured in one year or as the total premium collected.
+**English:** The Agriculture Ministry's year-end review reported that PMFBY had completed ten years since its 2016 launch. It reported approximately 6.40 crore farmers covered during the decade and cumulative crop-insurance claims of ₹2.10 lakh crore. The review also reported that farmers paid approximately ₹40,000 crore in premiums and that ₹18,000 crore in claims was transferred during 2026. These are distinct indicators; the coverage figure should not be restated as a verified count of unique farmers insured at least once.
 
-**తెలుగు:** 2016లో ప్రారంభమైన ప్రధానమంత్రి ఫసల్ బీమా యోజన (PMFBY) పది సంవత్సరాలు పూర్తి చేసుకున్నట్లు వ్యవసాయ మంత్రిత్వ శాఖ సమీక్ష తెలిపింది. ఈ దశాబ్దంలో 6.40 కోట్లకు పైగా రైతులు కనీసం ఒక్కసారైనా బీమా పరిధిలోకి వచ్చారని, మొత్తం ₹2.10 లక్షల కోట్ల పంట బీమా క్లెయిమ్‌లు చెల్లించారని పేర్కొంది. ఇవి పదేళ్ల సమీకృత గణాంకాలు; ఒకే సంవత్సరంలో బీమా పొందిన రైతుల సంఖ్యగా లేదా మొత్తం ప్రీమియంగా చూపరాదు.
+**తెలుగు:** 2016లో ప్రారంభమైన ప్రధానమంత్రి ఫసల్ బీమా యోజన (PMFBY) పది సంవత్సరాలు పూర్తి చేసుకున్నట్లు వ్యవసాయ మంత్రిత్వ శాఖ సమీక్ష తెలిపింది. ఈ దశాబ్దంలో సుమారు 6.40 కోట్ల మంది రైతులు పథకం పరిధిలోకి వచ్చారని, సమీకృత పంట బీమా క్లెయిమ్‌లు ₹2.10 లక్షల కోట్లుగా ఉన్నాయని తెలిపింది. రైతులు సుమారు ₹40,000 కోట్ల ప్రీమియం చెల్లించారని, 2026లోనే ₹18,000 కోట్ల క్లెయిమ్‌లు బదిలీ అయ్యాయని కూడా సమీక్ష పేర్కొంది. ఇవి వేర్వేరు సూచికలు; 6.40 కోట్ల సంఖ్యను కనీసం ఒక్కసారైనా బీమా పొందిన ప్రత్యేక రైతుల ధృవీకరించిన సంఖ్యగా పేర్కొనరాదు.
 
 **Prelims trap:** Distinguish farmer coverage, premium paid and claims disbursed. They are different indicators.
 
@@ -53,20 +53,22 @@ WMA is a short-term RBI advance that helps governments manage temporary mismatch
 
 **Primary sources:** PIB, Ministry of Agriculture year-end review, 2026. https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357872&lang=1&reg=1 and PIB agriculture review https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2357080&lang=1&reg=48
 
-### 4. Andhra Pradesh: strategic barytes reserves at Mangampeta
-**Priority:** High if Government Order is verified | **Syllabus:** Andhra Pradesh economy, mineral resources, energy security
+### 4. Carbon Credit Trading Scheme: emission-intensity targets for iron and steel
+**Priority:** High | **Syllabus:** Environment, industry, climate policy, Indian economy
 
-**English:** News reports dated 1 January 2027 say Andhra Pradesh has directed the creation of a 30-lakh-tonne strategic stockpile of Grade CDW barytes at Mangampeta in Kadapa district, with a separate 5,000-tonne reserve for defence requirements. Barytes is used in drilling fluids for oil and gas exploration. This is a strong State-specific topic because it links mineral conservation, domestic industrial supply, export policy and energy security.
+**English:** The Ministry of Environment, Forest and Climate Change notified greenhouse-gas emission-intensity targets under the Carbon Credit Trading Scheme for 255 obligated entities in the iron and steel sector on 29 December 2026. The wider Indian Carbon Market framework covers 745 obligated entities. The scheme uses emission-intensity targets: performance is measured against greenhouse-gas emissions per unit of output, not simply by comparing total emissions. Entities that outperform the prescribed targets can receive Carbon Credit Certificates; entities that fall short must meet the prescribed compliance requirement.
 
-**తెలుగు:** 2027 జనవరి 1నాటి వార్తా నివేదికల ప్రకారం, కడప జిల్లాలోని మంగంపేటలో 30 లక్షల టన్నుల Grade CDW బరైట్స్ వ్యూహాత్మక నిల్వను, రక్షణ అవసరాల కోసం ప్రత్యేకంగా 5,000 టన్నుల నిల్వను ఏర్పాటు చేయాలని ఆంధ్రప్రదేశ్ ప్రభుత్వం ఆదేశించినట్లు సమాచారం. చమురు, సహజ వాయువు అన్వేషణలో ఉపయోగించే డ్రిల్లింగ్ ద్రవాల్లో బరైట్స్ కీలకం. ఖనిజ సంరక్షణ, దేశీయ పరిశ్రమలకు సరఫరా, ఎగుమతి విధానం, ఇంధన భద్రతలను అనుసంధానించే రాష్ట్ర అంశం ఇది.
+A key analytical distinction is that a fall in emissions intensity does not automatically mean a fall in absolute emissions. If production expands sufficiently, total emissions can still rise. This distinction matters when evaluating industrial decarbonisation.
 
-**Verification gate:** Do not publish as a confirmed government decision until the Industries and Commerce Department Government Order / APMDC primary document is obtained and checked. News reports are leads, not substitutes for the order.
+**తెలుగు:** పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ 2026 డిసెంబర్ 29న కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ కింద ఇనుము–ఉక్కు రంగంలోని 255 బాధ్యత కలిగిన సంస్థలకు గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాలను ప్రకటించింది. విస్తృత భారత కార్బన్ మార్కెట్ వ్యవస్థలో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉన్నాయి. ఈ పథకంలో ఉత్పత్తి యూనిట్‌కు వచ్చే ఉద్గారాల ఆధారంగా తీవ్రత లక్ష్యాలను కొలుస్తారు; మొత్తం ఉద్గారాల సంఖ్యను మాత్రమే పోల్చరు. నిర్దేశిత లక్ష్యాల కంటే మెరుగైన పనితీరు కనబరిచిన సంస్థలకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు; లక్ష్యాలను చేరుకోని సంస్థలు నిబంధనల ప్రకారం అవసరమైన క్రెడిట్‌లను సమర్పించాలి.
 
-**Prelims trap:** Mangampeta barytes is a mineral-resource and industrial-input issue; do not describe barytes as a fuel.
+ముఖ్యమైన విశ్లేషణాత్మక అంశం ఏమిటంటే, ఉద్గార తీవ్రత తగ్గడం వల్ల మొత్తం ఉద్గారాలు తప్పనిసరిగా తగ్గవు. ఉత్పత్తి తగినంతగా పెరిగితే మొత్తం ఉద్గారాలు ఇంకా పెరగవచ్చు. పారిశ్రామిక రంగం కార్బన్ ఉద్గారాలను తగ్గిస్తున్నదా అనే అంచనాలో ఈ తేడా కీలకం.
 
-**Mains angle:** Examine how strategic mineral stockpiles can balance export earnings with domestic industrial and national-security needs.
+**Prelims trap:** Emission intensity is emissions per unit of output; it is not an absolute cap on total emissions.
 
-**Current secondary reporting:** The New Indian Express, 1 January 2027. https://www.newindianexpress.com/states/andhra-pradesh/2027/Jan/01/andhra-creates-strategic-barytes-reserves-at-mangampeta-for-energy-security-defence-needs
+**Mains angle:** Assess whether intensity-based compliance can support industrial decarbonisation while output expands; discuss the need to monitor absolute emissions as well.
+
+**Primary source:** PIB, Ministry of Environment, Forest and Climate Change, 29 December 2026, Release ID 2358019. https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&lang=1&reg=48
 
 ### 5. Project Cheetah: five cubs born at Kuno
 **Priority:** Medium | **Syllabus:** Environment, biodiversity conservation, species reintroduction
