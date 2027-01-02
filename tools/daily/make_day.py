@@ -49,6 +49,7 @@ body{width:1080px;height:1350px;font-family:NS,NT,sans-serif;color:#16324a;backg
 .top{position:relative;background:var(--c);color:#fff;padding:46px 56px 44px;overflow:hidden}
 .top::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.18),transparent 55%),linear-gradient(180deg,transparent 60%,rgba(0,0,0,.18));pointer-events:none}
 .art{position:absolute;right:28px;top:120px;width:330px;height:330px;opacity:.33}
+.top.has-photo h1,.top.has-photo .line{max-width:620px}.photo{position:absolute;right:48px;top:150px;width:300px;height:250px;object-fit:cover;border:7px solid rgba(255,255,255,.9);border-radius:22px;box-shadow:0 12px 28px rgba(0,0,0,.24);z-index:1}.photo-credit{position:absolute;right:54px;top:410px;max-width:300px;padding:5px 10px;border-radius:7px;background:rgba(10,25,38,.72);color:#fff;font-size:13px;line-height:1.25;z-index:2}
 .brand{display:flex;align-items:center;gap:14px;font-family:AK;font-weight:800;font-size:38px;position:relative;z-index:1}
 .brand img{width:58px;height:58px;background:#16324a;border-radius:14px;padding:4px}
 .brand b{color:#ffd45c}
@@ -87,9 +88,14 @@ def page(D, it, m):
     facts = ''.join(f'<div class="row"><div class="k">{e(L(k))}</div><div class="v">{e(L(v))}</div></div>' for k, v in [it['facts'][i] for i in it.get('cf', range(min(5, len(it.get('facts', [])))))])
     src = f'<span class="src">{e(L(it["src"]))}</span>' if it.get('src') else ''
     trap = f'<div class="trap"><b>{LAB[m]["trap"]}</b> {e(L(it["trap"]))}</div>' if it.get('trap') else ''
+    photo = it.get('photo')
+    if photo:
+        photo_html = '<img class="photo" src="{u}" alt="{alt}"><span class="photo-credit">{credit}</span>'.format(u=html.escape(photo['u'], quote=True), alt=html.escape(L(photo['alt']), quote=True), credit=e(L(photo['credit'])))
+    else:
+        photo_html = f'<svg class="art" viewBox="0 0 400 400">{ART.get(it.get("icon") or it["id"], ART["calendar"])}</svg>'
     return f"""<!doctype html><html class="{m}"><head><meta charset="utf-8"><style>{FONTS}{CSS}</style></head>
 <body class="{m}"><div class="card" style="--c:{it['color']}">
-<div class="top"><svg class="art" viewBox="0 0 400 400">{ART.get(it.get('icon') or it['id'], ART['calendar'])}</svg>
+<div class="top{' has-photo' if photo else ''}">{photo_html}
 <div class="brand"><img src="{LOGO}" alt="">{'<span>సులభం</span>' if m=='te' else '<span>Sula<b>bham</b></span>'}</div><div class="date">{date}</div>
 {src}<span class="tag">{e(L(it['tag']))}</span><h1>{e(L(it['title']))}</h1><p class="line">{e(L(it['line']))}</p></div>
 <div class="bot"><div class="facts">{facts}</div>{trap}</div>
@@ -310,6 +316,11 @@ def validate(D):
         for p in it['easy']: bi(p, 'easy')
         for r in it['facts']: bi(r[0], 'fact key'); bi(r[1], 'fact value')
         if 'chain' in it: bi(it['chain']['h'], 'chain'); [bi(x, 'chain item') for x in it['chain']['l']]
+        if 'photo' in it:
+            ph = it['photo']
+            assert isinstance(ph, dict), f"{it['id']}: photo must be an object"
+            assert str(ph.get('u', '')).startswith('https://'), f"{it['id']}: photo.u must be an HTTPS image URL"
+            bi(ph.get('alt'), 'photo alt text'); bi(ph.get('credit'), 'photo credit')
         for pc in it.get('pics', []):
             assert pc['type'] in ('timeline', 'flow', 'compare', 'dots', 'bars', 'map', 'mindmap'), f"{it['id']}: bad pic type"
             if pc['type'] == 'mindmap': bi(pc['c'], 'mindmap centre'); assert 3 <= len(pc['br']) <= 8, 'mindmap: 3-8 branches'; [bi(b['t'], 'mindmap branch') or [bi(z, 'mindmap leaf') for z in b.get('l', [])] for b in pc['br']]

@@ -35,6 +35,17 @@ Audience: Andhra Pradesh exam aspirants (APPSC Group 1/2, AP DSC, AP Police SI/P
 - `icon` (poster artwork): one of sirsyed(book), poverty(house), food(wheat), ghats(mountains), unsc(globe/UN), oci(passport), law, rocket, trophy, rupee, leaf, shield, calendar.
 
 ## Pictures (required — aspirants understand faster with pictures)
+
+### Real topic photographs on cards (optional)
+For an item with a suitable, verified photograph, add a `photo` object at item level. The renderer places the photograph on the topic card instead of the decorative icon and prints the bilingual source/credit below it. Use only an HTTPS image URL that is permitted for reuse or supplied by an official source; do not use unrelated stock images. Keep the image relevant to the exact topic. If no suitable image is available, omit `photo` and the existing icon remains as a fallback.
+
+```json
+"photo": {
+  "u": "https://example.gov.in/path/to/image.jpg",
+  "alt": {"en": "Relevant description of the image", "te": "చిత్రానికి సరైన తెలుగు వివరణ"},
+  "credit": {"en": "Source: Official department", "te": "మూలం: అధికారిక శాఖ"}
+}
+```
 Every item must have at least one picture in `pics` (articles: 1–2). Choose the type that best explains the idea:
 - `timeline` — life of a person, history of an event/law: `{"type":"timeline","h":{..},"items":[{"y":"1864","t":{..},"hl":1}],"cap":{..}}` (`hl` = bold, most-asked dates)
 - `flow` — process / cause → effect / how something works / old law → new law: `{"type":"flow","h":{..},"items":[{"i":"🌾","t":{..}}]}` (2–6 steps, one emoji each)
