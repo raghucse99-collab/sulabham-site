@@ -1,0 +1,83 @@
+name: Preview daily current-affairs cards
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Edition date (YYYY-MM-DD)"
+        required: true
+        type: string
+        default: "2027-01-02"
+      source_ref:
+        description: "Branch containing the daily JSON edition"
+        required: true
+        type: string
+        default: "content-review/morning-2027-01-02"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-card-preview
+  cancel-in-progress: true
+
+jobs:
+  render-preview:
+    name: Render English and Telugu preview cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out selected edition branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_ref }}
+
+      - name: Validate edition date and source file
+        env:
+          DAY_DATE: ${{ inputs.date }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$DAY_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "Date must use YYYY-MM-DD."
+            exit 1
+          fi
+          test -f "days/$DAY_DATE.json"
+          test -f tools/daily/make_day.py
+          test -d tools/daily/fonts
+          echo "Preview source: days/$DAY_DATE.json"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install card-rendering dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright Pillow
+          python -m playwright install --with-deps chromium
+
+      - name: Generate cards in the temporary runner workspace
+        env:
+          DAY_DATE: ${{ inputs.date }}
+        run: |
+          set -euo pipefail
+          python tools/daily/make_day.py "days/$DAY_DATE.json"
+          test -s "cards/$DAY_DATE/summary-en.png"
+          test -s "cards/$DAY_DATE/summary-te.png"
+          test -s "cards/$DAY_DATE/quiz-en.png"
+          test -s "cards/$DAY_DATE/quiz-te.png"
+          test -s "cards/$DAY_DATE/captions-en.txt"
+          test -s "cards/$DAY_DATE/captions-te.txt"
+          echo "Generated bilingual summary, topic cards, quiz cards and captions."
+
+      - name: Upload preview-only artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sulabham-daily-preview-${{ inputs.date }}
+          path: cards/${{ inputs.date }}/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Confirm no publication step exists
+        run: echo "Preview artifact created only. No Git commit, Pages deployment, website publication or Telegram post was performed."
