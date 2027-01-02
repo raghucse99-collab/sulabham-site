@@ -7,7 +7,7 @@
   "items": [
     {
       "id": "westasia",
-      "cat": "international",
+      "cat": "ir",
       "title": {
         "en": "Cabinet Committee on Security reviews developments in West Asia",
         "te": "పశ్చిమాసియా పరిణామాలపై భద్రతా వ్యవహారాల కేబినెట్ కమిటీ సమీక్ష"
@@ -71,7 +71,7 @@
     },
     {
       "id": "drdo",
-      "cat": "science",
+      "cat": "defence",
       "title": {
         "en": "DRDO marks its 69th Foundation Day",
         "te": "DRDO 69వ వ్యవస్థాపక దినోత్సవం"
@@ -539,7 +539,7 @@
     },
     {
       "id": "girmitiya",
-      "cat": "culture",
+      "cat": "ir",
       "title": {
         "en": "First World Girmitiya Games to be held in Kolkata, 3–5 January",
         "te": "తొలి వరల్డ్ గిర్మిటియా క్రీడలు జనవరి 3–5 తేదీల్లో కోల్‌కతాలో"
@@ -613,7 +613,7 @@
     },
     {
       "id": "sajag",
-      "cat": "governance",
+      "cat": "polity",
       "title": {
         "en": "SAJAG dashboard strengthens monitoring of consumer grievances",
         "te": "వినియోగదారుల ఫిర్యాదుల పర్యవేక్షణకు SAJAG డాష్‌బోర్డ్"
@@ -677,7 +677,7 @@
     },
     {
       "id": "narihealth",
-      "cat": "social",
+      "cat": "health",
       "title": {
         "en": "Vice-President launches women’s empowerment and preventive-health initiatives in Madhya Pradesh",
         "te": "మధ్యప్రదేశ్‌లో మహిళా సాధికారత, నివారణ ఆరోగ్య కార్యక్రమాలను ప్రారంభించిన ఉపరాష్ట్రపతి"
@@ -776,26 +776,26 @@
       },
       "st": [
         {
-          "en": "I. It deals with major national-security matters.",
-          "te": "I. ఇది ప్రధాన జాతీయ భద్రతా అంశాలను పరిశీలిస్తుంది."
+          "en": "I. CCS is an executive Cabinet committee.",
+          "te": "ప్రకటన I. CCS is an executive Cabinet committee."
         },
         {
-          "en": "II. It is a constitutional body created by an express Article of the Constitution.",
-          "te": "II. ఇది రాజ్యాంగంలోని ప్రత్యేక అధికరణం ద్వారా ఏర్పడిన రాజ్యాంగ సంస్థ."
+          "en": "II. It is expressly established as a constitutional body by the Constitution.",
+          "te": "ప్రకటన II. It is expressly established as a constitutional body by the Constitution."
         },
         {
-          "en": "III. West Asian instability may affect India's energy and maritime interests.",
-          "te": "III. పశ్చిమాసియా అస్థిరత భారత ఇంధన, సముద్ర ప్రయోజనాలను ప్రభావితం చేయవచ్చు."
+          "en": "III. West Asian instability can affect India's energy and maritime interests.",
+          "te": "ప్రకటన III. West Asian instability can affect India's energy and maritime interests."
         }
       ],
       "o": [
         {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        },
-        {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
           "en": "II and III only",
@@ -808,8 +808,8 @@
       ],
       "a": 0,
       "why": {
-        "en": "CCS is an executive Cabinet committee, not a constitutional body. Statements I and III are correct.",
-        "te": "CCS కార్యనిర్వాహక కేబినెట్ కమిటీ; రాజ్యాంగ సంస్థ కాదు. I, III సరైనవి."
+        "en": "CCS is an executive Cabinet committee, not a constitutional body. I and III are correct.",
+        "te": "CCS is an executive Cabinet committee, not a constitutional body. I and III are correct."
       }
     },
     {
@@ -820,27 +820,41 @@
       },
       "o": [
         {
-          "en": "Ministry of Science and Technology",
-          "te": "శాస్త్ర సాంకేతిక మంత్రిత్వ శాఖ"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Ministry of Defence",
-          "te": "రక్షణ మంత్రిత్వ శాఖ"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Ministry of Home Affairs",
-          "te": "హోం వ్యవహారాల మంత్రిత్వ శాఖ"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "Department of Space",
-          "te": "అంతరిక్ష శాఖ"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 1,
       "why": {
-        "en": "DRDO functions under the Ministry of Defence; ISRO is associated with the Department of Space.",
-        "te": "DRDO రక్షణ మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది; ISRO అంతరిక్ష శాఖతో సంబంధం కలిగి ఉంటుంది."
-      }
+        "en": "DRDO was established in 1958 and works under the Ministry of Defence; it is distinct from ISRO.",
+        "te": "DRDO was established in 1958 and works under the Ministry of Defence; it is distinct from ISRO."
+      },
+      "st": [
+        {
+          "en": "I. DRDO was established in 1958.",
+          "te": "ప్రకటన I. DRDO was established in 1958."
+        },
+        {
+          "en": "II. DRDO functions under the Ministry of Defence.",
+          "te": "ప్రకటన II. DRDO functions under the Ministry of Defence."
+        },
+        {
+          "en": "III. DRDO and ISRO are the same organisation.",
+          "te": "ప్రకటన III. DRDO and ISRO are the same organisation."
+        }
+      ]
     },
     {
       "topic": "bis-shoes",
@@ -850,27 +864,41 @@
       },
       "o": [
         {
-          "en": "It frames monetary policy.",
-          "te": "ఇది ద్రవ్య విధానాన్ని రూపొందిస్తుంది."
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "It is India's national standards body.",
-          "te": "ఇది భారత జాతీయ ప్రమాణాల సంస్థ."
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "It conducts parliamentary elections.",
-          "te": "ఇది పార్లమెంటు ఎన్నికలు నిర్వహిస్తుంది."
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "It regulates insurance premiums.",
-          "te": "ఇది బీమా ప్రీమియంలను నియంత్రిస్తుంది."
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 1,
       "why": {
-        "en": "BIS develops and publishes standards and operates certification mechanisms under the applicable legal framework.",
-        "te": "వర్తించే చట్టపరమైన వ్యవస్థ కింద BIS ప్రమాణాలను రూపొందించి ప్రచురిస్తుంది, ధృవీకరణ వ్యవస్థలను నిర్వహిస్తుంది."
-      }
+        "en": "BIS is the national standards body under the BIS Act, 2016. Publication of a standard does not by itself make certification compulsory.",
+        "te": "BIS is the national standards body under the BIS Act, 2016. Publication of a standard does not by itself make certification compulsory."
+      },
+      "st": [
+        {
+          "en": "I. BIS is India's national standards body.",
+          "te": "ప్రకటన I. BIS is India's national standards body."
+        },
+        {
+          "en": "II. BIS operates under the BIS Act, 2016.",
+          "te": "ప్రకటన II. BIS operates under the BIS Act, 2016."
+        },
+        {
+          "en": "III. Every published Indian Standard automatically makes certification compulsory.",
+          "te": "ప్రకటన III. Every published Indian Standard automatically makes certification compulsory."
+        }
+      ]
     },
     {
       "topic": "coal",
@@ -880,27 +908,41 @@
       },
       "o": [
         {
-          "en": "Coal production",
-          "te": "బొగ్గు ఉత్పత్తి"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Coal movement to consumers",
-          "te": "వినియోగదారులకు బొగ్గు తరలింపు"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Supply to destinations",
-          "te": "గమ్యస్థానాలకు సరఫరా"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "Distribution logistics",
-          "te": "పంపిణీ రవాణా నిర్వహణ"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 0,
+      "a": 2,
       "why": {
-        "en": "Dispatch measures coal supplied or moved; production measures coal extracted or produced. The two may differ because of stocks and logistics.",
-        "te": "పంపిణీ అంటే సరఫరా/తరలింపు; ఉత్పత్తి అంటే గనుల నుంచి వెలికితీత లేదా తయారీ. నిల్వలు, రవాణా కారణంగా రెండూ భిన్నంగా ఉండవచ్చు."
-      }
+        "en": "Dispatch and production are different measures; stocks and logistics can separate them. Coal combustion emits greenhouse gases.",
+        "te": "Dispatch and production are different measures; stocks and logistics can separate them. Coal combustion emits greenhouse gases."
+      },
+      "st": [
+        {
+          "en": "I. Coal dispatch measures supply or movement of coal.",
+          "te": "ప్రకటన I. Coal dispatch measures supply or movement of coal."
+        },
+        {
+          "en": "II. Dispatch and production are always identical in a given month.",
+          "te": "ప్రకటన II. Dispatch and production are always identical in a given month."
+        },
+        {
+          "en": "III. Coal combustion contributes to greenhouse-gas emissions.",
+          "te": "ప్రకటన III. Coal combustion contributes to greenhouse-gas emissions."
+        }
+      ]
     },
     {
       "topic": "landrecords",
@@ -910,27 +952,41 @@
       },
       "o": [
         {
-          "en": "Union List",
-          "te": "కేంద్ర జాబితా"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "State List",
-          "te": "రాష్ట్ర జాబితా"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Concurrent List",
-          "te": "ఉమ్మడి జాబితా"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "Residuary subjects",
-          "te": "అవశిష్ట అంశాలు"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 0,
       "why": {
-        "en": "Land is primarily a State List subject under Entry 18, subject to constitutional qualifications and other relevant entries.",
-        "te": "రాజ్యాంగ పరిమితులు, సంబంధిత ఇతర ప్రవేశాలకు లోబడి భూమి ప్రధానంగా రాష్ట్ర జాబితాలోని 18వ ప్రవేశం కిందకు వస్తుంది."
-      }
+        "en": "Land is primarily in State List Entry 18. Revenue records are important evidence but are not invariably conclusive title.",
+        "te": "Land is primarily in State List Entry 18. Revenue records are important evidence but are not invariably conclusive title."
+      },
+      "st": [
+        {
+          "en": "I. Land is primarily a State List subject under Entry 18.",
+          "te": "ప్రకటన I. Land is primarily a State List subject under Entry 18."
+        },
+        {
+          "en": "II. Survey and land-record administration are governed by State laws.",
+          "te": "ప్రకటన II. Survey and land-record administration are governed by State laws."
+        },
+        {
+          "en": "III. A record-of-rights entry is in every case conclusive proof of title.",
+          "te": "ప్రకటన III. A record-of-rights entry is in every case conclusive proof of title."
+        }
+      ]
     },
     {
       "topic": "pmposhan",
@@ -940,27 +996,41 @@
       },
       "o": [
         {
-          "en": "Provide school meals and improve child nutrition",
-          "te": "పాఠశాల భోజనం అందించి పిల్లల పోషణ మెరుగుపరచడం"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Provide crop insurance",
-          "te": "పంట బీమా అందించడం"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Fund higher education loans",
-          "te": "ఉన్నత విద్య రుణాలకు నిధులు"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "Regulate school examinations",
-          "te": "పాఠశాల పరీక్షలను నియంత్రించడం"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 0,
       "why": {
-        "en": "PM POSHAN is the national school-meal programme, linking nutrition with attendance and retention.",
-        "te": "PM POSHAN జాతీయ పాఠశాల భోజన పథకం; పోషణను హాజరు, పాఠశాలలో కొనసాగింపుతో అనుసంధానిస్తుంది."
-      }
+        "en": "PM POSHAN links school meals with nutrition and educational participation. Fund release does not independently establish quality.",
+        "te": "PM POSHAN links school meals with nutrition and educational participation. Fund release does not independently establish quality."
+      },
+      "st": [
+        {
+          "en": "I. PM POSHAN is a school-meal programme.",
+          "te": "ప్రకటన I. PM POSHAN is a school-meal programme."
+        },
+        {
+          "en": "II. Nutrition is one of its central objectives.",
+          "te": "ప్రకటన II. Nutrition is one of its central objectives."
+        },
+        {
+          "en": "III. Fund release alone proves meal quality at every school.",
+          "te": "ప్రకటన III. Fund release alone proves meal quality at every school."
+        }
+      ]
     },
     {
       "topic": "udyana",
@@ -970,27 +1040,41 @@
       },
       "o": [
         {
-          "en": "20%",
-          "te": "20%"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "50%",
-          "te": "50%"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "80%",
-          "te": "80%"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "100%",
-          "te": "100%"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 2,
+      "a": 1,
       "why": {
-        "en": "The government share is ₹624 of ₹780: 624/780 × 100 = 80%.",
-        "te": "ప్రభుత్వ వాటా ₹780లో ₹624: 624/780 × 100 = 80%."
-      }
+        "en": "The government bears ₹624 of ₹780 (80%); farmer pays ₹156. Tankers are emergency support, not a substitute for conservation.",
+        "te": "The government bears ₹624 of ₹780 (80%); farmer pays ₹156. Tankers are emergency support, not a substitute for conservation."
+      },
+      "st": [
+        {
+          "en": "I. Udyana Sanjeevani targets orchard support in drought-hit districts.",
+          "te": "ప్రకటన I. Udyana Sanjeevani targets orchard support in drought-hit districts."
+        },
+        {
+          "en": "II. The farmer's reported share per 5,000-litre tanker is ₹156.",
+          "te": "ప్రకటన II. The farmer's reported share per 5,000-litre tanker is ₹156."
+        },
+        {
+          "en": "III. Tanker support replaces long-term water conservation.",
+          "te": "ప్రకటన III. Tanker support replaces long-term water conservation."
+        }
+      ]
     },
     {
       "topic": "courtjobs",
@@ -1000,27 +1084,41 @@
       },
       "o": [
         {
-          "en": "2–20 January 2027",
-          "te": "2027 జనవరి 2–20"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "18 January–8 February 2027",
-          "te": "2027 జనవరి 18–ఫిబ్రవరి 8"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "1–15 February 2027",
-          "te": "2027 ఫిబ్రవరి 1–15"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "8–28 February 2027",
-          "te": "2027 ఫిబ్రవరి 8–28"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 3,
       "why": {
-        "en": "The reported window is 18 January to 8 February 2027. Candidates must verify dates and conditions in the original High Court notice.",
-        "te": "నివేదించిన గడువు 2027 జనవరి 18 నుంచి ఫిబ్రవరి 8 వరకు. అసలు హైకోర్టు నోటీసులో తేదీలు, షరతులు ధృవీకరించాలి."
-      }
+        "en": "The reported figures are 292 posts, applications 18 Jan–8 Feb 2027, and notification dated 30 Dec 2026.",
+        "te": "The reported figures are 292 posts, applications 18 Jan–8 Feb 2027, and notification dated 30 Dec 2026."
+      },
+      "st": [
+        {
+          "en": "I. The reported AP district-court Junior Assistant vacancies number 292.",
+          "te": "ప్రకటన I. The reported AP district-court Junior Assistant vacancies number 292."
+        },
+        {
+          "en": "II. The reported application window begins on 18 January 2027.",
+          "te": "ప్రకటన II. The reported application window begins on 18 January 2027."
+        },
+        {
+          "en": "III. The notification date reported is 30 December 2026.",
+          "te": "ప్రకటన III. The notification date reported is 30 December 2026."
+        }
+      ]
     },
     {
       "topic": "girmitiya",
@@ -1030,27 +1128,41 @@
       },
       "o": [
         {
-          "en": "Indentured Indian labour migration under colonial rule",
-          "te": "వలస పాలనలో ఒప్పంద కార్మికులుగా భారతీయుల వలస"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Ancient maritime guilds",
-          "te": "ప్రాచీన సముద్ర వాణిజ్య సంఘాలు"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "Post-1947 refugee resettlement",
-          "te": "1947 తరువాత శరణార్థుల పునరావాసం"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "European industrial workers",
-          "te": "యూరోపియన్ పారిశ్రామిక కార్మికులు"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 0,
       "why": {
-        "en": "Girmitiya derives from 'girmit', a local rendering of 'agreement', and refers to indentured labourers sent overseas from the colonial period.",
-        "te": "'గిర్మిటియా' పదం 'agreement'కు స్థానిక రూపమైన 'గిర్మిట్' నుంచి వచ్చింది; వలస పాలనలో విదేశాలకు పంపిన ఒప్పంద కార్మికులను సూచిస్తుంది."
-      }
+        "en": "Girmitiya derives from 'girmit', a rendering of 'agreement'; games are scheduled in Kolkata.",
+        "te": "Girmitiya derives from 'girmit', a rendering of 'agreement'; games are scheduled in Kolkata."
+      },
+      "st": [
+        {
+          "en": "I. Girmitiya is associated with indentured Indian labour migration.",
+          "te": "ప్రకటన I. Girmitiya is associated with indentured Indian labour migration."
+        },
+        {
+          "en": "II. The term is linked to the word 'agreement'.",
+          "te": "ప్రకటన II. The term is linked to the word 'agreement'."
+        },
+        {
+          "en": "III. The first World Girmitiya Games are scheduled in Kolkata.",
+          "te": "ప్రకటన III. The first World Girmitiya Games are scheduled in Kolkata."
+        }
+      ]
     },
     {
       "topic": "sajag",
@@ -1060,27 +1172,41 @@
       },
       "o": [
         {
-          "en": "A constitutional court",
-          "te": "రాజ్యాంగ న్యాయస్థానం"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "A pre-litigation grievance facilitation mechanism",
-          "te": "న్యాయస్థానానికి వెళ్లే ముందు ఫిర్యాదు సహాయ వ్యవస్థ"
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         },
         {
-          "en": "A tax appellate tribunal",
-          "te": "పన్ను అప్పీల్ ట్రైబ్యునల్"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "A parliamentary committee",
-          "te": "పార్లమెంటరీ కమిటీ"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 0,
       "why": {
-        "en": "The helpline facilitates consumer grievance resolution before litigation; it does not replace statutory Consumer Commissions.",
-        "te": "హెల్ప్‌లైన్ న్యాయస్థానానికి వెళ్లే ముందు వినియోగదారుల ఫిర్యాదుల పరిష్కారానికి సహాయపడుతుంది; చట్టబద్ధ వినియోగదారుల కమిషన్లకు ప్రత్యామ్నాయం కాదు."
-      }
+        "en": "The helpline is a pre-litigation facilitation mechanism, not an adjudicatory commission; SAJAG monitors grievance trends.",
+        "te": "The helpline is a pre-litigation facilitation mechanism, not an adjudicatory commission; SAJAG monitors grievance trends."
+      },
+      "st": [
+        {
+          "en": "I. The National Consumer Helpline facilitates pre-litigation grievance resolution.",
+          "te": "ప్రకటన I. The National Consumer Helpline facilitates pre-litigation grievance resolution."
+        },
+        {
+          "en": "II. It replaces statutory Consumer Disputes Redressal Commissions.",
+          "te": "ప్రకటన II. It replaces statutory Consumer Disputes Redressal Commissions."
+        },
+        {
+          "en": "III. SAJAG is intended to strengthen grievance monitoring and analysis.",
+          "te": "ప్రకటన III. SAJAG is intended to strengthen grievance monitoring and analysis."
+        }
+      ]
     }
   ],
   "validation": {
