@@ -315,7 +315,7 @@
       "refs": [
         {
           "t": "Press Information Bureau — releases dated 1 January 2027, including CCTS iron and steel emission-intensity targets",
-          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&lang=2&reg=48"
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&lang=1"
         }
       ],
       "trap": {
@@ -1038,26 +1038,30 @@
       }
     },
     {
-      "topic": "item2",
+      "topic": "item6",
       "q": {
-        "en": "The announced PM-VBRY incentive amount and expected beneficiary groups were:",
-        "te": "ప్రకటించిన PM-VBRY ప్రోత్సాహక మొత్తం, అంచనా లబ్ధిదారుల వర్గాలు ఏవి?"
+        "en": "Consider the following statements about India's coal-sector figures for December 2026:",
+        "te": "2026 డిసెంబర్‌కు సంబంధించిన భారత బొగ్గు రంగ గణాంకాలపై క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. Around ₹3,900 crore in incentives.",
-          "te": "I. సుమారు ₹3,900 కోట్ల ప్రోత్సాహకాలు."
+          "en": "I. Provisional coal production was 111.22 MT, up 9.48% year-on-year.",
+          "te": "I. తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 MTగా ఉండి, వార్షికంగా 9.48% పెరిగింది."
         },
         {
-          "en": "II. Over 16.6 lakh first-time employees were expected to benefit.",
-          "te": "II. 16.6 లక్షలకు పైగా తొలిసారి ఉద్యోగంలో చేరినవారు ప్రయోజనం పొందుతారని అంచనా."
+          "en": "II. Provisional coal dispatch was 104.95 MT, up 16.46% year-on-year.",
+          "te": "II. తాత్కాలిక బొగ్గు రవాణా 104.95 MTగా ఉండి, వార్షికంగా 16.46% పెరిగింది."
         },
         {
-          "en": "III. More than one lakh employers were expected to benefit.",
-          "te": "III. ఒక లక్షకు పైగా యజమానులు ప్రయోజనం పొందుతారని అంచనా."
+          "en": "III. Production and dispatch are identical accounting measures.",
+          "te": "III. ఉత్పత్తి, రవాణా ఒకే లెక్కల ప్రమాణాలు."
         }
       ],
       "o": [
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
         {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
@@ -1069,60 +1073,56 @@
         {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
         }
       ],
       "a": 1,
       "why": {
-        "en": "All three figures were included in the 1 January PIB announcement as announced/expected programme figures.",
-        "te": "మూడు గణాంకాలూ జనవరి 1 PIB ప్రకటనలో ప్రకటించిన లేదా అంచనా వేసిన కార్యక్రమ గణాంకాలుగా ఉన్నాయి."
+        "en": "I and II are correct. Production records extraction; dispatch records supply sent onward, and the two may differ.",
+        "te": "I, II సరైనవి. ఉత్పత్తి తవ్వి తీసిన పరిమాణాన్ని, రవాణా పంపిన సరఫరాను సూచిస్తాయి; రెండూ వేర్వేరు."
       }
     },
     {
-      "topic": "item3",
+      "topic": "item5",
       "q": {
-        "en": "Consider the following statements about the Carbon Credit Trading Scheme (CCTS) update:",
-        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) తాజా సమాచారం గురించి క్రింది ప్రకటనలను పరిశీలించండి:"
+        "en": "Consider the following statements about Pariksha Pe Charcha 2027:",
+        "te": "పరీక్షా పే చర్చా 2027కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. Emission-intensity targets were notified for 255 iron and steel entities.",
-          "te": "I. 255 ఇనుము–ఉక్కు సంస్థలకు ఉద్గార తీవ్రత లక్ష్యాలు ప్రకటించారు."
+          "en": "I. The 2027 programme is the tenth edition.",
+          "te": "I. 2027 కార్యక్రమం పదవ ఎడిషన్."
         },
         {
-          "en": "II. The release stated a total of 745 obligated entities across covered emission-intensive industries after the addition.",
-          "te": "II. ఈ చేరిక తర్వాత అధిక ఉద్గార పరిశ్రమల్లో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉంటాయని ప్రకటన తెలిపింది."
+          "en": "II. Registration was open to students of Classes VI to XII, teachers and parents.",
+          "te": "II. 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులకు నమోదు అవకాశం ఉంది."
         },
         {
-          "en": "III. The scheme concerns greenhouse-gas emission performance.",
-          "te": "III. ఈ పథకం గ్రీన్‌హౌస్ వాయు ఉద్గార పనితీరుకు సంబంధించినది."
+          "en": "III. The registration deadline was 23 January 2027.",
+          "te": "III. రిజిస్ట్రేషన్ చివరి తేదీ 2027 జనవరి 23."
         }
       ],
       "o": [
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        },
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
         },
         {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        },
+        {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         }
       ],
       "a": 2,
       "why": {
-        "en": "All three statements are consistent with the PIB release summary used for this edition.",
-        "te": "ఈ ఎడిషన్‌లో ఉపయోగించిన PIB ప్రకటన సారాంశానికి మూడు ప్రకటనలూ సరిపోతాయి."
+        "en": "All three statements match the Ministry of Education announcement dated 1 January 2027.",
+        "te": "మూడు ప్రకటనలూ 2027 జనవరి 1నాటి విద్యా మంత్రిత్వ శాఖ ప్రకటనకు సరిపోతాయి."
       }
     },
     {
@@ -1170,23 +1170,23 @@
       }
     },
     {
-      "topic": "item5",
+      "topic": "item7",
       "q": {
-        "en": "Consider the following statements about Pariksha Pe Charcha 2027:",
-        "te": "పరీక్షా పే చర్చా 2027కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+        "en": "Consider the following statements about IEPFA's dividend-payment backlog clearance:",
+        "te": "IEPFA డివిడెండ్ చెల్లింపుల పెండింగ్ పరిష్కారానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. The 2027 programme is the tenth edition.",
-          "te": "I. 2027 కార్యక్రమం పదవ ఎడిషన్."
+          "en": "I. IEPFA functions under the Ministry of Corporate Affairs.",
+          "te": "I. IEPFA కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది."
         },
         {
-          "en": "II. Registration was open to students of Classes VI to XII, teachers and parents.",
-          "te": "II. 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులకు నమోదు అవకాశం ఉంది."
+          "en": "II. The identified backlog covered about 79,500 claims.",
+          "te": "II. గుర్తించిన పెండింగ్‌లో సుమారు 79,500 క్లెయిమ్‌లు ఉన్నాయి."
         },
         {
-          "en": "III. The registration deadline was 23 January 2027.",
-          "te": "III. రిజిస్ట్రేషన్ చివరి తేదీ 2027 జనవరి 23."
+          "en": "III. The authority reported disbursing approximately ₹188 crore in about two months.",
+          "te": "III. దాదాపు రెండు నెలల్లో సుమారు ₹188 కోట్లను చెల్లించినట్లు అథారిటీ తెలిపింది."
         }
       ],
       "o": [
@@ -1209,38 +1209,38 @@
       ],
       "a": 3,
       "why": {
-        "en": "All three statements match the Ministry of Education announcement dated 1 January 2027.",
-        "te": "మూడు ప్రకటనలూ 2027 జనవరి 1నాటి విద్యా మంత్రిత్వ శాఖ ప్రకటనకు సరిపోతాయి."
+        "en": "All three statements are consistent with the PIB release dated 1 January 2027. IEPFA works on investor education and protection, including eligible unclaimed amounts.",
+        "te": "మూడు ప్రకటనలూ 2027 జనవరి 1నాటి PIB ప్రకటనకు అనుగుణంగా ఉన్నాయి. అర్హులైన క్లెయిమ్ కాని మొత్తాలతో సహా పెట్టుబడిదారుల విద్య, రక్షణకు IEPFA పనిచేస్తుంది."
       }
     },
     {
-      "topic": "item6",
+      "topic": "item8",
       "q": {
-        "en": "Consider the following statements about India's coal-sector figures for December 2026:",
-        "te": "2026 డిసెంబర్‌కు సంబంధించిన భారత బొగ్గు రంగ గణాంకాలపై క్రింది ప్రకటనలను పరిశీలించండి:"
+        "en": "With reference to the cotton-import customs-duty exemption, consider the following statements:",
+        "te": "పత్తి దిగుమతి కస్టమ్స్ సుంకం మినహాయింపుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. Provisional coal production was 111.22 MT, up 9.48% year-on-year.",
-          "te": "I. తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 MTగా ఉండి, వార్షికంగా 9.48% పెరిగింది."
+          "en": "I. The exemption was extended up to 30 June 2027.",
+          "te": "I. ఈ మినహాయింపును 2027 జూన్ 30 వరకు పొడిగించారు."
         },
         {
-          "en": "II. Provisional coal dispatch was 104.95 MT, up 16.46% year-on-year.",
-          "te": "II. తాత్కాలిక బొగ్గు రవాణా 104.95 MTగా ఉండి, వార్షికంగా 16.46% పెరిగింది."
+          "en": "II. The extension was notified through Notification No. 48/2026-Customs dated 31 December 2026.",
+          "te": "II. 2026 డిసెంబర్ 31నాటి నోటిఫికేషన్ నం. 48/2026-Customs ద్వారా పొడిగింపును ప్రకటించారు."
         },
         {
-          "en": "III. Production and dispatch are identical accounting measures.",
-          "te": "III. ఉత్పత్తి, రవాణా ఒకే లెక్కల ప్రమాణాలు."
+          "en": "III. The measure is a direct cash subsidy paid to cotton farmers.",
+          "te": "III. ఈ చర్య పత్తి రైతులకు నేరుగా చెల్లించే నగదు సబ్సిడీ."
         }
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
+          "en": "I only",
+          "te": "I మాత్రమే"
         },
         {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
           "en": "II and III only",
@@ -1251,10 +1251,10 @@
           "te": "I, II మరియు III"
         }
       ],
-      "a": 0,
+      "a": 1,
       "why": {
-        "en": "I and II are correct. Production records extraction; dispatch records supply sent onward, and the two may differ.",
-        "te": "I, II సరైనవి. ఉత్పత్తి తవ్వి తీసిన పరిమాణాన్ని, రవాణా పంపిన సరఫరాను సూచిస్తాయి; రెండూ వేర్వేరు."
+        "en": "I and II are correct. The measure is a customs-duty exemption affecting import costs, not a direct cash subsidy.",
+        "te": "I, II సరైనవి. ఇది దిగుమతి ఖర్చులను ప్రభావితం చేసే కస్టమ్స్ సుంకం మినహాయింపు; నేరుగా నగదు సబ్సిడీ కాదు."
       }
     }
   ]
