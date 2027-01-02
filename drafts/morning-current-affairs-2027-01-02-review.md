@@ -98,65 +98,295 @@ The Government extended the existing customs-duty exemption on cotton imports by
 
 ## Ten exam-standard MCQs
 
-### Q1. (AP welfare administration)
-At 06:55 IST on 2 January 2027, which district had the highest pension-disbursement percentage among the five districts listed in this edition?
-A. Annamayya  B. Polavaram  C. Tirupati  D. Ananthapuramu
+### Q1. With reference to the 2 January 2027 NTR Bharosa dashboard snapshot, consider the following statements:
 
-**Answer: B. Polavaram.** It recorded 93.71%, higher than Annamayya (92.22%), Ananthapuramu (92.02%), Tirupati (91.91%) and Alluri Sitharama Raju (91.76%). The figure is a dashboard snapshot, not a final monthly ranking.
-**తెలుగు వివరణ:** ఇచ్చిన ఐదు జిల్లాల్లో పోలవరం 93.71%తో అత్యధిక శాతం నమోదు చేసింది. ఇది జనవరి 2 ఉదయం 6:55 గంటల గణాంకం మాత్రమే.
+I. The snapshot was checked at 06:55 IST.
 
-### Q2. Which statement best distinguishes “amount released” from “amount disbursed” in a welfare dashboard?
-A. Both always mean the same thing. B. Released is authorised/made available; disbursed is actually paid to beneficiaries. C. Disbursed means proposed in the budget. D. Released is always the audited expenditure.
-**Answer: B.** Release and beneficiary-level payment are distinct stages; the gap can indicate pending last-mile delivery.
-**తెలుగు:** నిధుల విడుదల అంటే చెల్లింపుకు అందుబాటులో ఉంచడం; పంపిణీ అంటే లబ్ధిదారునికి నిజంగా చెల్లించడం.
+II. The statewide disbursement count was 55,06,226.
 
-### Q3. The 21st Rozgar Mela announcement dated 1 January 2027 scheduled distribution of more than:
-A. 7,100 appointment letters  B. 71,000 appointment letters  C. 7.1 lakh appointment letters  D. 71 lakh appointment letters
-**Answer: B.** PIB announced more than 71,000 appointment letters for 2 January 2027.
-**తెలుగు:** PIB ప్రకటన ప్రకారం 71,000కు పైగా నియామక పత్రాలు అందించాల్సి ఉంది.
+III. The disbursement percentage was 98.67%.
 
-### Q4. PM-VBRY, as described in the 1 January PIB announcement, is primarily associated with:
-A. Crop procurement prices  B. Incentivising formal employment  C. Urban metro construction  D. Export credit insurance
-**Answer: B.** It is an employment-linked incentive programme; do not confuse it with direct government recruitment.
-**తెలుగు:** PM-VBRY అధికారిక ఉపాధిని ప్రోత్సహించే పథకం; ఇది ప్రభుత్వ ఉద్యోగ నియామక ప్రక్రియతో సమానం కాదు.
+A. I and II only
+B. I and III only
+C. II and III only
+D. I, II and III
 
-### Q5. Consider the following statements about CCTS:
-1. It uses greenhouse-gas emission-intensity targets for obligated entities.
-2. Better-than-target performance may earn Carbon Credit Certificates.
-3. Emission intensity is identical to an absolute cap on total emissions.
-Which are correct?
-A. 1 only  B. 1 and 2 only  C. 2 and 3 only  D. 1, 2 and 3
-**Answer: B.** Statements 1 and 2 are correct. Statement 3 is incorrect because intensity is emissions per unit of output.
-**తెలుగు:** 1, 2 సరైనవి. ఉద్గార తీవ్రత ఉత్పత్తి యూనిట్‌కు ఉద్గారాలను సూచిస్తుంది; మొత్తం ఉద్గారాల సంపూర్ణ పరిమితిని కాదు.
+**Answer: A. I and II only**
 
-### Q6. How many iron and steel entities were newly brought under the notified emission-intensity targets in the PIB release of 1 January 2027?
-A. 155  B. 255  C. 455  D. 745
-**Answer: B. 255.** The total obligated entities across covered emission-intensive sectors was stated as 745 after the addition.
-**తెలుగు:** కొత్తగా లక్ష్యాల పరిధిలోకి వచ్చిన ఇనుము–ఉక్కు సంస్థలు 255; మొత్తం పరిధిలోని సంస్థలు 745.
+Statements I and II are correct. The dashboard showed 55,06,226 of 61,40,652 pensions disbursed, equal to 89.67%, not 98.67%.
 
-### Q7. Assertion (A): A reduction in emission intensity does not necessarily prove that absolute emissions have fallen.
-Reason (R): Emission intensity is calculated relative to a unit of output, and total output may change.
-A. Both A and R are true, and R explains A. B. Both true, but R does not explain A. C. A true, R false. D. A false, R true.
-**Answer: A.** If output expands sufficiently, total emissions may rise even while emissions per unit decline.
-**తెలుగు:** ఉత్పత్తి పరిమాణం ఎక్కువగా పెరిగితే ఒక్కో యూనిట్‌కు ఉద్గారాలు తగ్గినా మొత్తం ఉద్గారాలు పెరగవచ్చు. అందువల్ల కారణం వాదనను సరైనంగా వివరిస్తుంది.
+**తెలుగు:** 2027 జనవరి 2 ఎన్టీఆర్ భరోసా డాష్‌బోర్డ్ గణాంకానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+I. ఈ గణాంకాన్ని ఉదయం 6:55 గంటలకు పరిశీలించారు.
+II. రాష్ట్రవ్యాప్తంగా పంపిణీ అయిన పింఛన్లు 55,06,226.
+III. పంపిణీ శాతం 98.67%.
+ఎ. I మరియు II మాత్రమే
+బి. I మరియు III మాత్రమే
+సి. II మరియు III మాత్రమే
+డి. I, II మరియు III
+**సరైన సమాధానం: ఎ. I మరియు II మాత్రమే**
 
-### Q8. Which of the following is the most appropriate way to cite a live government dashboard in an exam-oriented current-affairs note?
-A. Present its current value as a final annual total. B. Omit the observation time. C. State the date and time of the snapshot. D. Treat every district figure as independently audited.
-**Answer: C.** Time-stamping prevents a changing live figure from being mistaken for a final statistic.
-**తెలుగు:** మారుతూ ఉండే డాష్‌బోర్డ్ గణాంకాన్ని తుది గణాంకంగా పొరబడకుండా తేదీ, సమయం తప్పనిసరిగా పేర్కొనాలి.
+I, II సరైనవి. 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయ్యాయి; ఇది 89.67%, 98.67% కాదు.
 
-### Q9. Which pair is correctly matched?
-A. CCTS — Carbon Credit Trading Scheme; PM-VBRY — employment-linked incentives
-B. CCTS — pension delivery; PM-VBRY — carbon accounting
-C. CCTS — school meals; PM-VBRY — crop insurance
-D. CCTS — rural roads; PM-VBRY — monetary policy
-**Answer: A.** The first is a carbon-market compliance framework; the second is linked to employment incentives.
-**తెలుగు:** CCTS కార్బన్ క్రెడిట్ ట్రేడింగ్ వ్యవస్థ; PM-VBRY ఉపాధి ప్రోత్సాహకాలతో సంబంధం కలిగి ఉంది.
+### Q2. Which inference about a live pension dashboard is methodologically sound?
 
-### Q10. Which conclusion is methodologically sound when a government announces a programme for a future time on 1 January?
-A. Report it as completed immediately. B. Distinguish the announcement from actual implementation and verify the outcome later. C. Assume all announced beneficiaries received benefits. D. Treat the estimate as audited expenditure.
-**Answer: B.** Good current-affairs reporting separates announced plans, scheduled events, implementation and verified outcomes.
-**తెలుగు:** ప్రకటన, షెడ్యూల్, అమలు, ధృవీకరించిన ఫలితం వేర్వేరు దశలు. కార్యక్రమం పూర్తయిందని తర్వాతి ఆధారాలు వచ్చినప్పుడే పేర్కొనాలి.
+I. A live snapshot should carry its observation date and time.
+
+II. Released pensions and disbursed pensions are necessarily identical.
+
+III. A snapshot should not automatically be described as a final monthly total.
+
+A. I and II only
+B. I and III only
+C. II and III only
+D. I, II and III
+
+**Answer: B. I and III only**
+
+I and III are correct. Release and actual beneficiary-level disbursement are different stages, and a live value may change later.
+
+**తెలుగు:** ప్రత్యక్ష పింఛను డాష్‌బోర్డ్‌పై ఏ నిర్ధారణ పద్ధతిపరంగా సరైనది?
+I. ప్రత్యక్ష గణాంకానికి పరిశీలించిన తేదీ, సమయం ఉండాలి.
+II. విడుదలైన, పంపిణీ అయిన పింఛన్లు తప్పనిసరిగా సమానంగా ఉంటాయి.
+III. ఒక సమయపు గణాంకాన్ని స్వయంచాలకంగా నెలవారీ తుది మొత్తంగా పేర్కొనరాదు.
+ఎ. I మరియు II మాత్రమే
+బి. I మరియు III మాత్రమే
+సి. II మరియు III మాత్రమే
+డి. I, II మరియు III
+**సరైన సమాధానం: బి. I మరియు III మాత్రమే**
+
+I, III సరైనవి. నిధుల విడుదల, లబ్ధిదారునికి వాస్తవ చెల్లింపు వేర్వేరు దశలు; ప్రత్యక్ష గణాంకం తర్వాత మారవచ్చు.
+
+### Q3. Among the district figures listed in the edition, consider the following statements:
+
+I. Polavaram recorded 93.71%.
+
+II. Annamayya recorded 92.22%.
+
+III. Tirupati recorded a higher percentage than Polavaram.
+
+A. II and III only
+B. I, II and III
+C. I and II only
+D. I and III only
+
+**Answer: C. I and II only**
+
+Polavaram was highest among the listed districts at 93.71%; Tirupati was at 91.91%.
+
+**తెలుగు:** ఈ ఎడిషన్‌లో పేర్కొన్న జిల్లా గణాంకాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+I. పోలవరం 93.71% నమోదు చేసింది.
+II. అన్నమయ్య 92.22% నమోదు చేసింది.
+III. తిరుపతి పోలవరం కంటే ఎక్కువ శాతం నమోదు చేసింది.
+ఎ. II మరియు III మాత్రమే
+బి. I, II మరియు III
+సి. I మరియు II మాత్రమే
+డి. I మరియు III మాత్రమే
+**సరైన సమాధానం: సి. I మరియు II మాత్రమే**
+
+పేర్కొన్న జిల్లాల్లో పోలవరం 93.71%తో అత్యధికం; తిరుపతి 91.91% నమోదు చేసింది.
+
+### Q4. With reference to the 21st Rozgar Mela announcement, consider the following statements:
+
+I. The PIB announcement was dated 1 January 2027.
+
+II. The event was scheduled for 2 January at 11:00 AM.
+
+III. More than 71,000 appointment letters were announced.
+
+A. I only
+B. I and II only
+C. II and III only
+D. I, II and III
+
+**Answer: D. I, II and III**
+
+All three statements match the PIB announcement. The scheduled event should not be described as completed without post-event confirmation.
+
+**తెలుగు:** 21వ రోజ్‌గార్ మేళా ప్రకటనకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+I. PIB ప్రకటన తేదీ 2027 జనవరి 1.
+II. కార్యక్రమం జనవరి 2న ఉదయం 11 గంటలకు షెడ్యూల్ అయింది.
+III. 71,000కు పైగా నియామక పత్రాలు ప్రకటించారు.
+ఎ. I మాత్రమే
+బి. I మరియు II మాత్రమే
+సి. II మరియు III మాత్రమే
+డి. I, II మరియు III
+**సరైన సమాధానం: డి. I, II మరియు III**
+
+మూడు ప్రకటనలూ PIB ప్రకటనకు సరిపోతాయి. కార్యక్రమం షెడ్యూల్ అయినదని మాత్రమే చెప్పాలి; తర్వాతి ధృవీకరణ లేకుండా పూర్తయిందని చెప్పరాదు.
+
+### Q5. Which statements correctly describe the distinction between Rozgar Mela and PM-VBRY?
+
+I. Rozgar Mela includes distribution of appointment letters to newly appointed candidates.
+
+II. PM-VBRY is associated with incentives for formal employment.
+
+III. Both terms refer exclusively to carbon-market compliance.
+
+A. I and II only
+B. I and III only
+C. II and III only
+D. I, II and III
+
+**Answer: A. I and II only**
+
+I and II are correct. The third statement wrongly assigns an environment-policy function to employment initiatives.
+
+**తెలుగు:** రోజ్‌గార్ మేళా, PM-VBRY మధ్య తేడాను ఏ ప్రకటనలు సరిగ్గా వివరిస్తాయి?
+I. రోజ్‌గార్ మేళాలో కొత్తగా నియమితులైన వారికి నియామక పత్రాల పంపిణీ ఉంటుంది.
+II. PM-VBRY అధికారిక ఉపాధికి ప్రోత్సాహకాలతో సంబంధం కలిగి ఉంది.
+III. ఈ రెండు పదాలు కార్బన్ మార్కెట్ అనుసరణకే ప్రత్యేకంగా సంబంధించినవి.
+ఎ. I మరియు II మాత్రమే
+బి. I మరియు III మాత్రమే
+సి. II మరియు III మాత్రమే
+డి. I, II మరియు III
+**సరైన సమాధానం: ఎ. I మరియు II మాత్రమే**
+
+I, II సరైనవి. మూడవ ప్రకటన ఉపాధి కార్యక్రమాలకు పర్యావరణ విధాన పనిని తప్పుగా ఆపాదిస్తుంది.
+
+### Q6. The announced PM-VBRY incentive amount and expected beneficiary groups were:
+
+I. Around ₹3,900 crore in incentives.
+
+II. Over 16.6 lakh first-time employees were expected to benefit.
+
+III. More than one lakh employers were expected to benefit.
+
+A. II and III only
+B. I, II and III
+C. I and II only
+D. I and III only
+
+**Answer: B. I, II and III**
+
+All three figures were included in the 1 January PIB announcement as announced/expected programme figures.
+
+**తెలుగు:** ప్రకటించిన PM-VBRY ప్రోత్సాహక మొత్తం, అంచనా లబ్ధిదారుల వర్గాలు ఏవి?
+I. సుమారు ₹3,900 కోట్ల ప్రోత్సాహకాలు.
+II. 16.6 లక్షలకు పైగా తొలిసారి ఉద్యోగంలో చేరినవారు ప్రయోజనం పొందుతారని అంచనా.
+III. ఒక లక్షకు పైగా యజమానులు ప్రయోజనం పొందుతారని అంచనా.
+ఎ. II మరియు III మాత్రమే
+బి. I, II మరియు III
+సి. I మరియు II మాత్రమే
+డి. I మరియు III మాత్రమే
+**సరైన సమాధానం: బి. I, II మరియు III**
+
+మూడు గణాంకాలూ జనవరి 1 PIB ప్రకటనలో ప్రకటించిన లేదా అంచనా వేసిన కార్యక్రమ గణాంకాలుగా ఉన్నాయి.
+
+### Q7. Consider the following statements about the Carbon Credit Trading Scheme (CCTS) update:
+
+I. Emission-intensity targets were notified for 255 iron and steel entities.
+
+II. The release stated a total of 745 obligated entities across covered emission-intensive industries after the addition.
+
+III. The scheme concerns greenhouse-gas emission performance.
+
+A. I and III only
+B. II and III only
+C. I, II and III
+D. I and II only
+
+**Answer: C. I, II and III**
+
+All three statements are consistent with the PIB release summary used for this edition.
+
+**తెలుగు:** కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) తాజా సమాచారం గురించి క్రింది ప్రకటనలను పరిశీలించండి:
+I. 255 ఇనుము–ఉక్కు సంస్థలకు ఉద్గార తీవ్రత లక్ష్యాలు ప్రకటించారు.
+II. ఈ చేరిక తర్వాత అధిక ఉద్గార పరిశ్రమల్లో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉంటాయని ప్రకటన తెలిపింది.
+III. ఈ పథకం గ్రీన్‌హౌస్ వాయు ఉద్గార పనితీరుకు సంబంధించినది.
+ఎ. I మరియు III మాత్రమే
+బి. II మరియు III మాత్రమే
+సి. I, II మరియు III
+డి. I మరియు II మాత్రమే
+**సరైన సమాధానం: సి. I, II మరియు III**
+
+ఈ ఎడిషన్‌లో ఉపయోగించిన PIB ప్రకటన సారాంశానికి మూడు ప్రకటనలూ సరిపోతాయి.
+
+### Q8. With reference to the SAJAG Dashboard and National Consumer Helpline, consider the following statements:
+
+I. SAJAG analyses grievance trends received through the National Consumer Helpline.
+
+II. It can flag unusual increases in complaints against companies, sectors or cities.
+
+III. NCH is a statutory Consumer Commission that issues judicial orders.
+
+A. I and II only
+B. I and III only
+C. II and III only
+D. I, II and III
+
+**Answer: A. I and II only**
+
+I and II are correct. NCH is a pre-litigation grievance mechanism, not a Consumer Commission.
+
+**తెలుగు:** SAJAG డాష్‌బోర్డ్ మరియు జాతీయ వినియోగదారుల హెల్ప్‌లైన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+I. SAJAG జాతీయ వినియోగదారుల హెల్ప్‌లైన్ ద్వారా వచ్చిన ఫిర్యాదుల ధోరణులను విశ్లేషిస్తుంది.
+II. కంపెనీలు, రంగాలు లేదా నగరాలపై ఫిర్యాదులు అసాధారణంగా పెరిగితే ఇది గుర్తించగలదు.
+III. NCH న్యాయ ఉత్తర్వులు జారీ చేసే చట్టబద్ధ వినియోగదారుల కమిషన్.
+ఎ. I మరియు II మాత్రమే
+బి. I మరియు III మాత్రమే
+సి. II మరియు III మాత్రమే
+డి. I, II మరియు III
+**సరైన సమాధానం: ఎ. I మరియు II మాత్రమే**
+
+I, II సరైనవి. NCH న్యాయస్థానానికి వెళ్లే ముందరి ఫిర్యాదు పరిష్కార వ్యవస్థ; వినియోగదారుల కమిషన్ కాదు.
+
+### Q9. Consider the following statements about Pariksha Pe Charcha 2027:
+
+I. The 2027 programme is the tenth edition.
+
+II. Registration was open to students of Classes VI to XII, teachers and parents.
+
+III. The registration deadline was 23 January 2027.
+
+A. I only
+B. I and II only
+C. II and III only
+D. I, II and III
+
+**Answer: D. I, II and III**
+
+All three statements match the Ministry of Education announcement dated 1 January 2027.
+
+**తెలుగు:** పరీక్షా పే చర్చా 2027కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+I. 2027 కార్యక్రమం పదవ ఎడిషన్.
+II. 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులకు నమోదు అవకాశం ఉంది.
+III. రిజిస్ట్రేషన్ చివరి తేదీ 2027 జనవరి 23.
+ఎ. I మాత్రమే
+బి. I మరియు II మాత్రమే
+సి. II మరియు III మాత్రమే
+డి. I, II మరియు III
+**సరైన సమాధానం: డి. I, II మరియు III**
+
+మూడు ప్రకటనలూ 2027 జనవరి 1నాటి విద్యా మంత్రిత్వ శాఖ ప్రకటనకు సరిపోతాయి.
+
+### Q10. Consider the following statements about India's coal-sector figures for December 2026:
+
+I. Provisional coal production was 111.22 MT, up 9.48% year-on-year.
+
+II. Provisional coal dispatch was 104.95 MT, up 16.46% year-on-year.
+
+III. Production and dispatch are identical accounting measures.
+
+A. I and II only
+B. I and III only
+C. II and III only
+D. I, II and III
+
+**Answer: A. I and II only**
+
+I and II are correct. Production records extraction; dispatch records supply sent onward, and the two may differ.
+
+**తెలుగు:** 2026 డిసెంబర్‌కు సంబంధించిన భారత బొగ్గు రంగ గణాంకాలపై క్రింది ప్రకటనలను పరిశీలించండి:
+I. తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 MTగా ఉండి, వార్షికంగా 9.48% పెరిగింది.
+II. తాత్కాలిక బొగ్గు రవాణా 104.95 MTగా ఉండి, వార్షికంగా 16.46% పెరిగింది.
+III. ఉత్పత్తి, రవాణా ఒకే లెక్కల ప్రమాణాలు.
+ఎ. I మరియు II మాత్రమే
+బి. I మరియు III మాత్రమే
+సి. II మరియు III మాత్రమే
+డి. I, II మరియు III
+**సరైన సమాధానం: ఎ. I మరియు II మాత్రమే**
+
+I, II సరైనవి. ఉత్పత్తి తవ్వి తీసిన పరిమాణాన్ని, రవాణా పంపిన సరఫరాను సూచిస్తాయి; రెండూ వేర్వేరు.
 
 ## Sources checked
 - PIB, 1 January 2027: [21st Rozgar Mela and PM-VBRY announcement](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358103&lang=1&reg=3)
@@ -168,6 +398,6 @@ A. Report it as completed immediately. B. Distinguish the announcement from actu
 - `days/index.json` is updated only on this review branch so the candidate date is discoverable when reviewed.
 - Repository check: `days/2027-01-02.json` and `cad/2027-01-02.json` did not exist on `main` before this branch; no duplicate 2 January morning edition was found.
 - Existing workflow: `.github/workflows/sulabham-current-affairs-draft.yml` runs bilingual JSON generation, `tools/daily/make_day.py` validation/rendering, visual review-card generation and opens a review PR. It does not directly publish the edition; merging is the publication gate.
-- Manual structural checks passed for the candidate: three bilingual topic objects, required item fields, HTTPS source references, five vocabulary entries, ten bilingual questions with three labelled statements each, coverage of all three topics, and balanced correct-answer positions (A=3, B=3, C=2, D=2).
+- Manual structural checks passed for the candidate: eight bilingual topic objects, required item fields, HTTPS source references, five vocabulary entries, ten bilingual questions with three labelled statements each, quiz coverage across six topics, and balanced correct-answer positions (A=3, B=3, C=2, D=2).
 - The repository's actual `tools/daily/make_day.py` validator, Chromium card rendering, compressed visual review generation, automated link checking and browser preview have **not** been run. Do not treat this as a fully rendered or production-validated edition.
 - No production file on `main`, live website, Telegram post or workflow definition was changed. No deployment or publication occurred.
