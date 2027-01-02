@@ -738,25 +738,71 @@
           "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358220&lang=1&reg=1"
         }
       ]
+    },
+    {
+      "id": "editorial-digital",
+      "cat": "polity",
+      "title": {
+        "en": "Issue analysis: Digital dashboards need accountability, not just data",
+        "te": "విషయ విశ్లేషణ: డిజిటల్ డాష్‌బోర్డులకు డేటాతో పాటు జవాబుదారీతనం అవసరం"
+      },
+      "pts": [
+        {
+          "en": "New government dashboards can reduce information gaps, reveal delays and help administrators track commitments. Their success should be judged by measurable improvements in service delivery, not by launch announcements or the number of entries displayed.",
+          "te": "కొత్త ప్రభుత్వ డాష్‌బోర్డులు సమాచార లోటును తగ్గించి, ఆలస్యాలను బయటపెట్టి, పరిపాలకులకు హామీల అమలును పర్యవేక్షించడంలో సహాయపడగలవు. వాటి విజయాన్ని ప్రారంభ ప్రకటనలు లేదా చూపిన నమోదుల సంఖ్యతో కాకుండా సేవల పంపిణీలో కొలవగల మెరుగుదలతో అంచనా వేయాలి."
+        },
+        {
+          "en": "A credible system needs accurate data, named responsibility, deadlines, independent audit, privacy safeguards and an accessible appeal channel. Without these, digitisation may simply move old delays to a new screen.",
+          "te": "విశ్వసనీయ వ్యవస్థకు ఖచ్చితమైన డేటా, స్పష్టమైన బాధ్యత, గడువులు, స్వతంత్ర తనిఖీ, గోప్యతా రక్షణలు, సులభంగా చేరగల అప్పీల్ మార్గం అవసరం. ఇవి లేకపోతే పాత ఆలస్యాలు కొత్త తెరపైకి మాత్రమే మారవచ్చు."
+        },
+        {
+          "en": "The counterpoint is that dashboards can improve coordination and public oversight when data quality and institutional follow-through are strong. For APPSC, connect e-governance with transparency, accountability, cooperative federalism and the digital-divide challenge.",
+          "te": "మరోవైపు, డేటా నాణ్యత, సంస్థాగత చర్యలు బలంగా ఉన్నప్పుడు డాష్‌బోర్డులు సమన్వయం, ప్రజా పర్యవేక్షణను మెరుగుపరచగలవు. APPSC కోసం ఈ-గవర్నెన్స్‌ను పారదర్శకత, జవాబుదారీతనం, సహకార సమాఖ్యవాదం, డిజిటల్ అంతరాల సవాలుతో అనుసంధానించండి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Core test",
+            "te": "ప్రధాన పరీక్ష"
+          },
+          {
+            "en": "Outcomes, not dashboard launches",
+            "te": "డాష్‌బోర్డ్ ప్రారంభం కాదు — వాస్తవ ఫలితాలు"
+          }
+        ],
+        [
+          {
+            "en": "Safeguards",
+            "te": "రక్షణలు"
+          },
+          {
+            "en": "Data quality, privacy, audit, grievance redress",
+            "te": "డేటా నాణ్యత, గోప్యత, తనిఖీ, ఫిర్యాదు పరిష్కారం"
+          }
+        ]
+      ],
+      "exam": {
+        "en": "Mains framework: efficiency + transparency + accountability, balanced against privacy, exclusion and data-quality risks.",
+        "te": "మెయిన్స్ విశ్లేషణ: సామర్థ్యం + పారదర్శకత + జవాబుదారీతనం; వీటిని గోప్యత, డిజిటల్ మినహాయింపు, డేటా నాణ్యత ప్రమాదాలతో సమతుల్యం చేయాలి."
+      },
+      "refs": [
+        {
+          "t": "PIB, Ministry of Home Affairs and Ministry of Consumer Affairs releases, 1–2 January 2027",
+          "u": "https://www.pib.gov.in/AllRelease.aspx?Menuld=3&lang=1&reg=3"
+        }
+      ]
     }
   ],
   "editorial": {
     "title": {
-      "en": "Editorial lens: Digital dashboards, real accountability",
-      "te": "సంపాదకీయ దృష్టి: డిజిటల్ డాష్‌బోర్డులు – నిజమైన జవాబుదారీతనం"
+      "en": "Editorial validation",
+      "te": "సంపాదకీయ ధృవీకరణ"
     },
     "body": [
       {
-        "en": "India's new monitoring platforms—from inter-governmental coordination to consumer grievance tracking—can reduce information gaps and make administrative follow-up visible. Their value, however, should be judged by outcomes rather than launch announcements or dashboard counts.",
-        "te": "కేంద్ర–రాష్ట్ర సమన్వయం నుంచి వినియోగదారుల ఫిర్యాదుల పర్యవేక్షణ వరకు కొత్త డిజిటల్ వేదికలు సమాచార లోటును తగ్గించి పరిపాలనా చర్యలను కనిపించేలా చేయగలవు. అయితే వాటి విలువను ప్రారంభ ప్రకటనలు లేదా డాష్‌బోర్డ్ గణాంకాల ఆధారంగా కాకుండా వాస్తవ ఫలితాల ఆధారంగా అంచనా వేయాలి."
-      },
-      {
-        "en": "A credible system needs accurate data, clear responsibility, deadlines, independent audit, privacy safeguards and an accessible appeal channel. Otherwise, digitisation may merely transfer old delays to a new screen.",
-        "te": "విశ్వసనీయ వ్యవస్థకు ఖచ్చితమైన డేటా, స్పష్టమైన బాధ్యత, గడువులు, స్వతంత్ర తనిఖీ, గోప్యతా రక్షణలు, అందుబాటులో ఉండే అప్పీల్ మార్గం అవసరం. ఇవి లేకపోతే పాత ఆలస్యాలు కొత్త తెరపైకి మాత్రమే మారవచ్చు."
-      },
-      {
-        "en": "For APPSC, connect e-governance with transparency, accountability, cooperative federalism and citizen-centric service delivery. Evaluate both efficiency gains and exclusion risks for citizens with limited digital access.",
-        "te": "APPSC కోసం ఈ-గవర్నెన్స్‌ను పారదర్శకత, జవాబుదారీతనం, సహకార సమాఖ్యవాదం, పౌర కేంద్రిత సేవలతో అనుసంధానించండి. సామర్థ్య లాభాలతో పాటు డిజిటల్ ప్రాప్యత తక్కువగా ఉన్న పౌరుల మినహాయింపు ప్రమాదాలను కూడా విశ్లేషించండి."
+        "en": "No sufficiently important, well-verified national or international observance or historical anniversary specific to 2 January met the threshold; Important Days is therefore omitted. The morning edition's five topics were not repeated.",
+        "te": "జనవరి 2కు ప్రత్యేకంగా సంబంధించిన తగినంత ప్రాముఖ్యతగల, విశ్వసనీయంగా ధృవీకరించిన జాతీయ/అంతర్జాతీయ దినోత్సవం లేదా చారిత్రక వార్షికోత్సవం ప్రమాణాన్ని చేరలేదు; అందువల్ల ముఖ్యమైన దినాలు విభాగం మినహాయించబడింది. ఉదయం సంచికలోని ఐదు అంశాలు పునరావృతం కాలేదు."
       }
     ]
   },
@@ -809,7 +855,7 @@
       "a": 0,
       "why": {
         "en": "CCS is an executive Cabinet committee, not a constitutional body. I and III are correct.",
-        "te": "CCS is an executive Cabinet committee, not a constitutional body. I and III are correct."
+        "te": "CCS కార్యనిర్వాహక కేబినెట్ కమిటీ; రాజ్యాంగ సంస్థ కాదు. I, III సరైనవి."
       }
     },
     {
@@ -839,7 +885,7 @@
       "a": 1,
       "why": {
         "en": "DRDO was established in 1958 and works under the Ministry of Defence; it is distinct from ISRO.",
-        "te": "DRDO was established in 1958 and works under the Ministry of Defence; it is distinct from ISRO."
+        "te": "DRDO 1958లో స్థాపించబడింది; రక్షణ మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది. ఇది ISROకు భిన్నమైన సంస్థ."
       },
       "st": [
         {
@@ -883,7 +929,7 @@
       "a": 1,
       "why": {
         "en": "BIS is the national standards body under the BIS Act, 2016. Publication of a standard does not by itself make certification compulsory.",
-        "te": "BIS is the national standards body under the BIS Act, 2016. Publication of a standard does not by itself make certification compulsory."
+        "te": "BIS జాతీయ ప్రమాణాల సంస్థ; BIS చట్టం, 2016 కింద పనిచేస్తుంది. ప్రమాణం ప్రచురణతోనే ధృవీకరణ తప్పనిసరి కాదు."
       },
       "st": [
         {
@@ -927,7 +973,7 @@
       "a": 2,
       "why": {
         "en": "Dispatch and production are different measures; stocks and logistics can separate them. Coal combustion emits greenhouse gases.",
-        "te": "Dispatch and production are different measures; stocks and logistics can separate them. Coal combustion emits greenhouse gases."
+        "te": "పంపిణీ, ఉత్పత్తి వేర్వేరు కొలమానాలు; నిల్వలు, రవాణా వల్ల తేడా రావచ్చు. బొగ్గు దహనం గ్రీన్‌హౌస్ వాయువులను విడుదల చేస్తుంది."
       },
       "st": [
         {
@@ -971,7 +1017,7 @@
       "a": 0,
       "why": {
         "en": "Land is primarily in State List Entry 18. Revenue records are important evidence but are not invariably conclusive title.",
-        "te": "Land is primarily in State List Entry 18. Revenue records are important evidence but are not invariably conclusive title."
+        "te": "భూమి ప్రధానంగా రాష్ట్ర జాబితాలోని 18వ ప్రవేశం కింద ఉంటుంది. రెవెన్యూ రికార్డులు ముఖ్యమైన ఆధారాలే అయినా అవి ప్రతిసారి తుది యాజమాన్య రుజువు కావు."
       },
       "st": [
         {
@@ -1015,7 +1061,7 @@
       "a": 0,
       "why": {
         "en": "PM POSHAN links school meals with nutrition and educational participation. Fund release does not independently establish quality.",
-        "te": "PM POSHAN links school meals with nutrition and educational participation. Fund release does not independently establish quality."
+        "te": "PM POSHAN పాఠశాల భోజనాన్ని పోషణ, విద్యా పాల్గొనికతో అనుసంధానిస్తుంది. నిధుల విడుదల ఒక్కటే భోజన నాణ్యతను నిరూపించదు."
       },
       "st": [
         {
@@ -1059,7 +1105,7 @@
       "a": 1,
       "why": {
         "en": "The government bears ₹624 of ₹780 (80%); farmer pays ₹156. Tankers are emergency support, not a substitute for conservation.",
-        "te": "The government bears ₹624 of ₹780 (80%); farmer pays ₹156. Tankers are emergency support, not a substitute for conservation."
+        "te": "ప్రభుత్వం ₹780లో ₹624 (80%) భరిస్తుంది; రైతు ₹156 చెల్లిస్తాడు. ట్యాంకర్ సహాయం దీర్ఘకాల జలసంరక్షణకు ప్రత్యామ్నాయం కాదు."
       },
       "st": [
         {
@@ -1103,7 +1149,7 @@
       "a": 3,
       "why": {
         "en": "The reported figures are 292 posts, applications 18 Jan–8 Feb 2027, and notification dated 30 Dec 2026.",
-        "te": "The reported figures are 292 posts, applications 18 Jan–8 Feb 2027, and notification dated 30 Dec 2026."
+        "te": "నివేదించిన గణాంకాలు: 292 పోస్టులు; దరఖాస్తులు జనవరి 18–ఫిబ్రవరి 8, 2027; నోటిఫికేషన్ తేదీ డిసెంబర్ 30, 2026."
       },
       "st": [
         {
@@ -1147,7 +1193,7 @@
       "a": 0,
       "why": {
         "en": "Girmitiya derives from 'girmit', a rendering of 'agreement'; games are scheduled in Kolkata.",
-        "te": "Girmitiya derives from 'girmit', a rendering of 'agreement'; games are scheduled in Kolkata."
+        "te": "గిర్మిటియా పదం 'agreement'కు రూపాంతరమైన 'గిర్మిట్' నుంచి వచ్చింది. తొలి క్రీడలు కోల్‌కతాలో జరగనున్నాయి."
       },
       "st": [
         {
@@ -1191,7 +1237,7 @@
       "a": 0,
       "why": {
         "en": "The helpline is a pre-litigation facilitation mechanism, not an adjudicatory commission; SAJAG monitors grievance trends.",
-        "te": "The helpline is a pre-litigation facilitation mechanism, not an adjudicatory commission; SAJAG monitors grievance trends."
+        "te": "హెల్ప్‌లైన్ న్యాయపూర్వ ఫిర్యాదు పరిష్కారానికి సహాయపడుతుంది; అది తీర్పు ఇచ్చే కమిషన్ కాదు. SAJAG ఫిర్యాదుల ధోరణుల పర్యవేక్షణకు ఉపయోగపడుతుంది."
       },
       "st": [
         {
