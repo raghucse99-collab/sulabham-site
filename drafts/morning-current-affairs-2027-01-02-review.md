@@ -440,7 +440,7 @@ I, II సరైనవి. ఇది దిగుమతి ఖర్చులన�
 
 ## Sources checked
 - PIB, 1 January 2027: [21st Rozgar Mela and PM-VBRY announcement](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358103&lang=1&reg=3)
-- PIB, 1 January 2027: [All releases for 1 January 2027](https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=1) (includes CCTS iron-and-steel emission-intensity notification item).
+- PIB, 1 January 2027: [CCTS iron-and-steel emission-intensity targets, 1 January 2027](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&lang=1).
 - Government of Andhra Pradesh: [NTR Bharosa live disbursement dashboard](https://sspensions.ap.gov.in/SSP/Home/DashBoard), snapshot checked 2 January 2027 at 06:55 IST.
 
 ## Editorial and validation notes
