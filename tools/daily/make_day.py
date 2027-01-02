@@ -88,7 +88,11 @@ def page(D, it, m):
     facts = ''.join(f'<div class="row"><div class="k">{e(L(k))}</div><div class="v">{e(L(v))}</div></div>' for k, v in [it['facts'][i] for i in it.get('cf', range(min(5, len(it.get('facts', [])))))])
     src = f'<span class="src">{e(L(it["src"]))}</span>' if it.get('src') else ''
     trap = f'<div class="trap"><b>{LAB[m]["trap"]}</b> {e(L(it["trap"]))}</div>' if it.get('trap') else ''
-    photo_html = (f'<img class="photo" src="{e(it[\"photo\"][\"u\"])}" alt="{e(L(it[\"photo\"][\"alt\"]))}"><span class="photo-credit">{e(L(it[\"photo\"][\"credit\"]))}</span>' if it.get('photo') else f'<svg class="art" viewBox="0 0 400 400">{ART.get(it.get(\"icon\") or it[\"id\"], ART[\"calendar\"])}</svg>')
+    photo = it.get('photo')
+    if photo:
+        photo_html = '<img class="photo" src="{u}" alt="{alt}"><span class="photo-credit">{credit}</span>'.format(u=e(photo['u']), alt=e(L(photo['alt'])), credit=e(L(photo['credit'])))
+    else:
+        photo_html = f'<svg class="art" viewBox="0 0 400 400">{ART.get(it.get("icon") or it["id"], ART["calendar"])}</svg>'
     return f"""<!doctype html><html class="{m}"><head><meta charset="utf-8"><style>{FONTS}{CSS}</style></head>
 <body class="{m}"><div class="card" style="--c:{it['color']}">
 <div class="top">{photo_html}
