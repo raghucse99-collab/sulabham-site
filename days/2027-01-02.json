@@ -1,0 +1,781 @@
+{
+  "date": "2027-01-02",
+  "day": {
+    "en": "Saturday, January 2, 2027",
+    "te": "శనివారం, 2 జనవరి 2027"
+  },
+  "words": [
+    {
+      "w": "Disbursement",
+      "en": "The act of paying out or distributing money.",
+      "te": "నిధులను చెల్లించడం లేదా పంపిణీ చేయడం.",
+      "ex": "The dashboard showed the pension disbursement progress.",
+      "ex_te": "డాష్‌బోర్డ్ పింఛన్ల పంపిణీ పురోగతిని చూపించింది.",
+      "topic": "item1"
+    },
+    {
+      "w": "Snapshot",
+      "en": "A record of a situation at a particular moment.",
+      "te": "ఒక నిర్దిష్ట సమయానికి సంబంధించిన స్థితి గణాంకం.",
+      "ex": "The snapshot was recorded at 06:55 IST.",
+      "ex_te": "ఆ గణాంకాన్ని భారత కాలమానం ప్రకారం ఉదయం 6:55కు నమోదు చేశారు.",
+      "topic": "item1"
+    },
+    {
+      "w": "Incentive",
+      "en": "A benefit offered to encourage a particular action.",
+      "te": "ఒక చర్యను ప్రోత్సహించడానికి ఇచ్చే ప్రయోజనం.",
+      "ex": "The scheme provides an incentive for formal job creation.",
+      "ex_te": "అధికారిక ఉద్యోగాల సృష్టికి ఈ పథకం ప్రోత్సాహకం అందిస్తుంది.",
+      "topic": "item2"
+    },
+    {
+      "w": "Obligated",
+      "en": "Legally or officially required to do something.",
+      "te": "చట్టపరంగా లేదా అధికారికంగా ఒక బాధ్యత నిర్వర్తించాల్సిన.",
+      "ex": "Obligated entities must meet the notified targets.",
+      "ex_te": "బాధ్యత కలిగిన సంస్థలు ప్రకటించిన లక్ష్యాలను చేరుకోవాలి.",
+      "topic": "item3"
+    },
+    {
+      "w": "Intensity",
+      "en": "The amount of an activity or emission relative to a unit of output.",
+      "te": "ఉత్పత్తి యూనిట్‌తో పోల్చిన చర్య లేదా ఉద్గార పరిమాణం.",
+      "ex": "Emission intensity is measured per unit of output.",
+      "ex_te": "ఉద్గార తీవ్రతను ఉత్పత్తి యూనిట్‌కు కొలుస్తారు.",
+      "topic": "item3"
+    }
+  ],
+  "items": [
+    {
+      "id": "item1",
+      "kind": "article",
+      "color": "#1B365D",
+      "icon": "rupee",
+      "tag": {
+        "en": "Andhra Pradesh Welfare Delivery",
+        "te": "ఆంధ్రప్రదేశ్ సంక్షేమ సేవల పంపిణీ"
+      },
+      "title": {
+        "en": "NTR Bharosa January Pension Disbursement: Statewide Progress",
+        "te": "ఎన్టీఆర్ భరోసా జనవరి పింఛన్ల పంపిణీ: రాష్ట్రవ్యాప్త పురోగతి"
+      },
+      "line": {
+        "en": "At 06:55 IST on 2 January, 55,06,226 of 61,40,652 pensions had been disbursed (89.67%).",
+        "te": "జనవరి 2 ఉదయం 6:55 గంటలకు 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయ్యాయి (89.67%)."
+      },
+      "easy": [
+        {
+          "en": "The Andhra Pradesh NTR Bharosa dashboard recorded 55,06,226 disbursements out of 61,40,652 released pensions at 06:55 IST on 2 January 2027. This is a live snapshot, not a final monthly total.",
+          "te": "2027 జనవరి 2 ఉదయం 6:55 గంటలకు ఆంధ్రప్రదేశ్ ఎన్టీఆర్ భరోసా డాష్‌బోర్డ్‌లో విడుదలైన 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయినట్లు నమోదైంది. ఇది ఆ సమయపు ప్రత్యక్ష గణాంకం మాత్రమే; నెలాఖరు తుది మొత్తం కాదు."
+        },
+        {
+          "en": "Among the districts highlighted in this edition, Polavaram recorded 93.71%, Annamayya 92.22%, Ananthapuramu 92.02%, Tirupati 91.91% and Alluri Sitharama Raju 91.76%.",
+          "te": "ఈ ఎడిషన్‌లో పేర్కొన్న జిల్లాల్లో పోలవరం 93.71%, అన్నమయ్య 92.22%, అనంతపురం 92.02%, తిరుపతి 91.91%, అల్లూరి సీతారామరాజు 91.76% పంపిణీ శాతాన్ని నమోదు చేశాయి."
+        },
+        {
+          "en": "For public-administration analysis, distinguish pensions released from pensions actually disbursed. The gap can reflect pending last-mile delivery or other processing stages; a live dashboard should always be cited with its observation time.",
+          "te": "పరిపాలనా విశ్లేషణలో విడుదలైన పింఛన్లు, వాస్తవంగా పంపిణీ అయిన పింఛన్ల మధ్య తేడాను గుర్తించాలి. ఈ రెండింటి మధ్య తేడా చివరి దశ చెల్లింపులు లేదా ఇతర ప్రక్రియల్లో పెండింగ్‌ను సూచించవచ్చు. ప్రత్యక్ష డాష్‌బోర్డ్ గణాంకాన్ని పరిశీలించిన సమయంతో పేర్కొనాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Dashboard snapshot",
+            "te": "డాష్‌బోర్డ్ గణాంక సమయం"
+          },
+          {
+            "en": "2 January 2027, 06:55 IST",
+            "te": "2 జనవరి 2027, ఉదయం 6:55"
+          }
+        ],
+        [
+          {
+            "en": "Pensions released",
+            "te": "విడుదలైన పింఛన్లు"
+          },
+          {
+            "en": "61,40,652",
+            "te": "61,40,652"
+          }
+        ],
+        [
+          {
+            "en": "Pensions disbursed",
+            "te": "పంపిణీ అయిన పింఛన్లు"
+          },
+          {
+            "en": "55,06,226 (89.67%)",
+            "te": "55,06,226 (89.67%)"
+          }
+        ],
+        [
+          {
+            "en": "Highest district rate among listed districts",
+            "te": "పేర్కొన్న జిల్లాల్లో అత్యధిక శాతం"
+          },
+          {
+            "en": "Polavaram — 93.71%",
+            "te": "పోలవరం — 93.71%"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Government of Andhra Pradesh — NTR Bharosa live dashboard (snapshot checked 2 January 2027, 06:55 IST)",
+          "u": "https://sspensions.ap.gov.in/SSP/Home/DashBoard"
+        }
+      ],
+      "trap": {
+        "en": "Do not treat a time-stamped live snapshot as the final month-end disbursement figure.",
+        "te": "సమయంతో కూడిన ప్రత్యక్ష గణాంకాన్ని నెలాఖరు తుది పంపిణీ గణాంకంగా భావించకూడదు."
+      },
+      "tip": {
+        "en": "Released ≠ disbursed; always record the dashboard's date and time.",
+        "te": "విడుదల ≠ పంపిణీ; డాష్‌బోర్డ్ తేదీ, సమయాన్ని తప్పనిసరిగా నమోదు చేయండి."
+      },
+      "mains": {
+        "en": "Explain how last-mile delivery indicators can be used to assess the effectiveness of social-security pension administration.",
+        "te": "సామాజిక భద్రతా పింఛన్ల పరిపాలనా సామర్థ్యాన్ని అంచనా వేయడానికి చివరి దశ పంపిణీ సూచికలను ఎలా ఉపయోగించవచ్చో వివరించండి."
+      },
+      "src": {
+        "en": "Government of Andhra Pradesh — NTR Bharosa dashboard",
+        "te": "ఆంధ్రప్రదేశ్ ప్రభుత్వం — ఎన్టీఆర్ భరోసా డాష్‌బోర్డ్"
+      }
+    },
+    {
+      "id": "item2",
+      "kind": "article",
+      "color": "#0B6623",
+      "icon": "people",
+      "tag": {
+        "en": "Employment and Labour Policy",
+        "te": "ఉపాధి మరియు కార్మిక విధానం"
+      },
+      "title": {
+        "en": "21st Rozgar Mela and PM-VBRY Employment Incentives",
+        "te": "21వ రోజ్‌గార్ మేళా మరియు PM-VBRY ఉపాధి ప్రోత్సాహకాలు"
+      },
+      "line": {
+        "en": "PIB announced more than 71,000 appointment letters and around ₹3,900 crore in PM-VBRY incentives for 2 January.",
+        "te": "జనవరి 2న 71,000కు పైగా నియామక పత్రాలు, PM-VBRY కింద సుమారు ₹3,900 కోట్ల ప్రోత్సాహకాలు ప్రకటించినట్లు PIB తెలిపింది."
+      },
+      "easy": [
+        {
+          "en": "A PIB release dated 1 January 2027 said the 21st Rozgar Mela was scheduled for 2 January at 11:00 AM. More than 71,000 appointment letters were to be distributed to newly appointed youth through video conferencing.",
+          "te": "2027 జనవరి 1న విడుదలైన PIB ప్రకటన ప్రకారం 21వ రోజ్‌గార్ మేళా జనవరి 2న ఉదయం 11 గంటలకు నిర్వహించాల్సి ఉంది. వీడియో కాన్ఫరెన్స్ ద్వారా కొత్తగా నియమితులైన యువతకు 71,000కు పైగా నియామక పత్రాలు అందించాల్సి ఉంది."
+        },
+        {
+          "en": "The same announcement referred to around ₹3,900 crore in incentives under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY), expected to benefit over 16.6 lakh first-time employees and more than one lakh employers.",
+          "te": "ప్రధానమంత్రి వికసిత్ భారత్ రోజ్‌గార్ యోజన (PM-VBRY) కింద సుమారు ₹3,900 కోట్ల ప్రోత్సాహకాలు ప్రకటించినట్లు అదే ప్రకటన పేర్కొంది. దీని ద్వారా 16.6 లక్షలకు పైగా తొలిసారి ఉద్యోగంలో చేరినవారు, ఒక లక్షకు పైగా యజమానులు ప్రయోజనం పొందుతారని అంచనా."
+        },
+        {
+          "en": "Rozgar Mela concerns recruitment and appointment letters in Union government departments. PM-VBRY is an employment-incentive mechanism intended to encourage formal job creation. Announced or scheduled figures should not be reported as completed outcomes until confirmed.",
+          "te": "కేంద్ర ప్రభుత్వ విభాగాల్లో నియామకాలు, నియామక పత్రాల పంపిణీ రోజ్‌గార్ మేళాకు సంబంధించినవి. PM-VBRY అధికారిక ఉద్యోగాల సృష్టిని ప్రోత్సహించే ఉపాధి ప్రోత్సాహక విధానం. ధృవీకరణ వచ్చే వరకు ప్రకటించిన లేదా షెడ్యూల్ చేసిన గణాంకాలను పూర్తయిన ఫలితాలుగా పేర్కొనరాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Announcement date",
+            "te": "ప్రకటన తేదీ"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "1 జనవరి 2027"
+          }
+        ],
+        [
+          {
+            "en": "Scheduled event",
+            "te": "షెడ్యూల్ చేసిన కార్యక్రమం"
+          },
+          {
+            "en": "2 January 2027, 11:00 AM",
+            "te": "2 జనవరి 2027, ఉదయం 11:00"
+          }
+        ],
+        [
+          {
+            "en": "Appointment letters announced",
+            "te": "ప్రకటించిన నియామక పత్రాలు"
+          },
+          {
+            "en": "More than 71,000",
+            "te": "71,000కు పైగా"
+          }
+        ],
+        [
+          {
+            "en": "PM-VBRY incentives announced",
+            "te": "PM-VBRY ప్రోత్సాహకాలు"
+          },
+          {
+            "en": "Around ₹3,900 crore",
+            "te": "సుమారు ₹3,900 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Press Information Bureau — 21st Rozgar Mela and PM-VBRY announcement, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358103&lang=1&reg=3"
+        }
+      ],
+      "trap": {
+        "en": "Rozgar Mela appointment letters and PM-VBRY employer incentives are related to employment but are not the same instrument.",
+        "te": "రోజ్‌గార్ మేళా నియామక పత్రాలు, PM-VBRY యజమానుల ప్రోత్సాహకాలు ఉపాధికి సంబంధించినవే అయినా ఒకే విధానం కావు."
+      },
+      "tip": {
+        "en": "Separate direct recruitment from incentives for additional formal employment.",
+        "te": "ప్రత్యక్ష నియామకాలను, అదనపు అధికారిక ఉపాధికి ఇచ్చే ప్రోత్సాహకాలను వేరు చేయండి."
+      },
+      "mains": {
+        "en": "Discuss the role of formal-employment incentives in expanding social-security coverage and improving labour-market participation.",
+        "te": "సామాజిక భద్రతా పరిధిని విస్తరించడంలో, కార్మిక మార్కెట్‌లో భాగస్వామ్యాన్ని మెరుగుపరచడంలో అధికారిక ఉపాధి ప్రోత్సాహకాల పాత్రను చర్చించండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Government of India",
+        "te": "భారత ప్రభుత్వ ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో"
+      }
+    },
+    {
+      "id": "item3",
+      "kind": "article",
+      "color": "#315B7D",
+      "icon": "leaf",
+      "tag": {
+        "en": "Environment and Industrial Decarbonisation",
+        "te": "పర్యావరణం మరియు పారిశ్రామిక ఉద్గారాల తగ్గింపు"
+      },
+      "title": {
+        "en": "Carbon Credit Trading Scheme: Emission Targets for Iron and Steel",
+        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్: ఇనుము–ఉక్కు రంగానికి ఉద్గార లక్ష్యాలు"
+      },
+      "line": {
+        "en": "A 1 January PIB release reported emission-intensity targets for 255 iron and steel entities under CCTS.",
+        "te": "CCTS కింద 255 ఇనుము–ఉక్కు సంస్థలకు ఉద్గార తీవ్రత లక్ష్యాలను ప్రకటించినట్లు జనవరి 1 PIB విడుదల తెలిపింది."
+      },
+      "easy": [
+        {
+          "en": "The Ministry of Environment, Forest and Climate Change notified greenhouse-gas emission-intensity targets for 255 obligated iron and steel entities under the Carbon Credit Trading Scheme (CCTS), according to a PIB release dated 1 January 2027.",
+          "te": "2027 జనవరి 1నాటి PIB ప్రకటన ప్రకారం, కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) కింద 255 బాధ్యత కలిగిన ఇనుము–ఉక్కు సంస్థలకు గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాలను పర్యావరణ, అటవీ మరియు వాతావరణ మార్పుల మంత్రిత్వ శాఖ ప్రకటించింది."
+        },
+        {
+          "en": "The release stated that the compliance mechanism would cover 745 obligated entities across emission-intensive industries after this addition. Entities performing better than notified targets may receive Carbon Credit Certificates; entities falling short must surrender certificates equivalent to the shortfall.",
+          "te": "ఈ చేరికతో అధిక ఉద్గార పరిశ్రమల్లో అనుసరణ వ్యవస్థ పరిధిలో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉంటాయని ప్రకటన తెలిపింది. ప్రకటించిన లక్ష్యాల కంటే మెరుగైన పనితీరు కనబరిచిన సంస్థలకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు; లక్ష్యాన్ని చేరుకోని సంస్థలు లోటుకు సమానమైన సర్టిఫికెట్లను సమర్పించాలి."
+        },
+        {
+          "en": "Emission intensity means greenhouse-gas emissions per unit of output. It is not identical to an absolute cap on total emissions: total emissions may still rise if production expands enough, even when emissions per unit fall.",
+          "te": "ఉద్గార తీవ్రత అంటే ఉత్పత్తి యూనిట్‌కు విడుదలయ్యే గ్రీన్‌హౌస్ వాయువుల పరిమాణం. ఇది మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితికి సమానం కాదు. ఒక్కో యూనిట్‌కు ఉద్గారాలు తగ్గినా ఉత్పత్తి చాలా పెరిగితే మొత్తం ఉద్గారాలు పెరగవచ్చు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Notification reported",
+            "te": "ప్రకటనలో పేర్కొన్న తేదీ"
+          },
+          {
+            "en": "1 January 2027",
+            "te": "1 జనవరి 2027"
+          }
+        ],
+        [
+          {
+            "en": "Iron and steel entities",
+            "te": "ఇనుము–ఉక్కు సంస్థలు"
+          },
+          {
+            "en": "255",
+            "te": "255"
+          }
+        ],
+        [
+          {
+            "en": "Total obligated entities stated",
+            "te": "మొత్తం బాధ్యత కలిగిన సంస్థలు"
+          },
+          {
+            "en": "745",
+            "te": "745"
+          }
+        ],
+        [
+          {
+            "en": "Key metric",
+            "te": "ప్రధాన కొలమానం"
+          },
+          {
+            "en": "Emission intensity per unit of output",
+            "te": "ఉత్పత్తి యూనిట్‌కు ఉద్గార తీవ్రత"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "Press Information Bureau — releases dated 1 January 2027, including CCTS iron and steel emission-intensity targets",
+          "u": "https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=1"
+        }
+      ],
+      "trap": {
+        "en": "Emission intensity is not the same as absolute emissions or an absolute emissions cap.",
+        "te": "ఉద్గార తీవ్రత అనేది మొత్తం ఉద్గారాలు లేదా మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితికి సమానం కాదు."
+      },
+      "tip": {
+        "en": "Intensity = emissions per unit of output; assess output changes too.",
+        "te": "తీవ్రత = ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు; ఉత్పత్తి మార్పులను కూడా పరిశీలించండి."
+      },
+      "mains": {
+        "en": "Evaluate the potential and limitations of market-based instruments such as carbon-credit trading in reducing industrial emissions.",
+        "te": "పారిశ్రామిక ఉద్గారాలను తగ్గించడంలో కార్బన్ క్రెడిట్ ట్రేడింగ్ వంటి మార్కెట్ ఆధారిత సాధనాల సామర్థ్యం, పరిమితులను విశ్లేషించండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Government of India",
+        "te": "భారత ప్రభుత్వ ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "item1",
+      "q": {
+        "en": "With reference to the 2 January 2027 NTR Bharosa dashboard snapshot, consider the following statements:",
+        "te": "2027 జనవరి 2 ఎన్టీఆర్ భరోసా డాష్‌బోర్డ్ గణాంకానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. The snapshot was checked at 06:55 IST.",
+          "te": "I. ఈ గణాంకాన్ని ఉదయం 6:55 గంటలకు పరిశీలించారు."
+        },
+        {
+          "en": "II. The statewide disbursement count was 55,06,226.",
+          "te": "II. రాష్ట్రవ్యాప్తంగా పంపిణీ అయిన పింఛన్లు 55,06,226."
+        },
+        {
+          "en": "III. The disbursement percentage was 98.67%.",
+          "te": "III. పంపిణీ శాతం 98.67%."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Statements I and II are correct. The dashboard showed 55,06,226 of 61,40,652 pensions disbursed, equal to 89.67%, not 98.67%.",
+        "te": "I, II సరైనవి. 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయ్యాయి; ఇది 89.67%, 98.67% కాదు."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "Which inference about a live pension dashboard is methodologically sound?",
+        "te": "ప్రత్యక్ష పింఛను డాష్‌బోర్డ్‌పై ఏ నిర్ధారణ పద్ధతిపరంగా సరైనది?"
+      },
+      "st": [
+        {
+          "en": "I. A live snapshot should carry its observation date and time.",
+          "te": "I. ప్రత్యక్ష గణాంకానికి పరిశీలించిన తేదీ, సమయం ఉండాలి."
+        },
+        {
+          "en": "II. Released pensions and disbursed pensions are necessarily identical.",
+          "te": "II. విడుదలైన, పంపిణీ అయిన పింఛన్లు తప్పనిసరిగా సమానంగా ఉంటాయి."
+        },
+        {
+          "en": "III. A snapshot should not automatically be described as a final monthly total.",
+          "te": "III. ఒక సమయపు గణాంకాన్ని స్వయంచాలకంగా నెలవారీ తుది మొత్తంగా పేర్కొనరాదు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "I and III are correct. Release and actual beneficiary-level disbursement are different stages, and a live value may change later.",
+        "te": "I, III సరైనవి. నిధుల విడుదల, లబ్ధిదారునికి వాస్తవ చెల్లింపు వేర్వేరు దశలు; ప్రత్యక్ష గణాంకం తర్వాత మారవచ్చు."
+      }
+    },
+    {
+      "topic": "item1",
+      "q": {
+        "en": "Among the district figures listed in the edition, consider the following statements:",
+        "te": "ఈ ఎడిషన్‌లో పేర్కొన్న జిల్లా గణాంకాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Polavaram recorded 93.71%.",
+          "te": "I. పోలవరం 93.71% నమోదు చేసింది."
+        },
+        {
+          "en": "II. Annamayya recorded 92.22%.",
+          "te": "II. అన్నమయ్య 92.22% నమోదు చేసింది."
+        },
+        {
+          "en": "III. Tirupati recorded a higher percentage than Polavaram.",
+          "te": "III. తిరుపతి పోలవరం కంటే ఎక్కువ శాతం నమోదు చేసింది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "Polavaram was highest among the listed districts at 93.71%; Tirupati was at 91.91%.",
+        "te": "పేర్కొన్న జిల్లాల్లో పోలవరం 93.71%తో అత్యధికం; తిరుపతి 91.91% నమోదు చేసింది."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "With reference to the 21st Rozgar Mela announcement, consider the following statements:",
+        "te": "21వ రోజ్‌గార్ మేళా ప్రకటనకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. The PIB announcement was dated 1 January 2027.",
+          "te": "I. PIB ప్రకటన తేదీ 2027 జనవరి 1."
+        },
+        {
+          "en": "II. The event was scheduled for 2 January at 11:00 AM.",
+          "te": "II. కార్యక్రమం జనవరి 2న ఉదయం 11 గంటలకు షెడ్యూల్ అయింది."
+        },
+        {
+          "en": "III. More than 71,000 appointment letters were announced.",
+          "te": "III. 71,000కు పైగా నియామక పత్రాలు ప్రకటించారు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I only",
+          "te": "I మాత్రమే"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements match the PIB announcement. The scheduled event should not be described as completed without post-event confirmation.",
+        "te": "మూడు ప్రకటనలూ PIB ప్రకటనకు సరిపోతాయి. కార్యక్రమం షెడ్యూల్ అయినదని మాత్రమే చెప్పాలి; తర్వాతి ధృవీకరణ లేకుండా పూర్తయిందని చెప్పరాదు."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "Which statements correctly describe the distinction between Rozgar Mela and PM-VBRY?",
+        "te": "రోజ్‌గార్ మేళా, PM-VBRY మధ్య తేడాను ఏ ప్రకటనలు సరిగ్గా వివరిస్తాయి?"
+      },
+      "st": [
+        {
+          "en": "I. Rozgar Mela includes distribution of appointment letters to newly appointed candidates.",
+          "te": "I. రోజ్‌గార్ మేళాలో కొత్తగా నియమితులైన వారికి నియామక పత్రాల పంపిణీ ఉంటుంది."
+        },
+        {
+          "en": "II. PM-VBRY is associated with incentives for formal employment.",
+          "te": "II. PM-VBRY అధికారిక ఉపాధికి ప్రోత్సాహకాలతో సంబంధం కలిగి ఉంది."
+        },
+        {
+          "en": "III. Both terms refer exclusively to carbon-market compliance.",
+          "te": "III. ఈ రెండు పదాలు కార్బన్ మార్కెట్ అనుసరణకే ప్రత్యేకంగా సంబంధించినవి."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and II are correct. The third statement wrongly assigns an environment-policy function to employment initiatives.",
+        "te": "I, II సరైనవి. మూడవ ప్రకటన ఉపాధి కార్యక్రమాలకు పర్యావరణ విధాన పనిని తప్పుగా ఆపాదిస్తుంది."
+      }
+    },
+    {
+      "topic": "item2",
+      "q": {
+        "en": "The announced PM-VBRY incentive amount and expected beneficiary groups were:",
+        "te": "ప్రకటించిన PM-VBRY ప్రోత్సాహక మొత్తం, అంచనా లబ్ధిదారుల వర్గాలు ఏవి?"
+      },
+      "st": [
+        {
+          "en": "I. Around ₹3,900 crore in incentives.",
+          "te": "I. సుమారు ₹3,900 కోట్ల ప్రోత్సాహకాలు."
+        },
+        {
+          "en": "II. Over 16.6 lakh first-time employees were expected to benefit.",
+          "te": "II. 16.6 లక్షలకు పైగా తొలిసారి ఉద్యోగంలో చేరినవారు ప్రయోజనం పొందుతారని అంచనా."
+        },
+        {
+          "en": "III. More than one lakh employers were expected to benefit.",
+          "te": "III. ఒక లక్షకు పైగా యజమానులు ప్రయోజనం పొందుతారని అంచనా."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three figures were included in the 1 January PIB announcement as announced/expected programme figures.",
+        "te": "మూడు గణాంకాలూ జనవరి 1 PIB ప్రకటనలో ప్రకటించిన లేదా అంచనా వేసిన కార్యక్రమ గణాంకాలుగా ఉన్నాయి."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "Consider the following statements about the Carbon Credit Trading Scheme (CCTS) update:",
+        "te": "కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) తాజా సమాచారం గురించి క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Emission-intensity targets were notified for 255 iron and steel entities.",
+          "te": "I. 255 ఇనుము–ఉక్కు సంస్థలకు ఉద్గార తీవ్రత లక్ష్యాలు ప్రకటించారు."
+        },
+        {
+          "en": "II. The release stated a total of 745 obligated entities across covered emission-intensive industries after the addition.",
+          "te": "II. ఈ చేరిక తర్వాత అధిక ఉద్గార పరిశ్రమల్లో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉంటాయని ప్రకటన తెలిపింది."
+        },
+        {
+          "en": "III. The scheme concerns greenhouse-gas emission performance.",
+          "te": "III. ఈ పథకం గ్రీన్‌హౌస్ వాయు ఉద్గార పనితీరుకు సంబంధించినది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements are consistent with the PIB release summary used for this edition.",
+        "te": "ఈ ఎడిషన్‌లో ఉపయోగించిన PIB ప్రకటన సారాంశానికి మూడు ప్రకటనలూ సరిపోతాయి."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "What does emission intensity measure in the context of industrial climate policy?",
+        "te": "పారిశ్రామిక వాతావరణ విధానంలో ఉద్గార తీవ్రత దేనిని కొలుస్తుంది?"
+      },
+      "st": [
+        {
+          "en": "I. Greenhouse-gas emissions per unit of output.",
+          "te": "I. ఉత్పత్తి యూనిట్‌కు గ్రీన్‌హౌస్ వాయు ఉద్గారాలు."
+        },
+        {
+          "en": "II. It is necessarily the same as an absolute cap on total emissions.",
+          "te": "II. ఇది తప్పనిసరిగా మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితితో సమానం."
+        },
+        {
+          "en": "III. It can fall even while total emissions rise if output expands sufficiently.",
+          "te": "III. ఉత్పత్తి తగినంత పెరిగితే మొత్తం ఉద్గారాలు పెరిగినా తీవ్రత తగ్గవచ్చు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 1,
+      "why": {
+        "en": "I and III are correct. Intensity is a ratio to output; total emissions also depend on the scale of production.",
+        "te": "I, III సరైనవి. తీవ్రత అనేది ఉత్పత్తితో పోల్చిన నిష్పత్తి; మొత్తం ఉద్గారాలు ఉత్పత్తి పరిమాణంపైనా ఆధారపడతాయి."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "Under a performance-based carbon-credit mechanism described in the edition, consider the following statements:",
+        "te": "ఈ ఎడిషన్‌లో వివరించిన పనితీరు ఆధారిత కార్బన్ క్రెడిట్ విధానంలో క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Entities performing better than notified emission-intensity targets may receive Carbon Credit Certificates.",
+          "te": "I. ప్రకటించిన ఉద్గార తీవ్రత లక్ష్యాల కంటే మెరుగైన పనితీరు కనబరిచిన సంస్థలకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు."
+        },
+        {
+          "en": "II. Entities falling short must surrender certificates equivalent to the shortfall, as described in the release.",
+          "te": "II. లక్ష్యాన్ని చేరుకోని సంస్థలు లోటుకు సమానమైన సర్టిఫికెట్లను సమర్పించాలి అని ప్రకటన వివరించింది."
+        },
+        {
+          "en": "III. The mechanism uses performance against notified targets as a compliance reference.",
+          "te": "III. ప్రకటించిన లక్ష్యాలతో పోల్చిన పనితీరును ఈ విధానం అనుసరణ ప్రమాణంగా ఉపయోగిస్తుంది."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 3,
+      "why": {
+        "en": "All three statements describe the performance-and-compliance structure summarised in the official release.",
+        "te": "మూడు ప్రకటనలూ అధికారిక ప్రకటనలో వివరించిన పనితీరు, అనుసరణ నిర్మాణాన్ని వివరిస్తాయి."
+      }
+    },
+    {
+      "topic": "item3",
+      "q": {
+        "en": "Assertion (A): A fall in emission intensity does not by itself prove that absolute emissions have fallen. Reason (R): Total emissions depend both on emissions per unit of output and on the total volume of output.",
+        "te": "వాదన (A): ఉద్గార తీవ్రత తగ్గడం మాత్రమే మొత్తం ఉద్గారాలు తగ్గాయని నిరూపించదు. కారణం (R): మొత్తం ఉద్గారాలు ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు, మొత్తం ఉత్పత్తి పరిమాణం రెండింటిపైనా ఆధారపడతాయి."
+      },
+      "st": [
+        {
+          "en": "I. Emission intensity is a ratio linked to output.",
+          "te": "I. ఉద్గార తీవ్రత ఉత్పత్తికి సంబంధించిన నిష్పత్తి."
+        },
+        {
+          "en": "II. Total output can change over time.",
+          "te": "II. మొత్తం ఉత్పత్తి కాలానుగుణంగా మారవచ్చు."
+        },
+        {
+          "en": "III. Absolute emissions are determined only by the intensity ratio, regardless of output.",
+          "te": "III. ఉత్పత్తితో సంబంధం లేకుండా సంపూర్ణ ఉద్గారాలు తీవ్రత నిష్పత్తిపైనే ఆధారపడతాయి."
+        }
+      ],
+      "o": [
+        {
+          "en": "Both A and R are true, and R explains A",
+          "te": "A, R రెండూ నిజం; R, Aకు సరైన వివరణ"
+        },
+        {
+          "en": "Both A and R are true, but R does not explain A",
+          "te": "A, R రెండూ నిజం; R, Aకు సరైన వివరణ కాదు"
+        },
+        {
+          "en": "A is true, but R is false",
+          "te": "A నిజం; R తప్పు"
+        },
+        {
+          "en": "A is false, but R is true",
+          "te": "A తప్పు; R నిజం"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "A and R are true. Because total emissions are the product of intensity and output, a sufficiently large increase in output can outweigh a fall in intensity.",
+        "te": "A, R రెండూ నిజం. మొత్తం ఉద్గారాలు తీవ్రత, ఉత్పత్తి పరిమాణాల గుణితంపై ఆధారపడతాయి; ఉత్పత్తి బాగా పెరిగితే తీవ్రత తగ్గుదల ప్రభావాన్ని మించవచ్చు."
+      }
+    }
+  ]
+}
