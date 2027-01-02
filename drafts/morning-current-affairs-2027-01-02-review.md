@@ -116,13 +116,18 @@ D. I, II and III
 Statements I and II are correct. The dashboard showed 55,06,226 of 61,40,652 pensions disbursed, equal to 89.67%, not 98.67%.
 
 **తెలుగు:** 2027 జనవరి 2 ఎన్టీఆర్ భరోసా డాష్‌బోర్డ్ గణాంకానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+
 I. ఈ గణాంకాన్ని ఉదయం 6:55 గంటలకు పరిశీలించారు.
+
 II. రాష్ట్రవ్యాప్తంగా పంపిణీ అయిన పింఛన్లు 55,06,226.
+
 III. పంపిణీ శాతం 98.67%.
+
 ఎ. I మరియు II మాత్రమే
 బి. I మరియు III మాత్రమే
 సి. II మరియు III మాత్రమే
 డి. I, II మరియు III
+
 **సరైన సమాధానం: ఎ. I మరియు II మాత్రమే**
 
 I, II సరైనవి. 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయ్యాయి; ఇది 89.67%, 98.67% కాదు.
@@ -145,45 +150,55 @@ D. I, II and III
 I and III are correct. Release and actual beneficiary-level disbursement are different stages, and a live value may change later.
 
 **తెలుగు:** ప్రత్యక్ష పింఛను డాష్‌బోర్డ్‌పై ఏ నిర్ధారణ పద్ధతిపరంగా సరైనది?
+
 I. ప్రత్యక్ష గణాంకానికి పరిశీలించిన తేదీ, సమయం ఉండాలి.
+
 II. విడుదలైన, పంపిణీ అయిన పింఛన్లు తప్పనిసరిగా సమానంగా ఉంటాయి.
+
 III. ఒక సమయపు గణాంకాన్ని స్వయంచాలకంగా నెలవారీ తుది మొత్తంగా పేర్కొనరాదు.
+
 ఎ. I మరియు II మాత్రమే
 బి. I మరియు III మాత్రమే
 సి. II మరియు III మాత్రమే
 డి. I, II మరియు III
+
 **సరైన సమాధానం: బి. I మరియు III మాత్రమే**
 
 I, III సరైనవి. నిధుల విడుదల, లబ్ధిదారునికి వాస్తవ చెల్లింపు వేర్వేరు దశలు; ప్రత్యక్ష గణాంకం తర్వాత మారవచ్చు.
 
-### Q3. Among the district figures listed in the edition, consider the following statements:
+### Q3. Consider the following statements about the Carbon Credit Trading Scheme (CCTS):
 
-I. Polavaram recorded 93.71%.
+I. The iron and steel sector was brought under notified greenhouse-gas emission-intensity targets.
 
-II. Annamayya recorded 92.22%.
+II. The addition covered 255 obligated entities.
 
-III. Tirupati recorded a higher percentage than Polavaram.
+III. The Indian Carbon Market compliance mechanism then covered 745 obligated entities in total.
 
-A. II and III only
-B. I, II and III
+A. I, II and III
+B. I only
 C. I and II only
-D. I and III only
+D. II and III only
 
 **Answer: C. I and II only**
 
-Polavaram was highest among the listed districts at 93.71%; Tirupati was at 91.91%.
+All three statements are correct. The notification dated 29 December 2026 added 255 iron-and-steel entities, taking the total covered obligated entities to 745.
 
-**తెలుగు:** ఈ ఎడిషన్‌లో పేర్కొన్న జిల్లా గణాంకాలకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
-I. పోలవరం 93.71% నమోదు చేసింది.
-II. అన్నమయ్య 92.22% నమోదు చేసింది.
-III. తిరుపతి పోలవరం కంటే ఎక్కువ శాతం నమోదు చేసింది.
-ఎ. II మరియు III మాత్రమే
-బి. I, II మరియు III
+**తెలుగు:** కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS)కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+
+I. ఇనుము–ఉక్కు రంగాన్ని ప్రకటించిన గ్రీన్‌హౌస్ వాయు ఉద్గార తీవ్రత లక్ష్యాల పరిధిలోకి తీసుకువచ్చారు.
+
+II. ఈ చేరికలో 255 బాధ్యత కలిగిన సంస్థలు ఉన్నాయి.
+
+III. ఆ తర్వాత భారత కార్బన్ మార్కెట్ అనుసరణ వ్యవస్థ పరిధిలో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉన్నాయి.
+
+ఎ. I, II మరియు III
+బి. I మాత్రమే
 సి. I మరియు II మాత్రమే
-డి. I మరియు III మాత్రమే
+డి. II మరియు III మాత్రమే
+
 **సరైన సమాధానం: సి. I మరియు II మాత్రమే**
 
-పేర్కొన్న జిల్లాల్లో పోలవరం 93.71%తో అత్యధికం; తిరుపతి 91.91% నమోదు చేసింది.
+మూడు ప్రకటనలూ సరైనవి. 2026 డిసెంబర్ 29నాటి నోటిఫికేషన్ ద్వారా 255 ఇనుము–ఉక్కు సంస్థలను చేర్చడంతో మొత్తం బాధ్యత కలిగిన సంస్థలు 745కు చేరాయి.
 
 ### Q4. With reference to the 21st Rozgar Mela announcement, consider the following statements:
 
@@ -203,13 +218,18 @@ D. I, II and III
 All three statements match the PIB announcement. The scheduled event should not be described as completed without post-event confirmation.
 
 **తెలుగు:** 21వ రోజ్‌గార్ మేళా ప్రకటనకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+
 I. PIB ప్రకటన తేదీ 2027 జనవరి 1.
+
 II. కార్యక్రమం జనవరి 2న ఉదయం 11 గంటలకు షెడ్యూల్ అయింది.
+
 III. 71,000కు పైగా నియామక పత్రాలు ప్రకటించారు.
+
 ఎ. I మాత్రమే
 బి. I మరియు II మాత్రమే
 సి. II మరియు III మాత్రమే
 డి. I, II మరియు III
+
 **సరైన సమాధానం: డి. I, II మరియు III**
 
 మూడు ప్రకటనలూ PIB ప్రకటనకు సరిపోతాయి. కార్యక్రమం షెడ్యూల్ అయినదని మాత్రమే చెప్పాలి; తర్వాతి ధృవీకరణ లేకుండా పూర్తయిందని చెప్పరాదు.
@@ -232,74 +252,89 @@ D. I, II and III
 I and II are correct. The third statement wrongly assigns an environment-policy function to employment initiatives.
 
 **తెలుగు:** రోజ్‌గార్ మేళా, PM-VBRY మధ్య తేడాను ఏ ప్రకటనలు సరిగ్గా వివరిస్తాయి?
+
 I. రోజ్‌గార్ మేళాలో కొత్తగా నియమితులైన వారికి నియామక పత్రాల పంపిణీ ఉంటుంది.
+
 II. PM-VBRY అధికారిక ఉపాధికి ప్రోత్సాహకాలతో సంబంధం కలిగి ఉంది.
+
 III. ఈ రెండు పదాలు కార్బన్ మార్కెట్ అనుసరణకే ప్రత్యేకంగా సంబంధించినవి.
+
 ఎ. I మరియు II మాత్రమే
 బి. I మరియు III మాత్రమే
 సి. II మరియు III మాత్రమే
 డి. I, II మరియు III
+
 **సరైన సమాధానం: ఎ. I మరియు II మాత్రమే**
 
 I, II సరైనవి. మూడవ ప్రకటన ఉపాధి కార్యక్రమాలకు పర్యావరణ విధాన పనిని తప్పుగా ఆపాదిస్తుంది.
 
-### Q6. The announced PM-VBRY incentive amount and expected beneficiary groups were:
+### Q6. Consider the following statements about India's coal-sector figures for December 2026:
 
-I. Around ₹3,900 crore in incentives.
+I. Provisional coal production was 111.22 MT, up 9.48% year-on-year.
 
-II. Over 16.6 lakh first-time employees were expected to benefit.
+II. Provisional coal dispatch was 104.95 MT, up 16.46% year-on-year.
 
-III. More than one lakh employers were expected to benefit.
-
-A. II and III only
-B. I, II and III
-C. I and II only
-D. I and III only
-
-**Answer: B. I, II and III**
-
-All three figures were included in the 1 January PIB announcement as announced/expected programme figures.
-
-**తెలుగు:** ప్రకటించిన PM-VBRY ప్రోత్సాహక మొత్తం, అంచనా లబ్ధిదారుల వర్గాలు ఏవి?
-I. సుమారు ₹3,900 కోట్ల ప్రోత్సాహకాలు.
-II. 16.6 లక్షలకు పైగా తొలిసారి ఉద్యోగంలో చేరినవారు ప్రయోజనం పొందుతారని అంచనా.
-III. ఒక లక్షకు పైగా యజమానులు ప్రయోజనం పొందుతారని అంచనా.
-ఎ. II మరియు III మాత్రమే
-బి. I, II మరియు III
-సి. I మరియు II మాత్రమే
-డి. I మరియు III మాత్రమే
-**సరైన సమాధానం: బి. I, II మరియు III**
-
-మూడు గణాంకాలూ జనవరి 1 PIB ప్రకటనలో ప్రకటించిన లేదా అంచనా వేసిన కార్యక్రమ గణాంకాలుగా ఉన్నాయి.
-
-### Q7. Consider the following statements about the Carbon Credit Trading Scheme (CCTS) update:
-
-I. Emission-intensity targets were notified for 255 iron and steel entities.
-
-II. The release stated a total of 745 obligated entities across covered emission-intensive industries after the addition.
-
-III. The scheme concerns greenhouse-gas emission performance.
+III. Production and dispatch are identical accounting measures.
 
 A. I and III only
 B. II and III only
 C. I, II and III
 D. I and II only
 
-**Answer: C. I, II and III**
+**Answer: B. II and III only**
 
-All three statements are consistent with the PIB release summary used for this edition.
+I and II are correct. Production records extraction; dispatch records supply sent onward, and the two may differ.
 
-**తెలుగు:** కార్బన్ క్రెడిట్ ట్రేడింగ్ స్కీమ్ (CCTS) తాజా సమాచారం గురించి క్రింది ప్రకటనలను పరిశీలించండి:
-I. 255 ఇనుము–ఉక్కు సంస్థలకు ఉద్గార తీవ్రత లక్ష్యాలు ప్రకటించారు.
-II. ఈ చేరిక తర్వాత అధిక ఉద్గార పరిశ్రమల్లో మొత్తం 745 బాధ్యత కలిగిన సంస్థలు ఉంటాయని ప్రకటన తెలిపింది.
-III. ఈ పథకం గ్రీన్‌హౌస్ వాయు ఉద్గార పనితీరుకు సంబంధించినది.
+**తెలుగు:** 2026 డిసెంబర్‌కు సంబంధించిన భారత బొగ్గు రంగ గణాంకాలపై క్రింది ప్రకటనలను పరిశీలించండి:
+
+I. తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 MTగా ఉండి, వార్షికంగా 9.48% పెరిగింది.
+
+II. తాత్కాలిక బొగ్గు రవాణా 104.95 MTగా ఉండి, వార్షికంగా 16.46% పెరిగింది.
+
+III. ఉత్పత్తి, రవాణా ఒకే లెక్కల ప్రమాణాలు.
+
 ఎ. I మరియు III మాత్రమే
 బి. II మరియు III మాత్రమే
 సి. I, II మరియు III
 డి. I మరియు II మాత్రమే
-**సరైన సమాధానం: సి. I, II మరియు III**
 
-ఈ ఎడిషన్‌లో ఉపయోగించిన PIB ప్రకటన సారాంశానికి మూడు ప్రకటనలూ సరిపోతాయి.
+**సరైన సమాధానం: బి. II మరియు III మాత్రమే**
+
+I, II సరైనవి. ఉత్పత్తి తవ్వి తీసిన పరిమాణాన్ని, రవాణా పంపిన సరఫరాను సూచిస్తాయి; రెండూ వేర్వేరు.
+
+### Q7. Consider the following statements about Pariksha Pe Charcha 2027:
+
+I. The 2027 programme is the tenth edition.
+
+II. Registration was open to students of Classes VI to XII, teachers and parents.
+
+III. The registration deadline was 23 January 2027.
+
+A. I, II and III
+B. I only
+C. I and II only
+D. II and III only
+
+**Answer: C. I and II only**
+
+All three statements match the Ministry of Education announcement dated 1 January 2027.
+
+**తెలుగు:** పరీక్షా పే చర్చా 2027కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+
+I. 2027 కార్యక్రమం పదవ ఎడిషన్.
+
+II. 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులకు నమోదు అవకాశం ఉంది.
+
+III. రిజిస్ట్రేషన్ చివరి తేదీ 2027 జనవరి 23.
+
+ఎ. I, II మరియు III
+బి. I మాత్రమే
+సి. I మరియు II మాత్రమే
+డి. II మరియు III మాత్రమే
+
+**సరైన సమాధానం: సి. I మరియు II మాత్రమే**
+
+మూడు ప్రకటనలూ 2027 జనవరి 1నాటి విద్యా మంత్రిత్వ శాఖ ప్రకటనకు సరిపోతాయి.
 
 ### Q8. With reference to the SAJAG Dashboard and National Consumer Helpline, consider the following statements:
 
@@ -319,24 +354,29 @@ D. I, II and III
 I and II are correct. NCH is a pre-litigation grievance mechanism, not a Consumer Commission.
 
 **తెలుగు:** SAJAG డాష్‌బోర్డ్ మరియు జాతీయ వినియోగదారుల హెల్ప్‌లైన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+
 I. SAJAG జాతీయ వినియోగదారుల హెల్ప్‌లైన్ ద్వారా వచ్చిన ఫిర్యాదుల ధోరణులను విశ్లేషిస్తుంది.
+
 II. కంపెనీలు, రంగాలు లేదా నగరాలపై ఫిర్యాదులు అసాధారణంగా పెరిగితే ఇది గుర్తించగలదు.
+
 III. NCH న్యాయ ఉత్తర్వులు జారీ చేసే చట్టబద్ధ వినియోగదారుల కమిషన్.
+
 ఎ. I మరియు II మాత్రమే
 బి. I మరియు III మాత్రమే
 సి. II మరియు III మాత్రమే
 డి. I, II మరియు III
+
 **సరైన సమాధానం: ఎ. I మరియు II మాత్రమే**
 
 I, II సరైనవి. NCH న్యాయస్థానానికి వెళ్లే ముందరి ఫిర్యాదు పరిష్కార వ్యవస్థ; వినియోగదారుల కమిషన్ కాదు.
 
-### Q9. Consider the following statements about Pariksha Pe Charcha 2027:
+### Q9. Consider the following statements about IEPFA's dividend-payment backlog clearance:
 
-I. The 2027 programme is the tenth edition.
+I. IEPFA functions under the Ministry of Corporate Affairs.
 
-II. Registration was open to students of Classes VI to XII, teachers and parents.
+II. The identified backlog covered about 79,500 claims.
 
-III. The registration deadline was 23 January 2027.
+III. The authority reported disbursing approximately ₹188 crore in about two months.
 
 A. I only
 B. I and II only
@@ -345,48 +385,58 @@ D. I, II and III
 
 **Answer: D. I, II and III**
 
-All three statements match the Ministry of Education announcement dated 1 January 2027.
+All three statements are consistent with the PIB release dated 1 January 2027. IEPFA works on investor education and protection, including eligible unclaimed amounts.
 
-**తెలుగు:** పరీక్షా పే చర్చా 2027కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
-I. 2027 కార్యక్రమం పదవ ఎడిషన్.
-II. 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులకు నమోదు అవకాశం ఉంది.
-III. రిజిస్ట్రేషన్ చివరి తేదీ 2027 జనవరి 23.
+**తెలుగు:** IEPFA డివిడెండ్ చెల్లింపుల పెండింగ్ పరిష్కారానికి సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+
+I. IEPFA కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది.
+
+II. గుర్తించిన పెండింగ్‌లో సుమారు 79,500 క్లెయిమ్‌లు ఉన్నాయి.
+
+III. దాదాపు రెండు నెలల్లో సుమారు ₹188 కోట్లను చెల్లించినట్లు అథారిటీ తెలిపింది.
+
 ఎ. I మాత్రమే
 బి. I మరియు II మాత్రమే
 సి. II మరియు III మాత్రమే
 డి. I, II మరియు III
+
 **సరైన సమాధానం: డి. I, II మరియు III**
 
-మూడు ప్రకటనలూ 2027 జనవరి 1నాటి విద్యా మంత్రిత్వ శాఖ ప్రకటనకు సరిపోతాయి.
+మూడు ప్రకటనలూ 2027 జనవరి 1నాటి PIB ప్రకటనకు అనుగుణంగా ఉన్నాయి. అర్హులైన క్లెయిమ్ కాని మొత్తాలతో సహా పెట్టుబడిదారుల విద్య, రక్షణకు IEPFA పనిచేస్తుంది.
 
-### Q10. Consider the following statements about India's coal-sector figures for December 2026:
+### Q10. With reference to the cotton-import customs-duty exemption, consider the following statements:
 
-I. Provisional coal production was 111.22 MT, up 9.48% year-on-year.
+I. The exemption was extended up to 30 June 2027.
 
-II. Provisional coal dispatch was 104.95 MT, up 16.46% year-on-year.
+II. The extension was notified through Notification No. 48/2026-Customs dated 31 December 2026.
 
-III. Production and dispatch are identical accounting measures.
+III. The measure is a direct cash subsidy paid to cotton farmers.
 
-A. I and II only
-B. I and III only
+A. I only
+B. I and II only
 C. II and III only
 D. I, II and III
 
-**Answer: A. I and II only**
+**Answer: B. I and II only**
 
-I and II are correct. Production records extraction; dispatch records supply sent onward, and the two may differ.
+I and II are correct. The measure is a customs-duty exemption affecting import costs, not a direct cash subsidy.
 
-**తెలుగు:** 2026 డిసెంబర్‌కు సంబంధించిన భారత బొగ్గు రంగ గణాంకాలపై క్రింది ప్రకటనలను పరిశీలించండి:
-I. తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 MTగా ఉండి, వార్షికంగా 9.48% పెరిగింది.
-II. తాత్కాలిక బొగ్గు రవాణా 104.95 MTగా ఉండి, వార్షికంగా 16.46% పెరిగింది.
-III. ఉత్పత్తి, రవాణా ఒకే లెక్కల ప్రమాణాలు.
-ఎ. I మరియు II మాత్రమే
-బి. I మరియు III మాత్రమే
+**తెలుగు:** పత్తి దిగుమతి కస్టమ్స్ సుంకం మినహాయింపుకు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:
+
+I. ఈ మినహాయింపును 2027 జూన్ 30 వరకు పొడిగించారు.
+
+II. 2026 డిసెంబర్ 31నాటి నోటిఫికేషన్ నం. 48/2026-Customs ద్వారా పొడిగింపును ప్రకటించారు.
+
+III. ఈ చర్య పత్తి రైతులకు నేరుగా చెల్లించే నగదు సబ్సిడీ.
+
+ఎ. I మాత్రమే
+బి. I మరియు II మాత్రమే
 సి. II మరియు III మాత్రమే
 డి. I, II మరియు III
-**సరైన సమాధానం: ఎ. I మరియు II మాత్రమే**
 
-I, II సరైనవి. ఉత్పత్తి తవ్వి తీసిన పరిమాణాన్ని, రవాణా పంపిన సరఫరాను సూచిస్తాయి; రెండూ వేర్వేరు.
+**సరైన సమాధానం: బి. I మరియు II మాత్రమే**
+
+I, II సరైనవి. ఇది దిగుమతి ఖర్చులను ప్రభావితం చేసే కస్టమ్స్ సుంకం మినహాయింపు; నేరుగా నగదు సబ్సిడీ కాదు.
 
 ## Sources checked
 - PIB, 1 January 2027: [21st Rozgar Mela and PM-VBRY announcement](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358103&lang=1&reg=3)
@@ -398,6 +448,6 @@ I, II సరైనవి. ఉత్పత్తి తవ్వి తీసి�
 - `days/index.json` is updated only on this review branch so the candidate date is discoverable when reviewed.
 - Repository check: `days/2027-01-02.json` and `cad/2027-01-02.json` did not exist on `main` before this branch; no duplicate 2 January morning edition was found.
 - Existing workflow: `.github/workflows/sulabham-current-affairs-draft.yml` runs bilingual JSON generation, `tools/daily/make_day.py` validation/rendering, visual review-card generation and opens a review PR. It does not directly publish the edition; merging is the publication gate.
-- Manual structural checks passed for the candidate: eight bilingual topic objects, required item fields, HTTPS source references, five vocabulary entries, ten bilingual questions with three labelled statements each, quiz coverage across six topics, and balanced correct-answer positions (A=4, B=2, C=2, D=2).
+- Manual structural checks passed for the candidate: eight bilingual topic objects, required item fields, HTTPS source references, five vocabulary entries, ten bilingual questions with three labelled statements each, quiz coverage across all eight topics, and balanced correct-answer positions (A=4, B=2, C=2, D=2).
 - The repository's actual `tools/daily/make_day.py` validator, Chromium card rendering, compressed visual review generation, automated link checking and browser preview have **not** been run. Do not treat this as a fully rendered or production-validated edition.
 - No production file on `main`, live website, Telegram post or workflow definition was changed. No deployment or publication occurred.
