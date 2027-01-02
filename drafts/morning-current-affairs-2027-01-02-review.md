@@ -6,9 +6,9 @@
 ## 1. Andhra Pradesh: NTR Bharosa January pension disbursement
 **Date: 2 January 2027 (official dashboard snapshot at 06:10 IST); payment drive began 31 December 2026.**
 
-The Andhra Pradesh NTR Bharosa official dashboard showed January 2027 disbursement progress by district. At the snapshot, Polavaram had disbursed 43,073 of 45,975 released pensions (93.69%); Annamayya 1,70,596 of 1,84,995 (92.22%); Ananthapuramu 2,49,965 of 2,71,657 (92.01%); Tirupati 2,37,411 of 2,58,337 (91.90%); and Alluri Sitharama Raju 66,388 of 72,387 (91.71%). This is a time-stamped dashboard snapshot, not the final month-end total.
+The Andhra Pradesh NTR Bharosa official dashboard showed January 2027 disbursement progress by district. At the latest checked snapshot (06:55 IST), Polavaram had disbursed 43,082 of 45,975 released pensions (93.71%); Annamayya 1,70,598 of 1,84,995 (92.22%); Ananthapuramu 2,49,975 of 2,71,657 (92.02%); Tirupati 2,37,435 of 2,58,337 (91.91%); and Alluri Sitharama Raju 66,420 of 72,387 (91.76%). Statewide, 55,06,226 of 61,40,652 pensions had been disbursed (89.67%). This is a time-stamped dashboard snapshot, not the final month-end total.
 
-**తెలుగు:** ఆంధ్రప్రదేశ్ ఎన్టీఆర్ భరోసా అధికారిక డాష్‌బోర్డ్‌లో 2027 జనవరి పింఛన్ల పంపిణీ పురోగతి 2027 జనవరి 2 ఉదయం 6:10 గంటలకు నమోదైంది. ఆ సమయంలో పోలవరం జిల్లాలో 45,975 విడుదలైన పింఛన్లలో 43,073 పంపిణీ అయ్యాయి (93.69%). అన్నమయ్యలో 92.22%, అనంతపురంలో 92.01%, తిరుపతిలో 91.90%, అల్లూరి సీతారామరాజు జిల్లాలో 91.71% నమోదయ్యాయి. ఇవి ఆ సమయానికి సంబంధించిన గణాంకాలు మాత్రమే; నెలాఖరు తుది గణాంకాలుగా భావించరాదు.
+**తెలుగు:** ఆంధ్రప్రదేశ్ ఎన్టీఆర్ భరోసా అధికారిక డాష్‌బోర్డ్‌లో 2027 జనవరి పింఛన్ల పంపిణీ పురోగతి 2027 జనవరి 2 ఉదయం 6:55 గంటలకు నమోదైంది. ఆ సమయంలో పోలవరం జిల్లాలో 45,975 విడుదలైన పింఛన్లలో 43,082 పంపిణీ అయ్యాయి (93.71%). అన్నమయ్యలో 92.22%, అనంతపురంలో 92.02%, తిరుపతిలో 91.91%, అల్లూరి సీతారామరాజు జిల్లాలో 91.76% నమోదయ్యాయి. రాష్ట్రవ్యాప్తంగా 61,40,652 పింఛన్లలో 55,06,226 పంపిణీ అయ్యాయి (89.67%). ఇవి ఆ సమయానికి సంబంధించిన గణాంకాలు మాత్రమే; నెలాఖరు తుది గణాంకాలుగా భావించరాదు.
 
 **Background / context:** Social-security pensions are a form of targeted income support. Their delivery involves beneficiary identification, fund release, last-mile payment and grievance correction. For governance questions, distinguish *amount released* from *amount actually disbursed* and a dashboard snapshot from an audited final figure.
 
@@ -52,10 +52,10 @@ The Union Environment Ministry notified greenhouse-gas emission-intensity target
 ## Ten exam-standard MCQs
 
 ### Q1. (AP welfare administration)
-At 06:10 IST on 2 January 2027, which district had the highest pension-disbursement percentage among the five districts listed in this edition?
+At 06:55 IST on 2 January 2027, which district had the highest pension-disbursement percentage among the five districts listed in this edition?
 A. Annamayya  B. Polavaram  C. Tirupati  D. Ananthapuramu
 
-**Answer: B. Polavaram.** It recorded 93.69%, higher than Annamayya (92.22%), Ananthapuramu (92.01%) and Tirupati (91.90%). The figure is a dashboard snapshot, not a final monthly ranking.
+**Answer: B. Polavaram.** It recorded 93.71%, higher than Annamayya (92.22%), Ananthapuramu (92.02%) and Tirupati (91.91%). The figure is a dashboard snapshot, not a final monthly ranking.
 **తెలుగు వివరణ:** ఇచ్చిన ఐదు జిల్లాల్లో పోలవరం 93.69%తో అత్యధిక శాతం నమోదు చేసింది. ఇది జనవరి 2 ఉదయం 6:10 గంటల గణాంకం మాత్రమే.
 
 ### Q2. Which statement best distinguishes “amount released” from “amount disbursed” in a welfare dashboard?
@@ -114,7 +114,7 @@ A. Report it as completed immediately. B. Distinguish the announcement from actu
 ## Sources checked
 - PIB, 1 January 2027: [21st Rozgar Mela and PM-VBRY announcement](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358103&lang=1&reg=3)
 - PIB, 1 January 2027: [All releases for 1 January 2027](https://www.pib.gov.in/AllReleasem.aspx?lang=1&reg=1) (includes CCTS iron-and-steel emission-intensity notification item).
-- Government of Andhra Pradesh: [NTR Bharosa live disbursement dashboard](https://sspensions.ap.gov.in/SSP/Home/DashBoard), snapshot checked 2 January 2027 at 06:10 IST.
+- Government of Andhra Pradesh: [NTR Bharosa live disbursement dashboard](https://sspensions.ap.gov.in/SSP/Home/DashBoard), snapshot checked 2 January 2027 at 06:55 IST.
 
 ## Editorial and validation notes
 - This is a **review-only Markdown research draft**, not a production JSON edition.
