@@ -117,9 +117,10 @@ A. Report it as completed immediately. B. Distinguish the announcement from actu
 - Government of Andhra Pradesh: [NTR Bharosa live disbursement dashboard](https://sspensions.ap.gov.in/SSP/Home/DashBoard), snapshot checked 2 January 2027 at 06:55 IST.
 
 ## Editorial and validation notes
-- This is a **review-only Markdown research draft**, not a production JSON edition.
-- Repository check: `days/2027-01-02.json` and `cad/2027-01-02.json` did not exist on `main` at check time; no duplicate 2 January morning edition was found.
+- A production-format review candidate now exists at `days/2027-01-02.json` on this PR branch; it is not on `main`.
+- `days/index.json` is updated only on this review branch so the candidate date is discoverable when reviewed.
+- Repository check: `days/2027-01-02.json` and `cad/2027-01-02.json` did not exist on `main` before this branch; no duplicate 2 January morning edition was found.
 - Existing workflow: `.github/workflows/sulabham-current-affairs-draft.yml` runs bilingual JSON generation, `tools/daily/make_day.py` validation/rendering, visual review-card generation and opens a review PR. It does not directly publish the edition; merging is the publication gate.
-- No existing production JSON, site file, Telegram post or workflow was changed by this draft.
-- Manual checks: all three topics have dates, English/Telugu text, background/context, exam relevance and cited sources; five vocabulary entries include Telugu meanings and bilingual examples; ten MCQs include answer and bilingual explanation.
-- Not yet run: production JSON schema validator, image/card rendering, automated link checker and browser preview. These require converting this editorial draft to the repository's production `days/YYYY-MM-DD.json` schema and running the established workflow.
+- Manual structural checks passed for the candidate: three bilingual topic objects, required item fields, HTTPS source references, five vocabulary entries, ten bilingual questions with three labelled statements each, coverage of all three topics, and balanced correct-answer positions (A=3, B=3, C=2, D=2).
+- The repository's actual `tools/daily/make_day.py` validator, Chromium card rendering, compressed visual review generation, automated link checking and browser preview have **not** been run. Do not treat this as a fully rendered or production-validated edition.
+- No production file on `main`, live website, Telegram post or workflow definition was changed. No deployment or publication occurred.
