@@ -203,8 +203,8 @@
         "te": "PM ఫసల్ బీమా యోజనకు పదేళ్లు: క్లెయిమ్‌లు ₹2.10 లక్షల కోట్లు"
       },
       "line": {
-        "en": "The 2026 year-end review reports 6.40 crore farmers insured at least once and ₹2.10 lakh crore in cumulative crop-insurance claims over a decade.",
-        "te": "2026 సంవత్సరాంత సమీక్ష ప్రకారం పదేళ్లలో 6.40 కోట్ల మంది రైతులు కనీసం ఒక్కసారైనా బీమా పొందగా, ₹2.10 లక్షల కోట్ల క్లెయిమ్‌లు చెల్లించారు."
+        "en": "The 2026 year-end review reports approximately 6.40 crore farmers covered during the decade and ₹2.10 lakh crore in cumulative crop-insurance claims.",
+        "te": "2026 సంవత్సరాంత సమీక్ష ప్రకారం దశాబ్ద కాలంలో సుమారు 6.40 కోట్ల మంది రైతులు పథకం పరిధిలోకి వచ్చారు; సమీకృత పంట బీమా క్లెయిమ్‌లు ₹2.10 లక్షల కోట్లకు చేరాయి."
       },
       "easy": [
         {
@@ -243,12 +243,12 @@
         ],
         [
           {
-            "en": "Farmers insured at least once",
-            "te": "కనీసం ఒక్కసారైనా బీమా పొందిన రైతులు"
+            "en": "Farmers covered during the decade",
+            "te": "దశాబ్ద కాలంలో పథకం పరిధిలోకి వచ్చిన రైతులు"
           },
           {
-            "en": "More than 6.40 crore",
-            "te": "6.40 కోట్లకు పైగా"
+            "en": "Approximately 6.40 crore",
+            "te": "సుమారు 6.40 కోట్లు"
           }
         ],
         [
@@ -293,12 +293,12 @@
         }
       ],
       "trap": {
-        "en": "Farmers insured at least once and cumulative claims disbursed are different indicators; neither is the annual premium total.",
+        "en": "Farmers covered during the decade and cumulative claims disbursed are different indicators; neither is the annual premium total.",
         "te": "కనీసం ఒక్కసారైనా బీమా పొందిన రైతుల సంఖ్య, సమీకృత క్లెయిమ్‌ల చెల్లింపులు వేర్వేరు సూచికలు; ఇవేవీ వార్షిక ప్రీమియం మొత్తం కావు."
       },
       "tip": {
         "en": "PMFBY: launched 2016; 10-year review; 6.40 crore+ farmers; ₹2.10 lakh crore cumulative claims.",
-        "te": "PMFBY: 2016 ప్రారంభం; పదేళ్ల సమీక్ష; 6.40 కోట్లకు పైగా రైతులు; ₹2.10 లక్షల కోట్ల సమీకృత క్లెయిమ్‌లు."
+        "te": "PMFBY: 2016 ప్రారంభం; పదేళ్ల సమీక్ష; సుమారు 6.40 కోట్లు రైతులు; ₹2.10 లక్షల కోట్ల సమీకృత క్లెయిమ్‌లు."
       },
       "mains": {
         "en": "Critically examine crop insurance as an instrument of agricultural risk management, focusing on coverage, assessment and claim settlement.",
