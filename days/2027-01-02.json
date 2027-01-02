@@ -447,23 +447,23 @@
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        },
-        {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
         },
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         }
       ],
-      "a": 0,
+      "a": 2,
       "why": {
         "en": "Polavaram was highest among the listed districts at 93.71%; Tirupati was at 91.91%.",
         "te": "పేర్కొన్న జిల్లాల్లో పోలవరం 93.71%తో అత్యధికం; తిరుపతి 91.91% నమోదు చేసింది."
@@ -579,23 +579,23 @@
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        },
-        {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
         },
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         }
       ],
-      "a": 3,
+      "a": 1,
       "why": {
         "en": "All three figures were included in the 1 January PIB announcement as announced/expected programme figures.",
         "te": "మూడు గణాంకాలూ జనవరి 1 PIB ప్రకటనలో ప్రకటించిన లేదా అంచనా వేసిన కార్యక్రమ గణాంకాలుగా ఉన్నాయి."
@@ -623,10 +623,6 @@
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
           "en": "I and III only",
           "te": "I మరియు III మాత్రమే"
         },
@@ -637,9 +633,13 @@
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         }
       ],
-      "a": 3,
+      "a": 2,
       "why": {
         "en": "All three statements are consistent with the PIB release summary used for this edition.",
         "te": "ఈ ఎడిషన్‌లో ఉపయోగించిన PIB ప్రకటన సారాంశానికి మూడు ప్రకటనలూ సరిపోతాయి."
@@ -667,23 +667,23 @@
       ],
       "o": [
         {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        },
-        {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
         },
         {
           "en": "I, II and III",
           "te": "I, II మరియు III"
+        },
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
         }
       ],
-      "a": 1,
+      "a": 3,
       "why": {
         "en": "I and III are correct. Intensity is a ratio to output; total emissions also depend on the scale of production.",
         "te": "I, III సరైనవి. తీవ్రత అనేది ఉత్పత్తితో పోల్చిన నిష్పత్తి; మొత్తం ఉద్గారాలు ఉత్పత్తి పరిమాణంపైనా ఆధారపడతాయి."
@@ -711,6 +711,10 @@
       ],
       "o": [
         {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        },
+        {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
         },
@@ -721,13 +725,9 @@
         {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
         }
       ],
-      "a": 3,
+      "a": 0,
       "why": {
         "en": "All three statements describe the performance-and-compliance structure summarised in the official release.",
         "te": "మూడు ప్రకటనలూ అధికారిక ప్రకటనలో వివరించిన పనితీరు, అనుసరణ నిర్మాణాన్ని వివరిస్తాయి."
@@ -755,6 +755,10 @@
       ],
       "o": [
         {
+          "en": "A is false, but R is true",
+          "te": "A తప్పు; R నిజం"
+        },
+        {
           "en": "Both A and R are true, and R explains A",
           "te": "A, R రెండూ నిజం; R, Aకు సరైన వివరణ"
         },
@@ -765,13 +769,9 @@
         {
           "en": "A is true, but R is false",
           "te": "A నిజం; R తప్పు"
-        },
-        {
-          "en": "A is false, but R is true",
-          "te": "A తప్పు; R నిజం"
         }
       ],
-      "a": 0,
+      "a": 1,
       "why": {
         "en": "A and R are true. Because total emissions are the product of intensity and output, a sufficiently large increase in output can outweigh a fall in intensity.",
         "te": "A, R రెండూ నిజం. మొత్తం ఉద్గారాలు తీవ్రత, ఉత్పత్తి పరిమాణాల గుణితంపై ఆధారపడతాయి; ఉత్పత్తి బాగా పెరిగితే తీవ్రత తగ్గుదల ప్రభావాన్ని మించవచ్చు."
