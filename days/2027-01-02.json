@@ -219,7 +219,7 @@
       "refs": [
         {
           "t": "Press Information Bureau — 21st Rozgar Mela and PM-VBRY announcement, 1 January 2027",
-          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357564&lang=1&reg=3"
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358103&lang=1&reg=3"
         }
       ],
       "trap": {
@@ -333,6 +333,486 @@
       "src": {
         "en": "Press Information Bureau, Government of India",
         "te": "భారత ప్రభుత్వ ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో"
+      }
+    },
+    {
+      "id": "item4",
+      "kind": "article",
+      "color": "#6B3FA0",
+      "icon": "shield",
+      "tag": {
+        "en": "Consumer Protection and Governance",
+        "te": "వినియోగదారుల రక్షణ మరియు పరిపాలన"
+      },
+      "title": {
+        "en": "SAJAG Dashboard: Data-led Monitoring of Consumer Grievances",
+        "te": "SAJAG డాష్‌బోర్డ్: వినియోగదారుల ఫిర్యాదుల డేటా ఆధారిత పర్యవేక్షణ"
+      },
+      "line": {
+        "en": "Launched on National Consumer Day 2026, SAJAG flags unusual grievance spikes; NCH facilitated refunds exceeding ₹165 crore.",
+        "te": "జాతీయ వినియోగదారుల దినోత్సవం 2026న ప్రారంభించిన SAJAG అసాధారణ ఫిర్యాదుల పెరుగుదలను గుర్తిస్తుంది; NCH ద్వారా ₹165 కోట్లకు పైగా రీఫండ్‌లు జరిగాయి."
+      },
+      "easy": [
+        {
+          "en": "The Ministry of Consumer Affairs launched the SAJAG (Statistical Alert & objective Analysis of Grievances) Dashboard on 1 January 2027. It analyses complaints received through the National Consumer Helpline (NCH), including status, channels, geography, feedback and refunds.",
+          "te": "వినియోగదారుల వ్యవహారాల మంత్రిత్వ శాఖ 2027 జనవరి 1న SAJAG (Statistical Alert & objective Analysis of Grievances) డాష్‌బోర్డ్‌ను ప్రారంభించింది. జాతీయ వినియోగదారుల హెల్ప్‌లైన్ (NCH) ద్వారా వచ్చిన ఫిర్యాదుల స్థితి, నమోదు మార్గాలు, భౌగోళిక పంపిణీ, అభిప్రాయాలు, రీఫండ్‌లను ఇది విశ్లేషిస్తుంది."
+        },
+        {
+          "en": "The dashboard's statistical alert model flags unusual increases in complaints against companies, sectors or cities. The release reported over ₹165 crore in refunds facilitated between 25 April 2025 and 30 November 2026, and 2.18 lakh average monthly grievances in 2026 as of 30 November.",
+          "te": "కంపెనీలు, రంగాలు లేదా నగరాలపై ఫిర్యాదులు అసాధారణంగా పెరిగితే డాష్‌బోర్డ్ గణాంక హెచ్చరిక నమూనా గుర్తిస్తుంది. 2025 ఏప్రిల్ 25 నుంచి 2026 నవంబర్ 30 వరకు ₹165 కోట్లకు పైగా రీఫండ్‌లు జరిగాయని, 2026 నవంబర్ 30 నాటికి నెలకు సగటున 2.18 లక్షల ఫిర్యాదులు వచ్చాయని ప్రకటన తెలిపింది."
+        },
+        {
+          "en": "NCH offers free pre-litigation grievance assistance; it does not replace the statutory consumer commissions. Consumers can contact the helpline at 1915, available in 17 languages, including Telugu.",
+          "te": "NCH ఉచితంగా, న్యాయస్థానానికి వెళ్లే ముందరి దశలో ఫిర్యాదు పరిష్కార సహాయం అందిస్తుంది; ఇది చట్టబద్ధ వినియోగదారుల కమిషన్‌లకు ప్రత్యామ్నాయం కాదు. తెలుగుతో సహా 17 భాషల్లో అందుబాటులో ఉన్న 1915 నంబర్ ద్వారా హెల్ప్‌లైన్‌ను సంప్రదించవచ్చు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Dashboard",
+            "te": "డాష్‌బోర్డ్"
+          },
+          {
+            "en": "SAJAG — Statistical Alert & objective Analysis of Grievances",
+            "te": "SAJAG — ఫిర్యాదుల గణాంక హెచ్చరిక మరియు విశ్లేషణ"
+          }
+        ],
+        [
+          {
+            "en": "Refunds facilitated",
+            "te": "సహకరించిన రీఫండ్‌లు"
+          },
+          {
+            "en": "Over ₹165 crore (25 Apr 2025–30 Nov 2026)",
+            "te": "₹165 కోట్లకు పైగా (25 ఏప్రిల్ 2025–30 నవంబర్ 2026)"
+          }
+        ],
+        [
+          {
+            "en": "Average monthly grievances",
+            "te": "నెలవారీ సగటు ఫిర్యాదులు"
+          },
+          {
+            "en": "2.18 lakh in 2026 (as of 30 Nov)",
+            "te": "2026లో 2.18 లక్షలు (నవంబర్ 30 నాటికి)"
+          }
+        ],
+        [
+          {
+            "en": "National Consumer Helpline",
+            "te": "జాతీయ వినియోగదారుల హెల్ప్‌లైన్"
+          },
+          {
+            "en": "1915; 17 languages",
+            "te": "1915; 17 భాషలు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB — SAJAG Dashboard and National Consumer Helpline, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3"
+        }
+      ],
+      "trap": {
+        "en": "NCH is a pre-litigation grievance mechanism; it is not the same as a Consumer Commission adjudicating a case.",
+        "te": "NCH న్యాయస్థానానికి వెళ్లే ముందరి ఫిర్యాదు పరిష్కార వ్యవస్థ; వినియోగదారుల కమిషన్ విచారణతో ఇది సమానం కాదు."
+      },
+      "tip": {
+        "en": "Remember SAJAG as a data-alert dashboard linked to NCH grievance trends.",
+        "te": "SAJAGను NCH ఫిర్యాదుల ధోరణులకు అనుసంధానమైన డేటా హెచ్చరిక డాష్‌బోర్డ్‌గా గుర్తుంచుకోండి."
+      },
+      "mains": {
+        "en": "Examine how data analytics can improve consumer grievance redressal and regulatory coordination.",
+        "te": "వినియోగదారుల ఫిర్యాదుల పరిష్కారం, నియంత్రణ సంస్థల సమన్వయాన్ని డేటా విశ్లేషణ ఎలా మెరుగుపరుస్తుందో పరిశీలించండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Ministry of Consumer Affairs",
+        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, వినియోగదారుల వ్యవహారాల మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item5",
+      "kind": "article",
+      "color": "#A35B20",
+      "icon": "calendar",
+      "tag": {
+        "en": "Education and Youth",
+        "te": "విద్య మరియు యువత"
+      },
+      "title": {
+        "en": "Pariksha Pe Charcha 2027: Registrations for the Tenth Edition",
+        "te": "పరీక్షా పే చర్చా 2027: పదవ ఎడిషన్‌కు రిజిస్ట్రేషన్లు"
+      },
+      "line": {
+        "en": "The tenth edition opened registration until 23 January 2027 through an MCQ-based MyGov competition for students, parents and teachers.",
+        "te": "పదవ ఎడిషన్‌కు విద్యార్థులు, తల్లిదండ్రులు, ఉపాధ్యాయులు 2027 జనవరి 23 వరకు MyGovలో MCQ పోటీ ద్వారా నమోదు చేసుకోవచ్చు."
+      },
+      "easy": [
+        {
+          "en": "The Ministry of Education announced on 1 January 2027 that registration for the tenth edition of Pariksha Pe Charcha (PPC 2027) had opened on the MyGov portal. The last date was 23 January 2027.",
+          "te": "పరీక్షా పే చర్చా (PPC 2027) పదవ ఎడిషన్‌కు MyGov పోర్టల్‌లో రిజిస్ట్రేషన్లు ప్రారంభమైనట్లు విద్యా మంత్రిత్వ శాఖ 2027 జనవరి 1న ప్రకటించింది. చివరి తేదీ 2027 జనవరి 23."
+        },
+        {
+          "en": "Students of Classes VI to XII, teachers and parents from government and private schools in India and Indian schools abroad could participate through an MCQ-based online competition. Participants could submit questions on examination stress, career aspirations and life.",
+          "te": "భారతదేశంలోని ప్రభుత్వ, ప్రైవేటు పాఠశాలల 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులు, విదేశాల్లోని భారతీయ పాఠశాలల వారు MCQ ఆధారిత ఆన్‌లైన్ పోటీలో పాల్గొనవచ్చు. పరీక్షల ఒత్తిడి, వృత్తి ఆశయాలు, జీవితం వంటి అంశాలపై ప్రశ్నలు పంపవచ్చు."
+        },
+        {
+          "en": "PPC is organised by the Department of School Education & Literacy under the Union Ministry of Education. Activities were scheduled from 12 to 23 January, linking the programme period with National Youth Day (12 January) and Parakram Diwas (23 January).",
+          "te": "కేంద్ర విద్యా మంత్రిత్వ శాఖలోని పాఠశాల విద్య మరియు అక్షరాస్యత విభాగం PPCని నిర్వహిస్తుంది. జనవరి 12 నుంచి 23 వరకు కార్యక్రమాలు షెడ్యూల్ చేశారు. ఈ తేదీలు జాతీయ యువజన దినోత్సవం (జనవరి 12), పరాక్రమ దివస్ (జనవరి 23)తో అనుసంధానమై ఉన్నాయి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Edition",
+            "te": "ఎడిషన్"
+          },
+          {
+            "en": "Tenth edition",
+            "te": "పదవ ఎడిషన్"
+          }
+        ],
+        [
+          {
+            "en": "Registration closes",
+            "te": "రిజిస్ట్రేషన్ చివరి తేదీ"
+          },
+          {
+            "en": "23 January 2027",
+            "te": "23 జనవరి 2027"
+          }
+        ],
+        [
+          {
+            "en": "Eligible participants",
+            "te": "అర్హులైన పాల్గొనేవారు"
+          },
+          {
+            "en": "Classes VI–XII students, teachers and parents",
+            "te": "6–12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులు"
+          }
+        ],
+        [
+          {
+            "en": "Activity period",
+            "te": "కార్యకలాపాల కాలం"
+          },
+          {
+            "en": "12–23 January 2027",
+            "te": "12–23 జనవరి 2027"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB — Registrations open for the tenth edition of Pariksha Pe Charcha 2027, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358094&lang=1&reg=3"
+        }
+      ],
+      "trap": {
+        "en": "PPC participation does not guarantee a direct interaction with the Prime Minister; selected participants may be considered.",
+        "te": "PPCలో పాల్గొన్న ప్రతి ఒక్కరికీ ప్రధానమంత్రితో ప్రత్యక్ష సంభాషణ హామీ కాదు; ఎంపికైన వారిని మాత్రమే పరిగణించవచ్చు."
+      },
+      "tip": {
+        "en": "PPC 2027: tenth edition; registration deadline 23 January; activities 12–23 January.",
+        "te": "PPC 2027: పదవ ఎడిషన్; రిజిస్ట్రేషన్ చివరి తేదీ జనవరి 23; కార్యక్రమాలు జనవరి 12–23."
+      },
+      "mains": {
+        "en": "Discuss the role of student-centred public communication initiatives in addressing examination stress and promoting holistic education.",
+        "te": "పరీక్షల ఒత్తిడిని తగ్గించడంలో, సమగ్ర విద్యను ప్రోత్సహించడంలో విద్యార్థి కేంద్రిత ప్రజా సంభాషణ కార్యక్రమాల పాత్రను చర్చించండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Ministry of Education",
+        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, విద్యా మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item6",
+      "kind": "article",
+      "color": "#4A6475",
+      "icon": "rocket",
+      "tag": {
+        "en": "Energy Security and Economy",
+        "te": "ఇంధన భద్రత మరియు ఆర్థిక వ్యవస్థ"
+      },
+      "title": {
+        "en": "Coal Production and Dispatch: December 2026 Growth",
+        "te": "బొగ్గు ఉత్పత్తి మరియు రవాణా: డిసెంబర్ 2026 వృద్ధి"
+      },
+      "line": {
+        "en": "Provisional December output reached 111.22 MT (+9.48%); dispatch reached 104.95 MT (+16.46%) year-on-year.",
+        "te": "డిసెంబర్‌లో తాత్కాలిక ఉత్పత్తి 111.22 MTకు (+9.48%), రవాణా 104.95 MTకు (+16.46%) పెరిగాయి."
+      },
+      "easy": [
+        {
+          "en": "The Ministry of Coal reported on 1 January 2027 that provisional coal production in December 2026 was 111.22 million tonnes (MT), 9.48% higher than 101.58 MT in December 2025.",
+          "te": "2026 డిసెంబర్‌లో తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 మిలియన్ టన్నులు (MT)గా నమోదై, 2025 డిసెంబర్‌లోని 101.58 MTతో పోలిస్తే 9.48% పెరిగిందని బొగ్గు మంత్రిత్వ శాఖ 2027 జనవరి 1న తెలిపింది."
+        },
+        {
+          "en": "Coal dispatch in December 2026 reached 104.95 MT, compared with 90.11 MT in December 2025, a 16.46% increase. Production means coal extracted; dispatch means coal sent to consumers or destinations. These are different stages.",
+          "te": "2026 డిసెంబర్‌లో బొగ్గు రవాణా 104.95 MTకు చేరింది; 2025 డిసెంబర్‌లో ఇది 90.11 MT. ఇది 16.46% పెరుగుదల. ఉత్పత్తి అంటే తవ్వి తీసిన బొగ్గు; రవాణా అంటే వినియోగదారులు లేదా గమ్యస్థానాలకు పంపిన బొగ్గు. ఇవి వేర్వేరు దశలు."
+        },
+        {
+          "en": "For April–December FY 2026–27, cumulative production was 748.80 MT (+3.81%), while cumulative dispatch was 819.36 MT (+10.21%). The figures were provisional and should be described as reported estimates, not final audited accounts.",
+          "te": "2026–27 ఆర్థిక సంవత్సరంలో ఏప్రిల్–డిసెంబర్ వరకు మొత్తం ఉత్పత్తి 748.80 MT (+3.81%), మొత్తం రవాణా 819.36 MT (+10.21%)గా నమోదైంది. ఈ గణాంకాలు తాత్కాలికమైనవి; తుది ఆడిట్ లెక్కలుగా పేర్కొనరాదు."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "December 2026 production",
+            "te": "డిసెంబర్ 2026 ఉత్పత్తి"
+          },
+          {
+            "en": "111.22 MT (+9.48%)",
+            "te": "111.22 MT (+9.48%)"
+          }
+        ],
+        [
+          {
+            "en": "December 2026 dispatch",
+            "te": "డిసెంబర్ 2026 రవాణా"
+          },
+          {
+            "en": "104.95 MT (+16.46%)",
+            "te": "104.95 MT (+16.46%)"
+          }
+        ],
+        [
+          {
+            "en": "April–December production",
+            "te": "ఏప్రిల్–డిసెంబర్ ఉత్పత్తి"
+          },
+          {
+            "en": "748.80 MT (+3.81%)",
+            "te": "748.80 MT (+3.81%)"
+          }
+        ],
+        [
+          {
+            "en": "April–December dispatch",
+            "te": "ఏప్రిల్–డిసెంబర్ రవాణా"
+          },
+          {
+            "en": "819.36 MT (+10.21%)",
+            "te": "819.36 MT (+10.21%)"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB — Coal production and dispatch figures for December 2026, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358223&lang=1&reg=3"
+        }
+      ],
+      "trap": {
+        "en": "Production and dispatch are not interchangeable: dispatch can include stocks produced earlier.",
+        "te": "ఉత్పత్తి, రవాణా ఒకటే కావు: గతంలో ఉత్పత్తి చేసిన నిల్వలు కూడా రవాణాలో ఉండవచ్చు."
+      },
+      "tip": {
+        "en": "December year-on-year: production +9.48%; dispatch +16.46%.",
+        "te": "డిసెంబర్ వార్షిక పోలిక: ఉత్పత్తి +9.48%; రవాణా +16.46%."
+      },
+      "mains": {
+        "en": "Evaluate the relationship between domestic coal production, dispatch, energy security and India's energy transition.",
+        "te": "దేశీయ బొగ్గు ఉత్పత్తి, రవాణా, ఇంధన భద్రత మరియు భారత ఇంధన మార్పు మధ్య సంబంధాన్ని విశ్లేషించండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Ministry of Coal",
+        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, బొగ్గు మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item7",
+      "kind": "article",
+      "color": "#245B75",
+      "icon": "rupee",
+      "tag": {
+        "en": "Investor Protection and Corporate Governance",
+        "te": "పెట్టుబడిదారుల రక్షణ మరియు సంస్థాగత పాలన"
+      },
+      "title": {
+        "en": "IEPFA Clears Dividend Payment Backlog",
+        "te": "IEPFA డివిడెండ్ చెల్లింపుల పెండింగ్‌ను పరిష్కరించింది"
+      },
+      "line": {
+        "en": "IEPFA processed about 79,500 identified claims and disbursed over ₹188 crore in roughly two months.",
+        "te": "IEPFA సుమారు 79,500 గుర్తించిన క్లెయిమ్‌లను ప్రాసెస్ చేసి, దాదాపు రెండు నెలల్లో ₹188 కోట్లకు పైగా చెల్లించింది."
+      },
+      "easy": [
+        {
+          "en": "The Investor Education and Protection Fund Authority (IEPFA), under the Ministry of Corporate Affairs, reported on 1 January 2027 that it had processed the entire identified backlog of pending dividend-payment cases through a dedicated banking channel.",
+          "te": "కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ పరిధిలోని ఇన్వెస్టర్ ఎడ్యుకేషన్ అండ్ ప్రొటెక్షన్ ఫండ్ అథారిటీ (IEPFA) ప్రత్యేక బ్యాంకింగ్ మార్గం ద్వారా గుర్తించిన పెండింగ్ డివిడెండ్ చెల్లింపులన్నింటినీ ప్రాసెస్ చేసినట్లు 2027 జనవరి 1న తెలిపింది."
+        },
+        {
+          "en": "The backlog covered about 79,500 claims. IEPFA disbursed approximately ₹188 crore in about two months. The release compared this with roughly ₹133 crore in cumulative dividend disbursements during the preceding decade since IEPFA's inception.",
+          "te": "ఈ పెండింగ్‌లో సుమారు 79,500 క్లెయిమ్‌లు ఉన్నాయి. దాదాపు రెండు నెలల్లో IEPFA సుమారు ₹188 కోట్లను చెల్లించింది. IEPFA ప్రారంభమైనప్పటి నుంచి అంతకుముందు దశాబ్దంలో మొత్తం సుమారు ₹133 కోట్ల డివిడెండ్ చెల్లింపులు జరిగాయని ప్రకటన పోల్చింది."
+        },
+        {
+          "en": "IEPFA works to protect investor interests and facilitate transfer/refund of eligible unclaimed amounts and shares under the applicable framework. Investors should use official claim procedures and verify their status rather than rely on intermediaries promising guaranteed recovery.",
+          "te": "వర్తించే చట్టపరమైన వ్యవస్థ కింద అర్హులైన క్లెయిమ్‌దారులకు క్లెయిమ్ కాని మొత్తాలు, షేర్ల బదిలీ/రీఫండ్‌ను సులభతరం చేయడం IEPFA లక్ష్యాల్లో భాగం. హామీతో డబ్బు తెప్పిస్తామని చెప్పే మధ్యవర్తులపై ఆధారపడకుండా అధికారిక క్లెయిమ్ విధానాన్ని అనుసరించి స్థితిని ధృవీకరించాలి."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Authority",
+            "te": "అథారిటీ"
+          },
+          {
+            "en": "Investor Education and Protection Fund Authority (IEPFA)",
+            "te": "ఇన్వెస్టర్ ఎడ్యుకేషన్ అండ్ ప్రొటెక్షన్ ఫండ్ అథారిటీ"
+          }
+        ],
+        [
+          {
+            "en": "Identified backlog",
+            "te": "గుర్తించిన పెండింగ్ క్లెయిమ్‌లు"
+          },
+          {
+            "en": "About 79,500",
+            "te": "సుమారు 79,500"
+          }
+        ],
+        [
+          {
+            "en": "Recent disbursement",
+            "te": "ఇటీవలి చెల్లింపులు"
+          },
+          {
+            "en": "Over ₹188 crore in about two months",
+            "te": "దాదాపు రెండు నెలల్లో ₹188 కోట్లకు పైగా"
+          }
+        ],
+        [
+          {
+            "en": "Previous decade comparison",
+            "te": "మునుపటి దశాబ్దపు పోలిక"
+          },
+          {
+            "en": "About ₹133 crore cumulative",
+            "te": "మొత్తం సుమారు ₹133 కోట్లు"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB — IEPFA clears dividend payment backlog, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358314&lang=1&reg=3"
+        }
+      ],
+      "trap": {
+        "en": "IEPFA's dividend-backlog settlement is distinct from SEBI's market-regulation and investor-grievance functions.",
+        "te": "IEPFA డివిడెండ్ పెండింగ్ పరిష్కారం, SEBI మార్కెట్ నియంత్రణ మరియు పెట్టుబడిదారుల ఫిర్యాదు విధులకంటే వేరు."
+      },
+      "tip": {
+        "en": "IEPFA is under the Ministry of Corporate Affairs and concerns the Investor Education and Protection Fund.",
+        "te": "IEPFA కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది; పెట్టుబడిదారుల విద్య, రక్షణ నిధికి సంబంధించినది."
+      },
+      "mains": {
+        "en": "Explain the importance of timely settlement of unclaimed dividends in strengthening investor protection and trust in capital markets.",
+        "te": "పెట్టుబడిదారుల రక్షణ, మూలధన మార్కెట్లపై నమ్మకాన్ని బలోపేతం చేయడంలో క్లెయిమ్ కాని డివిడెండ్‌లను సకాలంలో పరిష్కరించడం ప్రాముఖ్యతను వివరించండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Ministry of Corporate Affairs",
+        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, కార్పొరేట్ వ్యవహారాల మంత్రిత్వ శాఖ"
+      }
+    },
+    {
+      "id": "item8",
+      "kind": "article",
+      "color": "#8B5B25",
+      "icon": "leaf",
+      "tag": {
+        "en": "Textiles and Trade Policy",
+        "te": "వస్త్ర పరిశ్రమ మరియు వాణిజ్య విధానం"
+      },
+      "title": {
+        "en": "Cotton Imports: Customs Duty Exemption Extended to 30 June 2027",
+        "te": "పత్తి దిగుమతులు: కస్టమ్స్ సుంకం మినహాయింపు 30 జూన్ 2027 వరకు పొడిగింపు"
+      },
+      "line": {
+        "en": "The existing cotton-import customs duty exemption was extended by six months, through 30 June 2027.",
+        "te": "పత్తి దిగుమతులపై ఉన్న కస్టమ్స్ సుంకం మినహాయింపును మరో ఆరు నెలలు, 2027 జూన్ 30 వరకు పొడిగించారు."
+      },
+      "easy": [
+        {
+          "en": "The Government of India extended the existing customs-duty exemption on cotton imports until 30 June 2027. The extension was notified through Notification No. 48/2026-Customs dated 31 December 2026 by the Department of Revenue, Ministry of Finance.",
+          "te": "పత్తి దిగుమతులపై ఉన్న కస్టమ్స్ సుంకం మినహాయింపును భారత ప్రభుత్వం 2027 జూన్ 30 వరకు పొడిగించింది. ఆర్థిక మంత్రిత్వ శాఖలోని రెవెన్యూ విభాగం 2026 డిసెంబర్ 31న నోటిఫికేషన్ నం. 48/2026-Customs ద్వారా ఈ పొడిగింపును ప్రకటించింది."
+        },
+        {
+          "en": "The earlier exemption was available until 31 December 2026; the new extension adds six months. The stated policy rationale was to improve raw-cotton availability, ease input-cost pressures and support the domestic textile and apparel value chain, including MSMEs.",
+          "te": "గతంలో ఈ మినహాయింపు 2026 డిసెంబర్ 31 వరకు మాత్రమే అమల్లో ఉంది; తాజా నిర్ణయం మరో ఆరు నెలలు పొడిగించింది. దేశీయ వస్త్ర, దుస్తుల పరిశ్రమకు ముడి పత్తి అందుబాటును మెరుగుపరచడం, ముడి సరుకు ఖర్చుల ఒత్తిడిని తగ్గించడం, MSMEలకు మద్దతు ఇవ్వడం దీని విధాన ఉద్దేశ్యం."
+        },
+        {
+          "en": "A customs-duty exemption is a trade/tax measure affecting import costs; it is not a direct cash subsidy to textile manufacturers. Its effects depend on import volumes, domestic prices, exchange rates and market response.",
+          "te": "కస్టమ్స్ సుంకం మినహాయింపు దిగుమతి ఖర్చులను ప్రభావితం చేసే వాణిజ్య/పన్ను చర్య; ఇది వస్త్ర తయారీదారులకు నేరుగా నగదు సబ్సిడీ కాదు. దీని ప్రభావం దిగుమతి పరిమాణం, దేశీయ ధరలు, మారకపు విలువలు, మార్కెట్ స్పందనపై ఆధారపడి ఉంటుంది."
+        }
+      ],
+      "facts": [
+        [
+          {
+            "en": "Notification",
+            "te": "నోటిఫికేషన్"
+          },
+          {
+            "en": "No. 48/2026-Customs, dated 31 Dec 2026",
+            "te": "నం. 48/2026-Customs, తేదీ 31 డిసెంబర్ 2026"
+          }
+        ],
+        [
+          {
+            "en": "Earlier expiry",
+            "te": "గత గడువు"
+          },
+          {
+            "en": "31 December 2026",
+            "te": "31 డిసెంబర్ 2026"
+          }
+        ],
+        [
+          {
+            "en": "New validity",
+            "te": "కొత్త గడువు"
+          },
+          {
+            "en": "Up to 30 June 2027",
+            "te": "30 జూన్ 2027 వరకు"
+          }
+        ],
+        [
+          {
+            "en": "Policy objective",
+            "te": "విధాన లక్ష్యం"
+          },
+          {
+            "en": "Raw cotton availability and textile competitiveness",
+            "te": "ముడి పత్తి లభ్యత, వస్త్ర పరిశ్రమ పోటీతత్వం"
+          }
+        ]
+      ],
+      "refs": [
+        {
+          "t": "PIB — Customs duty exemption on cotton imports extended to 30 June 2027, 1 January 2027",
+          "u": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2358166&lang=1&reg=3"
+        }
+      ],
+      "trap": {
+        "en": "A customs-duty exemption is not the same as a direct production subsidy or a ban on cotton imports.",
+        "te": "కస్టమ్స్ సుంకం మినహాయింపు అనేది నేరుగా ఉత్పత్తి సబ్సిడీ కాదు; పత్తి దిగుమతుల నిషేధం కూడా కాదు."
+      },
+      "tip": {
+        "en": "Cotton import duty exemption: extended six months, ending 30 June 2027.",
+        "te": "పత్తి దిగుమతి సుంకం మినహాయింపు: ఆరు నెలలు పొడిగింపు; 30 జూన్ 2027తో ముగుస్తుంది."
+      },
+      "mains": {
+        "en": "Assess how temporary import-duty measures can influence domestic textile competitiveness, input prices and farmers' interests.",
+        "te": "తాత్కాలిక దిగుమతి సుంకం చర్యలు దేశీయ వస్త్ర పరిశ్రమ పోటీతత్వం, ముడి సరుకు ధరలు, రైతుల ప్రయోజనాలపై చూపే ప్రభావాన్ని అంచనా వేయండి."
+      },
+      "src": {
+        "en": "Press Information Bureau, Ministry of Textiles",
+        "te": "ప్రెస్ ఇన్ఫర్మేషన్ బ్యూరో, వస్త్ర మంత్రిత్వ శాఖ"
       }
     }
   ],
@@ -646,74 +1126,26 @@
       }
     },
     {
-      "topic": "item3",
+      "topic": "item4",
       "q": {
-        "en": "What does emission intensity measure in the context of industrial climate policy?",
-        "te": "పారిశ్రామిక వాతావరణ విధానంలో ఉద్గార తీవ్రత దేనిని కొలుస్తుంది?"
+        "en": "With reference to the SAJAG Dashboard and National Consumer Helpline, consider the following statements:",
+        "te": "SAJAG డాష్‌బోర్డ్ మరియు జాతీయ వినియోగదారుల హెల్ప్‌లైన్‌కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. Greenhouse-gas emissions per unit of output.",
-          "te": "I. ఉత్పత్తి యూనిట్‌కు గ్రీన్‌హౌస్ వాయు ఉద్గారాలు."
+          "en": "I. SAJAG analyses grievance trends received through the National Consumer Helpline.",
+          "te": "I. SAJAG జాతీయ వినియోగదారుల హెల్ప్‌లైన్ ద్వారా వచ్చిన ఫిర్యాదుల ధోరణులను విశ్లేషిస్తుంది."
         },
         {
-          "en": "II. It is necessarily the same as an absolute cap on total emissions.",
-          "te": "II. ఇది తప్పనిసరిగా మొత్తం ఉద్గారాలపై సంపూర్ణ పరిమితితో సమానం."
+          "en": "II. It can flag unusual increases in complaints against companies, sectors or cities.",
+          "te": "II. కంపెనీలు, రంగాలు లేదా నగరాలపై ఫిర్యాదులు అసాధారణంగా పెరిగితే ఇది గుర్తించగలదు."
         },
         {
-          "en": "III. It can fall even while total emissions rise if output expands sufficiently.",
-          "te": "III. ఉత్పత్తి తగినంత పెరిగితే మొత్తం ఉద్గారాలు పెరిగినా తీవ్రత తగ్గవచ్చు."
+          "en": "III. NCH is a statutory Consumer Commission that issues judicial orders.",
+          "te": "III. NCH న్యాయ ఉత్తర్వులు జారీ చేసే చట్టబద్ధ వినియోగదారుల కమిషన్."
         }
       ],
       "o": [
-        {
-          "en": "II and III only",
-          "te": "II మరియు III మాత్రమే"
-        },
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        },
-        {
-          "en": "I and II only",
-          "te": "I మరియు II మాత్రమే"
-        },
-        {
-          "en": "I and III only",
-          "te": "I మరియు III మాత్రమే"
-        }
-      ],
-      "a": 3,
-      "why": {
-        "en": "I and III are correct. Intensity is a ratio to output; total emissions also depend on the scale of production.",
-        "te": "I, III సరైనవి. తీవ్రత అనేది ఉత్పత్తితో పోల్చిన నిష్పత్తి; మొత్తం ఉద్గారాలు ఉత్పత్తి పరిమాణంపైనా ఆధారపడతాయి."
-      }
-    },
-    {
-      "topic": "item3",
-      "q": {
-        "en": "Under a performance-based carbon-credit mechanism described in the edition, consider the following statements:",
-        "te": "ఈ ఎడిషన్‌లో వివరించిన పనితీరు ఆధారిత కార్బన్ క్రెడిట్ విధానంలో క్రింది ప్రకటనలను పరిశీలించండి:"
-      },
-      "st": [
-        {
-          "en": "I. Entities performing better than notified emission-intensity targets may receive Carbon Credit Certificates.",
-          "te": "I. ప్రకటించిన ఉద్గార తీవ్రత లక్ష్యాల కంటే మెరుగైన పనితీరు కనబరిచిన సంస్థలకు కార్బన్ క్రెడిట్ సర్టిఫికెట్లు లభించవచ్చు."
-        },
-        {
-          "en": "II. Entities falling short must surrender certificates equivalent to the shortfall, as described in the release.",
-          "te": "II. లక్ష్యాన్ని చేరుకోని సంస్థలు లోటుకు సమానమైన సర్టిఫికెట్లను సమర్పించాలి అని ప్రకటన వివరించింది."
-        },
-        {
-          "en": "III. The mechanism uses performance against notified targets as a compliance reference.",
-          "te": "III. ప్రకటించిన లక్ష్యాలతో పోల్చిన పనితీరును ఈ విధానం అనుసరణ ప్రమాణంగా ఉపయోగిస్తుంది."
-        }
-      ],
-      "o": [
-        {
-          "en": "I, II and III",
-          "te": "I, II మరియు III"
-        },
         {
           "en": "I and II only",
           "te": "I మరియు II మాత్రమే"
@@ -725,56 +1157,104 @@
         {
           "en": "II and III only",
           "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
       "a": 0,
       "why": {
-        "en": "All three statements describe the performance-and-compliance structure summarised in the official release.",
-        "te": "మూడు ప్రకటనలూ అధికారిక ప్రకటనలో వివరించిన పనితీరు, అనుసరణ నిర్మాణాన్ని వివరిస్తాయి."
+        "en": "I and II are correct. NCH is a pre-litigation grievance mechanism, not a Consumer Commission.",
+        "te": "I, II సరైనవి. NCH న్యాయస్థానానికి వెళ్లే ముందరి ఫిర్యాదు పరిష్కార వ్యవస్థ; వినియోగదారుల కమిషన్ కాదు."
       }
     },
     {
-      "topic": "item3",
+      "topic": "item5",
       "q": {
-        "en": "Assertion (A): A fall in emission intensity does not by itself prove that absolute emissions have fallen. Reason (R): Total emissions depend both on emissions per unit of output and on the total volume of output.",
-        "te": "వాదన (A): ఉద్గార తీవ్రత తగ్గడం మాత్రమే మొత్తం ఉద్గారాలు తగ్గాయని నిరూపించదు. కారణం (R): మొత్తం ఉద్గారాలు ఉత్పత్తి యూనిట్‌కు ఉద్గారాలు, మొత్తం ఉత్పత్తి పరిమాణం రెండింటిపైనా ఆధారపడతాయి."
+        "en": "Consider the following statements about Pariksha Pe Charcha 2027:",
+        "te": "పరీక్షా పే చర్చా 2027కు సంబంధించి క్రింది ప్రకటనలను పరిశీలించండి:"
       },
       "st": [
         {
-          "en": "I. Emission intensity is a ratio linked to output.",
-          "te": "I. ఉద్గార తీవ్రత ఉత్పత్తికి సంబంధించిన నిష్పత్తి."
+          "en": "I. The 2027 programme is the tenth edition.",
+          "te": "I. 2027 కార్యక్రమం పదవ ఎడిషన్."
         },
         {
-          "en": "II. Total output can change over time.",
-          "te": "II. మొత్తం ఉత్పత్తి కాలానుగుణంగా మారవచ్చు."
+          "en": "II. Registration was open to students of Classes VI to XII, teachers and parents.",
+          "te": "II. 6 నుంచి 12 తరగతుల విద్యార్థులు, ఉపాధ్యాయులు, తల్లిదండ్రులకు నమోదు అవకాశం ఉంది."
         },
         {
-          "en": "III. Absolute emissions are determined only by the intensity ratio, regardless of output.",
-          "te": "III. ఉత్పత్తితో సంబంధం లేకుండా సంపూర్ణ ఉద్గారాలు తీవ్రత నిష్పత్తిపైనే ఆధారపడతాయి."
+          "en": "III. The registration deadline was 23 January 2027.",
+          "te": "III. రిజిస్ట్రేషన్ చివరి తేదీ 2027 జనవరి 23."
         }
       ],
       "o": [
         {
-          "en": "A is false, but R is true",
-          "te": "A తప్పు; R నిజం"
+          "en": "I only",
+          "te": "I మాత్రమే"
         },
         {
-          "en": "Both A and R are true, and R explains A",
-          "te": "A, R రెండూ నిజం; R, Aకు సరైన వివరణ"
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
         },
         {
-          "en": "Both A and R are true, but R does not explain A",
-          "te": "A, R రెండూ నిజం; R, Aకు సరైన వివరణ కాదు"
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
         },
         {
-          "en": "A is true, but R is false",
-          "te": "A నిజం; R తప్పు"
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
         }
       ],
-      "a": 1,
+      "a": 3,
       "why": {
-        "en": "A and R are true. Because total emissions are the product of intensity and output, a sufficiently large increase in output can outweigh a fall in intensity.",
-        "te": "A, R రెండూ నిజం. మొత్తం ఉద్గారాలు తీవ్రత, ఉత్పత్తి పరిమాణాల గుణితంపై ఆధారపడతాయి; ఉత్పత్తి బాగా పెరిగితే తీవ్రత తగ్గుదల ప్రభావాన్ని మించవచ్చు."
+        "en": "All three statements match the Ministry of Education announcement dated 1 January 2027.",
+        "te": "మూడు ప్రకటనలూ 2027 జనవరి 1నాటి విద్యా మంత్రిత్వ శాఖ ప్రకటనకు సరిపోతాయి."
+      }
+    },
+    {
+      "topic": "item6",
+      "q": {
+        "en": "Consider the following statements about India's coal-sector figures for December 2026:",
+        "te": "2026 డిసెంబర్‌కు సంబంధించిన భారత బొగ్గు రంగ గణాంకాలపై క్రింది ప్రకటనలను పరిశీలించండి:"
+      },
+      "st": [
+        {
+          "en": "I. Provisional coal production was 111.22 MT, up 9.48% year-on-year.",
+          "te": "I. తాత్కాలిక బొగ్గు ఉత్పత్తి 111.22 MTగా ఉండి, వార్షికంగా 9.48% పెరిగింది."
+        },
+        {
+          "en": "II. Provisional coal dispatch was 104.95 MT, up 16.46% year-on-year.",
+          "te": "II. తాత్కాలిక బొగ్గు రవాణా 104.95 MTగా ఉండి, వార్షికంగా 16.46% పెరిగింది."
+        },
+        {
+          "en": "III. Production and dispatch are identical accounting measures.",
+          "te": "III. ఉత్పత్తి, రవాణా ఒకే లెక్కల ప్రమాణాలు."
+        }
+      ],
+      "o": [
+        {
+          "en": "I and II only",
+          "te": "I మరియు II మాత్రమే"
+        },
+        {
+          "en": "I and III only",
+          "te": "I మరియు III మాత్రమే"
+        },
+        {
+          "en": "II and III only",
+          "te": "II మరియు III మాత్రమే"
+        },
+        {
+          "en": "I, II and III",
+          "te": "I, II మరియు III"
+        }
+      ],
+      "a": 0,
+      "why": {
+        "en": "I and II are correct. Production records extraction; dispatch records supply sent onward, and the two may differ.",
+        "te": "I, II సరైనవి. ఉత్పత్తి తవ్వి తీసిన పరిమాణాన్ని, రవాణా పంపిన సరఫరాను సూచిస్తాయి; రెండూ వేర్వేరు."
       }
     }
   ]
